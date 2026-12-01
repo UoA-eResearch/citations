@@ -98,7 +98,8 @@
     "Write up as a methods paper; release all configs, seeds, checkpoints metadata, and eval tables."
    ],
    "risks": "If quality-filtering effects dwarf seed noise on nearly all benchmarks the hypothesis is falsified (still publishable as a validation, but less exciting); Ai2's Signal-and-Noise team could publish the causal version first; compute creep if reviewers demand 1B-scale replication.",
-   "plain_summary": "AI language models are trained on huge amounts of web text, and researchers often claim that filtering that text for quality makes the models better. But training the same small model twice from different random starting points already changes its test scores. This study would check whether the reported gains from data filtering are larger than that run-to-run noise, or mostly luck."
+   "plain_summary": "AI language models are trained on huge amounts of web text, and researchers often claim that filtering that text for quality makes the models better. But training the same small model twice from different random starting points already changes its test scores. This study would check whether the reported gains from data filtering are larger than that run-to-run noise, or mostly luck.",
+   "status": "skipped \u00b7 novelty check (2026-11-08)"
   },
   {
    "id": "llm-ml-science-mcf-emergence",
@@ -1459,7 +1460,8 @@
     "Write up as a full paper draft with released code, sampled-article IDs, and scores (respecting dump licensing)."
    ],
    "risks": "Detector false positives correlated with deletion-relevant covariates (non-native writing, promotional tone) could fake the hazard gap - the human-label validation and matching are load-bearing; Wikipedia patrollers may themselves use detectors, making 'deletion of AI-flagged text' partly circular (frame as system-level immune response, not ground-truth AI removal); a competing group could publish a similar survival analysis given how visible the March 2026 policy was.",
-   "plain_summary": "About 5% of new English Wikipedia articles appear to be written with AI tools. This study would follow what happens to them: whether AI-looking articles are deleted or heavily rewritten more often than similar articles written by people."
+   "plain_summary": "About 5% of new English Wikipedia articles appear to be written with AI tools. This study would follow what happens to them: whether AI-looking articles are deleted or heavily rewritten more often than similar articles written by people.",
+   "status": "skipped \u00b7 feasibility check (2026-10-07)"
   },
   {
    "id": "comp-social-science-reddit-polarization-post-api",
@@ -1690,7 +1692,8 @@
    ],
    "risks": "Main risk is a null result (the surviving open conjectures are all true or have only huge counterexamples), degrading the paper to a verification-plus-methodology note; secondary risk is racing Davila's own Optimist pipeline to the same resolutions; some invariants (e.g., zero forcing number) are NP-hard and slow above n~40, limiting the search radius.",
    "requirements_if_out_of_reach": "",
-   "plain_summary": "A computer program called TxGraffiti proposes mathematical conjectures about networks (graphs), and researchers publish lists of the ones still unsolved. This study would search systematically for counterexamples that disprove some of them: exhaustively for small networks and with smart search for larger ones."
+   "plain_summary": "A computer program called TxGraffiti proposes mathematical conjectures about networks (graphs), and researchers publish lists of the ones still unsolved. This study would search systematically for counterexamples that disprove some of them: exhaustively for small networks and with smart search for larger ones.",
+   "status": "skipped \u00b7 novelty check (2026-10-25)"
   },
   {
    "id": "experimental-math-egc-sat-frontier",
@@ -2025,7 +2028,8 @@
     "Write up as differential measurement study; release the phantom-file dataset and the normalized-diff tool; responsibly report any individual suspicious finding to PyPI security rather than naming it in the paper."
    ],
    "risks": "Normalization whitelist errors can manufacture fake phantom rates (mitigate with hand-verified calibration set); arXiv:2608.18180 authors may extend to exactly this differential design; attested population is biased toward well-maintained packages, so matching quality is load-bearing - must report covariate balance; wheels with compiled extensions may need exclusion, shrinking the sample.",
-   "plain_summary": "Software packages on PyPI and npm can now carry cryptographic 'attestations' that link them to their public source code. This study would check whether attested packages really match their source, looking for 'phantom' files that appear in the package but not in the source, compared with packages that are not attested."
+   "plain_summary": "Software packages on PyPI and npm can now carry cryptographic 'attestations' that link them to their public source code. This study would check whether attested packages really match their source, looking for 'phantom' files that appear in the package but not in the source, compared with packages that are not attested.",
+   "status": "skipped \u00b7 novelty check"
   },
   {
    "id": "software-security-llm-era-license-drift",
@@ -2263,7 +2267,8 @@
     "Write up with released analysis code as a plug-in calibration layer for screening pipelines."
    ],
    "risks": "Biggest risk is that Proof-Carrying Materials (2026) already delivers FDR-style guarantees for the same WBM setting, reducing this to a replication-plus-shift-analysis (value drops to ~4). Also, hull-distance residuals across models are correlated (shared training data), which can make committee results less impressive than hoped. Cheap enough that a one-day feasibility read of the two 2026 papers settles go/no-go.",
-   "plain_summary": "AI models now predict which new materials are stable, and scientists confirm the best candidates with expensive calculations. This study would test a statistical method for deciding how many candidates to check so that the error rate stays within a guaranteed bound, including when the AI faces unfamiliar chemistry."
+   "plain_summary": "AI models now predict which new materials are stable, and scientists confirm the best candidates with expensive calculations. This study would test a statistical method for deciding how many candidates to check so that the error rate stays within a guaranteed bound, including when the AI faces unfamiliar chemistry.",
+   "status": "skipped \u00b7 novelty check (2026-10-23)"
   },
   {
    "id": "chem-materials-fidelity-conditioned-umlip",
@@ -2891,7 +2896,8 @@
     "Write up as a methods+results paper with full Snakemake reproduction pipeline published to GitHub/Zenodo."
    ],
    "risks": "Some claims may be so robust the headline result is a null (still publishable but weaker); a reviewer may argue the specification grid is itself arbitrary (mitigate by pre-registering the grid and taking axes only from choices observed in the published literature); Frey et al. 2025 must be carefully differentiated or reviewers will see it as done.",
-   "plain_summary": "Energy-system models underpin headline claims such as 'more transmission lines make net-zero cheaper', but these claims often rest on a single weather year and one set of cost assumptions. This study would re-run the models across many weather years, cost assumptions and near-equivalent solutions to test how robust those headline conclusions are."
+   "plain_summary": "Energy-system models underpin headline claims such as 'more transmission lines make net-zero cheaper', but these claims often rest on a single weather year and one set of cost assumptions. This study would re-run the models across many weather years, cost assumptions and near-equivalent solutions to test how robust those headline conclusions are.",
+   "status": "deep dive \u00b7 in progress (scoping and solver timing; preregistration pending)"
   },
   {
    "id": "extra-open-energy-system-modeling-near-optimal-adequacy-screening",
@@ -3062,7 +3068,8 @@
     "Write up as an open benchmark with code, cleaned dataset (license permitting) and a reproducible leaderboard."
    ],
    "risks": "The niche is being mined quickly - a continental TSFM-vs-TSO comparison could appear within months; ENTSO-E forecast fields are patchy for some zones/variables, shrinking the usable panel; a clean loss by TSFMs on all three variables would reject the hypothesis, though the resulting 'trust the TSO forecasts' result still publishes as a benchmark.",
-   "plain_summary": "European electricity-grid operators publish their own next-day forecasts of electricity demand, and new general-purpose AI forecasting models claim to work 'out of the box'. This study would test whether those AI models beat the operators' own forecasts across about 35 European regions."
+   "plain_summary": "European electricity-grid operators publish their own next-day forecasts of electricity demand, and new general-purpose AI forecasting models claim to work 'out of the box'. This study would test whether those AI models beat the operators' own forecasts across about 35 European regions.",
+   "status": "skipped \u00b7 feasibility check (2026-10-24)"
   },
   {
    "id": "ecology-biodiversity-herbarium-velocity-effort-null",
@@ -5364,7 +5371,8 @@
    "risks": "The noise model may be mismatched: QESEM's suppression and twirling stack and the true per-edge rates are not fully public, so agreement or disagreement could partly reflect our noise model. Even with noise damping, RZZ(pi/3) branching may exceed 94 GB RAM at the 1x node and leave the result inconclusive. The published extrapolation might use more nodes or a different ansatz than we assume; this must be checked in the paper's Appendix C.1 before preregistering. Agreement would show only that the mitigated number is classically reproducible, not what the noiseless truth is.",
    "critic_note": "Critic (round 2): The tracker Floquet README confirms the 74qx27c instance, QESEM ZNE with exponential extrapolation, and the README's own statement that neither classical method converged. No classical simulation of the noisy circuit appears there. arXiv search found no noisy-Pauli-propagation attack at this scale. A strong, timely stress test. Value 7 and cost 5 kept. It shares the patch and noise model with the mitigation-bias lead.",
    "plain_summary": "IBM and Qedma report a 74-qubit magnetization number that they say classical computers cannot reproduce. They got it by running a noisy quantum computer at two noise levels and extrapolating to zero noise. We will simulate the same noisy runs on an ordinary computer, where noise actually makes the simulation easier, and apply the same extrapolation. If we get the same number, the advantage claim is much weaker.",
-   "scout_round": 2
+   "scout_round": 2,
+   "status": "skipped \u00b7 novelty check (2026-10-11)"
   },
   {
    "id": "quantum-simulation-mitigation-bias-vs-ci",
@@ -5431,7 +5439,8 @@
    "risks": "Size transfer: bias at 28 qubits may differ qualitatively from 74 qubits, because the Floquet light cone saturates the patch. Protocol fidelity: the published estimators may use extra nodes, readout handling or 'active volume' tricks we cannot replicate exactly. Trajectory variance: resolving 0.003-level bias needs many trajectories, so GPU time may grow while the A100 stays shared. A null result (bias below CI) is possible and should be reported as support for the mitigated values.",
    "critic_note": "Critic (round 2): arXiv search for ZNE bias in advantage experiments returned nothing specific to these circuit families. It complements the noisy-twin lead; run them together sharing the trajectory and noise infrastructure. Transfer from 28 to 74 qubits is the main caveat. Value 6 and cost 4 kept.",
    "plain_summary": "Recent quantum-advantage claims rely on 'error mitigation', mathematical tricks that try to remove the effect of hardware noise, and they report very small error bars. We will run the same kinds of circuits at sizes small enough to know the exact answer, add realistic noise, apply the same tricks, and check whether the leftover error is bigger than the error bars they report.",
-   "scout_round": 2
+   "scout_round": 2,
+   "status": "skipped \u00b7 novelty check (2026-10-23)"
   },
   {
    "id": "quantum-simulation-convergence-false-assurance",
@@ -7952,7 +7961,8 @@
    "local_relevance": "Photonics is one of the five expertise areas the University of Auckland names under Frontier Technologies, and the fabrication-constraint angle speaks directly to the Photon Factory's and the Dodd-Walls Centre's interest in designs that can actually be made.",
    "scout_value_score": 6,
    "scout_cost_score": 4,
-   "critic_note": "Open, with two honest caveats. The equal-budget multi-seed protocol has just been used elsewhere in photonics - arXiv 2607.23469 (2026) runs a shared 83-call budget with four matched initialisations - but on a custom 7-variable PCSEL problem with no adjoint or density-based baseline at all, so it pre-empts the method, not the claim; and the 2025 Appl. Phys. Photonics review (10, 101101) already reports a gradient-based run repeated 100 times from random starts, so restart distributions exist in the field, just not as a leaderboard audit. Nothing budget-controlled on invrs-gym exists. Value 6 -> 5: this is a reproducibility audit of a small benchmark suite whose own authors already ask for exactly this comparison ('more than objective value, such as computational efficiency') - worth doing, hard to oversell, and the finding space is narrow (rankings are not reproducible at equal budget, which is not a claim about any named method being wrong). Cost 4 -> 5: the ceviche challenges are CPU-bound FDFD solves and 20 restarts x 6 challenges at an equal forward-solve budget is close to a fortnight of all-core CPU; the scout's own abort rule (6 challenges -> 4 if the timing probe fails) should be treated as the expected case, not the exception. Access verified open (GitHub, PyPI); 1 GB. No governance exposure."
+   "critic_note": "Open, with two honest caveats. The equal-budget multi-seed protocol has just been used elsewhere in photonics - arXiv 2607.23469 (2026) runs a shared 83-call budget with four matched initialisations - but on a custom 7-variable PCSEL problem with no adjoint or density-based baseline at all, so it pre-empts the method, not the claim; and the 2025 Appl. Phys. Photonics review (10, 101101) already reports a gradient-based run repeated 100 times from random starts, so restart distributions exist in the field, just not as a leaderboard audit. Nothing budget-controlled on invrs-gym exists. Value 6 -> 5: this is a reproducibility audit of a small benchmark suite whose own authors already ask for exactly this comparison ('more than objective value, such as computational efficiency') - worth doing, hard to oversell, and the finding space is narrow (rankings are not reproducible at equal budget, which is not a claim about any named method being wrong). Cost 4 -> 5: the ceviche challenges are CPU-bound FDFD solves and 20 restarts x 6 challenges at an equal forward-solve budget is close to a fortnight of all-core CPU; the scout's own abort rule (6 challenges -> 4 if the timing probe fails) should be treated as the expected case, not the exception. Access verified open (GitHub, PyPI); 1 GB. No governance exposure.",
+   "status": "skipped \u00b7 feasibility check (2026-10-22)"
   },
   {
    "id": "frontier-edge-asr-quantization-accent-parity",
@@ -8672,7 +8682,8 @@
    "scout_value_score": 5,
    "scout_cost_score": 4,
    "critic_note": "Value 5: a genuine, dated natural experiment, but on one network and dependent on AT's schedule. Cost 4 mainly in calendar time. Hard requirement: a free AT API key the lab cannot obtain itself. Thomas Lumley's existing bots reduce novelty of the measures but not of the before-after design; consider asking him about any archived feed.",
-   "domain_note": "Recategorised 2026-12-02 from energy-movement to auckland-nz: the Energy Movement Signature Research Area (P\u016bngao Toit\u016b) is about the energy transition (how energy is generated, shared, regulated, distributed and accessed), not transport; this lead was scouted under the mistaken reading that the area covers movement."
+   "domain_note": "Recategorised 2026-12-02 from energy-movement to auckland-nz: the Energy Movement Signature Research Area (P\u016bngao Toit\u016b) is about the energy transition (how energy is generated, shared, regulated, distributed and accessed), not transport; this lead was scouted under the mistaken reading that the area covers movement.",
+   "status": "deep dive \u00b7 collecting data (preregistration due when the full CRL timetable is announced)"
   },
   {
    "id": "energy-movement-hydro-inflow-stationarity-backtest",
@@ -10787,7 +10798,8 @@
    "plain_summary": "In 2025 the US government cut funding to hundreds of medical trials. The rules still say trial results must be posted within a year, and those deadlines have now passed. This study checks whether trials that lost their grants shared their results less often than similar trials that kept funding.",
    "scout_domain": "trials-registries",
    "critic_note": "Searched for 2026 ClinicalTrials.gov results-reporting analyses of NIH-terminated trials. Found the Patel/Liu/Jena JAMA IM study (383 trials, status only), the NIH and Massachusetts letters disputing the count, Senate reports and CRS notes; nobody measures results posting at the 12-month deadline, which only became observable in 2026. Before plan.md, check the Goldt SSRN paper's full text for any results-reporting analysis. The placebo period protects against selection. A small exposed n (maybe 100-250 trials with results due) limits the test to effects of about 10 pp. Use submission dates, not QC posting. Value 7 confirmed: the best value-to-cost lead in the batch and politically salient, so neutral wording is needed. Cost 2 confirmed. Recategorised from the new slug trials-registries to metascience.",
-   "scout_round": 3
+   "scout_round": 3,
+   "status": "deep dive \u00b7 in progress (started 2026-12-02)"
   },
   {
    "id": "genomics-gnomad-v4-constraint-future-disease-genes",

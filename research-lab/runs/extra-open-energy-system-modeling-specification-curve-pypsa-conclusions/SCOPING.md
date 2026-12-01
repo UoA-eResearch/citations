@@ -82,3 +82,15 @@ v0.14.0/v0.15.0 are the same numbers scaled by about 1.26 (a currency-year chang
 cost-optimal solution nearly unchanged. Published studies differ instead in the cost year they assume. Within v0.15.0,
 2030 to 2050 costs fall unevenly (solar -25%, battery storage -47%, electrolysis -33%, onshore wind -7%), so the
 cost axis will be the cost year (2030, 2040, 2050).
+
+## Update 2026-12-02: solver timing (no model output read)
+
+- The 40-node, 3-hourly, electricity-only LP has 7.27 million rows and 3.22 million columns (3.14 million and 2.31
+  million after presolve). 40 is v2026.09.0's minimum: one node per country or synchronous zone.
+- HiGHS's default interior-point method (threads 4) ran 4 days 19 hours from 2026-11-27 without finishing. The run
+  had no time cap.
+- The pixi environment's HiGHS 1.13.1 was built without HiPO, so requesting it fell back to parallel dual simplex,
+  still at 522,538 primal infeasibilities after 54 minutes. Stopped.
+- With the solvers at hand, the planned grid of more than 1,000 solves is not feasible. Next: test a HiPO-enabled
+  highspy wheel, HiGHS PDLP, and NVIDIA cuOpt (PDLP on the A100) on the same LP with a hard time cap, and consider
+  temporal segmentation. Only solve times are read.
