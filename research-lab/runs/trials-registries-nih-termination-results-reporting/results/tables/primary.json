@@ -1,0 +1,124 @@
+{
+ "H1": {
+  "primary": {
+   "rd": -0.0217,
+   "ci": [
+    -0.1554,
+    0.1046
+   ],
+   "exposed_matched": 67,
+   "exposed_total": 68,
+   "unexposed_total": 2102,
+   "raw_share": {
+    "exposed": 0.6618,
+    "unexposed": 0.6637
+   },
+   "n": {
+    "exposed": 68,
+    "unexposed": 2102
+   }
+  },
+  "placebo": {
+   "rd": -0.1557,
+   "ci": [
+    -0.3358,
+    0.0073
+   ],
+   "exposed_matched": 44,
+   "exposed_total": 48,
+   "unexposed_total": 2302,
+   "raw_share": {
+    "exposed": 0.4167,
+    "unexposed": 0.4783
+   },
+   "n": {
+    "exposed": 48,
+    "unexposed": 2302
+   }
+  },
+  "verdict": "Inconclusive",
+  "rule": "Supported if primary RD <= -10 pp, CI excludes 0 and |placebo RD| <= 5 pp; Refuted if primary CI > -5 pp"
+ },
+ "secondary": {
+  "did": {
+   "estimate": 0.134,
+   "ci": [
+    -0.0714,
+    0.3512
+   ]
+  },
+  "primary_with_certified": {
+   "rd": -0.0041,
+   "ci": [
+    -0.1415,
+    0.1277
+   ],
+   "exposed_matched": 69,
+   "exposed_total": 70,
+   "unexposed_total": 2208,
+   "raw_share": {
+    "exposed": 0.6429,
+    "unexposed": 0.6413
+   },
+   "n": {
+    "exposed": 70,
+    "unexposed": 2208
+   }
+  },
+  "reinstated_vs_terminated": {
+   "all_reinstated": {
+    "n": 46,
+    "share": 0.6522
+   },
+   "still_terminated": {
+    "n": 22,
+    "share": 0.6818
+   }
+  },
+  "logit_exposed_or": {
+   "or": 0.811,
+   "ci": [
+    0.472,
+    1.394
+   ],
+   "n": 2170
+  },
+  "registry_staleness": {
+   "exposed": {
+    "n": 32,
+    "stale": 2,
+    "share": 0.0625
+   },
+   "unexposed": {
+    "n": 988,
+    "stale": 44,
+    "share": 0.0445
+   }
+  },
+  "why_stopped_funding": {
+   "exposed": {
+    "n": 56,
+    "funding": 20
+   },
+   "unexposed": {
+    "n": 2336,
+    "funding": 580
+   }
+  },
+  "counts": {
+   "exposed_trials_all": 529,
+   "exposed_status": {
+    "COMPLETED": 224,
+    "RECRUITING": 138,
+    "ACTIVE_NOT_RECRUITING": 50,
+    "TERMINATED": 39,
+    "NOT_YET_RECRUITING": 27,
+    "ENROLLING_BY_INVITATION": 25,
+    "WITHDRAWN": 19,
+    "UNKNOWN": 5,
+    "SUSPENDED": 2
+   },
+   "certified_excluded_primary": 108
+  }
+ }
+}
