@@ -1,0 +1,83 @@
+[
+ {
+  "nct": "NCT03952234",
+  "group": "exposed",
+  "nih_ids": [
+   "U54NS078059"
+  ],
+  "grant_used": "NS078059",
+  "gw_rows": [
+   [
+    "Reinstated (confirmed)",
+    "2025-03-10",
+    "2025-07-25"
+   ]
+  ],
+  "pcd": {
+   "date": "2024-04-30",
+   "type": "ACTUAL"
+  },
+  "due_in_analysis": "2025-04-30",
+  "resultsFirstSubmitDate": null,
+  "submissionTracking": {},
+  "disp": null,
+  "submit_in_analysis": "",
+  "reported_in_analysis": "False",
+  "status": "COMPLETED",
+  "phase": [
+   "PHASE1"
+  ]
+ },
+ {
+  "nct": "NCT06471595",
+  "group": "exposed",
+  "nih_ids": [
+   "OT2HL158287"
+  ],
+  "grant_used": "HL158287",
+  "gw_rows": [
+   [
+    "Reinstated (unconfirmed)",
+    "2025-03-24",
+    "2025-04-18"
+   ]
+  ],
+  "pcd": {
+   "date": "2025-09-01",
+   "type": "ACTUAL"
+  },
+  "due_in_analysis": "2026-09-01",
+  "resultsFirstSubmitDate": null,
+  "submissionTracking": {},
+  "disp": null,
+  "submit_in_analysis": "",
+  "reported_in_analysis": "False",
+  "status": "COMPLETED",
+  "phase": [
+   "NA"
+  ]
+ },
+ {
+  "nct": "NCT05014776",
+  "group": "unexposed",
+  "nih_ids": [
+   "5P01CA247886"
+  ],
+  "grant_used": "",
+  "gw_rows": [],
+  "pcd": {
+   "date": "2024-04-03",
+   "type": "ACTUAL"
+  },
+  "due_in_analysis": "2025-04-03",
+  "resultsFirstSubmitDate": "2025-01-08",
+  "submissionTracking": {},
+  "disp": null,
+  "submit_in_analysis": "2025-01-08",
+  "reported_in_analysis": "True",
+  "status": "COMPLETED",
+  "phase": [
+   "PHASE2"
+  ]
+ }
+]

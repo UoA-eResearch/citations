@@ -1,0 +1,47 @@
+{
+ "labellers": {
+  "A": "claude-sonnet (blind)",
+  "B": "claude-haiku (blind)"
+ },
+ "agreement": "99/100",
+ "kappa": 0.973,
+ "adjudication": {
+  "item_75": "other (stated cause is failed enrolment within the funding period)"
+ },
+ "classifier_vs_adjudicated": {
+  "tp": 24,
+  "fp": 13,
+  "fn": 0,
+  "tn": 63,
+  "precision": 0.649,
+  "recall": 1.0
+ },
+ "by_group_in_sample": {
+  "exposed": {
+   "n": 40,
+   "rule_funding": 16,
+   "adjudicated_funding": 12
+  },
+  "unexposed": {
+   "n": 60,
+   "rule_funding": 21,
+   "adjudicated_funding": 12
+  }
+ },
+ "false_positives": [
+  "Accrual terminated as recommended by the data and safety monitoring board.",
+  "The study was terminated due to a shortage of the drug supply.",
+  "Terminated per PI's request due to competing priorities.",
+  "Terminated due to poor accrual.",
+  "Terminated due DLTs",
+  "Terminated due to slow accruals.",
+  "terminated by the new administration",
+  "This study is being terminated due to insufficient participant recruitment within the projected timeframe",
+  "met interim analysis criteria for early termination",
+  "The enrollment has been terminated by the NHLBI for administrative reasons.",
+  "Inability to enroll within funding period",
+  "Study was terminated due to lack of accrual",
+  "IRB approval expired 6/13/2023. Primary Completion Date and Study Completion Date updated after definitions were explained to PI/study team. Study never reached"
+ ],
+ "false_negatives": []
+}
