@@ -10795,11 +10795,15 @@
     "Write report.md with an 'In plain terms' section; the lab never contacts trial teams"
    ],
    "risks": "Exposure misclassification from reinstatements and from grants absent from public lists; ExPORTER links are incomplete (some trials are not linked); ClinicalTrials.gov resultsFirstSubmitDate is a submission date that can precede QC posting by months (use submission, not posting); delayed-results certifications legally extend deadlines; a small exposed n can give an Inconclusive verdict; the political salience calls for neutral wording and a placebo-first presentation.",
-   "plain_summary": "In 2025 the US government cut funding to hundreds of medical trials. The rules still say trial results must be posted within a year, and those deadlines have now passed. This study checks whether trials that lost their grants shared their results less often than similar trials that kept funding.",
+   "plain_summary": "Did clinical trials linked to the NIH grants terminated in 2025 still post their results on time? So far about as often as other NIH trials (around two in three), but only 68 have reached their deadline and most of their grants were reinstated, so a sizeable drop cannot be ruled out.",
    "scout_domain": "trials-registries",
    "critic_note": "Searched for 2026 ClinicalTrials.gov results-reporting analyses of NIH-terminated trials. Found the Patel/Liu/Jena JAMA IM study (383 trials, status only), the NIH and Massachusetts letters disputing the count, Senate reports and CRS notes; nobody measures results posting at the 12-month deadline, which only became observable in 2026. Before plan.md, check the Goldt SSRN paper's full text for any results-reporting analysis. The placebo period protects against selection. A small exposed n (maybe 100-250 trials with results due) limits the test to effects of about 10 pp. Use submission dates, not QC posting. Value 7 confirmed: the best value-to-cost lead in the batch and politically salient, so neutral wording is needed. Cost 2 confirmed. Recategorised from the new slug trials-registries to metascience.",
    "scout_round": 3,
-   "status": "deep dive \u00b7 in progress (started 2026-12-02)"
+   "status": "deep dive \u00b7 report (revised after review and a confirmation pass)",
+   "report_url": "runs/trials-registries-nih-termination-results-reporting/report.html",
+   "verdict_tag": "Inconclusive",
+   "verdict_note": "H1 Inconclusive. Of 31,166 ClinicalTrials.gov studies that list their NIH grant, 529 list a grant Grant Witness records as terminated between 28 February and 15 August 2025 (two thirds later reinstated). For the 68 whose results fell due March 2025 to October 2026, 67.2% submitted within 12 months + 30 days against 69.3% of matched NIH trials: -2.2 points (95% CI -15.5 to +10.5). The preregistered placebo (results due 2023-2024) gave -15.6 (-33.6 to +0.7), outside the +-5 band and not robust to the grace period. The exposure is diluted (46 of 68 linked only to reinstated grants), trials that list no NIH grant are outside the study, and stopped trials linked to terminated grants cite funding more often. On-time reporting across NIH trials rose from 16% (2015) to 72% (2026).",
+   "headline": "Did trials linked to the 2025 NIH grant terminations post their results on time? About as often as other NIH trials (-2.2 points, 95% CI -15.5 to +10.5), an interval too wide to rule out a large drop."
   },
   {
    "id": "genomics-gnomad-v4-constraint-future-disease-genes",
