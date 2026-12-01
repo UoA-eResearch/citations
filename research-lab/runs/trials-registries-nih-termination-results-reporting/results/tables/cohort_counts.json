@@ -1,0 +1,21 @@
+{
+ "studies": 31166,
+ "groups_all": {
+  "unexposed": 29927,
+  "exposed": 529,
+  "other_disruption": 710
+ },
+ "eligible_by_window": {
+  "other|exposed": 134,
+  "other|other_disruption": 330,
+  "other|unexposed": 13832,
+  "placebo|exposed": 48,
+  "placebo|other_disruption": 58,
+  "placebo|unexposed": 2401,
+  "primary|exposed": 70,
+  "primary|other_disruption": 80,
+  "primary|unexposed": 2208
+ },
+ "nih_grants_in_gw": 5593,
+ "terminated_in_window": 3311
+}
