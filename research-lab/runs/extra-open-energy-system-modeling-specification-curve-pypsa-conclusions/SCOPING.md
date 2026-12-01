@@ -94,3 +94,21 @@ cost axis will be the cost year (2030, 2040, 2050).
 - With the solvers at hand, the planned grid of more than 1,000 solves is not feasible. Next: test a HiPO-enabled
   highspy wheel, HiGHS PDLP, and NVIDIA cuOpt (PDLP on the A100) on the same LP with a hard time cap, and consider
   temporal segmentation. Only solve times are read.
+
+## Update 2026-12-02 (later): GPU solver works
+
+- With the owner's permission the vLLM container was stopped (`docker stop vllm`; restart with `docker start vllm`).
+  NVIDIA cuOpt 26.10 (open source, `cuopt-cu12`) solved the 40-node LP, exported to MPS (581 MB) from
+  `n.optimize.create_model()`, to optimality (relative tolerance 1e-4) in **769 s** on the A100; PDLP won the
+  concurrent race against barrier and dual simplex.
+- **Disclosure:** the cuOpt log printed that solve's objective value (one total-cost figure for 2013 weather, 40
+  nodes, optimal transmission expansion, default CO2 budget and cost year). It was seen before the plan. It is a single
+  cell of the grid and no claim test can be computed from it (every claim compares two solves or uses near-optimal
+  runs); it is recorded here and will be listed in plan.md's "seen before this plan".
+- HiGHS PDLP on 16 CPU threads ran 41 minutes on the presolved LP (2.2 million rows) without converging and was
+  stopped. The PyPI highspy wheel (HiGHS 1.16) also lacks HiPO.
+- The owner supplied a Gurobi academic WLS licence (`~/gurobi.lic`); Gurobi barrier timing (8 threads, crossover off)
+  is under way.
+- At about 13 minutes per solve on one GPU, the planned grid (about 120 specifications x 11 solves) would take about
+  12 days; near-optimal solves warm-started from the optimum, or Gurobi solves running in parallel on the CPU, may cut
+  that. Decided once Gurobi's time is known.
