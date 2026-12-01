@@ -1,0 +1,126 @@
+{
+ "note": "Exploratory, added after the review (D1); not preregistered.",
+ "exposure_dilution_primary": {
+  "exposed": 68,
+  "only_reinstated_grants": 46,
+  "restored_before_deadline": 30,
+  "still_terminated": 22,
+  "completed_before_disruption": 37,
+  "outcome_fixed_before_disruption": 6,
+  "linked_via_centre_or_infrastructure_award": 28,
+  "median_disruption_days_if_reinstated": 133.5
+ },
+ "context": {
+  "grants_terminated_in_window": 3311,
+  "share_reinstated": 0.687,
+  "on_time_via_submission_tracking_only_primary": {
+   "unexposed": 138,
+   "exposed": 3
+  }
+ },
+ "sensitivities": {
+  "primary_excluding_outcome_fixed_before_disruption": -0.0388,
+  "primary_completion_on_or_after_disruption": -0.0478,
+  "primary_still_terminated_only": -0.0194,
+  "placebo_grace_0d": -0.1361,
+  "placebo_grace_90d": 0.0087,
+  "placebo_grace_180d": -0.0363,
+  "placebo_halfyear_only_matching": -0.0562,
+  "placebo_raw_difference": -0.0616,
+  "primary_grace_0d": 0.0257,
+  "primary_grace_90d": -0.0386,
+  "primary_grace_180d": 0.0384,
+  "primary_halfyear_only_matching": -0.0115
+ },
+ "matched_shares": {
+  "primary": {
+   "exposed": 0.6716,
+   "matched_unexposed": 0.6933,
+   "exposed_matched": 67
+  },
+  "placebo": {
+   "exposed": 0.3864,
+   "matched_unexposed": 0.542,
+   "exposed_matched": 44
+  }
+ },
+ "why_stopped": {
+  "all_rule": {
+   "exposed": "20/56",
+   "unexposed": "580/2336"
+  },
+  "recent_rule": {
+   "exposed": "16/26",
+   "unexposed": "150/507"
+  },
+  "all_rule_without_terminat": {
+   "exposed": "16/56",
+   "unexposed": "407/2336"
+  },
+  "recent_rule_without_terminat": {
+   "exposed": "13/26",
+   "unexposed": "116/507"
+  }
+ },
+ "staleness_active_only": {
+  "past_anticipated_completion": {
+   "exposed": "2/17",
+   "unexposed": "44/352"
+  },
+  "all_active_trials": {
+   "exposed": "4/217",
+   "unexposed": "104/6328"
+  }
+ },
+ "km_at_risk": {
+  "exposed": {
+   "day_0": 11,
+   "day_30": 9,
+   "day_90": 7,
+   "day_180": 0
+  },
+  "unexposed": {
+   "day_0": 410,
+   "day_30": 220,
+   "day_90": 136,
+   "day_180": 40
+  }
+ },
+ "exporter_crosscheck": {
+  "exporter_links": 40137,
+  "trials_with_links": 34800,
+  "exposed_by_exporter_all": 665,
+  "exposed_by_registry_all": 529,
+  "overlap_all": 528,
+  "exporter_only_all": 137,
+  "primary_window_exposed_union": 72,
+  "primary_rd_union_link": -0.0031,
+  "note": "ExPORTER-only exposed trials outside the 31,166-study registry cohort cannot enter (no design or outcome pulled)"
+ },
+ "trend_capped": {
+  "2015": 0.158,
+  "2016": 0.142,
+  "2017": 0.21,
+  "2018": 0.206,
+  "2019": 0.252,
+  "2020": 0.272,
+  "2021": 0.307,
+  "2022": 0.346,
+  "2023": 0.448,
+  "2024": 0.507,
+  "2025": 0.597,
+  "2026": 0.724
+ },
+ "trend_capped_pact": {
+  "2017": 0.26,
+  "2018": 0.35,
+  "2019": 0.514,
+  "2020": 0.57,
+  "2021": 0.572,
+  "2022": 0.506,
+  "2023": 0.548,
+  "2024": 0.604,
+  "2025": 0.738,
+  "2026": 0.803
+ }
+}

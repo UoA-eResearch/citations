@@ -83,6 +83,16 @@
    ],
    "n": 2170
   },
+  "registry_staleness_plan_statuses": {
+   "exposed": {
+    "n": 32,
+    "stale": 1
+   },
+   "unexposed": {
+    "n": 988,
+    "stale": 41
+   }
+  },
   "registry_staleness": {
    "exposed": {
     "n": 32,
@@ -119,6 +129,22 @@
     "SUSPENDED": 2
    },
    "certified_excluded_primary": 108
+  },
+  "kaplan_meier_submitted_share": {
+   "exposed": {
+    "n": 34,
+    "by_due_plus_0d": 0.6765,
+    "by_due_plus_30d": 0.7059,
+    "by_due_plus_90d": 0.7712,
+    "by_due_plus_180d": 1.0
+   },
+   "unexposed": {
+    "n": 925,
+    "by_due_plus_0d": 0.6205,
+    "by_due_plus_30d": 0.7282,
+    "by_due_plus_90d": 0.8018,
+    "by_due_plus_180d": 0.8725
+   }
   }
  }
 }

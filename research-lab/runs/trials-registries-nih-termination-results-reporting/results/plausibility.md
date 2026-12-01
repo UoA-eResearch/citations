@@ -8,7 +8,7 @@ Filled in on 2026-12-02 after the preregistered analysis (`code/analyse.py`, pla
 
 | quantity | value | expected range and source | plausible? | if not: what was found |
 |---|---|---|---|---|
-| On-time results share, other NIH trials, results due Mar 2025 - Oct 2026 | 66.4% (2,102 trials) | well above the FDAAA-era ~40% compliance (DeVito et al. 2020) and the 13% reported within 12 months for 2008-2012 trials (Anderson et al. 2015) | yes, after checking | On-time submission rose almost every year (flat only between 2017 and 2018): 16% (2015), 21% (2017-18), 27% (2020), 35% (2022), 45% (2023), 51% (2024), 60% (2025), 67% (2026). The primary window is simply the most recent. Under-updated records cannot explain it: 4-8% of trials with a past completion date still show it as anticipated, in both windows. The matching includes the due half-year, so the trend does not enter the risk difference. |
+| On-time results share, other NIH trials, results due Mar 2025 - Oct 2026 | 66.4% (2,102 trials) | no external benchmark for 2025-26; for likely applicable trials due in 2019 this data gives 51%, in line with the 40.9% FDAAA compliance of DeVito et al. (2020) for trials due by then; the 2015 level (16%) is of the same order as the 13.4% Anderson et al. (2015) found for 2008-2012 | consistent with the benchmarks where they exist; the 2025-26 level rests on the trend | On-time submission rose almost every year (flat only between 2017 and 2018): 16% (2015), 21% (2017-18), 27% (2020), 35% (2022), 45% (2023), 51% (2024), 60% (2025), 72% (2026, deadlines to 31 October; the first draft's 67% wrongly included November-December deadlines). The outcome also counts a first submission returned by quality control (3 terminated-grant and 138 other trials in the primary window), which is more lenient than the compliance measures in those papers. The primary window is simply the most recent. Under-updated records cannot explain it: 4-8% of trials with a past completion date still show it as anticipated, in both windows. The matching includes the due half-year, so the trend does not enter the risk difference. |
 | On-time share, other NIH trials, results due 2023-2024 | 47.8% (2,302) | on the same rising curve | yes | |
 | Terminated-grant trials linked | 529 (Patel et al. 2025: 383 via ExPORTER) | same order; different link (registry secondary IDs) and a later Grant Witness release | yes | |
 | Delayed-results certifications excluded in the primary window | 108 of 2,278 eligible | certification is common for trials awaiting approval | yes | sensitivity with them included: -0.4 pp |
@@ -16,14 +16,15 @@ Filled in on 2026-12-02 after the preregistered analysis (`code/analyse.py`, pla
 
 ## 2. Units traced end to end
 
-Seeded picks (`numpy.random.default_rng(20261202)`), re-fetched live from the ClinicalTrials.gov API
-(`results/tables/g3_traces.json`).
+Seeded picks (`numpy.random.default_rng(20261202)`) plus one trial decided by submission tracking alone, re-fetched live
+from the ClinicalTrials.gov API by `code/g3_traces.py` (`results/tables/g3_traces.json`).
 
 | unit | raw input | intermediate | output used | matches? |
 |---|---|---|---|---|
 | NCT03952234 (exposed) | NIH ID U54NS078059 -> serial NS078059; Grant Witness: Reinstated (confirmed), disrupted 2025-03-10, restored 2025-07-25 | primary completion 2024-04-30 (actual) -> due 2025-04-30; phase 1 | no results submission, no tracking record, no certification -> not on time | yes |
 | NCT06471595 (exposed) | OT2HL158287 -> HL158287; Reinstated (unconfirmed), disrupted 2025-03-24 | completion 2025-09-01 (actual) -> due 2026-09-01; phase not applicable | no submission by 2026-10-01 -> not on time | yes |
 | NCT05014776 (unexposed) | 5P01CA247886 -> CA247886, not in Grant Witness | completion 2024-04-03 -> due 2025-04-03; phase 2 | resultsFirstSubmitDate 2025-01-08 -> on time | yes |
+| NCT06603090 (exposed; tracking only) | 1R01AI182165 -> AI182165; Reinstated (confirmed), disrupted 2025-03-10, restored 2025-09-26 | completion 2024-12-31 -> due 2025-12-31 | no resultsFirstSubmitDate; results released to quality control 2025-12-31, returned 2026-01-20, not posted -> counted on time (the lenient case) | yes, as defined |
 
 ## 3. Invariants
 

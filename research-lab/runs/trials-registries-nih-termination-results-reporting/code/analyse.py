@@ -158,10 +158,16 @@ def main():
                    & (c.pc_d < PRIMARY[1]) & c.group.isin(["exposed", "unexposed"])]
     stale = stale_base.assign(is_stale=[(lu is not None and lu < date(2025, 3, 1)) and st in ACTIVE
                                         for lu, st in zip(stale_base.last_update, stale_base.status)])
+    plan3 = {"RECRUITING", "ACTIVE_NOT_RECRUITING", "NOT_YET_RECRUITING"}   # the plan's three statuses (D1)
+    stale3 = stale_base.assign(is_stale=[(lu is not None and lu < date(2025, 3, 1)) and st in plan3
+                                         for lu, st in zip(stale_base.last_update, stale_base.status)])
+    out["secondary"]["registry_staleness_plan_statuses"] = {g: {"n": int((stale3.group == g).sum()), "stale": int(stale3[stale3.group == g].is_stale.sum())}
+                                                       for g in ("exposed", "unexposed")}
     out["secondary"]["registry_staleness"] = {g: {"n": int((stale.group == g).sum()), "stale": int(stale[stale.group == g].is_stale.sum()),
                                                   "share": round(float(stale[stale.group == g].is_stale.mean()), 4) if (stale.group == g).any() else None}
                                               for g in ("exposed", "unexposed")}
-    # whyStopped funding mentions (exposed vs unexposed, any trial with a stopping reason, stopped since 2025-03)
+    # whyStopped funding mentions: exposed vs unexposed, every trial with a stopping reason and a stopped status (no date
+    # restriction; a date-restricted version is in exploratory.py, added after the review)
     ws = c[c.group.isin(["exposed", "unexposed"]) & (c.why_stopped != "") & c.status.isin(["TERMINATED", "SUSPENDED", "WITHDRAWN"])]
     ws = ws.assign(funding=ws.why_stopped.map(lambda s: bool(FUND.search(s))))
     out["secondary"]["why_stopped_funding"] = {g: {"n": int((ws.group == g).sum()), "funding": int(ws[ws.group == g].funding.sum())}
@@ -169,6 +175,21 @@ def main():
     out["secondary"]["counts"] = {"exposed_trials_all": int((c.group == "exposed").sum()),
                                   "exposed_status": c[c.group == "exposed"].status.value_counts().to_dict(),
                                   "certified_excluded_primary": int((c.eligible & (c.window == "primary") & c.certified & c.group.isin(["exposed", "unexposed"])).sum())}
+    # Kaplan-Meier (planned): time from due date to submission, censored at the pull, trials completed after 2025-02-28
+    pull = date(2026, 12, 2)
+    km = c[c.eligible & c.group.isin(["exposed", "unexposed"]) & ~c.certified & c.pc_d.map(lambda x: x is not None and x > date(2025, 2, 28))]
+    km = km[km.due_d.map(lambda x: x is not None and x <= pull)]
+    def km_at(sub, days):
+        t = [((s - du).days if s else (pull - du).days) for s, du in zip(sub.submit, sub.due_d)]
+        e = [bool(s) for s in sub.submit]
+        pts = sorted(zip(t, e)); n_risk = len(pts); surv = 1.0; i = 0
+        while i < len(pts) and pts[i][0] <= days:
+            ti = pts[i][0]; d = sum(1 for x in pts if x[0] == ti and x[1]); cnt = sum(1 for x in pts if x[0] == ti)
+            if n_risk > 0 and d: surv *= 1 - d / n_risk
+            n_risk -= cnt; i += cnt
+        return round(1 - surv, 4)
+    out["secondary"]["kaplan_meier_submitted_share"] = {g: {"n": int((km.group == g).sum()),
+        **{f"by_due_plus_{d}d": km_at(km[km.group == g], d) for d in (0, 30, 90, 180)}} for g in ("exposed", "unexposed")}
     keep = ["nct", "group", "window", "eligible", "certified", "reported", "ic_g", "phase_g", "pact", "half", "grant",
             "all_reinstated", "status", "due", "submit"]
     c[keep].to_csv(T / "analysis_set.csv", index=False)

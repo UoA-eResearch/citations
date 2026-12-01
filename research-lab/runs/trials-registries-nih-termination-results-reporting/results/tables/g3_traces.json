@@ -2,6 +2,7 @@
  {
   "nct": "NCT03952234",
   "group": "exposed",
+  "window": "primary",
   "nih_ids": [
    "U54NS078059"
   ],
@@ -31,6 +32,7 @@
  {
   "nct": "NCT06471595",
   "group": "exposed",
+  "window": "primary",
   "nih_ids": [
    "OT2HL158287"
   ],
@@ -60,6 +62,7 @@
  {
   "nct": "NCT05014776",
   "group": "unexposed",
+  "window": "primary",
   "nih_ids": [
    "5P01CA247886"
   ],
@@ -78,6 +81,44 @@
   "status": "COMPLETED",
   "phase": [
    "PHASE2"
+  ]
+ },
+ {
+  "nct": "NCT06603090",
+  "group": "exposed",
+  "window": "primary",
+  "nih_ids": [
+   "1R01AI182165"
+  ],
+  "grant_used": "AI182165",
+  "gw_rows": [
+   [
+    "Reinstated (confirmed)",
+    "2025-03-10",
+    "2025-09-26"
+   ]
+  ],
+  "pcd": {
+   "date": "2024-12-31",
+   "type": "ACTUAL"
+  },
+  "due_in_analysis": "2025-12-31",
+  "resultsFirstSubmitDate": null,
+  "submissionTracking": {
+   "estimatedResultsFirstSubmitDate": "2025-12-31",
+   "submissionInfos": [
+    {
+     "releaseDate": "2025-12-31",
+     "resetDate": "2026-01-20"
+    }
+   ]
+  },
+  "disp": null,
+  "submit_in_analysis": "2025-12-31",
+  "reported_in_analysis": "True",
+  "status": "COMPLETED",
+  "phase": [
+   "NA"
   ]
  }
 ]

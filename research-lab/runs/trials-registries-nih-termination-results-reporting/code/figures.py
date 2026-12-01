@@ -44,6 +44,7 @@ fig.tight_layout(); fig.savefig(FIG / "estimates.png", dpi=150)
 # 2. on-time share by due year
 a = pd.read_csv(T / "analysis_set.csv", dtype=str, keep_default_na=False)
 a = a[(a.eligible == "True") & (a.certified == "False") & a.group.isin(["exposed", "unexposed"])].copy()
+a = a[a.due <= "2026-10-31"]   # D1: only deadlines (+ 30-day grace) that had passed at the pull on 2026-12-02
 a["year"] = a.due.str[:4].astype(int); a = a[(a.year >= 2015) & (a.year <= 2026)]
 g = a.groupby(["year", "group"]).reported.apply(lambda s: (s == "True").mean()).unstack()
 n = a.groupby(["year", "group"]).size().unstack()
@@ -54,13 +55,14 @@ ax.plot(g.index, g["unexposed"], "-o", color=MUTED, lw=2, ms=4, label="Other NIH
 big = n["exposed"].fillna(0) >= 10
 ax.plot(g.index[big], g["exposed"][big], "-o", color=BLUE, lw=2, ms=5, label="Terminated-grant trials (years with n >= 10)")
 ax.set_ylim(0, 1); ax.set_xlim(2014.5, 2026.5)
-ax.set_ylabel("Results submitted within\n12 months + 30 days"); ax.set_xlabel("Year results fell due")
+ax.set_ylabel("Results submitted within\n12 months + 30 days"); ax.set_xlabel("Year results fell due (2026: January to October)")
 ax.yaxis.set_major_formatter(matplotlib.ticker.PercentFormatter(1.0))
 ax.legend(frameon=False, fontsize=8, loc="upper left")
 for s in ("top", "right"): ax.spines[s].set_visible(False)
 fig.tight_layout(); fig.savefig(FIG / "trend.png", dpi=150)
 (FIG / "trend.txt").write_text(
     "Share of NIH-linked interventional trials that submitted results within 12 months + 30 days of actual primary "
-    "completion, by the year results fell due (certified trials excluded). On-time reporting rose steadily for all NIH "
-    "trials; trials whose grants were terminated in 2025 tracked the others, with yearly samples of under 50.")
+    "completion, by the year results fell due (certified trials excluded; 2026 covers deadlines to 31 October, the last "
+    "whose grace period had passed at the pull). On-time reporting rose almost every year for NIH trials; trials linked to "
+    "grants terminated in 2025 are shown for years with at least 10 trials.")
 print("figures written")

@@ -28,20 +28,9 @@
    "adjudicated_funding": 12
   }
  },
- "false_positives": [
-  "Accrual terminated as recommended by the data and safety monitoring board.",
-  "The study was terminated due to a shortage of the drug supply.",
-  "Terminated per PI's request due to competing priorities.",
-  "Terminated due to poor accrual.",
-  "Terminated due DLTs",
-  "Terminated due to slow accruals.",
+ "sample_is_stratified": "40 exposed / 60 unexposed; pooled precision is not a population figure",
+ "contested_policy_items_labelled_other": [
   "terminated by the new administration",
-  "This study is being terminated due to insufficient participant recruitment within the projected timeframe",
-  "met interim analysis criteria for early termination",
-  "The enrollment has been terminated by the NHLBI for administrative reasons.",
-  "Inability to enroll within funding period",
-  "Study was terminated due to lack of accrual",
-  "IRB approval expired 6/13/2023. Primary Completion Date and Study Completion Date updated after definitions were explained to PI/study team. Study never reached"
- ],
- "false_negatives": []
+  "Stopped because of executive orders of new administration"
+ ]
 }
