@@ -70,6 +70,10 @@
   "all_active_trials": {
    "exposed": "4/217",
    "unexposed": "104/6328"
+  },
+  "past_anticipated_completion_plan_statuses": {
+   "exposed": "1/15",
+   "unexposed": "41/325"
   }
  },
  "km_at_risk": {
@@ -96,6 +100,23 @@
   "primary_window_exposed_union": 72,
   "primary_rd_union_link": -0.0031,
   "note": "ExPORTER-only exposed trials outside the 31,166-study registry cohort cannot enter (no design or outcome pulled)"
+ },
+ "exporter_only_outside_cohort": {
+  "trials": 118,
+  "fetched": 118,
+  "interventional": 115,
+  "primary_on_time": "3/12",
+  "placebo_on_time": "3/14",
+  "registry_link_recall_of_exporter_exposed": "528/665",
+  "note": "uncontrolled: these trials list no NIH grant on ClinicalTrials.gov, so no matched comparators were drawn"
+ },
+ "devito_window_pact": {
+  "n": 120,
+  "on_time": 0.417
+ },
+ "registration_primary_exposed": {
+  "registered_after_disruption": 5,
+  "registered_after_disruption_and_completion": 3
  },
  "trend_capped": {
   "2015": 0.158,

@@ -167,6 +167,70 @@ def main():
             "primary_rd_union_link": rd(union),
             "note": "ExPORTER-only exposed trials outside the 31,166-study registry cohort cannot enter (no design or outcome pulled)"}
 
+    # 7b. ExPORTER-linked exposed trials OUTSIDE the registry cohort (list no NIH grant on ClinicalTrials.gov):
+    #     fetched once, the study's own eligibility, window and outcome rules applied; uncontrolled (no comparators)
+    if xp.exists():
+        sys.path.insert(0, str(RUN / "code"))
+        from fetch_cohort import get
+        outside = sorted(xp_exposed - set(c.nct))
+        fields = ["protocolSection.identificationModule.nctId", "protocolSection.designModule.studyType",
+                  "protocolSection.statusModule.primaryCompletionDateStruct", "protocolSection.designModule.enrollmentInfo",
+                  "protocolSection.statusModule.resultsFirstSubmitDate", "protocolSection.statusModule.dispFirstSubmitDate",
+                  "derivedSection.miscInfoModule.submissionTracking"]
+        recs = []
+        for i in range(0, len(outside), 200):
+            d = get({"filter.ids": ",".join(outside[i:i + 200]), "fields": ",".join(fields), "pageSize": 1000, "format": "json"})
+            recs += d.get("studies", [])
+        res = {"primary": [0, 0], "placebo": [0, 0]}
+        n_int = 0
+        for r in recs:
+            ps = r["protocolSection"]; st = ps.get("statusModule", {}); de = ps.get("designModule", {})
+            if de.get("studyType") != "INTERVENTIONAL":
+                continue
+            n_int += 1
+            pcd = st.get("primaryCompletionDateStruct", {})
+            if pcd.get("type") != "ACTUAL" or not pcd.get("date"):
+                continue
+            enr = de.get("enrollmentInfo", {})
+            if enr.get("type") == "ACTUAL" and enr.get("count") == 0:
+                continue
+            import calendar
+            y, m, *dd = [int(x) for x in pcd["date"].split("-")]
+            pc = date(y, m, dd[0] if dd else calendar.monthrange(y, m)[1])
+            due = date(pc.year + 1, pc.month, min(pc.day, 28) if (pc.month == 2 and pc.day == 29) else pc.day)
+            disp = st.get("dispFirstSubmitDate")
+            if disp and date.fromisoformat(disp) <= due:
+                continue
+            tr = r.get("derivedSection", {}).get("miscInfoModule", {}).get("submissionTracking", {}) or {}
+            cands = [st.get("resultsFirstSubmitDate"), tr.get("estimatedResultsFirstSubmitDate")] + [x.get("releaseDate") for x in tr.get("submissionInfos", []) or []]
+            cands = [date.fromisoformat(x) for x in cands if x]
+            sub = min(cands) if cands else None
+            win = "primary" if A.PRIMARY[0] <= due <= A.PRIMARY[1] else "placebo" if A.PLACEBO[0] <= due <= A.PLACEBO[1] else None
+            if win:
+                res[win][1] += 1
+                res[win][0] += int(sub is not None and sub <= due + timedelta(days=30))
+        out["exporter_only_outside_cohort"] = {
+            "trials": len(outside), "fetched": len(recs), "interventional": n_int,
+            "primary_on_time": f"{res['primary'][0]}/{res['primary'][1]}", "placebo_on_time": f"{res['placebo'][0]}/{res['placebo'][1]}",
+            "registry_link_recall_of_exporter_exposed": f"{len(xp_exposed & reg_exposed)}/{len(xp_exposed)}",
+            "note": "uncontrolled: these trials list no NIH grant on ClinicalTrials.gov, so no matched comparators were drawn"}
+    # staleness, active-listed trials, with the plan's three statuses
+    plan3 = {"RECRUITING", "ACTIVE_NOT_RECRUITING", "NOT_YET_RECRUITING"}
+    sb3 = sb[sb.status.isin(plan3)]
+    out["staleness_active_only"]["past_anticipated_completion_plan_statuses"] = share(sb3, "stale")
+    # DeVito et al.'s window: likely applicable trials due 2018-01-18 .. 2019-09-16
+    dv = c[c.eligible & ~c.certified & (c.group == "unexposed") & c.pact
+           & c.due_d.map(lambda x: x is not None and date(2018, 1, 18) <= x <= date(2019, 9, 16))]
+    out["devito_window_pact"] = {"n": int(len(dv)), "on_time": round(float(dv.reported.mean()), 3)}
+
+    # registration dates of the primary exposed trials (studyFirstSubmitDate, fetched once)
+    from fetch_cohort import get as _get
+    d = _get({"filter.ids": ",".join(ex.nct), "fields": "protocolSection.identificationModule.nctId,protocolSection.statusModule.studyFirstSubmitDate", "pageSize": 1000, "format": "json"})
+    reg = {x["protocolSection"]["identificationModule"]["nctId"]: date.fromisoformat(x["protocolSection"]["statusModule"]["studyFirstSubmitDate"]) for x in d["studies"]}
+    out["registration_primary_exposed"] = {
+        "registered_after_disruption": int(sum(reg[n] > dd for n, dd in zip(ex.nct, ex.dis))),
+        "registered_after_disruption_and_completion": int(sum(reg[n] > dd and reg[n] > pc for n, dd, pc in zip(ex.nct, ex.dis, ex.pc_d)))}
+
     # 8. trend capped at deadlines that had passed (due <= 2026-10-31), and applicable trials as a benchmark
     tr = c[c.eligible & ~c.certified & c.group.isin(["exposed", "unexposed"]) & c.due_d.map(lambda x: x is not None and x <= A.PRIMARY[1])].copy()
     tr["year"] = tr.due_d.map(lambda x: x.year)

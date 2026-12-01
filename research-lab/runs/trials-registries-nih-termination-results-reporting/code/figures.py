@@ -49,11 +49,10 @@ a["year"] = a.due.str[:4].astype(int); a = a[(a.year >= 2015) & (a.year <= 2026)
 g = a.groupby(["year", "group"]).reported.apply(lambda s: (s == "True").mean()).unstack()
 n = a.groupby(["year", "group"]).size().unstack()
 fig, ax = plt.subplots(figsize=(7.6, 3.6))
-ax.axvspan(2022.5, 2024.5, color="#e9eef7", zorder=0); ax.text(2023.5, 0.93, "placebo", ha="center", fontsize=8, color=MUTED)
-ax.axvspan(2024.5, 2026.5, color="#fbeee0", zorder=0); ax.text(2025.5, 0.93, "primary", ha="center", fontsize=8, color=MUTED)
 ax.plot(g.index, g["unexposed"], "-o", color=MUTED, lw=2, ms=4, label="Other NIH trials")
 big = n["exposed"].fillna(0) >= 10
-ax.plot(g.index[big], g["exposed"][big], "-o", color=BLUE, lw=2, ms=5, label="Terminated-grant trials (years with n >= 10)")
+ye = g["exposed"].where(big)   # NaN breaks the line where a year has fewer than 10 trials
+ax.plot(g.index, ye, "-o", color=BLUE, lw=2, ms=5, label="Terminated-grant trials (years with n >= 10)")
 ax.set_ylim(0, 1); ax.set_xlim(2014.5, 2026.5)
 ax.set_ylabel("Results submitted within\n12 months + 30 days"); ax.set_xlabel("Year results fell due (2026: January to October)")
 ax.yaxis.set_major_formatter(matplotlib.ticker.PercentFormatter(1.0))

@@ -1,6 +1,6 @@
 # Did trials linked to the 2025 NIH grant terminations post their results on time? About as often as other NIH trials (-2.2 points, 95% CI -15.5 to +10.5), an interval too wide to rule out a large drop
 
-*Of 31,166 ClinicalTrials.gov studies that list an NIH grant, 529 list a grant that Grant Witness records as
+*Of 31,166 ClinicalTrials.gov studies that list their NIH grant on the registry, 529 list a grant that Grant Witness records as
 terminated between 28 February and 15 August 2025; two thirds of those grants were later reinstated. For the 68 of
 these trials whose results fell due between March 2025 and October 2026, the share that submitted results within 12
 months of completion plus 30 days was compared with 2,102 other NIH trials due in the same months, matched on
@@ -21,13 +21,17 @@ stopping-reason field was read.*
 - **Difference in differences** (exploratory interval, ignoring that the same grants appear in both windows): +13.4
   points (-7.1 to +35.1).
 - **Other choices give the same picture:** with the 108 certified trials included, -0.4 points (-14.2 to +12.8);
-  logistic regression, odds ratio 0.81 (0.47 to 1.39); NIH ExPORTER's link table in addition to the registry's own
-  grant numbers, -0.3 (72 trials). In exploratory subsets the difference stays between -4.8 and +3.8 points.
-- **The exposure is weaker than "lost funding".** Of the 68 trials, 46 are linked only to grants that were later
-  reinstated (30 of them before the results deadline; median disruption about four months), 37 had completed before
+  logistic regression, odds ratio 0.81 (0.47 to 1.39). In exploratory subsets the
+  difference stays between -4.8 and +3.8 points.
+- **The exposure is weaker than "lost funding".** Of the 68 trials, 46 are linked only to grants that were later reinstated (for 30, the latest restoration came
+  before the trial's results deadline; median disruption about four months), 37 had completed before
   the disruption, 6 had their outcome settled before it, and for 28 the terminated grant is a centre or infrastructure award
   (P30, P50, U54, UL1, KL2, UM1, OT2, U24), which may not fund the trial directly. Intention to treat was preregistered; such dilution would be expected to
   push the estimate toward zero.
+- **Only trials that list their grant.** NIH's ExPORTER table links 665 trials to the terminated grants; the
+  registry's own grant numbers find 528 of them (79%). Of the 137 not found, 118 list no NIH grant on
+  ClinicalTrials.gov and are outside the study; of the 12 of those with results due in the primary window, 3
+  submitted on time (exploratory, no comparators). The study population may lean toward careful registrants.
 - **Stopping reasons** (descriptive): among stopped trials, 36% of those linked to terminated grants mention funding by
   the preregistered keyword rule, against 25% of other NIH trials. Among records updated since March 2025
   (exploratory), 62% (16 of 26) against 30%.
@@ -44,7 +48,8 @@ ClinicalTrials.gov within a year of finishing, and US law requires it for most d
 whether trials linked to a terminated grant missed that deadline more often than other NIH trials.
 
 We found every trial in the public registry that lists an NIH grant, matched them to a public list of terminated
-grants, and checked, for trials whose deadline has passed, whether they submitted results on time. So far, trials
+grants, and checked, for trials whose deadline has passed, whether they submitted results on time. Trials that
+do not list their NIH grant on the registry could not be included. So far, trials
 linked to a terminated grant did about as well as other NIH trials: around two in three submitted on time in both
 groups. Only 68 such trials have reached their deadline, and many were linked to grants that were soon reinstated or
 had finished before the termination, so a real drop of ten points or more could still be hidden. Trials linked to
@@ -108,7 +113,8 @@ terminations missed their results-reporting deadlines more often than other NIH 
 | Primary, grant still terminated (22) | -1.9 |
 | Primary, grace 0 / 90 / 180 days | +2.6 / -3.9 / +3.8 |
 | Primary, half-year-only matching | -1.2 |
-| Primary, registry and ExPORTER links (72) | -0.3 |
+| Primary, plus the 4 ExPORTER-only trials inside the registry cohort (72) | -0.3 |
+| ExPORTER-only trials outside the cohort (no comparators) | 3 of 12 on time (primary); 3 of 14 (placebo) |
 | Placebo, grace 0 / 90 / 180 days | -13.6 / +0.9 / -3.6 |
 | Placebo, half-year-only matching / unmatched | -5.6 / -6.1 |
 
@@ -116,17 +122,19 @@ terminations missed their results-reporting deadlines more often than other NIH 
 
 - **The trend.** On-time submission rose almost every year across NIH trials: 16% for deadlines in 2015, 35% in 2022,
   60% in 2025 and 72% for January to October 2026. This is why the two windows differ so much; the matching includes
-  the due half-year, so the trend does not enter the comparison. Among likely applicable trials the share was 51% for
-  deadlines in 2019, in line with the 40.9% FDAAA compliance DeVito et al. (2020) found; the 2015 figure is of the same
+  the due half-year, so the trend does not enter the comparison. Among likely applicable trials due in DeVito et al.'s window (January 2018 to September 2019), 41.7% submitted on
+  time (120 trials), close to the 40.9% FDAAA compliance they reported; the 2015 figure is of the same
   order as the 13.4% Anderson et al. (2015) reported for 2008-2012.
-- **Time to submission** (planned Kaplan-Meier, trials completed after February 2025): by the deadline 68% of
+- **Time to submission** (planned Kaplan-Meier, unmatched, trials completed after February 2025): by the deadline 68% of
   terminated-grant trials (34) and 62% of others (925) had submitted; by 90 days after it, 77% and 80% (7 and 136 still
   at risk).
-- **Stale records** (planned): among trials still listed as recruiting or active with a past anticipated completion
-  date and no update since March 2025, 2 of 17 terminated-grant trials (12%) and 44 of 352 others (12.5%). The
+- **Stale records** (planned): of the trials still listed as recruiting or active whose anticipated completion date
+  has passed, those with no record update since March 2025 were 2 of 17 terminated-grant trials (12%) and 44 of 352
+  others (12.5%); with the plan's three statuses (enrolling by invitation left out), 1 of 15 and 41 of 325. The
   preregistered denominators (32 and 988) include withdrawn and unknown-status trials, which cannot be stale.
 - **Who was linked.** 529 trials list a terminated grant (Patel et al. counted 383 from NIH ExPORTER with an earlier
-  list); 528 of the 529 are also linked through ExPORTER. Of the 529, 224 are completed, 138 recruiting and 39
+  list); 528 of the 529 are also linked through ExPORTER, and in the other direction the registry link finds 528 of
+  the 665 trials ExPORTER links to terminated grants. Of the 529, 224 are completed, 138 recruiting and 39
   terminated.
 
 ## What this does and does not show
@@ -142,7 +150,11 @@ terminations missed their results-reporting deadlines more often than other NIH 
   date, which is set or changed after a termination; changes cannot be seen without registry history. Trials whose
   completion date is still marked estimated were not differentially common (4.1% and 7.5%).
 - **On time is lenient and not eventual.** A submission returned by quality control counts; late submissions do not.
-- **The link misses trials.** Trials that list no NIH grant cannot be linked; Grant Witness may miss terminations.
+- **The study covers trials that list their NIH grant.** 118 trials ExPORTER links to terminated grants list none on
+  ClinicalTrials.gov and could not enter; the few with deadlines in the window reported less often (3 of 12), with
+  no comparators. Grant Witness may also miss terminations.
+- **Registered late.** Five terminated-grant trials in the primary window were first registered after the
+  disruption, three of them also after their completion.
 
 ## Process and deviations
 
