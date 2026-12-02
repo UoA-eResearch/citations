@@ -1,7 +1,8 @@
 # Auckland Transport GTFS-Realtime collector for research-lab/runs/movement-akl-crl-full-timetable-reliability,
 # moved from the lab VM (allocation ended 2026-12-09). Collects only from 2026-12-08 18:00 NZDT (the VM collector
-# stops then). Each run polls once a minute for ~5h40m; runs are scheduled every 3 h and queued by the concurrency
-# group, so a waiting run takes over when the previous one ends. Needs the repository secret AT_API_KEY.
+# stops then). Each run polls once a minute (twice in weekday peaks) for 5.5 h; runs are scheduled every 3 h and
+# queued by the concurrency group, so the waiting run takes over when the previous one ends. Each run's responses
+# are uploaded as a release asset (at-gtfsrt-YYYY-MM). Needs the repository secret AT_API_KEY.
 name: AT GTFS-Realtime collector
 on:
   schedule:
@@ -21,20 +22,30 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          sparse-checkout: research-lab/runs/movement-akl-crl-full-timetable-reliability/code
+          sparse-checkout: |
+            research-lab/runs/movement-akl-crl-full-timetable-reliability/code
+            research-lab/runs/movement-akl-crl-full-timetable-reliability/archive/gtfsrt
+            research-lab/runs/movement-akl-crl-full-timetable-reliability/archive/static
           lfs: false
-      - name: Restore this week's call index and static GTFS state (keeps the weekly API cap working)
+      - name: Restore the collector state (this week's call index for the API cap; feed versions seen)
         uses: actions/cache/restore@v4
         with:
           path: |
             research-lab/runs/movement-akl-crl-full-timetable-reliability/data/gtfsrt/index_*.jsonl
-            research-lab/runs/movement-akl-crl-full-timetable-reliability/data/static
+            research-lab/runs/movement-akl-crl-full-timetable-reliability/data/static/versions.jsonl
+            research-lab/runs/movement-akl-crl-full-timetable-reliability/data/static/SHA256SUMS
           key: at-state-${{ github.run_id }}
           restore-keys: at-state-
+      - name: First run only - seed the state from the VM's archive copy in the repo
+        run: |
+          D="$RUN/data"; A="$RUN/archive"; mkdir -p "$D/gtfsrt" "$D/static"
+          wk="index_$(TZ=Pacific/Auckland date +%G-W%V).jsonl"
+          [ -e "$D/gtfsrt/$wk" ] || [ ! -e "$A/gtfsrt/$wk" ] || { cp "$A/gtfsrt/$wk" "$D/gtfsrt/"; echo "seeded $wk"; }
+          for f in versions.jsonl SHA256SUMS; do [ -e "$D/static/$f" ] || [ ! -e "$A/static/$f" ] || { cp "$A/static/$f" "$D/static/"; echo "seeded $f"; }; done
       - name: Collect
         env:
           AT_API_KEY: ${{ secrets.AT_API_KEY }}
-        run: bash "$RUN/code/actions_collect.sh" 20400
+        run: bash "$RUN/code/actions_collect.sh" 19800
       - name: Keep only the current and previous week's index in the state
         if: always()
         run: |
@@ -47,7 +58,8 @@ jobs:
         with:
           path: |
             research-lab/runs/movement-akl-crl-full-timetable-reliability/data/gtfsrt/index_*.jsonl
-            research-lab/runs/movement-akl-crl-full-timetable-reliability/data/static
+            research-lab/runs/movement-akl-crl-full-timetable-reliability/data/static/versions.jsonl
+            research-lab/runs/movement-akl-crl-full-timetable-reliability/data/static/SHA256SUMS
           key: at-state-${{ github.run_id }}
       - name: Bundle and upload as a release asset
         if: always()

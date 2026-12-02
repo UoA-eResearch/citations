@@ -2,7 +2,7 @@
 # GitHub Actions wrapper for collect.py: calls it once a minute (as cron did on the VM) for DUR seconds, but only from
 # the switch-over time (2026-12-08 18:00 NZDT, when the VM collector stops), so the two never double the API calls.
 set -u
-DUR=${1:-20400}
+DUR=${1:-19800}
 RUN=$(cd "$(dirname "$0")/.." && pwd)
 START=$(TZ=Pacific/Auckland date -d "2026-12-08 18:00" +%s)
 if [ -z "${AT_API_KEY:-}" ]; then echo "AT_API_KEY secret not set; nothing collected"; exit 0; fi

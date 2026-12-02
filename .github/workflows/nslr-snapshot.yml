@@ -1,6 +1,8 @@
 # Daily NZ National Speed Limit Register snapshot for research-lab/runs/auckland-nz-speed-limit-reversal-crashes
 # (Stage 2 needs snapshots to 2027-06-30), moved from the lab VM (allocation ended 2026-12-09). Attribute snapshot
-# daily, full layer on Sundays (NZ time); each day's snapshot is uploaded as a release asset. No secret needed.
+# daily, full layer on Sundays (NZ time); each day's snapshot is uploaded as a release asset (nslr-snapshots-YYYY-MM).
+# No secret needed. Also keeps both scheduled workflows enabled: GitHub disables schedules in a public repository
+# after 60 days without activity, and the collections run to mid-2027.
 name: NZ speed-limit register snapshot
 on:
   schedule:
@@ -8,6 +10,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 jobs:
   snapshot:
     runs-on: ubuntu-latest
@@ -21,3 +24,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: bash research-lab/runs/auckland-nz-speed-limit-reversal-crashes/code/actions_snapshot.sh
+      - name: Keep the scheduled workflows enabled
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for w in nslr-snapshot.yml at-gtfsrt-collector.yml; do
+            gh api -X PUT "repos/${{ github.repository }}/actions/workflows/$w/enable" && echo "enabled $w" || echo "could not re-enable $w"
+          done
