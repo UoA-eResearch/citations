@@ -1,0 +1,4 @@
+# Git LFS: archives of irreplaceable in-progress collections (research-lab/tools/lfs_archive.py, 2026-12-02)
+research-lab/runs/*/archive/**/*.tar.zst filter=lfs diff=lfs merge=lfs -text
+research-lab/runs/*/archive/*.tar.zst filter=lfs diff=lfs merge=lfs -text
+research-lab/runs/*/archive/static/*.zip filter=lfs diff=lfs merge=lfs -text
