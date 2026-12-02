@@ -1,0 +1,49 @@
+run:
+  name: w2024-e95-v1.5
+  shared_resources:
+    policy: w2024
+sector:
+  enabled: false
+foresight: overnight
+planning_horizons:
+- 2040
+snapshots:
+  start: '2024-01-01'
+  end: '2025-01-01'
+  inclusive: left
+atlite:
+  default_cutout: europe-2024-sarah3-era5
+  nprocesses: 4
+co2_budget:
+  emissions_scope: CO2
+  relative: true
+  upper:
+    2040: 0.05
+clustering:
+  cluster_network:
+    n_clusters: 40
+  temporal:
+    averaging: 3h
+electricity:
+  transmission_limit: vopt
+  estimate_renewable_capacities:
+    enable: false
+  powerplants_filter: Fueltype == 'Hydro'
+solving:
+  solver:
+    name: gurobi
+    options: spec
+  solver_options:
+    spec:
+      threads: 8
+      method: 2
+      crossover: 0
+      BarConvTol: 1.0e-05
+      Seed: 123
+      AggFill: 0
+      PreDual: 0
+      GURO_PAR_BARDENSETHRESH: 200
+      TimeLimit: 7200
+  mem_mb: 30000
+  options:
+    custom_extra_functionality: /mnt/citations/research-lab/runs/extra-open-energy-system-modeling-specification-curve-pypsa-conclusions/code/specvariant.py

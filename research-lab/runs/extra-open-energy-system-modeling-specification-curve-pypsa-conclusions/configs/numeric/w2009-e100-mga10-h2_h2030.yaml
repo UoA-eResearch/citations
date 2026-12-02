@@ -1,0 +1,51 @@
+run:
+  name: w2009-e100-mga10-h2
+  shared_resources:
+    policy: w2009
+sector:
+  enabled: false
+foresight: overnight
+planning_horizons:
+- 2030
+snapshots:
+  start: '2009-01-01'
+  end: '2010-01-01'
+  inclusive: left
+atlite:
+  default_cutout: europe-2009-sarah3-era5
+  nprocesses: 4
+co2_budget:
+  emissions_scope: CO2
+  relative: true
+  upper:
+    2030: 0.05
+clustering:
+  cluster_network:
+    n_clusters: 40
+  temporal:
+    averaging: 3h
+electricity:
+  transmission_limit: vopt
+  estimate_renewable_capacities:
+    enable: false
+  powerplants_filter: Fueltype == 'Hydro'
+solving:
+  solver:
+    name: gurobi
+    options: spec
+  solver_options:
+    spec:
+      threads: 8
+      NumericFocus: 3
+      method: 2
+      crossover: 0
+      BarHomogeneous: 1
+      BarConvTol: 1.0e-05
+      FeasibilityTol: 0.0001
+      OptimalityTol: 0.0001
+      ObjScale: -0.5
+      Seed: 123
+      TimeLimit: 7200
+  mem_mb: 30000
+  options:
+    custom_extra_functionality: /mnt/citations/research-lab/runs/extra-open-energy-system-modeling-specification-curve-pypsa-conclusions/code/specvariant.py

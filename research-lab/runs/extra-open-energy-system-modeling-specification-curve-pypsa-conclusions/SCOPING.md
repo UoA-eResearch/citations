@@ -112,3 +112,15 @@ cost axis will be the cost year (2030, 2040, 2050).
 - At about 13 minutes per solve on one GPU, the planned grid (about 120 specifications x 11 solves) would take about
   12 days; near-optimal solves warm-started from the optimum, or Gurobi solves running in parallel on the CPU, may cut
   that. Decided once Gurobi's time is known.
+
+## Update 2026-12-02 (night): Gurobi probe, VM end date
+
+- Gurobi 13 barrier (8 threads, crossover off, tolerances 1e-5) stopped after 727 s and 92 iterations with status 13
+  (sub-optimal): primal infeasibility rose over the last iterations, a numerical stall rather than a time limit.
+- **Disclosure (second value seen):** the end of that log, read to diagnose the stall, printed its sub-optimal
+  objective for the same single cell as the cuOpt value above (2013 weather, 40 nodes, optimal transmission, default
+  CO2 budget and cost year), within 0.3% of it. Same cell, no claim test computable; listed in plan.md's "seen before
+  this plan". From here on, probes write only status, time and iteration counts, and logs are not read.
+- Re-probing with PyPSA-Eur's own option sets (`gurobi-default`, `gurobi-numeric-focus`), 8 threads each, 40-minute cap.
+- The VM allocation ends 2026-12-09 (owner, 2026-12-02). The plan's grid must be sized so that solves, analysis,
+  report and review finish before then, with margin; a grid that cannot finish is not started.
