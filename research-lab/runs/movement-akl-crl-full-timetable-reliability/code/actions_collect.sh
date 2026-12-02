@@ -6,6 +6,7 @@ DUR=${1:-20400}
 RUN=$(cd "$(dirname "$0")/.." && pwd)
 START=$(TZ=Pacific/Auckland date -d "2026-12-08 18:00" +%s)
 if [ -z "${AT_API_KEY:-}" ]; then echo "AT_API_KEY secret not set; nothing collected"; exit 0; fi
+if [ $(( START - $(date +%s) )) -gt "$DUR" ]; then echo "before the switch-over (2026-12-08 18:00 NZDT); nothing to do"; exit 0; fi
 mkdir -p ~/.config/at; (umask 077; printf '%s' "$AT_API_KEY" > ~/.config/at/key)
 end=$(( $(date +%s) + DUR ))
 n=0
