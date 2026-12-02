@@ -1,0 +1,20 @@
+# use data.pypsa.org mirrors where available (Zenodo inbound here ~60 KB/s)
+data:
+  bfs_gdp_and_population:
+    source: archive
+    version: latest
+  bfs_road_vehicle_stock:
+    source: archive
+    version: latest
+  copernicus_land_cover:
+    source: archive
+    version: latest
+  scigrid_gas:
+    source: archive
+    version: latest
+  swiss_energy_balances:
+    source: archive
+    version: latest
+  synthetic_electricity_demand:
+    source: archive
+    version: latest

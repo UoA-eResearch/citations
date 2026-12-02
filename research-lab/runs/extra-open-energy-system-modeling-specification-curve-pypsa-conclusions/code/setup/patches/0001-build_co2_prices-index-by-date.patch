@@ -1,0 +1,13 @@
+diff --git a/scripts/build_co2_prices.py b/scripts/build_co2_prices.py
+index a8e564e..934ded5 100644
+--- a/scripts/build_co2_prices.py
++++ b/scripts/build_co2_prices.py
+@@ -24,7 +24,7 @@ if __name__ == "__main__":
+     configure_logging(snakemake)
+     set_scenario_config(snakemake)
+ 
+-    df = pd.read_csv(snakemake.input["csv"], parse_dates=True, index_col=0)["price"]
++    df = pd.read_csv(snakemake.input["csv"], parse_dates=["date"], index_col="date")["price"]  # patched 2026-11-27: the Instrat API now puts an "indeks" column first
+ 
+     rolling_window = snakemake.params["rolling_window"]
+ 

@@ -1,0 +1,38 @@
+# Timing probe for the specification-curve lead (not part of any result): electricity only, 37 clusters, 3-hourly,
+# weather year 2013 (the default pre-built cutout), cost-optimal transmission expansion, HiGHS.
+run:
+  name: timing37
+sector:
+  enabled: false
+clustering:
+  cluster_network:
+    n_clusters: 40   # v2026.09.0 minimum (one node per country or synchronous zone)
+  temporal:
+    averaging: 3h
+electricity:
+  transmission_limit: vopt
+solving:
+  solver:
+    name: highs
+    options: highs-hipo
+  solver_options:
+    highs-default:
+      threads: 4
+      solver: ipm
+      run_crossover: 'off'
+      small_matrix_value: 1.0e-06
+      large_matrix_value: 1000000000.0
+      primal_feasibility_tolerance: 1.0e-05
+      dual_feasibility_tolerance: 1.0e-05
+      ipm_optimality_tolerance: 0.0001
+      parallel: 'on'
+      random_seed: 123
+    highs-hipo:
+      solver: hipo
+      parallel: 'on'
+      threads: 8
+      primal_feasibility_tolerance: 1.0e-05
+      dual_feasibility_tolerance: 1.0e-05
+      random_seed: 123
+      run_crossover: 'off'
+      time_limit: 21600   # 6 h cap: the default IPM ran for 4.8 days without finishing
