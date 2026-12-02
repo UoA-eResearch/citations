@@ -1,0 +1,17 @@
+diff --git a/scripts/build_electricity_demand.py b/scripts/build_electricity_demand.py
+index e451b56..9f8afac 100755
+--- a/scripts/build_electricity_demand.py
++++ b/scripts/build_electricity_demand.py
+@@ -315,6 +315,12 @@ if __name__ == "__main__":
+         synthetic_load = synthetic_load.loc[snapshots, countries]
+         load = load.combine_first(synthetic_load)
+ 
++    if "XK" in snakemake.params.countries and load["XK"].isna().any():   # `countries` lost XK in the block above
++        # research-lab patch 0002: a weather year before the supported range (2010-2025) has no reported load, so the
++        # synthetic data fills it; that data has no XK, so XK gets the 2024 template used above for 2010-2023
++        missing = sorted(set(load.index[load["XK"].isna()].year))
++        load["XK"] = load["XK"].combine_first(repeat_years(load.loc["2024", "XK"], missing))
++
+     assert not load.isna().any().any(), (
+         "Load data contains nans. Adjust the parameters "
+         "`time_shift_for_large_gaps` or modify the `manual_adjustment` function "

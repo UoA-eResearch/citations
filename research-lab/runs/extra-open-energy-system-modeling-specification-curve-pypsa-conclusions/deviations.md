@@ -45,3 +45,21 @@ exactly zero there and DC links carry nothing, so no electricity crosses a borde
 wind or solar, which already costs nothing, so it does not change the cost of a run. The invariant now uses net flow;
 with p0 it would have failed every autarky run. `code/plausibility_checks.py` (new, G3) prints the mechanics of one
 cell without any claim quantity.
+
+## D4 — 2026-12-03 02:08 NZDT — weather year 2009 load (before any 2009 result)
+
+The three 2009 builds failed PyPSA-Eur's check that the load has no missing values. `build_electricity_demand.py` in
+v2026.09.0 reads reported load only for 2010-2025, so for 2009 the synthetic load (which covers 1941-2023) supplies
+all of it. That dataset has no Kosovo. In 2010-2023 the script fills Kosovo with its 2024 profile; for 2009 that
+fill cannot place values, and Kosovo stayed empty.
+
+`code/setup/patches/0002-load-xk-before-2010.patch` fills Kosovo in such a year with the same 2024 profile, after the
+synthetic step. Years that built without it have no missing values, so they are unaffected (the patch acts only on
+missing values).
+
+What this means for 2009, stated because it differs from the other nine years: 33 of the 34 countries' 2009 load is
+the weather-driven synthetic series, not reported load (Kosovo is the 2024 profile, as in 2010-2023). Its level
+matches the other years: 3,244 TWh in total, against 3,191-3,295 TWh for 2010, 2012, 2013 and 2019 (Germany 510 TWh,
+against 497-537). The plan's wording ("PyPSA-Eur's default, with synthetic load filling gaps") covers this, since the
+gap is the whole year. As an exploratory check, not a preregistered one, the report also gives every verdict without
+2009. No threshold, cell, claim or stopping time changed. The scheduler was restarted (running solves adopted).
