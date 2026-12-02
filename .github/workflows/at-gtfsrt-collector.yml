@@ -1,0 +1,56 @@
+# Auckland Transport GTFS-Realtime collector for research-lab/runs/movement-akl-crl-full-timetable-reliability,
+# moved from the lab VM (allocation ended 2026-12-09). Collects only from 2026-12-08 18:00 NZDT (the VM collector
+# stops then). Each run polls once a minute for ~5h40m; runs are scheduled every 3 h and queued by the concurrency
+# group, so a waiting run takes over when the previous one ends. Needs the repository secret AT_API_KEY.
+name: AT GTFS-Realtime collector
+on:
+  schedule:
+    - cron: "5 */3 * * *"
+  workflow_dispatch:
+concurrency:
+  group: at-gtfsrt-collector
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      RUN: research-lab/runs/movement-akl-crl-full-timetable-reliability
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: research-lab/runs/movement-akl-crl-full-timetable-reliability/code
+          lfs: false
+      - name: Restore this week's call index and static GTFS state (keeps the weekly API cap working)
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            research-lab/runs/movement-akl-crl-full-timetable-reliability/data/gtfsrt/index_*.jsonl
+            research-lab/runs/movement-akl-crl-full-timetable-reliability/data/static
+          key: at-state-${{ github.run_id }}
+          restore-keys: at-state-
+      - name: Collect
+        env:
+          AT_API_KEY: ${{ secrets.AT_API_KEY }}
+        run: bash "$RUN/code/actions_collect.sh" 20400
+      - name: Keep only the current and previous week's index in the state
+        if: always()
+        run: |
+          cd "$RUN/data/gtfsrt" 2>/dev/null || exit 0
+          keep1="index_$(TZ=Pacific/Auckland date +%G-W%V).jsonl"; keep2="index_$(TZ=Pacific/Auckland date -d '7 days ago' +%G-W%V).jsonl"
+          for f in index_*.jsonl; do [ "$f" = "$keep1" ] || [ "$f" = "$keep2" ] || rm -f "$f"; done
+      - name: Save state
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            research-lab/runs/movement-akl-crl-full-timetable-reliability/data/gtfsrt/index_*.jsonl
+            research-lab/runs/movement-akl-crl-full-timetable-reliability/data/static
+          key: at-state-${{ github.run_id }}
+      - name: Bundle and upload as a release asset
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash "$RUN/code/actions_bundle.sh"

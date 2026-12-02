@@ -1,0 +1,23 @@
+# Daily NZ National Speed Limit Register snapshot for research-lab/runs/auckland-nz-speed-limit-reversal-crashes
+# (Stage 2 needs snapshots to 2027-06-30), moved from the lab VM (allocation ended 2026-12-09). Attribute snapshot
+# daily, full layer on Sundays (NZ time); each day's snapshot is uploaded as a release asset. No secret needed.
+name: NZ speed-limit register snapshot
+on:
+  schedule:
+    - cron: "30 14 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: research-lab/runs/auckland-nz-speed-limit-reversal-crashes/code
+          lfs: false
+      - name: Snapshot, bundle and upload
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash research-lab/runs/auckland-nz-speed-limit-reversal-crashes/code/actions_snapshot.sh
