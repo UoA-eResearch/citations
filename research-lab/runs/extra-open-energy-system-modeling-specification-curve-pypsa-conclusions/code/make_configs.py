@@ -24,6 +24,7 @@ TIER1 = ["e95-vopt", "e95-autarky", "e95-v1.0", "e95-v1.09", "e95-v1.5",
          "e100-vopt", "e100-autarky", "e100-lossless",
          "e100-mga10-wind", "e100-mga10-h2", "e100-mga10-grid", "e100-mga10-battery"]
 TIER2 = ["e100-mga8-wind", "e100-mga8-h2", "e100-mga8-grid"]
+CO2_95 = 0.05 * 1.487            # Gt CO2 per year (PyPSA-Eur absolute budgets are in Gt; 74.35 Mt)
 
 GUROBI = {
     "default": {"threads": 8, "method": 2, "crossover": 0, "BarConvTol": 1.0e-5, "Seed": 123, "AggFill": 0,
@@ -42,12 +43,15 @@ def builder(year, opt, h):
         "planning_horizons": [h],          # overnight: one horizon per config; outputs are keyed by horizon
         "snapshots": {"start": f"{year}-01-01", "end": f"{year + 1}-01-01", "inclusive": "left"},
         "atlite": {"default_cutout": f"europe-{year}-sarah3-era5", "nprocesses": 4},
-        "co2_budget": {"emissions_scope": "CO2", "relative": True, "upper": {h: 0.05}},
+        # 95% below 1990 power-sector CO2: absolute, 0.05 x PyPSA-Eur's electricity co2base 1.487e9 t (v0.13.0 config), in Gt;
+        # the relative budget of v2026.09.0 uses economy-wide 1990 emissions (about 4.6 Gt), three times too loose (D1)
+        "co2_budget": {"emissions_scope": "CO2", "relative": False, "upper": {h: CO2_95}},
         "clustering": {"cluster_network": {"n_clusters": 40}, "temporal": {"averaging": "3h"}},
         "electricity": {
             "transmission_limit": "vopt",
             "estimate_renewable_capacities": {"enable": False},
             "powerplants_filter": "Fueltype == 'Hydro'",
+            "everywhere_powerplants": ["OCGT", "CCGT"],   # zero-capacity gas at every node, so gas can be built (D1)
         },
         "solving": {
             "solver": {"name": "gurobi", "options": "spec"},

@@ -124,3 +124,6 @@ cost axis will be the cost year (2030, 2040, 2050).
 - Re-probing with PyPSA-Eur's own option sets (`gurobi-default`, `gurobi-numeric-focus`), 8 threads each, 40-minute cap.
 - The VM allocation ends 2026-12-09 (owner, 2026-12-02). The plan's grid must be sized so that solves, analysis,
   report and review finish before then, with margin; a grid that cannot finish is not started.
+- Probe outcome (status and time only): `gurobi-default`, 8 threads, optimal (status 2) in 649 s, 114 barrier
+  iterations; `gurobi-numeric-focus`, 8 threads, stopped at the 40-minute cap (status 9) after 60 iterations. The
+  default set is the plan's solver; numeric focus is kept only as the one retry, with its 2-hour limit.

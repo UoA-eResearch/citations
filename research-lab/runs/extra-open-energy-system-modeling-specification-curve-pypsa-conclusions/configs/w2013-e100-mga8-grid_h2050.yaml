@@ -16,9 +16,9 @@ atlite:
   nprocesses: 4
 co2_budget:
   emissions_scope: CO2
-  relative: true
+  relative: false
   upper:
-    2050: 0.05
+    2050: 0.07435000000000001
 clustering:
   cluster_network:
     n_clusters: 40
@@ -29,6 +29,9 @@ electricity:
   estimate_renewable_capacities:
     enable: false
   powerplants_filter: Fueltype == 'Hydro'
+  everywhere_powerplants:
+  - OCGT
+  - CCGT
 solving:
   solver:
     name: gurobi
