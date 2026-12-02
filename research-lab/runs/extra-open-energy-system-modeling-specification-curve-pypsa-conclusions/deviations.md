@@ -1,6 +1,6 @@
 # Deviations from plan.md
 
-## D1 — 2026-12-03 00:20 NZDT — before any claim statistic (implementation brought in line with the plan)
+## D1 — 2026-12-03 00:04 NZDT — before any claim statistic (implementation brought in line with the plan)
 
 Found when the first e100 run failed: the hook found no CO2 constraint to set to zero, because the network had no
 emitting technology at all.
