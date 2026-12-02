@@ -24,6 +24,7 @@ TIER1 = ["e95-vopt", "e95-autarky", "e95-v1.0", "e95-v1.09", "e95-v1.5",
          "e100-vopt", "e100-autarky", "e100-lossless",
          "e100-mga10-wind", "e100-mga10-h2", "e100-mga10-grid", "e100-mga10-battery"]
 TIER2 = ["e100-mga8-wind", "e100-mga8-h2", "e100-mga8-grid"]
+SYNTHETIC_LOAD_END = 2023       # last year of data/synthetic_electricity_demand v2 (1941-2023)
 CO2_95 = 0.05 * 1.487            # Gt CO2 per year (PyPSA-Eur absolute budgets are in Gt; 74.35 Mt)
 
 GUROBI = {
@@ -36,7 +37,7 @@ GUROBI = {
 
 
 def builder(year, opt, h):
-    return {
+    c = {
         "run": {"name": f"w{year}", "shared_resources": {"policy": False}},
         "sector": {"enabled": False},
         "foresight": "overnight",
@@ -59,6 +60,11 @@ def builder(year, opt, h):
             "mem_mb": 30000,
         },
     }
+    if year > SYNTHETIC_LOAD_END:
+        # PyPSA-Eur's synthetic load (used only to fill gaps in reported load) ends in 2023; 2024's reported load is
+        # complete for all 34 countries after PyPSA-Eur's own gap filling, so the supplement is switched off (D2)
+        c["load"] = {"supplement_synthetic": False}
+    return c
 
 
 def variant(year, v, opt, h):

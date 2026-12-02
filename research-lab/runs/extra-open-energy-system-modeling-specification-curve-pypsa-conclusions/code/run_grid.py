@@ -56,9 +56,45 @@ def launch(targets, configs, cores, cap, logname):
     return subprocess.Popen(cmd, cwd=EUR, env=ENV, stdout=out, stderr=subprocess.STDOUT, start_new_session=True)
 
 
+class Adopted:
+    """A job launched by a previous scheduler instance that is still running (restart without duplicate solves)."""
+    def __init__(self, pid):
+        self.pid, self.returncode = pid, None
+
+    def poll(self):
+        try:
+            os.kill(self.pid, 0)
+            return None
+        except ProcessLookupError:
+            self.returncode = 0          # exit code unknown; success is judged by the output file, as for any job
+            return 0
+
+
+def live_jobs():
+    """Launches since the previous instance's start without a matching done event, whose process is still alive."""
+    if not LOG.exists():
+        return {}, None
+    rows = [json.loads(l) for l in open(LOG)]
+    starts = [i for i, r in enumerate(rows) if r["event"] == "start"]
+    rows = rows[starts[-1]:] if starts else rows
+    solves, build = {}, None
+    for r in rows:
+        if r["event"] == "solve_launch":
+            solves[(r["year"], r["variant"], r["horizon"])] = (r["attempt"], r["pid"])
+        elif r["event"] == "solve_done":
+            solves.pop((r["year"], r["variant"], r["horizon"]), None)
+        elif r["event"] == "build_launch":
+            build = ((r["year"], r["horizon"]), r["pid"])
+        elif r["event"] == "build_done":
+            build = None
+    alive = lambda pid: Adopted(pid).poll() is None          # noqa: E731
+    return {k: v for k, v in solves.items() if alive(v[1])}, (build if build and alive(build[1]) else None)
+
+
 def main():
     (RUN / "results" / "gridlogs").mkdir(parents=True, exist_ok=True)
     TMP.mkdir(parents=True, exist_ok=True)
+    adopt_solves, adopt_build = live_jobs()
     log(event="start", pid=os.getpid(), stop=STOP.isoformat())
     queue = []                                    # (year, variant, horizon) in preregistered order
     for tier in (TIER1, TIER2):
@@ -66,8 +102,16 @@ def main():
             for h in HORIZONS:
                 queue += [(y, v, h) for v in tier]
     attempts, running, builder, build_attempts = {}, {}, None, {}
+    for key, (attempt, pid) in adopt_solves.items():
+        running[key], attempts[key] = Adopted(pid), attempt
+        queue.remove(key)
+        log(event="solve_adopted", year=key[0], variant=key[1], horizon=key[2], attempt=attempt, pid=pid)
     to_build = [(y, h) for y in ORDER for h in HORIZONS
                 if not (EUR / 'resources' / f'w{y}' / 'networks' / f'composed_{h}.nc').exists()]
+    if adopt_build:
+        builder = (adopt_build[0], Adopted(adopt_build[1]))
+        to_build = [b for b in to_build if b != adopt_build[0]]
+        log(event="build_adopted", year=adopt_build[0][0], horizon=adopt_build[0][1], pid=adopt_build[1])
     while True:
         now = dt.datetime.now(NZ)
         # builder

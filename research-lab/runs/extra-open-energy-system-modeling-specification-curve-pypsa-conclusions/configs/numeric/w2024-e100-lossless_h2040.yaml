@@ -53,3 +53,5 @@ solving:
   options:
     custom_extra_functionality: /mnt/citations/research-lab/runs/extra-open-energy-system-modeling-specification-curve-pypsa-conclusions/code/specvariant.py
     transmission_losses: 0
+load:
+  supplement_synthetic: false

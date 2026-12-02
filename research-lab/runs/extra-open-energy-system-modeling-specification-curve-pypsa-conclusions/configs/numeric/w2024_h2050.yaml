@@ -50,3 +50,5 @@ solving:
       Seed: 123
       TimeLimit: 7200
   mem_mb: 30000
+load:
+  supplement_synthetic: false
