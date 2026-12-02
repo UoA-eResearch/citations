@@ -2,7 +2,9 @@
 # moved from the lab VM (allocation ended 2026-12-09). Collects only from 2026-12-08 18:00 NZDT (the VM collector
 # stops then). Each run polls once a minute (twice in weekday peaks) for 5.5 h; runs are scheduled every 3 h and
 # queued by the concurrency group, so the waiting run takes over when the previous one ends. Each run's responses
-# are uploaded as a release asset (at-gtfsrt-YYYY-MM). Needs the repository secret AT_API_KEY.
+# are uploaded as a release asset (at-gtfsrt-YYYY-MM). The AT API key is the owner's, already public in
+# UoA-eResearch/AT_realtime (index.html), and is written here with the owner's OK (2026-12-02); a repository
+# secret AT_API_KEY, if set, overrides it.
 name: AT GTFS-Realtime collector
 on:
   schedule:
@@ -44,7 +46,7 @@ jobs:
           for f in versions.jsonl SHA256SUMS; do [ -e "$D/static/$f" ] || [ ! -e "$A/static/$f" ] || { cp "$A/static/$f" "$D/static/"; echo "seeded $f"; }; done
       - name: Collect
         env:
-          AT_API_KEY: ${{ secrets.AT_API_KEY }}
+          AT_API_KEY: ${{ secrets.AT_API_KEY || '7ddfd9ea87aa41dc9fe4efb9a5318dd5' }}
         run: bash "$RUN/code/actions_collect.sh" 19800
       - name: Keep only the current and previous week's index in the state
         if: always()
