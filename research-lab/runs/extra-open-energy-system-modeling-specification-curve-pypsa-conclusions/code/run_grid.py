@@ -30,7 +30,8 @@ TIER1 = ["e95-vopt", "e95-autarky", "e95-v1.0", "e95-v1.09", "e95-v1.5",
          "e100-mga10-wind", "e100-mga10-h2", "e100-mga10-grid", "e100-mga10-battery"]
 TIER2 = ["e100-mga8-wind", "e100-mga8-h2", "e100-mga8-grid"]
 MAX_SOLVES, SOLVE_CAP, BUILD_CAP = 3, 3 * 3600, 4 * 3600
-ENV = dict(os.environ, PATH=f"{BIN}:{os.environ['PATH']}")
+TMP = Path("/mnt/data/tmp/pypsa-grid")      # linopy writes each LP (~0.5 GB) to TMPDIR; the root disk is too small
+ENV = dict(os.environ, PATH=f"{BIN}:{os.environ['PATH']}", TMPDIR=str(TMP))
 ENV.pop("DISPLAY", None)
 
 
@@ -50,13 +51,14 @@ def built(y):
 
 def launch(targets, configs, cores, cap, logname):
     cmd = ["timeout", str(cap), str(BIN / "snakemake"), *targets, "--configfile", str(ARCHIVE), *map(str, configs),
-           "--cores", str(cores), "--nolock", "--rerun-triggers", "mtime", "--keep-going"]
+           "--cores", str(cores), "--nolock", "--rerun-triggers", "mtime", "--keep-going", "--rerun-incomplete"]
     out = open(RUN / "results" / "gridlogs" / f"{logname}.log", "ab")
     return subprocess.Popen(cmd, cwd=EUR, env=ENV, stdout=out, stderr=subprocess.STDOUT, start_new_session=True)
 
 
 def main():
     (RUN / "results" / "gridlogs").mkdir(parents=True, exist_ok=True)
+    TMP.mkdir(parents=True, exist_ok=True)
     log(event="start", pid=os.getpid(), stop=STOP.isoformat())
     queue = []                                    # (year, variant, horizon) in preregistered order
     for tier in (TIER1, TIER2):
