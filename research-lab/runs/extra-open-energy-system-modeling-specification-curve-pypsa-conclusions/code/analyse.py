@@ -47,7 +47,10 @@ def summarise(n, variant):
     st = n.stores
     flows = 0.0
     if variant.endswith("autarky"):
-        flows = float(n.lines_t.p0[xl].abs().max().max() if len(xl) else 0) + float(n.links_t.p0[xd].abs().max().max() if len(xd) else 0)
+        # net flow (p0 - p1) / 2: a line's p0 also carries half its loss variable, which the solver may set positive on
+        # an idle line (a free dump, like curtailment), so p0 alone is not a flow (D3)
+        line_flow = ((n.lines_t.p0[xl] - n.lines_t.p1[xl]) / 2).abs().max().max() if len(xl) else 0
+        flows = float(line_flow) + float(n.links_t.p0[xd].abs().max().max() if len(xd) else 0)
     return dict(
         cost_total=total,
         cost_xborder_capex=xcapex,

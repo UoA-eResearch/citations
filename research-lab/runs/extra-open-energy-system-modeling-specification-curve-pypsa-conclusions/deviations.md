@@ -34,3 +34,14 @@ reached 2024. The other nine years keep the default.
 The scheduler was restarted to pick this up. The new instance adopts the solves and build that were running (it
 reads their launches from `grid_log.jsonl` and waits on their processes), so nothing was solved twice. It dropped and
 then requeued the 2024 cells. No threshold, cell, claim or stopping time changed.
+
+## D3 — 2026-12-03 01:55 NZDT — analysis check of autarky flow (found by the G3 mechanics check; no claim statistic computed)
+
+`code/analyse.py` measured cross-border flow in the autarky runs as the largest |p0| on cross-border lines. In
+PyPSA's loss approximation, a line's p0 also carries half its loss variable. On the idle cross-border lines of the
+autarky runs the solver sets that variable positive: both ends draw power into "losses" (up to 10 MW at the 95% cut
+and 20 MW at zero emissions in weather 2013 / cost year 2030; 1.5 and 2.7 TWh a year). Net flow, (p0 − p1) / 2, is
+exactly zero there and DC links carry nothing, so no electricity crosses a border. The dump is free, like curtailing
+wind or solar, which already costs nothing, so it does not change the cost of a run. The invariant now uses net flow;
+with p0 it would have failed every autarky run. `code/plausibility_checks.py` (new, G3) prints the mechanics of one
+cell without any claim quantity.
