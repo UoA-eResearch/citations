@@ -161,3 +161,6 @@ impact/
 # Reviewers' scratch checks stay on the VM (lab policy); some hold quoted source text that must not be committed.
 # Files already tracked under these folders are unaffected.
 research-lab/runs/*/review/reviewer_checks/
+# collector logs copied into a run archive are provenance (failed polls, failed downloads): keep them
+!research-lab/runs/*/archive/**/*.log
+research-lab/runs/*/archive/nightly.log

@@ -116,10 +116,17 @@ def poll(endpoint, name, key):
 
 
 def static_check(key):
-    """Once a day: the feed version, and the static GTFS whenever it changes."""
+    """Once a day: the feed version, and the static GTFS whenever it changes. A version counts as known only once its
+    zip is saved (listed in SHA256SUMS), so a failed download is retried, at most every 15 minutes, while that
+    version is current (until 2026-12-03 a failed download was never retried)."""
     t = now()
     seen = DATA / "static" / "versions.jsonl"
-    if seen.exists() and any(json.loads(l)["nz"][:10] == t.strftime("%Y-%m-%d") for l in open(seen)):
+    sums = DATA / "static" / "SHA256SUMS"
+    saved = {p[2] for p in (l.split() for l in open(sums)) if len(p) >= 3} if sums.exists() else set()
+    today = [r for r in map(json.loads, open(seen)) if r["nz"][:10] == t.strftime("%Y-%m-%d")] if seen.exists() else []
+    if today and today[-1]["feed_version"] in saved:
+        return
+    if today and (t - dt.datetime.fromisoformat(today[-1]["nz"])).total_seconds() < 900:
         return
     status, body, _ = fetch("gtfs/v3/versions", key)
     record(t, dict(utc=dt.datetime.now(tz=dt.timezone.utc).isoformat(timespec="seconds"),
@@ -129,15 +136,21 @@ def static_check(key):
         return
     ver = json.loads(body)["data"][0]["attributes"]["feed_version"]
     seen.parent.mkdir(parents=True, exist_ok=True)
-    known = {json.loads(l).get("feed_version") for l in open(seen)} if seen.exists() else set()
     with open(seen, "a") as fh:
         fh.write(json.dumps(dict(nz=t.isoformat(timespec="seconds"), feed_version=ver)) + "\n")
-    if ver in known:
+    if ver in saved:
         return
     out = DATA / "static" / f"gtfs_{t.strftime('%Y%m%d')}.zip"
-    r = subprocess.run(["curl", "-sL", "--max-time", "600", "-o", str(out), STATIC_URL], check=False)
-    ok = r.returncode == 0 and out.exists() and out.stat().st_size > 1_000_000
-    log(f"static GTFS {ver}: {'saved ' + str(out.stat().st_size) if ok else 'FAILED'}")
+    if out.exists():                                   # a second new version on the same day
+        out = DATA / "static" / f"gtfs_{t.strftime('%Y%m%d_%H%M')}.zip"
+    part = out.with_suffix(".part")
+    r = subprocess.run(["curl", "-sfL", "--max-time", "600", "-o", str(part), STATIC_URL], check=False)
+    ok = r.returncode == 0 and part.exists() and part.stat().st_size > 1_000_000
+    if ok:
+        part.rename(out)
+    else:
+        part.unlink(missing_ok=True)
+    log(f"static GTFS {ver}: {'saved ' + str(out.stat().st_size) if ok else f'FAILED (curl {r.returncode}), retry in 15 min'}")
     if ok:
         with open(DATA / "static" / "SHA256SUMS", "a") as fh:
             fh.write(f"{hashlib.sha256(out.read_bytes()).hexdigest()}  {out.name}  {ver}\n")

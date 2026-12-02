@@ -97,9 +97,12 @@ def at_feed():
         print(f"{out.name}: {n} files, {out.stat().st_size / 1e6:.1f} MB, verified ({unindexed} without index line)")
     for f in sorted((data / "static").iterdir()):
         dst = arc / "static" / f.name
-        if f.suffix == ".zip" and dst.exists():
+        if f.suffix == ".part" or (f.suffix == ".zip" and dst.exists()):
             continue
         dst.write_bytes(f.read_bytes())
+    (arc / "logs").mkdir(exist_ok=True)                # collector log: failed polls and static downloads
+    for f in sorted((run / "logs").glob("*.log")):
+        (arc / "logs" / f.name).write_bytes(f.read_bytes())
 
 
 def nslr():
