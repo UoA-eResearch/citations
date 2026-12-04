@@ -1,0 +1,62 @@
+{
+ "H3_age58": {
+  "D": -9.17490108776552,
+  "p_two_sided": 0.1697725648964039,
+  "n_permutations": 167960,
+  "n_districts": 20,
+  "n_early": 9,
+  "dropped_no_data": [],
+  "verdict": "Inconclusive",
+  "early_districts": [
+   "Auckland",
+   "Canterbury",
+   "Counties Manukau",
+   "Nelson Marlborough",
+   "Northland",
+   "South Canterbury",
+   "Southern",
+   "Waitemata",
+   "West Coast"
+  ],
+  "post_window": [
+   "2025-10",
+   "2026-02"
+  ],
+  "base_window": [
+   "2024-10",
+   "2025-02"
+  ]
+ },
+ "H3_age58_nov_start": {
+  "D": -8.4204413117729,
+  "p_two_sided": 0.2522267206477733,
+  "n_permutations": 167960,
+  "n_districts": 20,
+  "n_early": 9,
+  "dropped_no_data": [],
+  "verdict": "Inconclusive",
+  "early_districts": [
+   "Auckland",
+   "Canterbury",
+   "Counties Manukau",
+   "Nelson Marlborough",
+   "Northland",
+   "South Canterbury",
+   "Southern",
+   "Waitemata",
+   "West Coast"
+  ],
+  "post_window": [
+   "2025-11",
+   "2026-02"
+  ],
+  "base_window": [
+   "2024-11",
+   "2025-02"
+  ]
+ },
+ "H4_age56": {
+  "verdict": "not yet scorable",
+  "reason": "panel ends 2026-06; needs ['2026-04', '2027-03']"
+ }
+}

@@ -1,0 +1,10 @@
+1. District-month traces (raw CSV -> panel)
+   Auckland 2018-04 Surveillance Colonoscopy: 320 / 517 = 61.8956; panel 61.8956 -> MATCH
+   Taranaki 2022-12 Surveillance Colonoscopy: 94 / 104 = 90.3846; panel 90.3846 -> MATCH
+   MidCentral 2016-10 Surveillance Colonoscopy: 73 / 75 = 97.3333; panel 97.3333 -> MATCH
+2. ATT(g, t) traces, surveillance (four weighted cell means)
+   g=31 t=34 (e=3): treated ['Hutt Valley', 'Wairarapa'] 70.095-69.407 (n 2,2); controls 17 districts 61.938-65.125 (n 17,17); ATT 3.874594 vs did 3.874594 -> MATCH
+   g=68 t=79 (e=11): treated ['Tairawhiti'] 81.818-76.000 (n 1,1); controls 3 districts 42.493-34.960 (n 3,3); ATT -1.714459 vs did -1.714459 -> MATCH
+   g=77 t=83 (e=6): treated ['West Coast'] 88.889-88.636 (n 1,1); controls 1 districts 46.154-29.109 (n 1,1); ATT -16.792410 vs did -16.792410 -> MATCH
+3. National surveillance share within 84 days by quarter (sum num / sum den, 20 districts)
+   2019Q1 47.2%; 2019Q2 54.1%; 2019Q3 57.0%; 2019Q4 55.1%; 2020Q1 57.8%; 2020Q2 53.8%; 2020Q3 53.1%; 2020Q4 55.6%; 2021Q1 56.8%; 2021Q2 63.3%; 2021Q3 66.6%; 2021Q4 58.5%
