@@ -1,0 +1,17 @@
+Classify a journal CORRECTION notice by what it corrects.
+
+SUBSTANTIVE: the correction changes or replaces data, numerical results, statistical values, the content of a figure
+or table, a methods detail that affects results, or the conclusions. This includes replacing a figure or table
+because its content was wrong (duplicated or reused panels, wrong image, wrong values or labels on data), correcting
+reported numbers, sample sizes, p-values, units, or replacing an underlying dataset or supporting data file with
+different data.
+
+MINOR: author names, order or initials; affiliations; corresponding author or e-mail; funding; competing interests;
+author contributions; acknowledgements; ethics, consent or data-availability statements; references or citations;
+typographical or spelling errors that do not change any value; the article title or keywords; figure resolution,
+quality or formatting only; legend, caption or label wording that does not change the data; a missing or misnamed
+supporting file that is supplied unchanged.
+
+UNCLEAR: the notice does not say enough to decide.
+
+If a notice corrects several things, it is SUBSTANTIVE if any one of them is substantive.
