@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hydro Inflows and the Past</title>
+<meta name="description" content="New Zealand&#x27;s electricity risk curves model future hydro inflows from the historical inflow record. This study asked whether a forecast that shifts each past year along a fitted trend would have predicted the next 52 weeks of national inflow energy better than one that counts every past year">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>%E2%97%8E</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root {
+  --ground: #fbfbf9; --surface: #ffffff; --ink: #141413; --ink-2: #4f4e4a; --muted: #85847e;
+  --rule: #e4e3dd; --accent: #2a78d6; --accent-ink: #1c5cab; --observed: #d95926; --tile: #f3f2ee;
+  --code-bg: #f1f0eb; --shadow: 0 1px 2px rgba(20,20,19,.05);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ground: #121312; --surface: #1a1b1a; --ink: #ecebe6; --ink-2: #bcbbb3; --muted: #8a8983;
+    --rule: #2c2d2b; --accent: #5598e7; --accent-ink: #86b6ef; --observed: #eb6834; --tile: #1f201f;
+    --code-bg: #232422; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --ground: #121312; --surface: #1a1b1a; --ink: #ecebe6; --ink-2: #bcbbb3; --muted: #8a8983;
+  --rule: #2c2d2b; --accent: #5598e7; --accent-ink: #86b6ef; --observed: #eb6834; --tile: #1f201f;
+  --code-bg: #232422; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--ground); color: var(--ink);
+  font: 17px/1.62 "IBM Plex Serif", Georgia, "Times New Roman", serif; }
+.page { max-width: 1040px; margin: 0 auto; padding: 40px 24px 96px; }
+header.masthead { max-width: 760px; margin: 0 auto 28px; }
+.eyebrow { font: 600 12px/1.4 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: .09em; text-transform: uppercase;
+  color: var(--accent-ink); margin-bottom: 10px; }
+h1 { font: 700 38px/1.15 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: -.02em; margin: 0 0 10px; text-wrap: balance; }
+.subtitle { font-style: italic; color: var(--ink-2); margin: 0 0 16px; font-size: 18px; }
+.meta { font: 13px/1.6 "IBM Plex Sans", system-ui, sans-serif; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.meta a { color: var(--accent-ink); text-decoration: none; } .meta a:hover { text-decoration: underline; }
+.tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 26px auto 34px; max-width: 880px; }
+@media (max-width: 720px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 440px) { .tiles { grid-template-columns: 1fr; } }
+.tile { background: var(--tile); border-radius: 10px; padding: 14px 16px; }
+.tile-label { font: 600 12.5px/1.3 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: .01em; color: var(--muted); }
+.tile-value { font: 600 26px/1.25 "IBM Plex Sans", system-ui, sans-serif; margin: 6px 0 4px; letter-spacing: -.01em; }
+.tile-value.text { font-size: 20px; line-height: 1.3; padding-top: 3px; }
+.tile-note { font: 12.5px/1.4 "IBM Plex Sans", system-ui, sans-serif; color: var(--ink-2); }
+main > * { max-width: 760px; margin-left: auto; margin-right: auto; }
+main h2 { font: 650 24px/1.25 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: -.01em; margin: 44px auto 10px;
+  padding-top: 18px; border-top: 1px solid var(--rule); text-wrap: balance; }
+main h3 { font: 600 18.5px/1.3 "IBM Plex Sans", system-ui, sans-serif; margin: 30px auto 6px; text-wrap: balance; }
+main p, main li { color: var(--ink); }
+main p { margin-top: 0; margin-bottom: 14px; }
+main strong { font-weight: 600; }
+main a { color: var(--accent-ink); }
+main code { font: 14px "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace; background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }
+main pre { background: var(--code-bg); padding: 14px 16px; border-radius: 8px; overflow-x: auto; }
+main pre code { background: none; padding: 0; font-size: 13.5px; }
+.table-wrap { max-width: 860px; margin: 8px auto 20px; overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font: 14.5px/1.45 "IBM Plex Sans", system-ui, sans-serif; }
+th, td { text-align: left; padding: 7px 12px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font-weight: 600; font-size: 13.5px; color: var(--ink-2); border-bottom: 1.5px solid var(--rule); }
+td { font-variant-numeric: tabular-nums; }
+figure { max-width: 1000px !important; margin: 22px auto 30px; }
+figure img { display: block; max-width: 100%; width: auto; height: auto; margin: 0 auto; border-radius: 6px; background: #ffffff; box-shadow: var(--shadow); }
+figure a { display: block; }
+figcaption { max-width: 760px; margin: 10px auto 0; font: 13.5px/1.55 "IBM Plex Sans", system-ui, sans-serif; color: var(--ink-2); }
+footer { max-width: 760px; margin: 60px auto 0; padding-top: 16px; border-top: 1px solid var(--rule);
+  font: 13px/1.6 "IBM Plex Sans", system-ui, sans-serif; color: var(--muted); }
+footer a { color: var(--accent-ink); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+@media (max-width: 640px) { body { font-size: 16px; } h1 { font-size: 30px; } .tile-value { font-size: 22px; } }
+</style>
+</head>
+<body>
+<div class="page">
+<header class="masthead">
+  <div class="eyebrow">Research Lab · Deep dive · Metascience</div>
+  <h1>Would tilting New Zealand&#x27;s inflow record toward a trend have forecast the dry end better? Not in 49 years of backtests: −4.1% (95% CI −15.1 to +4.6); the South Island&#x27;s winter share of inflow rose 3.4 points</h1>
+  <p class="subtitle">New Zealand&#x27;s electricity risk curves model future hydro inflows from the historical inflow record. This study asked whether a forecast that shifts each past year along a fitted trend would have predicted the next 52 weeks of national inflow energy better than one that counts every past year equally. It backtested 2,548 weekly forecasts from 1976 to 2024 on the Electricity Authority&#x27;s Hydrological Modelling Dataset. It also asked whether winter&#x27;s share of South Island inflow has grown. The plan was committed before any inflow data were downloaded, and the backtest code before it ran.</p>
+  <div class="meta">
+    <span>Report · 2026-12-05 · pre-review draft</span>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/energy-movement-hydro-inflow-stationarity-backtest/plan.md">Preregistration</a>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/energy-movement-hydro-inflow-stationarity-backtest/deviations.md">Deviations log</a>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/energy-movement-hydro-inflow-stationarity-backtest/code">Code</a>
+    <a href="../../index.html">All research leads</a>
+  </div>
+</header>
+<section class="tiles" aria-label="Key results"><div class="tile"><div class="tile-label">H1 · trend-aware vs equal-weight (10% quantile)</div><div class="tile-value">−4.1%</div><div class="tile-note">95% CI −15.1 to +4.6%; bar +5%</div></div><div class="tile"><div class="tile-label">H3 · same at the 4% alert level</div><div class="tile-value">−6.2%</div><div class="tile-note">95% CI −18.9 to +3.3%</div></div><div class="tile"><div class="tile-label">H2 · South Island winter share</div><div class="tile-value text">31.0% → 34.4%</div><div class="tile-note">+3.4 points (95% CI 1.0 to 5.9)</div></div><div class="tile"><div class="tile-label">Years the trend shift won</div><div class="tile-value">35 of 49</div><div class="tile-note">but three dry years outweighed the rest</div></div></section>
+<main>
+<p><strong>Verdict: H1 Refuted (fragile), H3 Refuted (fragile), H2 Supported.</strong></p>
+<ul>
+<li><strong>Primary (H1).</strong> Shifting each past year by a fitted linear trend (ensemble E2) changed the 10%-quantile pinball
+  loss by <strong>−4.1%</strong> relative to the equal-weight record (E0). Negative means E2 was worse.<ul>
+<li>95% CI −15.1% to +4.6%; 2,548 weekly origins, 1976-2024; national energy inflow over 52 weeks.</li>
+<li>The preregistered bar for Supported was an improvement of at least 5% with an interval above 0. The interval
+lies wholly below +5%, so H1 is Refuted.</li>
+</ul>
+</li>
+<li><strong>H3, the 4% alert level.</strong> −6.2% (−18.9% to +3.3%), also Refuted.</li>
+<li><strong>Both Refuted verdicts are fragile.</strong><ul>
+<li>On synthetic histories, the block-bootstrap intervals covered the true value 88.5% of the time, not 95% (D2).</li>
+<li>Widened by the factor that would correct that (×1.38, fixed before the real run), the intervals reach +8.0% (H1)
+and +6.9% (H3). Both verdicts then become Inconclusive.</li>
+<li>What does not change: the point estimate shows E2 losing, and it sits at the centre of what a world with no
+trend produces (Figure 1).</li>
+</ul>
+</li>
+<li><strong>H2.</strong> The May-September share of annual South Island inflow energy rose from <strong>31.0%</strong> (1932-1976) to
+  <strong>34.4%</strong> (1981-2025), a difference of <strong>+3.4 points</strong> (95% CI +1.0 to +5.9). It clears the 2-point bar, so H2 is
+  Supported.<ul>
+<li>Every one of the seven South Island lakes shows a rising winter share, with an interval above zero (Figure 4).</li>
+<li>Annual totals show no clear trend except at Wānaka.</li>
+</ul>
+</li>
+<li><strong>Why the trend shift loses.</strong> E2 beat E0 in 35 of 49 origin years. Three dry years, though, cost it more than it
+  gained, net, in all the other years (origin years 1991, 2005 and 2011, whose next 52 weeks came in about 13-17%
+  below the long-run mean; <code>results/tables/year_loss_differences.csv</code>). In each, the fitted slope was upward on
+  average (+7 to +21 GWh a year), which lifted E2's low quantile just before a dry year.</li>
+<li><strong>Other checks agree:</strong><ul>
+<li>a recent-40-years ensemble (E1) is no better: −1.2% (−5.2% to +1.8%);</li>
+<li>nor are 13- and 26-week horizons;</li>
+<li>nor are origins from 1990 only: −8.9% (−24.0% to +3.3%);</li>
+<li>nor is either island alone; in the North Island, E2 is worse with an interval below zero.</li>
+</ul>
+</li>
+<li><strong>Size of the difference.</strong> For origins in 2024:<ul>
+<li>E2's 10% quantile of 52-week national inflow is 347 GWh (2.2%) above E0's;</li>
+<li>for the May-September 2024 window, it is 742 GWh (14.0%) above.</li>
+</ul>
+</li>
+<li><strong>Winter windows on their own</strong> (exploratory, chosen after the results, D3): E2 is no better, at −2.9% (−17.1% to
+  +8.9%).</li>
+</ul>
+<!-- figures -->
+
+<figure><a href="results/figures/fig1_synthetic_vs_real.png"><img src="results/figures/fig1_synthetic_vs_real.png" alt="The real record&#x27;s skill against synthetic histories"></a><figcaption>Figure 1. Skill of the trend-aware ensemble E2 against the equal-weight ensemble E0 (R &gt; 0: E2 better), 52-week national energy inflow, 10% quantile, origins 1976-2024. Grey: synthetic histories that resample whole real years (no trend); blue: the same plus +3% of mean annual energy per decade. Orange line and band: the real record&#x27;s R and its 95% block-bootstrap interval (about 88% actual coverage on the synthetic histories, D2). Dashed: the preregistered 5% bar. The real record sits where a no-trend world sits.</figcaption></figure>
+<h2>In plain terms</h2>
+<p>New Zealand's grid operator publishes estimates of the risk of the hydro lakes running too low to keep the lights
+on.
+The rules require that estimate to use the historical record of how much water flowed into the lakes. A natural way
+to do that is to treat every past year as equally likely to come round again. If the climate is shifting, though,
+old years might mislead, and a forecast that leans the record toward recent trends might do better.</p>
+<p>We tested that idea on the Electricity Authority's daily inflow data for the nine big storage lakes, back to 1931.
+We pretended to stand at each week from 1976 to 2024 and forecast the next year's inflow using only the years before.
+We did this two ways: counting every past year equally, and shifting each past year along the trend fitted to the
+years before it. Then we checked which forecast better captured the low end of what actually happened, the dry
+years that matter for security of supply.</p>
+<p>The trend-shifted forecast was not better. It won in most years, but it was badly wrong in a few dry years, when its
+fitted trend had risen just before a dry year arrived. Those few years outweighed everything
+else. The test's uncertainty is larger than its standard intervals suggest, so the honest summary is that the trend
+shift showed no advantage, not that it can never help.</p>
+<p>Separately, the timing of South Island inflows has changed. On average, 34% of each year's inflow arrived in May to
+September in 1981-2025, against 31% in 1932-1976, and every South Island lake shows the shift. The total amount each
+year has not clearly changed, except at Lake Wānaka.</p>
+<h2>What was asked</h2>
+<p>The Security of Supply Forecasting and Information Policy 2026 requires the electricity risk curves to model the
+uncertainty of future hydro inflows using reasonably available historical records of those inflows (clause 6.1(c)).
+The clause does not say how past years are weighted. This study takes the simplest reading, every past year counted
+once, as its reference forecast E0. It did not check how Transpower weights the years in practice, or from which
+year it starts.</p>
+<p>Preregistered hypotheses (<code>plan.md</code>, commit cd017ab):
+- <strong>H1.</strong> A trend-aware ensemble (E2) lowers the τ = 0.10 pinball loss of 52-week national energy-inflow forecasts
+  by at least 5% relative to the equal-weight ensemble (E0), over origins 1976-2024.
+    - Supported: R ≥ 0.05 and the 95% CI lower bound &gt; 0.
+    - Refuted: the upper bound &lt; 0.05.
+- <strong>H2.</strong> The winter (May-September) share of annual South Island controlled inflow energy is at least 2 points
+  higher in 1981-2025 than in 1932-1976.
+    - Supported: Δ ≥ 2 and the lower bound &gt; 0.
+    - Refuted: the upper bound &lt; 2.
+- <strong>H3.</strong> As H1 at τ = 0.04, the risk level of the alert curve.</p>
+<h2>Data and method</h2>
+<ul>
+<li><strong>Data.</strong> Electricity Authority Hydrological Modelling Dataset (HMD), release 20251231 (public Azure blob; hashes
+  in <code>results/raw_sha256.txt</code>).<ul>
+<li>Daily natural inflows for the nine controlled storage lakes: Taupō and Waikaremoana in the North Island; Tekapo,
+Pūkaki, Ōhau, Hāwea, Wānaka (outflow series), Te Anau and Manapōuri (without the Mararoa) in the South Island.</li>
+<li>Each series runs 1931-07-01 to 2025-12-31, and all 310,662 lake-days are present.</li>
+<li>HMD Report 2 describes them as separate local or natural inflows (D1).</li>
+</ul>
+</li>
+<li><strong>Energy.</strong> Each day's flow is converted to energy: flow (m³/s) × 0.0864 × the lake's specific energy (GWh per
+  million m³). The specific energy is the ratio of active storage in GWh to active storage in Mm³ under today's
+  scheme configuration, held fixed for all years. Daily totals are summed for New Zealand (nine lakes), the South
+  Island (seven) and the North Island (two). Mean annual national inflow energy is 18,242 GWh.</li>
+<li><strong>Forecasts.</strong> 52 origins a year (1 January, 8 January, … 24 December), 1976-2024: 2,548 origins. For each
+  origin, every earlier year from 1932 contributes one member, its inflow over the same 364 days of the calendar.
+  That gives 44 members in 1976 and 92 in 2024.<ul>
+<li><strong>E0</strong> counts every member once.</li>
+<li><strong>E1</strong> keeps the most recent 40.</li>
+<li><strong>E2</strong> shifts each member by b × (origin year − member year), where b is the Theil-Sen slope of that origin's
+own members on year.</li>
+</ul>
+</li>
+</ul>
+<p>The forecast τ-quantile is the type-7 sample quantile of the members.
+- <strong>Score.</strong> Pinball loss at τ = 0.10 (H1) and 0.04 (H3). R = 1 − ΣL(E2)/ΣL(E0); R &gt; 0 means E2 is better.
+- <strong>Uncertainty.</strong> A circular moving-block bootstrap over origin years (blocks of 3 years, each year with all 52
+  origins; 9,999 replicates; seed 20261205).
+    - Before the real backtest, the machinery was run on 400 synthetic histories built by resampling whole real years
+    (D2). Longer blocks covered worse, so the block length stayed at 3.
+    - The intervals cover the true value about 88% of the time. Each H1/H3-type interval is therefore also shown
+    widened by ×1.38, as a sensitivity check.</p>
+<h2>Results</h2>
+<h3>Primary and alert level</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>comparison</th>
+<th>R</th>
+<th>95% CI</th>
+<th>widened CI (×1.38)</th>
+<th>rule</th>
+<th>rule on widened CI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>H1: E2 vs E0, NZ, 52 weeks, τ = 0.10</td>
+<td>−0.041</td>
+<td>−0.151 to +0.046</td>
+<td>−0.193 to +0.080</td>
+<td><strong>Refuted</strong></td>
+<td>Inconclusive</td>
+</tr>
+<tr>
+<td>H3: E2 vs E0, NZ, 52 weeks, τ = 0.04</td>
+<td>−0.062</td>
+<td>−0.189 to +0.033</td>
+<td>−0.237 to +0.069</td>
+<td><strong>Refuted</strong></td>
+<td>Inconclusive</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Diebold-Mariano check (S5).</strong> Mean loss difference E0 − E2 is −13.7 GWh per origin. The statistic is −0.81 with a
+Newey-West lag of 104 origins, so neither ensemble is distinguishable from the other on this test.</p>
+<figure><a href="results/figures/fig2_cumulative_loss_difference.png"><img src="results/figures/fig2_cumulative_loss_difference.png" alt="Running total of loss saved by E2"></a><figcaption>Figure 2. Running total of the pinball loss saved by the trend-aware ensemble E2 over the equal-weight E0 (rising: E2 better), summed over the 52 weekly origins of each year, 52-week national energy inflow. Units are loss summed over weekly origins, in TWh. Gains and losses come in multi-year runs, which is why intervals use blocks of whole origin years.</figcaption></figure>
+<h3>Secondary comparisons (reported, not confirmatory)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>comparison</th>
+<th>R</th>
+<th>95% CI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S1: E1 (recent 40 years) vs E0, τ = 0.10</td>
+<td>−0.012</td>
+<td>−0.052 to +0.018</td>
+</tr>
+<tr>
+<td>S1: E1 vs E0, τ = 0.04</td>
+<td>−0.008</td>
+<td>−0.035 to +0.014</td>
+</tr>
+<tr>
+<td>S2: E2 vs E0, 13 weeks, τ = 0.10</td>
+<td>−0.030</td>
+<td>−0.091 to +0.032</td>
+</tr>
+<tr>
+<td>S2: E2 vs E0, 26 weeks, τ = 0.10</td>
+<td>+0.004</td>
+<td>−0.073 to +0.067</td>
+</tr>
+<tr>
+<td>S2: E2 vs E0, 52 weeks, τ = 0.01</td>
+<td>−0.110</td>
+<td>−0.245 to +0.010</td>
+</tr>
+<tr>
+<td>S2: E2 vs E0, 52 weeks, CRPS</td>
+<td>−0.022</td>
+<td>−0.083 to +0.030</td>
+</tr>
+<tr>
+<td>S2: E1 vs E0, 13 weeks, CRPS</td>
+<td>+0.012</td>
+<td>−0.002 to +0.025</td>
+</tr>
+<tr>
+<td>S3: E2 vs E0, South Island, τ = 0.10</td>
+<td>−0.026</td>
+<td>−0.124 to +0.054</td>
+</tr>
+<tr>
+<td>S3: E2 vs E0, North Island, τ = 0.10</td>
+<td>−0.074</td>
+<td>−0.144 to −0.013</td>
+</tr>
+<tr>
+<td>S4: E2 vs E0, origins 1990-2024, τ = 0.10</td>
+<td>−0.089</td>
+<td>−0.240 to +0.033</td>
+</tr>
+<tr>
+<td>S7: E2 vs E0, members from 1950, τ = 0.10</td>
+<td>−0.121</td>
+<td>−0.325 to +0.044</td>
+</tr>
+<tr>
+<td>D3 (exploratory): E2 vs E0, 13-week windows inside May-Sep, NZ, τ = 0.10</td>
+<td>−0.029</td>
+<td>−0.171 to +0.089</td>
+</tr>
+</tbody>
+</table></div>
+<p>The full grid (three horizons × three quantile levels × two challengers, both islands, τ = 0.04 versions) is in
+<code>results/tables/backtest_results.json</code>. No comparison shows E2 or E1 better with an interval above zero. Secondary 8
+(dropping member years with estimated or infilled quality codes) is uninformative: the only such days are 15
+Waikaremoana days in 2025, which no member window contains.</p>
+<p><strong>S9, size of the difference</strong> (an estimand, not a test). Origins in 2024, national energy inflow:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>window</th>
+<th>E0 10% quantile</th>
+<th>E2 10% quantile</th>
+<th>E0 4% quantile</th>
+<th>E2 4% quantile</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>next 52 weeks (mean over 52 origins)</td>
+<td>15,726 GWh</td>
+<td>16,073 GWh</td>
+<td>15,196 GWh</td>
+<td>15,475 GWh</td>
+</tr>
+<tr>
+<td>1 May - 30 Sep 2024</td>
+<td>5,291 GWh</td>
+<td>6,032 GWh</td>
+<td>4,873 GWh</td>
+<td>5,812 GWh</td>
+</tr>
+</tbody>
+</table></div>
+<p>The May-September window has a Theil-Sen slope of +17.1 GWh a year over 1932-2023. A trend-shifted record would
+therefore set the winter dry-year quantile 14-19% higher than the equal-weight record. The backtest did not show that
+such shifts forecast better, in winter windows or overall.</p>
+<h3>Seasonal shift (H2) and lake trends (S6)</h3>
+<figure><a href="results/figures/fig3_si_winter_share.png"><img src="results/figures/fig3_si_winter_share.png" alt="South Island winter share by year"></a><figcaption>Figure 3. Share of each year&#x27;s South Island controlled-lake inflow energy (seven lakes) arriving in May-September. Orange: period means, 31.0% in 1932-1976 and 34.4% in 1981-2025 (difference 3.4 points, 95% interval 1.0 to 5.9). Blue: 11-year centred mean, for display only.</figcaption></figure>
+<p>H2: Δ = <strong>+3.4 points</strong> (95% CI +1.0 to +5.9): 31.0% in 1932-1976, 34.4% in 1981-2025. <strong>Supported.</strong></p>
+<figure><a href="results/figures/fig4_lake_trends.png"><img src="results/figures/fig4_lake_trends.png" alt="Trends by lake"></a><figcaption>Figure 4. Theil-Sen trends by lake, 1932-2025, with 95% block-bootstrap intervals (blue: interval above zero; grey: includes zero). Left: annual inflow energy, as a percentage of each lake&#x27;s mean per decade. Right: the May-September share of each lake&#x27;s annual inflow. Every South Island lake&#x27;s winter share rises; only Wānaka&#x27;s annual total does.</figcaption></figure>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>lake</th>
+<th>annual energy trend (GWh per decade, 95% CI)</th>
+<th>winter-share trend (points per decade, 95% CI)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Taupō</td>
+<td>+7.2 (−16.7 to +30.5)</td>
+<td>+0.30 (−0.07 to +0.66)</td>
+</tr>
+<tr>
+<td>Waikaremoana</td>
+<td>−3.2 (−11.0 to +4.6)</td>
+<td>−0.20 (−0.83 to +0.43)</td>
+</tr>
+<tr>
+<td>Tekapo</td>
+<td>+28.3 (−3.3 to +60.7)</td>
+<td>+0.99 (+0.61 to +1.37)</td>
+</tr>
+<tr>
+<td>Pūkaki</td>
+<td>−6.2 (−36.6 to +24.2)</td>
+<td>+0.66 (+0.32 to +1.00)</td>
+</tr>
+<tr>
+<td>Ōhau</td>
+<td>−2.1 (−21.7 to +17.8)</td>
+<td>+0.99 (+0.57 to +1.41)</td>
+</tr>
+<tr>
+<td>Hāwea</td>
+<td>+1.8 (−5.3 to +8.8)</td>
+<td>+1.08 (+0.58 to +1.58)</td>
+</tr>
+<tr>
+<td>Wānaka</td>
+<td>+22.0 (+2.9 to +41.7)</td>
+<td>+0.89 (+0.49 to +1.27)</td>
+</tr>
+<tr>
+<td>Te Anau</td>
+<td>+22.5 (−12.7 to +58.5)</td>
+<td>+0.99 (+0.56 to +1.43)</td>
+</tr>
+<tr>
+<td>Manapōuri</td>
+<td>+5.8 (−11.3 to +24.0)</td>
+<td>+0.61 (+0.10 to +1.10)</td>
+</tr>
+</tbody>
+</table></div>
+<h2>What this does and does not show</h2>
+<p><strong>What it shows:</strong>
+- Over 49 years of out-of-sample forecasts, shifting the inflow record along a fitted linear trend did not forecast
+  the low end of next year's national inflow better than counting every year equally. The point estimate says it did
+  worse.
+- E2's losses came in dry years that followed wetter runs. The trend line had risen, so E2 set the dry-year
+  quantile too high just before a dry year. That is the failure that matters for security of supply.
+- Inflow timing in the South Island has moved toward winter, in every South Island lake. This agrees with Queen et
+  al., who found significant winter flow increases over the last 50+ years in near-natural rivers of the west South
+  Island (J. Hydrometeorology 24(2), 2023).</p>
+<p><strong>What it does not show:</strong>
+- It does not show that the risk curves are right or wrong. The curves also depend on storage, demand, thermal fuel
+  and contingency rules. This study tested only the inflow forecasts that feed them.
+- It does not show that no trend-aware method could help. It tested one simple adjustment: a whole-distribution
+  shift by a linear slope fitted to each origin's own members. Season-specific quantile methods, climate-index
+  conditioning (E3) and storage simulation were not run (plan section 2).
+- It does not show that the climate is stable. The annual totals show no clear trend, except Wānaka's rise of about
+  1.4% of its mean per decade. The seasonal timing did change. Queen et al. also report decadal variability in some
+  seasons and regions, and 49 origin years cannot separate a slow trend from such swings.
+- The seasonal shift's meaning for security of supply is not settled here. More inflow in winter, when demand peaks,
+  would ease winter risk if it continues. Yet even for windows inside May-September, the trend shift did not
+  forecast better (exploratory, D3).</p>
+<h2>Limits</h2>
+<ul>
+<li><strong>Intervals are too narrow.</strong> On synthetic histories, the 95% intervals covered the true R in about 88% of cases
+  (D2). Resampling origin years cannot resample the 1932-1975 record that every forecast shares, so the intervals are
+  conditional on that record. The two Refuted verdicts become Inconclusive when the intervals are widened to
+  compensate. H2's interval was not checked this way.</li>
+<li><strong>Partly reconstructed record.</strong> HMD Report 2 codes most of the nine series as manufactured (code 320) for
+  1931-2025, so the codes cannot separate reconstructed early years from measured later ones. A reconstruction that
+  altered early seasonality or variance would affect H2 and the backtest alike.</li>
+<li><strong>Natural Taupō inflow excludes the Tongariro Power Development diversions</strong> (HMD Report 2). The North Island's
+  energy is therefore understated.</li>
+<li><strong>Today's configuration.</strong> Specific energy is held at today's value, which affects levels, not the comparison of
+  ensembles.</li>
+<li><strong>Controlled lakes only.</strong> Run-of-river tributaries and smaller schemes are left out, and the North Island has only
+  two lakes.</li>
+<li><strong>The reference forecast is a reading, not a quoted rule.</strong> SOSFIP 2026 requires historical records but does not
+  specify weights or a start year. Transpower's practice was not checked.</li>
+<li><strong>Known outcomes.</strong> The low 2025 inflows, the outcomes of the last origins, were public before the plan. All 49
+  origin years were fixed in advance.</li>
+</ul>
+<h2>Deviations</h2>
+<p>All are in <code>deviations.md</code>, with NZ timestamps.
+- <strong>D1 (before the backtest).</strong> Structural check passed with no change. Quality-code rule fixed for secondary 8. The
+  G3 benchmark weakened to a range.
+- <strong>D2 (before the backtest).</strong> The synthetic check's "covers 0" target was the wrong one (the no-trend R is about
+  −0.04). Coverage of the true R was 88.5%. A pre-set rule kept the 3-year block, and the ×1.38 widened-interval
+  sensitivity was added.
+- <strong>D3 (after the results).</strong> One exploratory check on winter windows. No verdict rests on it.</p>
+<h2>How to reproduce</h2>
+<pre><code>cd research-lab/runs/energy-movement-hydro-inflow-stationarity-backtest
+uv venv venv &amp;&amp; uv pip install --python venv/bin/python -r code/requirements.txt
+venv/bin/python -I code/fetch.py            # HMD 20251231 files into data/raw (about 0.2 GB)
+venv/bin/python -I code/build_series.py     # daily energy series, coverage.json
+venv/bin/python -I code/synthetic_check.py  # D2 synthetic histories (about 8 min)
+venv/bin/python -I code/synthetic_blocks.py
+venv/bin/python -I code/backtest.py         # all hypotheses and secondaries (about 1 min)
+venv/bin/python -I code/exploratory_winter.py
+python3 -I code/g3_traces.py &amp;&amp; python3 -I code/g3_checks.py
+venv/bin/python -I code/figures.py &amp;&amp; venv/bin/python -I code/build_report_html.py
+</code></pre>
+</main>
+<footer>Produced by an AI-agent research workflow (scouting, preregistration, pipeline, calibration, independent review) on one
+A100 machine. Data: the open public sources named in the preregistration. Every departure from the preregistration is recorded in the
+<a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/energy-movement-hydro-inflow-stationarity-backtest/deviations.md">deviations log</a>.</footer>
+</div>
+</body>
+</html>

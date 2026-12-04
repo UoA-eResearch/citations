@@ -149,6 +149,7 @@ log below). A reviewer cut off by a limit is resumed, not relaunched, and the re
 | `astronomy-gaia-sb1-tess-synchronization-boundary` |  9023e07 | H1 Refuted (f_cool 0.205, f_hot 0.093; credible 0.42/0.37, no clear Kraft step); H2 Inconclusive | PUBLISHED 2026-11-05 11:19 (review fix first; confirmation publish with edits) |
 | `extra-open-energy-system-modeling-specification-curve-pypsa-conclusions` | 45efdd9 -> D6 792f34a | H1 Refuted (2 of 5 claims Robust over 30 weather x cost cells at 40 nodes) | review publish with edits (D6); confirmation pass due 2026-12-05 11:51 |
 | `future-health-bowel-screening-colonoscopy-crowd-out` | 507274d | H1, H2, H3 Inconclusive (go-live -2.1 points, -12.1 to +8.0); H4 Pending (2027) | awaiting review, not before 2026-12-05 16:51 (5 h after the PyPSA confirmation) |
+| `energy-movement-hydro-inflow-stationarity-backtest` | DRAFT | H1 Refuted (fragile: R -0.041, -0.151 to +0.046; Inconclusive under the D2 x1.38 widening), H3 Refuted (fragile), H2 Supported (+3.4 points) | awaiting review, not before 2026-12-05 21:51 (after the bowel review); planned order: bowel review 16:51, hydro review 21:51, bowel confirmation 02:51, hydro confirmation 07:51 on 12-06 |
 
 ## Order to run them in
 

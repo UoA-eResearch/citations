@@ -1,0 +1,64 @@
+{
+ "NZ_h91_winter_tau0.1_E2_vs_E0": {
+  "R": -0.028667037361852055,
+  "ci95": [
+   -0.1712926115600578,
+   0.08912363637254198
+  ],
+  "verdict_rule": "Inconclusive",
+  "ci95_widened": [
+   -0.22549032975537595,
+   0.1338840923916117
+  ],
+  "verdict_widened": "Inconclusive",
+  "n_origins": 490,
+  "n_dropped": 0
+ },
+ "NZ_h91_winter_tau0.04_E2_vs_E0": {
+  "R": -0.08208148247064417,
+  "ci95": [
+   -0.418975079126264,
+   0.13434170999492775
+  ],
+  "verdict_rule": "Inconclusive",
+  "ci95_widened": [
+   -0.5469946458553996,
+   0.21658252313184506
+  ],
+  "verdict_widened": "Inconclusive",
+  "n_origins": 490,
+  "n_dropped": 0
+ },
+ "NZ_h91_winter_mean_slope_gwh_per_year": 8.524872345477213,
+ "SI_h91_winter_tau0.1_E2_vs_E0": {
+  "R": -0.002925882301973326,
+  "ci95": [
+   -0.1783326402873523,
+   0.1329392409374096
+  ],
+  "verdict_rule": "Inconclusive",
+  "ci95_widened": [
+   -0.2449872083217963,
+   0.1845679877683751
+  ],
+  "verdict_widened": "Inconclusive",
+  "n_origins": 490,
+  "n_dropped": 0
+ },
+ "SI_h91_winter_tau0.04_E2_vs_E0": {
+  "R": -0.13158592731153873,
+  "ci95": [
+   -0.4595443725862705,
+   0.12033069552294451
+  ],
+  "verdict_rule": "Inconclusive",
+  "ci95_widened": [
+   -0.5841685817906686,
+   0.21605901220004814
+  ],
+  "verdict_widened": "Inconclusive",
+  "n_origins": 490,
+  "n_dropped": 0
+ },
+ "SI_h91_winter_mean_slope_gwh_per_year": 8.409163648429702
+}

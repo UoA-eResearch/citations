@@ -1,0 +1,14 @@
+1-2. Mean flow (m3/s) against HMD Report 2, and daily range
+  TPO: mean 125.99 vs Report 2 125.99 (diff +0.0%); min 2.00 max 1357.3; zero days 0; n 34518
+  WKA: mean 17.71 vs Report 2 17.78 (diff -0.4%); min 0.00 max 686.1; zero days 926; n 34518
+  TEK: mean 83.97 vs Report 2 83.95 (diff +0.0%); min 0.03 max 1393.9; zero days 0; n 34518
+  PKI: mean 127.02 vs Report 2 127.02 (diff -0.0%); min 0.00 max 2698.4; zero days 77; n 34518
+  OHU: mean 80.20 vs Report 2 80.20 (diff -0.0%); min 2.00 max 1606.0; zero days 0; n 34518
+  HWE: mean 64.70 vs Report 2 64.70 (diff +0.0%); min 0.84 max 1648.2; zero days 0; n 34518
+  WAN: mean 198.83 vs Report 2 198.83 (diff +0.0%); min 38.71 max 1414.2; zero days 0; n 34518
+  TAU: mean 285.21 vs Report 2 285.21 (diff -0.0%); min 0.03 max 4830.5; zero days 0; n 34518
+  MAN: mean 123.78 vs Report 2 122.69 (diff +0.9%); min 0.00 max 2313.3; zero days 756; n 34518
+3. Invariants over 12740 origin records: 0 violations []
+4. R at tau 0.1: recomputed -0.040931 vs backtest -0.040931 -> MATCH
+4. R at tau 0.04: recomputed -0.062118 vs backtest -0.062118 -> MATCH
+5. H2 delta: recomputed 3.395690 vs backtest 3.395690 -> MATCH; years 45 + 45; share range 22.7-46.2%

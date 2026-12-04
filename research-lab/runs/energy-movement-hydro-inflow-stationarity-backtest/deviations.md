@@ -88,3 +88,13 @@ population R:
   - The preregistered verdicts use the unwidened intervals.
   - H2's interval (period means of annual shares) was not checked on synthetic data. Whole-year resampling removes
     the very persistence it would need, so this is stated as a limit.
+
+## D3 — 2026-12-05 09:50 NZDT — one exploratory analysis added AFTER the results (labelled as such)
+
+H2 (winter share up) and S9 (the May-September quantile shifts much more than the annual one) raise an obvious
+question the plan did not ask: does E2 help for winter windows in particular?
+- **Analysis:** `code/exploratory_winter.py` re-scores E2 against E0 at h = 91 for the ten origins a year whose
+  window lies inside May-September (origins 30 April to 2 July), for NZ and SI, at τ = 0.10 and 0.04.
+- **Inference:** same bootstrap, block length 3.
+- **Status:** chosen after the primary results were seen, so it is exploratory. The report labels it and draws no
+  verdict from it. No other subgroup was or will be run.
