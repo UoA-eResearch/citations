@@ -1,0 +1,129 @@
+{
+ "runs_solved": 450,
+ "cells_planned": 30,
+ "claims": {
+  "C1": {
+   "cells": 30,
+   "years": 10,
+   "holds_share": 0.8666666666666667,
+   "sign_share": 1.0,
+   "stat_median": 0.1579907897580124,
+   "stat_min": 0.11791437740842103,
+   "stat_max": 0.20449264342742346,
+   "verdict": "Robust"
+  },
+  "C6": {
+   "cells": 30,
+   "years": 10,
+   "holds_share": 0.0,
+   "sign_share": 1.0,
+   "stat_median": 0.2766798031566652,
+   "stat_min": 0.221070662219226,
+   "stat_max": 0.3487551346550135,
+   "verdict": "Not reproduced"
+  },
+  "C3": {
+   "cells": 30,
+   "years": 10,
+   "holds_share": 0.0,
+   "sign_share": 1.0,
+   "stat_median": 0.017590132822340898,
+   "stat_min": 0.010134581034533241,
+   "stat_max": 0.024418369599228718,
+   "verdict": "Not reproduced"
+  },
+  "C4": {
+   "cells": 30,
+   "years": 10,
+   "holds_share": 1.0,
+   "sign_share": 1.0,
+   "stat_median": 0.6003697006244991,
+   "stat_min": 0.3311865530463336,
+   "stat_max": 0.8233039585041593,
+   "verdict": "Robust"
+  },
+  "C2": {
+   "cells": 30,
+   "years": 10,
+   "holds_share": 0.0,
+   "verdict": "Not reproduced"
+  },
+  "C5": {
+   "cells": 30,
+   "years": 10,
+   "holds_share": 0.0
+  },
+  "C3b": {
+   "cells": 30,
+   "years": 10,
+   "sign_share": 1.0,
+   "stat_median": 0.010984490134536784,
+   "stat_min": 0.0073814830945079235,
+   "stat_max": 0.014746031503349522
+  },
+  "C2-wind": {
+   "cells": 30,
+   "years": 10,
+   "holds_share": 1.0,
+   "stat_median": 0.2980207892899178,
+   "stat_min": 0.21126585972739995,
+   "stat_max": 0.4114776593339943
+  },
+  "C2-h2": {
+   "cells": 30,
+   "years": 10,
+   "holds_share": 0.0,
+   "stat_median": 1.167977734548153e-17,
+   "stat_min": 1.6233287076768463e-21,
+   "stat_max": 0.0715592288159781
+  },
+  "C2-grid": {
+   "cells": 30,
+   "years": 10,
+   "holds_share": 0.0,
+   "stat_median": 7.91964992145433e-11,
+   "stat_min": 8.981849361246918e-15,
+   "stat_max": 1.754699469479774e-08
+  },
+  "C2-battery": {
+   "cells": 30,
+   "years": 10,
+   "holds_share": 0.7666666666666667,
+   "stat_median": 0.027083726240134245,
+   "stat_min": 1.380273538255039e-19,
+   "stat_max": 0.13547884068208868
+  },
+  "C5-wind": {
+   "cells": 30,
+   "years": 10,
+   "holds_share": 1.0,
+   "stat_median": 0.33944669639298464,
+   "stat_min": 0.28131415590208797,
+   "stat_max": 0.46980560388481707
+  },
+  "C5-h2": {
+   "cells": 30,
+   "years": 10,
+   "holds_share": 0.1,
+   "stat_median": 2.333939080907469e-16,
+   "stat_min": 1.2111894357814179e-20,
+   "stat_max": 0.15959067643768368
+  },
+  "C5-grid": {
+   "cells": 30,
+   "years": 10,
+   "holds_share": 0.0,
+   "stat_median": 6.63001118759776e-10,
+   "stat_min": 6.453173652538011e-15,
+   "stat_max": 2.6535547090388767e-08
+  }
+ },
+ "H1": "Refuted",
+ "robust_claims": 2,
+ "claims_with_verdict": 5,
+ "invariants": {
+  "checked": 300,
+  "failed": 0,
+  "failures": []
+ }
+}

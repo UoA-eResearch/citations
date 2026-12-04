@@ -1,0 +1,691 @@
+cell: weather 2013, cost year 2030; solved runs: 12 of 12
+e95-vopt             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100%
+                     total EUR 255.3 bn/a, load 3202 TWh, EUR 79.7/MWh | wind 46%, solar 34%, hydro+ror 5% (ror only as generator), gas 6.1% (138 GW) | CO2 shadow price EUR -165/t
+e95-autarky          CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.50 TWh/a
+e95-v1.0             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.09            CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.5             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 0.9567
+e100-vopt            CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+                     total EUR 304.0 bn/a, load 3202 TWh, EUR 95.0/MWh | wind 51%, solar 38%, hydro+ror 5% (ror only as generator), gas 0.0% (0 GW) | CO2 shadow price EUR -20458/t
+e100-autarky         CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 2.71 TWh/a
+e100-lossless        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-h2        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-grid      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-battery   CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      total <= 1.10 x e100-vopt: True
+e100-mga10-h2        total <= 1.10 x e100-vopt: True
+e100-mga10-grid      total <= 1.10 x e100-vopt: True
+e100-mga10-battery   total <= 1.10 x e100-vopt: True
+invariant cost v1.0 >= v1.09 >= v1.5 >= vopt: True
+invariant e95 autarky total >= vopt total: True
+invariant e100 autarky total >= vopt total: True
+
+cell: weather 2013, cost year 2040; solved runs: 12 of 12
+e95-vopt             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100%
+                     total EUR 230.9 bn/a, load 3202 TWh, EUR 72.1/MWh | wind 37%, solar 43%, hydro+ror 5% (ror only as generator), gas 6.1% (136 GW) | CO2 shadow price EUR -130/t
+e95-autarky          CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.75 TWh/a
+e95-v1.0             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.09            CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.5             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 0.9749
+e100-vopt            CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+                     total EUR 270.1 bn/a, load 3202 TWh, EUR 84.4/MWh | wind 47%, solar 42%, hydro+ror 5% (ror only as generator), gas 0.0% (0 GW) | CO2 shadow price EUR -10473/t
+e100-autarky         CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 3.68 TWh/a
+e100-lossless        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-h2        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-grid      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-battery   CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      total <= 1.10 x e100-vopt: True
+e100-mga10-h2        total <= 1.10 x e100-vopt: True
+e100-mga10-grid      total <= 1.10 x e100-vopt: True
+e100-mga10-battery   total <= 1.10 x e100-vopt: True
+invariant cost v1.0 >= v1.09 >= v1.5 >= vopt: True
+invariant e95 autarky total >= vopt total: True
+invariant e100 autarky total >= vopt total: True
+
+cell: weather 2013, cost year 2050; solved runs: 12 of 12
+e95-vopt             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100%
+                     total EUR 216.9 bn/a, load 3202 TWh, EUR 67.8/MWh | wind 32%, solar 48%, hydro+ror 5% (ror only as generator), gas 6.0% (139 GW) | CO2 shadow price EUR -118/t
+e95-autarky          CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.58 TWh/a
+e95-v1.0             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.09            CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.5             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e100-vopt            CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+                     total EUR 251.5 bn/a, load 3202 TWh, EUR 78.5/MWh | wind 43%, solar 46%, hydro+ror 5% (ror only as generator), gas 0.0% (0 GW) | CO2 shadow price EUR -8056/t
+e100-autarky         CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 2.13 TWh/a
+e100-lossless        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-h2        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-grid      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-battery   CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      total <= 1.10 x e100-vopt: True
+e100-mga10-h2        total <= 1.10 x e100-vopt: True
+e100-mga10-grid      total <= 1.10 x e100-vopt: True
+e100-mga10-battery   total <= 1.10 x e100-vopt: True
+invariant cost v1.0 >= v1.09 >= v1.5 >= vopt: True
+invariant e95 autarky total >= vopt total: True
+invariant e100 autarky total >= vopt total: True
+
+cell: weather 2021, cost year 2030; solved runs: 12 of 12
+e95-vopt             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100%
+                     total EUR 255.2 bn/a, load 3181 TWh, EUR 80.2/MWh | wind 40%, solar 40%, hydro+ror 5% (ror only as generator), gas 6.3% (130 GW) | CO2 shadow price EUR -149/t
+e95-autarky          CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 2.09 TWh/a
+e95-v1.0             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.09            CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.5             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 0.9009
+e100-vopt            CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+                     total EUR 302.0 bn/a, load 3181 TWh, EUR 94.9/MWh | wind 51%, solar 38%, hydro+ror 5% (ror only as generator), gas 0.0% (0 GW) | CO2 shadow price EUR -16963/t
+e100-autarky         CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 2.07 TWh/a
+e100-lossless        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-h2        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-grid      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-battery   CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      total <= 1.10 x e100-vopt: True
+e100-mga10-h2        total <= 1.10 x e100-vopt: True
+e100-mga10-grid      total <= 1.10 x e100-vopt: True
+e100-mga10-battery   total <= 1.10 x e100-vopt: True
+invariant cost v1.0 >= v1.09 >= v1.5 >= vopt: True
+invariant e95 autarky total >= vopt total: True
+invariant e100 autarky total >= vopt total: True
+
+cell: weather 2021, cost year 2040; solved runs: 12 of 12
+e95-vopt             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100%
+                     total EUR 228.9 bn/a, load 3181 TWh, EUR 72.0/MWh | wind 34%, solar 46%, hydro+ror 5% (ror only as generator), gas 6.1% (123 GW) | CO2 shadow price EUR -122/t
+e95-autarky          CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.98 TWh/a
+e95-v1.0             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.09            CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.5             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 0.8957
+e100-vopt            CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+                     total EUR 268.9 bn/a, load 3181 TWh, EUR 84.5/MWh | wind 45%, solar 43%, hydro+ror 5% (ror only as generator), gas 0.0% (0 GW) | CO2 shadow price EUR -9485/t
+e100-autarky         CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.99 TWh/a
+e100-lossless        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-h2        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-grid      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-battery   CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      total <= 1.10 x e100-vopt: True
+e100-mga10-h2        total <= 1.10 x e100-vopt: True
+e100-mga10-grid      total <= 1.10 x e100-vopt: True
+e100-mga10-battery   total <= 1.10 x e100-vopt: True
+invariant cost v1.0 >= v1.09 >= v1.5 >= vopt: True
+invariant e95 autarky total >= vopt total: True
+invariant e100 autarky total >= vopt total: True
+
+cell: weather 2021, cost year 2050; solved runs: 12 of 12
+e95-vopt             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100%
+                     total EUR 214.3 bn/a, load 3181 TWh, EUR 67.4/MWh | wind 29%, solar 51%, hydro+ror 5% (ror only as generator), gas 6.1% (121 GW) | CO2 shadow price EUR -128/t
+e95-autarky          CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.58 TWh/a
+e95-v1.0             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.09            CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.5             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 0.9652
+e100-vopt            CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+                     total EUR 249.7 bn/a, load 3181 TWh, EUR 78.5/MWh | wind 41%, solar 48%, hydro+ror 5% (ror only as generator), gas 0.0% (0 GW) | CO2 shadow price EUR -8087/t
+e100-autarky         CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 2.20 TWh/a
+e100-lossless        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-h2        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-grid      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-battery   CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      total <= 1.10 x e100-vopt: True
+e100-mga10-h2        total <= 1.10 x e100-vopt: True
+e100-mga10-grid      total <= 1.10 x e100-vopt: True
+e100-mga10-battery   total <= 1.10 x e100-vopt: True
+invariant cost v1.0 >= v1.09 >= v1.5 >= vopt: True
+invariant e95 autarky total >= vopt total: True
+invariant e100 autarky total >= vopt total: True
+
+cell: weather 2012, cost year 2030; solved runs: 12 of 12
+e95-vopt             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100%
+                     total EUR 253.0 bn/a, load 3219 TWh, EUR 78.6/MWh | wind 43%, solar 38%, hydro+ror 5% (ror only as generator), gas 6.1% (120 GW) | CO2 shadow price EUR -147/t
+e95-autarky          CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.57 TWh/a
+e95-v1.0             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.09            CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.5             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 0.9279
+e100-vopt            CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+                     total EUR 300.5 bn/a, load 3219 TWh, EUR 93.3/MWh | wind 53%, solar 37%, hydro+ror 5% (ror only as generator), gas 0.0% (0 GW) | CO2 shadow price EUR -14367/t
+e100-autarky         CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 3.47 TWh/a
+e100-lossless        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-h2        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-grid      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-battery   CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      total <= 1.10 x e100-vopt: True
+e100-mga10-h2        total <= 1.10 x e100-vopt: True
+e100-mga10-grid      total <= 1.10 x e100-vopt: True
+e100-mga10-battery   total <= 1.10 x e100-vopt: True
+invariant cost v1.0 >= v1.09 >= v1.5 >= vopt: True
+invariant e95 autarky total >= vopt total: True
+invariant e100 autarky total >= vopt total: True
+
+cell: weather 2012, cost year 2040; solved runs: 12 of 12
+e95-vopt             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100%
+                     total EUR 226.8 bn/a, load 3219 TWh, EUR 70.5/MWh | wind 35%, solar 46%, hydro+ror 5% (ror only as generator), gas 6.1% (117 GW) | CO2 shadow price EUR -131/t
+e95-autarky          CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.69 TWh/a
+e95-v1.0             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.09            CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.5             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 0.9158
+e100-vopt            CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+                     total EUR 266.3 bn/a, load 3219 TWh, EUR 82.7/MWh | wind 45%, solar 46%, hydro+ror 5% (ror only as generator), gas 0.0% (0 GW) | CO2 shadow price EUR -12730/t
+e100-autarky         CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.48 TWh/a
+e100-lossless        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-h2        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-grid      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-battery   CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      total <= 1.10 x e100-vopt: True
+e100-mga10-h2        total <= 1.10 x e100-vopt: True
+e100-mga10-grid      total <= 1.10 x e100-vopt: True
+e100-mga10-battery   total <= 1.10 x e100-vopt: True
+invariant cost v1.0 >= v1.09 >= v1.5 >= vopt: True
+invariant e95 autarky total >= vopt total: True
+invariant e100 autarky total >= vopt total: True
+
+cell: weather 2012, cost year 2050; solved runs: 12 of 12
+e95-vopt             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100%
+                     total EUR 212.4 bn/a, load 3219 TWh, EUR 66.0/MWh | wind 31%, solar 50%, hydro+ror 5% (ror only as generator), gas 6.2% (116 GW) | CO2 shadow price EUR -139/t
+e95-autarky          CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.61 TWh/a
+e95-v1.0             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.09            CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.5             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 0.9765
+e100-vopt            CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+                     total EUR 247.0 bn/a, load 3219 TWh, EUR 76.7/MWh | wind 39%, solar 51%, hydro+ror 5% (ror only as generator), gas 0.0% (0 GW) | CO2 shadow price EUR -9643/t
+e100-autarky         CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 2.78 TWh/a
+e100-lossless        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-h2        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-grid      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-battery   CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      total <= 1.10 x e100-vopt: True
+e100-mga10-h2        total <= 1.10 x e100-vopt: True
+e100-mga10-grid      total <= 1.10 x e100-vopt: True
+e100-mga10-battery   total <= 1.10 x e100-vopt: True
+invariant cost v1.0 >= v1.09 >= v1.5 >= vopt: True
+invariant e95 autarky total >= vopt total: True
+invariant e100 autarky total >= vopt total: True
+
+cell: weather 2022, cost year 2030; solved runs: 12 of 12
+e95-vopt             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100%
+                     total EUR 242.7 bn/a, load 3040 TWh, EUR 79.8/MWh | wind 40%, solar 42%, hydro+ror 4% (ror only as generator), gas 6.3% (124 GW) | CO2 shadow price EUR -131/t
+e95-autarky          CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.82 TWh/a
+e95-v1.0             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.09            CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.5             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 0.9028
+e100-vopt            CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+                     total EUR 292.5 bn/a, load 3040 TWh, EUR 96.2/MWh | wind 52%, solar 39%, hydro+ror 4% (ror only as generator), gas 0.0% (0 GW) | CO2 shadow price EUR -17527/t
+e100-autarky         CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.79 TWh/a
+e100-lossless        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-h2        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-grid      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-battery   CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      total <= 1.10 x e100-vopt: True
+e100-mga10-h2        total <= 1.10 x e100-vopt: True
+e100-mga10-grid      total <= 1.10 x e100-vopt: True
+e100-mga10-battery   total <= 1.10 x e100-vopt: True
+invariant cost v1.0 >= v1.09 >= v1.5 >= vopt: True
+invariant e95 autarky total >= vopt total: True
+invariant e100 autarky total >= vopt total: True
+
+cell: weather 2022, cost year 2040; solved runs: 12 of 12
+e95-vopt             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100%
+                     total EUR 217.5 bn/a, load 3040 TWh, EUR 71.6/MWh | wind 33%, solar 49%, hydro+ror 4% (ror only as generator), gas 6.1% (129 GW) | CO2 shadow price EUR -88/t
+e95-autarky          CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.86 TWh/a
+e95-v1.0             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.09            CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.5             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 0.8447
+e100-vopt            CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+                     total EUR 260.0 bn/a, load 3040 TWh, EUR 85.5/MWh | wind 44%, solar 48%, hydro+ror 4% (ror only as generator), gas 0.0% (0 GW) | CO2 shadow price EUR -14346/t
+e100-autarky         CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 2.09 TWh/a
+e100-lossless        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-h2        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-grid      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-battery   CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      total <= 1.10 x e100-vopt: True
+e100-mga10-h2        total <= 1.10 x e100-vopt: True
+e100-mga10-grid      total <= 1.10 x e100-vopt: True
+e100-mga10-battery   total <= 1.10 x e100-vopt: True
+invariant cost v1.0 >= v1.09 >= v1.5 >= vopt: True
+invariant e95 autarky total >= vopt total: True
+invariant e100 autarky total >= vopt total: True
+
+cell: weather 2022, cost year 2050; solved runs: 12 of 12
+e95-vopt             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100%
+                     total EUR 203.3 bn/a, load 3040 TWh, EUR 66.9/MWh | wind 29%, solar 54%, hydro+ror 4% (ror only as generator), gas 5.9% (131 GW) | CO2 shadow price EUR -83/t
+e95-autarky          CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.58 TWh/a
+e95-v1.0             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.09            CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.5             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 0.8609
+e100-vopt            CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+                     total EUR 240.7 bn/a, load 3040 TWh, EUR 79.2/MWh | wind 40%, solar 52%, hydro+ror 4% (ror only as generator), gas 0.0% (0 GW) | CO2 shadow price EUR -7760/t
+e100-autarky         CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 2.07 TWh/a
+e100-lossless        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-h2        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-grid      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-battery   CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      total <= 1.10 x e100-vopt: True
+e100-mga10-h2        total <= 1.10 x e100-vopt: True
+e100-mga10-grid      total <= 1.10 x e100-vopt: True
+e100-mga10-battery   total <= 1.10 x e100-vopt: True
+invariant cost v1.0 >= v1.09 >= v1.5 >= vopt: True
+invariant e95 autarky total >= vopt total: True
+invariant e100 autarky total >= vopt total: True
+
+cell: weather 2020, cost year 2030; solved runs: 12 of 12
+e95-vopt             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100%
+                     total EUR 229.1 bn/a, load 3071 TWh, EUR 74.6/MWh | wind 42%, solar 38%, hydro+ror 5% (ror only as generator), gas 6.3% (122 GW) | CO2 shadow price EUR -118/t
+e95-autarky          CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.52 TWh/a
+e95-v1.0             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.09            CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.5             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 0.9334
+e100-vopt            CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+                     total EUR 271.7 bn/a, load 3071 TWh, EUR 88.5/MWh | wind 52%, solar 37%, hydro+ror 5% (ror only as generator), gas 0.0% (0 GW) | CO2 shadow price EUR -16787/t
+e100-autarky         CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 2.97 TWh/a
+e100-lossless        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-h2        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-grid      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-battery   CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      total <= 1.10 x e100-vopt: True
+e100-mga10-h2        total <= 1.10 x e100-vopt: True
+e100-mga10-grid      total <= 1.10 x e100-vopt: True
+e100-mga10-battery   total <= 1.10 x e100-vopt: True
+invariant cost v1.0 >= v1.09 >= v1.5 >= vopt: True
+invariant e95 autarky total >= vopt total: True
+invariant e100 autarky total >= vopt total: True
+
+cell: weather 2020, cost year 2040; solved runs: 12 of 12
+e95-vopt             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100%
+                     total EUR 206.8 bn/a, load 3071 TWh, EUR 67.3/MWh | wind 36%, solar 43%, hydro+ror 5% (ror only as generator), gas 6.0% (114 GW) | CO2 shadow price EUR -73/t
+e95-autarky          CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.62 TWh/a
+e95-v1.0             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.09            CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.5             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 0.8801
+e100-vopt            CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+                     total EUR 241.3 bn/a, load 3071 TWh, EUR 78.6/MWh | wind 46%, solar 43%, hydro+ror 5% (ror only as generator), gas 0.0% (0 GW) | CO2 shadow price EUR -10989/t
+e100-autarky         CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 2.06 TWh/a
+e100-lossless        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-h2        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-grid      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-battery   CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      total <= 1.10 x e100-vopt: True
+e100-mga10-h2        total <= 1.10 x e100-vopt: True
+e100-mga10-grid      total <= 1.10 x e100-vopt: True
+e100-mga10-battery   total <= 1.10 x e100-vopt: True
+invariant cost v1.0 >= v1.09 >= v1.5 >= vopt: True
+invariant e95 autarky total >= vopt total: True
+invariant e100 autarky total >= vopt total: True
+
+cell: weather 2020, cost year 2050; solved runs: 12 of 12
+e95-vopt             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100%
+                     total EUR 194.5 bn/a, load 3071 TWh, EUR 63.3/MWh | wind 34%, solar 46%, hydro+ror 5% (ror only as generator), gas 5.9% (112 GW) | CO2 shadow price EUR -57/t
+e95-autarky          CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.13 TWh/a
+e95-v1.0             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.09            CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.5             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 0.8731
+e100-vopt            CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+                     total EUR 224.0 bn/a, load 3071 TWh, EUR 72.9/MWh | wind 43%, solar 46%, hydro+ror 5% (ror only as generator), gas 0.0% (0 GW) | CO2 shadow price EUR -6816/t
+e100-autarky         CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 2.21 TWh/a
+e100-lossless        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-h2        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-grid      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-battery   CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      total <= 1.10 x e100-vopt: True
+e100-mga10-h2        total <= 1.10 x e100-vopt: True
+e100-mga10-grid      total <= 1.10 x e100-vopt: True
+e100-mga10-battery   total <= 1.10 x e100-vopt: True
+invariant cost v1.0 >= v1.09 >= v1.5 >= vopt: True
+invariant e95 autarky total >= vopt total: True
+invariant e100 autarky total >= vopt total: True
+
+cell: weather 2010, cost year 2030; solved runs: 12 of 12
+e95-vopt             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100%
+                     total EUR 272.6 bn/a, load 3305 TWh, EUR 82.5/MWh | wind 45%, solar 36%, hydro+ror 5% (ror only as generator), gas 5.9% (125 GW) | CO2 shadow price EUR -178/t
+e95-autarky          CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 3.30 TWh/a
+e95-v1.0             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.09            CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.5             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 0.9408
+e100-vopt            CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+                     total EUR 327.5 bn/a, load 3305 TWh, EUR 99.1/MWh | wind 61%, solar 29%, hydro+ror 5% (ror only as generator), gas 0.0% (0 GW) | CO2 shadow price EUR -36389/t
+e100-autarky         CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 2.28 TWh/a
+e100-lossless        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-h2        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-grid      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-battery   CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      total <= 1.10 x e100-vopt: True
+e100-mga10-h2        total <= 1.10 x e100-vopt: True
+e100-mga10-grid      total <= 1.10 x e100-vopt: True
+e100-mga10-battery   total <= 1.10 x e100-vopt: True
+invariant cost v1.0 >= v1.09 >= v1.5 >= vopt: True
+invariant e95 autarky total >= vopt total: True
+invariant e100 autarky total >= vopt total: True
+
+cell: weather 2010, cost year 2040; solved runs: 12 of 12
+e95-vopt             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100%
+                     total EUR 245.7 bn/a, load 3305 TWh, EUR 74.3/MWh | wind 40%, solar 41%, hydro+ror 5% (ror only as generator), gas 6.1% (120 GW) | CO2 shadow price EUR -174/t
+e95-autarky          CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 2.02 TWh/a
+e95-v1.0             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.09            CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.5             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 0.9068
+e100-vopt            CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+                     total EUR 293.7 bn/a, load 3305 TWh, EUR 88.8/MWh | wind 56%, solar 34%, hydro+ror 5% (ror only as generator), gas 0.0% (0 GW) | CO2 shadow price EUR -16528/t
+e100-autarky         CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 2.72 TWh/a
+e100-lossless        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-h2        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-grid      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-battery   CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      total <= 1.10 x e100-vopt: True
+e100-mga10-h2        total <= 1.10 x e100-vopt: True
+e100-mga10-grid      total <= 1.10 x e100-vopt: True
+e100-mga10-battery   total <= 1.10 x e100-vopt: True
+invariant cost v1.0 >= v1.09 >= v1.5 >= vopt: True
+invariant e95 autarky total >= vopt total: True
+invariant e100 autarky total >= vopt total: True
+
+cell: weather 2010, cost year 2050; solved runs: 12 of 12
+e95-vopt             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100%
+                     total EUR 231.6 bn/a, load 3305 TWh, EUR 70.1/MWh | wind 38%, solar 43%, hydro+ror 5% (ror only as generator), gas 6.3% (123 GW) | CO2 shadow price EUR -204/t
+e95-autarky          CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.31 TWh/a
+e95-v1.0             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.09            CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.5             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 0.9381
+e100-vopt            CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+                     total EUR 274.8 bn/a, load 3305 TWh, EUR 83.1/MWh | wind 51%, solar 39%, hydro+ror 5% (ror only as generator), gas 0.0% (0 GW) | CO2 shadow price EUR -12244/t
+e100-autarky         CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 2.29 TWh/a
+e100-lossless        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-h2        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-grid      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-battery   CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      total <= 1.10 x e100-vopt: True
+e100-mga10-h2        total <= 1.10 x e100-vopt: True
+e100-mga10-grid      total <= 1.10 x e100-vopt: True
+e100-mga10-battery   total <= 1.10 x e100-vopt: True
+invariant cost v1.0 >= v1.09 >= v1.5 >= vopt: True
+invariant e95 autarky total >= vopt total: True
+invariant e100 autarky total >= vopt total: True
+
+cell: weather 2023, cost year 2030; solved runs: 12 of 12
+e95-vopt             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100%
+                     total EUR 227.2 bn/a, load 2955 TWh, EUR 76.9/MWh | wind 40%, solar 39%, hydro+ror 5% (ror only as generator), gas 6.4% (146 GW) | CO2 shadow price EUR -114/t
+e95-autarky          CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.45 TWh/a
+e95-v1.0             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.09            CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.5             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 0.8842
+e100-vopt            CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+                     total EUR 272.9 bn/a, load 2955 TWh, EUR 92.4/MWh | wind 55%, solar 34%, hydro+ror 5% (ror only as generator), gas 0.0% (0 GW) | CO2 shadow price EUR -22624/t
+e100-autarky         CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 3.36 TWh/a
+e100-lossless        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-h2        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-grid      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-battery   CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      total <= 1.10 x e100-vopt: True
+e100-mga10-h2        total <= 1.10 x e100-vopt: True
+e100-mga10-grid      total <= 1.10 x e100-vopt: True
+e100-mga10-battery   total <= 1.10 x e100-vopt: True
+invariant cost v1.0 >= v1.09 >= v1.5 >= vopt: True
+invariant e95 autarky total >= vopt total: True
+invariant e100 autarky total >= vopt total: True
+
+cell: weather 2023, cost year 2040; solved runs: 12 of 12
+e95-vopt             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100%
+                     total EUR 205.1 bn/a, load 2955 TWh, EUR 69.4/MWh | wind 35%, solar 45%, hydro+ror 5% (ror only as generator), gas 6.3% (140 GW) | CO2 shadow price EUR -71/t
+e95-autarky          CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.17 TWh/a
+e95-v1.0             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.09            CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.5             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 0.8483
+e100-vopt            CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+                     total EUR 244.5 bn/a, load 2955 TWh, EUR 82.8/MWh | wind 46%, solar 43%, hydro+ror 5% (ror only as generator), gas 0.0% (0 GW) | CO2 shadow price EUR -16921/t
+e100-autarky         CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 2.49 TWh/a
+e100-lossless        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-h2        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-grid      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-battery   CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      total <= 1.10 x e100-vopt: True
+e100-mga10-h2        total <= 1.10 x e100-vopt: True
+e100-mga10-grid      total <= 1.10 x e100-vopt: True
+e100-mga10-battery   total <= 1.10 x e100-vopt: True
+invariant cost v1.0 >= v1.09 >= v1.5 >= vopt: True
+invariant e95 autarky total >= vopt total: True
+invariant e100 autarky total >= vopt total: True
+
+cell: weather 2023, cost year 2050; solved runs: 12 of 12
+e95-vopt             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100%
+                     total EUR 192.8 bn/a, load 2955 TWh, EUR 65.3/MWh | wind 32%, solar 48%, hydro+ror 5% (ror only as generator), gas 6.3% (139 GW) | CO2 shadow price EUR -63/t
+e95-autarky          CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.13 TWh/a
+e95-v1.0             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.09            CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.5             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 0.8493
+e100-vopt            CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+                     total EUR 227.3 bn/a, load 2955 TWh, EUR 76.9/MWh | wind 41%, solar 48%, hydro+ror 5% (ror only as generator), gas 0.0% (0 GW) | CO2 shadow price EUR -9035/t
+e100-autarky         CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.98 TWh/a
+e100-lossless        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-h2        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-grid      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-battery   CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      total <= 1.10 x e100-vopt: True
+e100-mga10-h2        total <= 1.10 x e100-vopt: True
+e100-mga10-grid      total <= 1.10 x e100-vopt: True
+e100-mga10-battery   total <= 1.10 x e100-vopt: True
+invariant cost v1.0 >= v1.09 >= v1.5 >= vopt: True
+invariant e95 autarky total >= vopt total: True
+invariant e100 autarky total >= vopt total: True
+
+cell: weather 2024, cost year 2030; solved runs: 12 of 12
+e95-vopt             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100%
+                     total EUR 238.7 bn/a, load 2988 TWh, EUR 79.9/MWh | wind 41%, solar 39%, hydro+ror 5% (ror only as generator), gas 6.6% (136 GW) | CO2 shadow price EUR -128/t
+e95-autarky          CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.96 TWh/a
+e95-v1.0             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.09            CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.5             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 0.8956
+e100-vopt            CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+                     total EUR 288.0 bn/a, load 2988 TWh, EUR 96.4/MWh | wind 47%, solar 43%, hydro+ror 5% (ror only as generator), gas 0.0% (0 GW) | CO2 shadow price EUR -23484/t
+e100-autarky         CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 3.06 TWh/a
+e100-lossless        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-h2        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-grid      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-battery   CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      total <= 1.10 x e100-vopt: True
+e100-mga10-h2        total <= 1.10 x e100-vopt: True
+e100-mga10-grid      total <= 1.10 x e100-vopt: True
+e100-mga10-battery   total <= 1.10 x e100-vopt: True
+invariant cost v1.0 >= v1.09 >= v1.5 >= vopt: True
+invariant e95 autarky total >= vopt total: True
+invariant e100 autarky total >= vopt total: True
+
+cell: weather 2024, cost year 2040; solved runs: 12 of 12
+e95-vopt             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100%
+                     total EUR 214.4 bn/a, load 2988 TWh, EUR 71.8/MWh | wind 35%, solar 46%, hydro+ror 5% (ror only as generator), gas 6.5% (128 GW) | CO2 shadow price EUR -88/t
+e95-autarky          CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.94 TWh/a
+e95-v1.0             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.09            CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.5             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 0.9094
+e100-vopt            CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+                     total EUR 253.0 bn/a, load 2988 TWh, EUR 84.7/MWh | wind 40%, solar 50%, hydro+ror 5% (ror only as generator), gas 0.0% (0 GW) | CO2 shadow price EUR -14553/t
+e100-autarky         CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 2.37 TWh/a
+e100-lossless        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-h2        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-grid      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-battery   CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      total <= 1.10 x e100-vopt: True
+e100-mga10-h2        total <= 1.10 x e100-vopt: True
+e100-mga10-grid      total <= 1.10 x e100-vopt: True
+e100-mga10-battery   total <= 1.10 x e100-vopt: True
+invariant cost v1.0 >= v1.09 >= v1.5 >= vopt: True
+invariant e95 autarky total >= vopt total: True
+invariant e100 autarky total >= vopt total: True
+
+cell: weather 2024, cost year 2050; solved runs: 12 of 12
+e95-vopt             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100%
+                     total EUR 200.9 bn/a, load 2988 TWh, EUR 67.3/MWh | wind 30%, solar 50%, hydro+ror 5% (ror only as generator), gas 6.5% (123 GW) | CO2 shadow price EUR -81/t
+e95-autarky          CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.22 TWh/a
+e95-v1.0             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.09            CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.5             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 0.9798
+e100-vopt            CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+                     total EUR 233.1 bn/a, load 2988 TWh, EUR 78.0/MWh | wind 36%, solar 54%, hydro+ror 5% (ror only as generator), gas 0.0% (0 GW) | CO2 shadow price EUR -10794/t
+e100-autarky         CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.23 TWh/a
+e100-lossless        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-h2        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-grid      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-battery   CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      total <= 1.10 x e100-vopt: True
+e100-mga10-h2        total <= 1.10 x e100-vopt: True
+e100-mga10-grid      total <= 1.10 x e100-vopt: True
+e100-mga10-battery   total <= 1.10 x e100-vopt: True
+invariant cost v1.0 >= v1.09 >= v1.5 >= vopt: True
+invariant e95 autarky total >= vopt total: True
+invariant e100 autarky total >= vopt total: True
+
+cell: weather 2019, cost year 2030; solved runs: 12 of 12
+e95-vopt             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100%
+                     total EUR 248.9 bn/a, load 3206 TWh, EUR 77.6/MWh | wind 44%, solar 37%, hydro+ror 5% (ror only as generator), gas 6.1% (148 GW) | CO2 shadow price EUR -112/t
+e95-autarky          CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.50 TWh/a
+e95-v1.0             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.09            CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.5             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 0.9113
+e100-vopt            CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+                     total EUR 289.7 bn/a, load 3206 TWh, EUR 90.4/MWh | wind 54%, solar 36%, hydro+ror 5% (ror only as generator), gas 0.0% (0 GW) | CO2 shadow price EUR -20241/t
+e100-autarky         CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 2.47 TWh/a
+e100-lossless        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-h2        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-grid      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-battery   CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      total <= 1.10 x e100-vopt: True
+e100-mga10-h2        total <= 1.10 x e100-vopt: True
+e100-mga10-grid      total <= 1.10 x e100-vopt: True
+e100-mga10-battery   total <= 1.10 x e100-vopt: True
+invariant cost v1.0 >= v1.09 >= v1.5 >= vopt: True
+invariant e95 autarky total >= vopt total: True
+invariant e100 autarky total >= vopt total: True
+
+cell: weather 2019, cost year 2040; solved runs: 12 of 12
+e95-vopt             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100%
+                     total EUR 224.1 bn/a, load 3206 TWh, EUR 69.9/MWh | wind 36%, solar 46%, hydro+ror 5% (ror only as generator), gas 6.0% (148 GW) | CO2 shadow price EUR -84/t
+e95-autarky          CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.46 TWh/a
+e95-v1.0             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.09            CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.5             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 0.8831
+e100-vopt            CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+                     total EUR 258.5 bn/a, load 3206 TWh, EUR 80.6/MWh | wind 47%, solar 42%, hydro+ror 5% (ror only as generator), gas 0.0% (0 GW) | CO2 shadow price EUR -17259/t
+e100-autarky         CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 2.35 TWh/a
+e100-lossless        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-h2        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-grid      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-battery   CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      total <= 1.10 x e100-vopt: True
+e100-mga10-h2        total <= 1.10 x e100-vopt: True
+e100-mga10-grid      total <= 1.10 x e100-vopt: True
+e100-mga10-battery   total <= 1.10 x e100-vopt: True
+invariant cost v1.0 >= v1.09 >= v1.5 >= vopt: True
+invariant e95 autarky total >= vopt total: True
+invariant e100 autarky total >= vopt total: True
+
+cell: weather 2019, cost year 2050; solved runs: 12 of 12
+e95-vopt             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100%
+                     total EUR 210.0 bn/a, load 3206 TWh, EUR 65.5/MWh | wind 33%, solar 49%, hydro+ror 5% (ror only as generator), gas 5.9% (143 GW) | CO2 shadow price EUR -83/t
+e95-autarky          CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.40 TWh/a
+e95-v1.0             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.09            CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.5             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 0.8890
+e100-vopt            CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+                     total EUR 240.7 bn/a, load 3206 TWh, EUR 75.1/MWh | wind 44%, solar 46%, hydro+ror 5% (ror only as generator), gas 0.0% (0 GW) | CO2 shadow price EUR -15163/t
+e100-autarky         CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.20 TWh/a
+e100-lossless        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-h2        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-grid      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-battery   CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      total <= 1.10 x e100-vopt: True
+e100-mga10-h2        total <= 1.10 x e100-vopt: True
+e100-mga10-grid      total <= 1.10 x e100-vopt: True
+e100-mga10-battery   total <= 1.10 x e100-vopt: True
+invariant cost v1.0 >= v1.09 >= v1.5 >= vopt: True
+invariant e95 autarky total >= vopt total: True
+invariant e100 autarky total >= vopt total: True
+
+cell: weather 2009, cost year 2030; solved runs: 12 of 12
+e95-vopt             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100%
+                     total EUR 263.9 bn/a, load 3254 TWh, EUR 81.1/MWh | wind 45%, solar 36%, hydro+ror 5% (ror only as generator), gas 6.0% (130 GW) | CO2 shadow price EUR -166/t
+e95-autarky          CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.39 TWh/a
+e95-v1.0             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.09            CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.5             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 0.9404
+e100-vopt            CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+                     total EUR 311.6 bn/a, load 3254 TWh, EUR 95.7/MWh | wind 59%, solar 32%, hydro+ror 5% (ror only as generator), gas 0.0% (0 GW) | CO2 shadow price EUR -23101/t
+e100-autarky         CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 2.82 TWh/a
+e100-lossless        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-h2        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-grid      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-battery   CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      total <= 1.10 x e100-vopt: True
+e100-mga10-h2        total <= 1.10 x e100-vopt: True
+e100-mga10-grid      total <= 1.10 x e100-vopt: True
+e100-mga10-battery   total <= 1.10 x e100-vopt: True
+invariant cost v1.0 >= v1.09 >= v1.5 >= vopt: True
+invariant e95 autarky total >= vopt total: True
+invariant e100 autarky total >= vopt total: True
+
+cell: weather 2009, cost year 2040; solved runs: 12 of 12
+e95-vopt             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100%
+                     total EUR 237.8 bn/a, load 3254 TWh, EUR 73.1/MWh | wind 38%, solar 43%, hydro+ror 5% (ror only as generator), gas 6.0% (133 GW) | CO2 shadow price EUR -152/t
+e95-autarky          CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.98 TWh/a
+e95-v1.0             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.09            CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.5             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 0.9161
+e100-vopt            CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+                     total EUR 279.8 bn/a, load 3254 TWh, EUR 86.0/MWh | wind 53%, solar 38%, hydro+ror 5% (ror only as generator), gas 0.0% (0 GW) | CO2 shadow price EUR -9971/t
+e100-autarky         CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 2.25 TWh/a
+e100-lossless        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-h2        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-grid      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-battery   CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      total <= 1.10 x e100-vopt: True
+e100-mga10-h2        total <= 1.10 x e100-vopt: True
+e100-mga10-grid      total <= 1.10 x e100-vopt: True
+e100-mga10-battery   total <= 1.10 x e100-vopt: True
+invariant cost v1.0 >= v1.09 >= v1.5 >= vopt: True
+invariant e95 autarky total >= vopt total: True
+invariant e100 autarky total >= vopt total: True
+
+cell: weather 2009, cost year 2050; solved runs: 12 of 12
+e95-vopt             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100%
+                     total EUR 223.1 bn/a, load 3254 TWh, EUR 68.5/MWh | wind 35%, solar 47%, hydro+ror 5% (ror only as generator), gas 6.1% (134 GW) | CO2 shadow price EUR -158/t
+e95-autarky          CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 1.01 TWh/a
+e95-v1.0             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.09            CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 1.0000
+e95-v1.5             CO2   74.35 Mt (cap 74.35) | extendable lines 100%, DC 100% | volume / limit 0.9318
+e100-vopt            CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+                     total EUR 261.3 bn/a, load 3254 TWh, EUR 80.3/MWh | wind 47%, solar 44%, hydro+ror 5% (ror only as generator), gas 0.0% (0 GW) | CO2 shadow price EUR -7036/t
+e100-autarky         CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100% | cross-border lines 71, DC 43: max net flow 0.00e+00 MW, max expansion 0.00e+00 MW, loss variable on idle lines 2.24 TWh/a
+e100-lossless        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-h2        CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-grid      CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-battery   CO2    0.00 Mt (cap  0.00) | extendable lines 100%, DC 100%
+e100-mga10-wind      total <= 1.10 x e100-vopt: True
+e100-mga10-h2        total <= 1.10 x e100-vopt: True
+e100-mga10-grid      total <= 1.10 x e100-vopt: True
+e100-mga10-battery   total <= 1.10 x e100-vopt: True
+invariant cost v1.0 >= v1.09 >= v1.5 >= vopt: True
+invariant e95 autarky total >= vopt total: True
+invariant e100 autarky total >= vopt total: True
+
+ALL CELLS DONE

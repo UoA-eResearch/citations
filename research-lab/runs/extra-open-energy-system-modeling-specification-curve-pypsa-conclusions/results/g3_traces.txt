@@ -1,0 +1,18 @@
+
+## Trace: weather 2013, cost year 2030, claim C4
+    expansion volume: lossless 214.26 TWkm, with losses 150.20 TWkm
+    statistic by hand 0.42657 (threshold 0.1) -> holds True; claims.csv 0.42657, holds True; |difference| 0.00e+00  MATCH
+
+## Trace: weather 2023, cost year 2050, claim C2
+    e100-vopt: total 227.341 bn EUR/a  (largest parts: gen capex 126.12, storage-unit capex 37.75, link capex 34.83, store capex 19.56)
+    minimise wind: 108.7 GW vs least-cost 506.1 GW (ratio 0.215); cost 1.1000 x optimum; essential
+    minimise h2: 1.598e-10 GWh vs least-cost 5.403e+04 GWh (ratio 2.96e-15); cost 1.1000 x optimum; not essential
+    minimise grid: 1.587e-06 TWkm vs least-cost 90.43 TWkm (ratio 1.75e-08); cost 1.1000 x optimum; not essential
+    minimise battery: 40.02 GWh vs least-cost 1668 GWh (ratio 0.024); cost 1.1000 x optimum; not essential
+    -> claim holds: False; claims.csv says False  MATCH
+
+## Trace: weather 2013, cost year 2040, claim C1
+    e95-autarky: total 281.784 bn EUR/a  (largest parts: gen capex 186.82, storage-unit capex 37.75, store capex 24.68, link capex 13.94)
+    e95-vopt: total 230.951 bn EUR/a  (largest parts: gen capex 143.06, storage-unit capex 37.75, link capex 15.39, store capex 13.95)
+    autarky: 71 cross-border AC lines, 43 DC links; their annualised cost 13.046 bn EUR/a is subtracted (plan section 1)
+    statistic by hand 0.16361 (threshold 0.135) -> holds True; claims.csv 0.16361, holds True; |difference| 1.69e-06  MATCH

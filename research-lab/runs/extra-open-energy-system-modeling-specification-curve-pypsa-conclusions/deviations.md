@@ -63,3 +63,18 @@ matches the other years: 3,244 TWh in total, against 3,191-3,295 TWh for 2010, 2
 against 497-537). The plan's wording ("PyPSA-Eur's default, with synthetic load filling gaps") covers this, since the
 gap is the whole year. As an exploratory check, not a preregistered one, the report also gives every verdict without
 2009. No threshold, cell, claim or stopping time changed. The scheduler was restarted (running solves adopted).
+
+## D5 — 2026-12-05 06:43 NZDT — analyses added after the preregistered results (labelled exploratory in the report)
+
+`code/analyse.py` ran unchanged at 06:23-06:31 on 2026-12-05. Added afterwards, none of which changes a preregistered
+statistic, threshold or verdict:
+
+1. **Without weather year 2009** (`code/exploratory.py`): announced in D4 as exploratory, before any 2009 result.
+2. **Cost basis of C1 and C6** (`code/exploratory.py`), thought of after the results were known: the preregistered
+   total system cost includes the annualised capital cost of the existing hydro plants (EUR 56.3 bn a year, the same in
+   every run) and of today's grid capacity (EUR 12.5-15.1 bn) in both terms of each ratio. Two variants exclude them.
+   This is post hoc. The preregistered basis matches the only cost computation in the C6 paper's public code (ledger
+   A12), so it remains the decision basis.
+3. **Figures** (`code/figures.py`, from `claims.csv` only), **coverage stages** (`code/coverage_stages.py`), **hand
+   traces** (`code/g3_traces.py`, seed 20261205) and the mechanics check over all 30 cells (G3): gate and
+   presentation scripts, not analyses.

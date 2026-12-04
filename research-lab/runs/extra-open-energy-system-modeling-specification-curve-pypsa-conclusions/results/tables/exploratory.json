@@ -1,0 +1,119 @@
+{
+ "without_2009": {
+  "C1": {
+   "cells": 27,
+   "holds_share": 0.8518518518518519,
+   "verdict": "Robust"
+  },
+  "C2": {
+   "cells": 27,
+   "holds_share": 0.0,
+   "verdict": "Not reproduced"
+  },
+  "C2-battery": {
+   "cells": 27,
+   "holds_share": 0.7407407407407407,
+   "verdict": null
+  },
+  "C2-grid": {
+   "cells": 27,
+   "holds_share": 0.0,
+   "verdict": null
+  },
+  "C2-h2": {
+   "cells": 27,
+   "holds_share": 0.0,
+   "verdict": null
+  },
+  "C2-wind": {
+   "cells": 27,
+   "holds_share": 1.0,
+   "verdict": null
+  },
+  "C3": {
+   "cells": 27,
+   "holds_share": 0.0,
+   "verdict": "Not reproduced"
+  },
+  "C4": {
+   "cells": 27,
+   "holds_share": 1.0,
+   "verdict": "Robust"
+  },
+  "C5": {
+   "cells": 27,
+   "holds_share": 0.0,
+   "verdict": null
+  },
+  "C5-grid": {
+   "cells": 27,
+   "holds_share": 0.0,
+   "verdict": null
+  },
+  "C5-h2": {
+   "cells": 27,
+   "holds_share": 0.1111111111111111,
+   "verdict": null
+  },
+  "C5-wind": {
+   "cells": 27,
+   "holds_share": 1.0,
+   "verdict": null
+  },
+  "C6": {
+   "cells": 27,
+   "holds_share": 0.0,
+   "verdict": "Not reproduced"
+  },
+  "H1": "Refuted",
+  "robust_claims": 2
+ },
+ "cost_basis": {
+  "C1": {
+   "base": {
+    "holds_share": 0.8666666666666667,
+    "median": 0.1579907897580124,
+    "min": 0.11791437740842103,
+    "max": 0.20449264342742346,
+    "verdict": "Robust"
+   },
+   "b1": {
+    "holds_share": 1.0,
+    "median": 0.20880431735114335,
+    "min": 0.1611313566576844,
+    "max": 0.26237558960495644,
+    "verdict": "Robust"
+   },
+   "b2": {
+    "holds_share": 1.0,
+    "median": 0.31140309395040955,
+    "min": 0.2598199183093972,
+    "max": 0.36686918302313476,
+    "verdict": "Robust"
+   }
+  },
+  "C6": {
+   "base": {
+    "holds_share": 0.0,
+    "median": 0.2766798031566652,
+    "min": 0.221070662219226,
+    "max": 0.3487551346550135,
+    "verdict": "Not reproduced"
+   },
+   "b1": {
+    "holds_share": 0.26666666666666666,
+    "median": 0.3486388356849447,
+    "min": 0.28860782753116476,
+    "max": 0.43237503386071086,
+    "verdict": "Fragile"
+   },
+   "b2": {
+    "holds_share": 0.8,
+    "median": 0.44390046871430355,
+    "min": 0.36572057155363713,
+    "max": 0.5365742887916596,
+    "verdict": "Robust"
+   }
+  }
+ }
+}

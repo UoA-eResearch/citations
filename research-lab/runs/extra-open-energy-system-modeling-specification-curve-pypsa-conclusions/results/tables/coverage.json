@@ -1,0 +1,29 @@
+{
+ "builds": {
+  "attempted": 30,
+  "ok": 30,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ },
+ "solves": {
+  "attempted": 450,
+  "ok": 450,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ },
+ "claim cells": {
+  "attempted": 150,
+  "ok": 150,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ }
+}
