@@ -119,7 +119,7 @@ TEMPLATE = """<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>__PAGETITLE__</title>
-<meta name="description" content="Do innocent citers of a later-retracted paper lose citations after the retraction?">
+<meta name="description" content="Gaia DR3 SB1 orbits (181,529) were cut to 49,960 main-sequence binaries. Rotation periods for the 23,577 with orbits shorter than 12 days and a TIC match came from 70,531 TESS-SPOC full-frame-image light curves. A rotation counts as synchronized if it lies within 10% of the orbital (or pseudo-synchr">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>%E2%97%8E</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">

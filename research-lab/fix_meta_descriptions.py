@@ -8,7 +8,8 @@ from pathlib import Path
 
 RUNS = Path(__file__).resolve().parent / "runs"
 STALE = {"A preregistered test of whether sparse-autoencoder features of Pythia-160M": "ai-evaluation-science-sae-pretraining-seed-universality",
-         "Are heat records being broken by growing margins?": "climate-earth-record-margin-obs"}
+         "Are heat records being broken by growing margins?": "climate-earth-record-margin-obs",
+         "Do innocent citers of a later-retracted paper lose citations": "metascience-retraction-citer-contagion"}
 META = re.compile(r'(<meta name="description" content=")([^"]*)(")')
 
 
