@@ -1,0 +1,70 @@
+{
+ "n": 300,
+ "truth_counts": {
+  "minor": 184,
+  "substantive": 102,
+  "unclear": 14
+ },
+ "llm": {
+  "percent_agreement": 0.86,
+  "cohen_kappa": 0.7124,
+  "binary_kappa": 0.7278,
+  "substantive_sensitivity": 0.7353,
+  "substantive_ppv": 0.9036,
+  "confusion": {
+   "substantive": {
+    "substantive": 75,
+    "minor": 24,
+    "unclear": 3,
+    "error": 0
+   },
+   "minor": {
+    "substantive": 3,
+    "minor": 177,
+    "unclear": 4,
+    "error": 0
+   },
+   "unclear": {
+    "substantive": 5,
+    "minor": 3,
+    "unclear": 6,
+    "error": 0
+   }
+  }
+ },
+ "rules": {
+  "percent_agreement": 0.69,
+  "cohen_kappa": 0.4483,
+  "binary_kappa": 0.5222,
+  "substantive_sensitivity": 0.7843,
+  "substantive_ppv": 0.6349,
+  "confusion": {
+   "substantive": {
+    "substantive": 80,
+    "minor": 13,
+    "unclear": 9,
+    "error": 0
+   },
+   "minor": {
+    "substantive": 34,
+    "minor": 127,
+    "unclear": 23,
+    "error": 0
+   },
+   "unclear": {
+    "substantive": 12,
+    "minor": 2,
+    "unclear": 0,
+    "error": 0
+   }
+  }
+ },
+ "chosen": "llm",
+ "llm_errors_all": 0,
+ "fallback_to_rules": 0,
+ "frozen_class_counts": {
+  "minor": 11355,
+  "unclear": 513,
+  "substantive": 3976
+ }
+}

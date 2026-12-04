@@ -1,0 +1,29 @@
+{
+ "items": 300,
+ "missing_in_one": [],
+ "percent_agreement": 0.9633,
+ "cohen_kappa": 0.9263,
+ "label_counts_a": {
+  "minor": 187,
+  "substantive": 98,
+  "unclear": 15
+ },
+ "label_counts_b": {
+  "minor": 184,
+  "substantive": 109,
+  "unclear": 7
+ },
+ "disagreements": [
+  "10.1371/annotation/9ba3d2e7-10c6-4e5c-96a8-ac331b4c2a83",
+  "10.1371/annotation/dc9631a7-e933-4d79-9324-6e7e0f41f8a8",
+  "10.1371/journal.pbio.3003612",
+  "10.1371/journal.pgen.1007411",
+  "10.1371/journal.pone.0093166",
+  "10.1371/journal.pone.0137936",
+  "10.1371/journal.pone.0151122",
+  "10.1371/journal.pone.0261553",
+  "10.1371/journal.pone.0296160",
+  "10.1371/journal.pone.0306830",
+  "10.1371/journal.ppat.1004921"
+ ]
+}
