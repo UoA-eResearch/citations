@@ -97,6 +97,7 @@ log below). A reviewer cut off by a limit is resumed, not relaunched, and the re
 | 2026-12-02 11:12 | `trials-registries-nih-termination-results-reporting` | review (Fable 5.2, launched by me) | publish with edits -> D1 |
 | 2026-12-02 11:44 | `trials-registries-nih-termination-results-reporting` | confirmation pass (Fable 5.2, launched by me; one-off exemption from the 5 h rule granted by the owner) | publish with edits -> D1 addendum -> PUBLISHED |
 | 2026-12-05 06:51 | `extra-open-energy-system-modeling-specification-curve-pypsa-conclusions` | review (Fable 5.2, launched by me; draft 45efdd9) | publish with edits -> D6 (792f34a) |
+| 2026-12-05 11:51 | `extra-open-energy-system-modeling-specification-curve-pypsa-conclusions` | confirmation pass (Fable 5.2, same reviewer resumed; 5 h after the 06:51 review) | running |
 
 **Pre-review gate (from 2026-10-25, METHODS.md):** before launching a draft's Fable review, run G5 (`tools/overclaim_check.py RUN --verify`) and G6 (`tools/attribution.py check RUN`) on it, fix what they find as a D-entry, and add the standard gate-check block to its `review/prompt.md`. New leads apply all of G1–G7.
 
