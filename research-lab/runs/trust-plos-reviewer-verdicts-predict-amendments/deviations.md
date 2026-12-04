@@ -41,3 +41,37 @@ non-carriers) have no events for an outcome has no finite coefficient. The fix a
 the primary included: such covariate columns are dropped, never the exposure, and each model records what it
 dropped in `_dropped_covariates` in `cox_results.json`. The report states whether the primary's covariate set
 changed.
+
+## D3 — notices from late 2025 were missing; the harvest is extended (2026-12-05 11:14 NZDT; AFTER the first results)
+
+**Found after the first linkage and Cox run** (H1 HR 1.233, 95% CI 0.980–1.552), while checking why Retraction Watch
+added 19 of the 198 cohort retractions (G3). 18 of those 19 are dated September–December 2025. Month by month, the
+search API and the corpus agree exactly up to July 2025. From August 2025 the corpus holds fewer notices, and from
+November 2025 none:
+
+| Month | Corrections (API / corpus) | Retractions | EoCs |
+|---|---|---|---|
+| 2025-08 | 104 / 90 | 26 / 25 | 8 / 8 |
+| 2025-09 | 103 / 79 | 25 / 8 | 3 / 1 |
+| 2025-10 | 115 / 51 | 34 / 20 | 3 / 3 |
+| 2025-11 | 81 / 0 | 14 / 0 | 3 / 0 |
+| 2025-12 | 118 / 0 | 33 / 0 | 17 / 0 |
+
+The snapshot (dated 2026-01-21) lags its date by about three months. The plan's source 2 started at 2026-01-01 "to
+overlap the snapshot", so about 300 corrections, 80 retractions and 20 EoCs were in neither source. Retraction Watch
+caught some of the retractions but none of the corrections.
+
+**Fix.** `code/harvest_notices.py` takes the listing start as an argument. v2 lists every notice of the three types
+from the window start (2019-05-01) and fetches each one the corpus lacks, under the same rules and parser. Classes
+already frozen are unchanged. Corrections new in v2 are classified by the classifier G7 chose (the LLM, same prompt
+and settings: `code/extend_classes.py`) before linkage is re-run. All first-version outputs are kept in
+`results/tables/v1/` and `data/v1/`.
+
+**Which version is primary.** v2. The gap broke the plan's stated intent, a harvest that overlaps the snapshot,
+and is not an analytic choice. The report gives both versions side by side. The v1 result above was known when this
+entry was written.
+
+**D3 addendum (same time).** The snapshot holds no research article after October 2025 either, and October is
+partial (870 window articles, against 1,400–2,500 in other 2025 months). The cohort's effective end is therefore
+October 2025, not December. This changes no rule. Missing articles are absent from both arms, and their exposure
+is never observed.

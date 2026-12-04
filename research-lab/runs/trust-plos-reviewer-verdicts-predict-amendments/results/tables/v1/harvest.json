@@ -1,0 +1,22 @@
+{
+ "cutoff": "2026-12-05",
+ "harvested_at": "2026-12-05T10:50+13:00",
+ "corpus_notices": 16518,
+ "solr_listed_since_2026": {
+  "correction": 845,
+  "retraction": 314,
+  "expression-of-concern": 220
+ },
+ "total_notices": 17897,
+ "by_type": {
+  "retraction": 1468,
+  "correction": 15844,
+  "expression-of-concern": 585
+ },
+ "by_source": {
+  "allofplos": 16518,
+  "fetched": 1379
+ },
+ "without_related_doi": 0,
+ "retraction_watch_rows": 74343
+}

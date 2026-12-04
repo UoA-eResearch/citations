@@ -73,6 +73,9 @@ def solr_list(typ, since="2026-01-01T00:00:00Z"):
 
 
 def main():
+    # D3: the listing start is an argument. v1 used 2026-01-01; v2 lists from the window start, 2019-05-01, because
+    # the snapshot holds no notice after October 2025 and only some from August-October 2025.
+    since = (sys.argv[1] if len(sys.argv) > 1 else "2026-01-01") + "T00:00:00Z"
     XMLDIR.mkdir(parents=True, exist_ok=True)
     cov_path = RUN / "results" / "tables" / "coverage_harvest.json"
     if cov_path.exists():
@@ -91,7 +94,7 @@ def main():
     n_corpus = len(notices)
     listed = {}
     for t, label in TYPES.items():
-        ids, nf = solr_list(label)
+        ids, nf = solr_list(label, since)
         listed[t] = nf
         for i in ids:
             if i in notices:
@@ -126,8 +129,8 @@ def main():
         n_rw = sum(1 for _ in csv.reader(f)) - 1
     cutoff = datetime.now(timezone.utc).astimezone().date().isoformat()
     from collections import Counter
-    h = dict(cutoff=cutoff, harvested_at=datetime.now().astimezone().isoformat(timespec="minutes"),
-             corpus_notices=n_corpus, solr_listed_since_2026=listed, total_notices=len(notices),
+    h = dict(listing_since=since, cutoff=cutoff, harvested_at=datetime.now().astimezone().isoformat(timespec="minutes"),
+             corpus_notices=n_corpus, solr_listed_since=listed, total_notices=len(notices),
              by_type=dict(Counter(r["type"] for r in notices.values())),
              by_source=dict(Counter(r["source"] for r in notices.values())),
              without_related_doi=sum(not r["related"] for r in notices.values()), retraction_watch_rows=n_rw)

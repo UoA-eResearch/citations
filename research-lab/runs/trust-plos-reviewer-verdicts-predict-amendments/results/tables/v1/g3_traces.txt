@@ -1,0 +1,17 @@
+TRACE 10.1371/journal.pdig.0000433 (plosdh): raw epub 2024-01-23 vs cohort 2024-01-23; final round 2; Q1 1:Partly; Q2 1:No; exposure 1
+    notice 10.1371/journal.pdig.0001682 correction 2026-08-21 class substantive source fetched
+    event corr_substantive 2026-08-21 (fetched)
+    primary: e=1 t=941.5 (by hand: e=1 t=941.5)
+TRACE 10.1371/journal.pone.0286848 (plosone): raw epub 2024-01-16 vs cohort 2024-01-16; final round 1; Q1 1:Yes|2:Yes; Q2 1:Yes|2:Yes; exposure 0
+    notice 10.1371/journal.pone.0344338 retraction 2026-03-09 class - source fetched
+    event retraction 2026-03-09 (fetched)
+    primary: e=1 t=783.5 (by hand: e=1 t=783.5)
+TRACE 10.1371/journal.pone.0292788 (plosone): raw epub 2023-10-18 vs cohort 2023-10-18; final round 0; Q1 1:Partly|2:Yes; Q2 1:Yes|2:Yes; exposure 1
+    notice 10.1371/journal.pone.0298923 correction 2024-02-12 class minor source allofplos
+    event corr_minor 2024-02-12 (allofplos)
+    primary: e=0 t=1144.5 (by hand: e=0 t=1144.5)
+INVARIANT events dated before publication: 0 of 1386
+INVARIANT events dated after the cutoff: 0
+INVARIANT articles with a primary-kind event in events.csv = 464; e_primary sum = 464
+INVARIANT negative times: 0; max follow-up days 2699.5
+INFO articles with more than one primary-kind event: 4

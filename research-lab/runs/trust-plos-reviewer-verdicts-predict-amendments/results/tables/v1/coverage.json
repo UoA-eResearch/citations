@@ -1,0 +1,41 @@
+{
+ "cohort: window research articles -> parsed final-round Q1": {
+  "attempted": 127668,
+  "ok": 37199,
+  "fallback": 0,
+  "dropped": 90469,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "no published review history": 80773,
+   "history but no parsed Q1 answer (no questionnaire, or no response)": 9696
+  }
+ },
+ "classification: correction notices (LLM)": {
+  "attempted": 15844,
+  "ok": 15844,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ },
+ "notices (corpus + post-snapshot fetch)": {
+  "attempted": 1379,
+  "ok": 1379,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ },
+ "notices -> cohort links": {
+  "attempted": 1366,
+  "ok": 1366,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ }
+}
