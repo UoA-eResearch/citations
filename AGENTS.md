@@ -178,7 +178,8 @@ data/, venv/, logs/, out/  git-ignored
 3. Add a row to the deep-dive table in `research-lab/README.md` and mark the study published in `REVIEW_QUEUE.md`.
 4. Run the secret check, commit with explicit paths, and push.
 5. `python3 research-lab/build_artifact.py OUT.html`, then republish OUT.html to the Golden Quadrant artifact.
-6. Start the next lead (section 8).
+6. Update this file's state (section 7) and calendar (section 6) if they changed, e.g. a new prospective test.
+7. Start the next lead (section 8).
 
 ## 6. Live collections and dated obligations
 
