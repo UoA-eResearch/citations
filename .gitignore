@@ -153,8 +153,9 @@ research-lab/runs/*/review/reviewer_checks/cache
 research-lab/runs/*/review/reviewer_checks/cache/
 research-lab/runs/*/review/reviewer_checks/blind_*.md
 
-# Local Claude Code state (worktrees etc.)
-.claude/
+# Local Claude Code state (worktrees etc.); only the project settings (a SessionStart hook) are committed
+.claude/*
+!.claude/settings.json
 # Private researcher-impact explorer: lives on the local impact-explorer branch; it ranks named individuals, so it
 # must never be committed to main (publishing awaits the owner's decision)
 impact/

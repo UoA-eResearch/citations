@@ -16,4 +16,19 @@ for f in ~/.config/openalex/api_key ~/.config/at/key ~/.config/esnz/key ~/.confi
   if [ "$f" = ~/.config/at/key ]; then src="$d"; else src="$d_all"; fi
   [ -s "$f" ] && n=$((n + $(printf '%s' "$src" | $G -cF -f "$f")))
 done
+# Gurobi licence values (WLSACCESSID / WLSSECRET / LICENSEID), not the whole lines
+t=$(mktemp); trap 'rm -f "$t"' EXIT
+if [ -s ~/gurobi.lic ]; then
+  awk -F= '!/^#/ && NF > 1 {print $2}' ~/gurobi.lic > "$t"
+  [ -s "$t" ] && n=$((n + $(printf '%s' "$d_all" | $G -cF -f "$t")))
+fi
+# Keys supplied as environment variables (cloud sessions; see keys_from_env.sh), matched through a temp file
+for v in OPENALEX_API_KEY AT_API_KEY ESNZ_API_KEY ESNZ_CUSTOMER_ID HIRDS_API_KEY ELSEVIER_API_KEY HF_TOKEN \
+         GRB_WLSACCESSID GRB_WLSSECRET GRB_LICENSEID; do
+  eval "val=\${$v:-}"
+  [ -n "$val" ] || continue
+  printf '%s\n' "$val" > "$t"
+  if [ "$v" = AT_API_KEY ]; then src="$d"; else src="$d_all"; fi
+  n=$((n + $(printf '%s' "$src" | $G -cF -f "$t")))
+done
 echo "$n"

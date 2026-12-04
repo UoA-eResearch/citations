@@ -28,6 +28,16 @@ mirrored as a claude.ai artifact at https://claude.ai/artifact/FL86H7RkNAMkd4CbK
 **Secrets**
 - Credentials live outside the repo, one file per service under `~/.config/<service>/` (mode 600). Read them only at
   run time, send them in request headers (never in URLs), and keep them out of files, logs, commits and messages.
+- **Where the keys come from.** The owner's keys are free API keys, and the owner wants them available in every
+  session, including Claude Code cloud sessions (decided 2026-12-04). They are supplied as environment variables:
+  `OPENALEX_API_KEY`, `AT_API_KEY`, `ESNZ_API_KEY`, `ESNZ_CUSTOMER_ID`, `HIRDS_API_KEY`, `ELSEVIER_API_KEY`,
+  `HF_TOKEN`, and `GRB_WLSACCESSID`, `GRB_WLSSECRET`, `GRB_LICENSEID` (the Gurobi WLS licence). In the cloud they
+  are set in the environment's *Environment variables* setting at claude.ai/code. On a local machine they go in
+  `env` in `~/.claude/settings.json`. A SessionStart hook (`.claude/settings.json`) runs
+  `research-lab/tools/keys_from_env.sh`, which writes each set variable to its `~/.config` file (and
+  `~/gurobi.lic`), so the lab's code runs unchanged. If a key file is missing, the owner hasn't set that variable
+  for this environment: ask. Elsevier access is entitled by University network, so it may fail from the cloud. The
+  Auckland Transport quota is shared with the owner's public map (section 6).
 - Before every commit, run `sh research-lab/tools/secret_check.sh`; it must print `0`. When a new key arrives, add its
   file to the script.
 - One exception: the Auckland Transport key may appear in `.github/workflows/at-gtfsrt-collector.yml`, and only
@@ -278,7 +288,8 @@ Cost scores were calibrated to the VM in section 9. Re-score them if the hardwar
 
 **To resume on a new machine:**
 1. Clone, then `git lfs pull` (only if you need the archives).
-2. Ask the owner for whichever credentials the next study needs.
+2. Check that the key variables are set (section 2) and that `~/.config/<service>/` files appeared after session
+   start; ask the owner for any that are missing.
 3. Check that the two collector workflows are enabled.
 4. Re-calibrate cost scores to the new hardware.
 5. Recreate a study's environment from its `code/requirements.txt` or the setup notes in its folder.
