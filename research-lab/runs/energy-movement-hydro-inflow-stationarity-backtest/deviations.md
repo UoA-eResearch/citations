@@ -31,3 +31,37 @@ All made from the HMD methodology reports and file metadata. No inflow value, tr
   in the time available. The check is therefore a range: mean annual NZ energy inflow should lie between 10 and 24
   TWh. The upper end is the order of total annual hydro generation (about 24-26 TWh, MBIE), which also includes
   run-of-river tributaries. This is weaker than the planned comparison, and the report says so.
+
+## D2 — 2026-12-05 09:38 NZDT — bootstrap block length, chosen on synthetic histories (before the real backtest)
+
+**What the synthetic check showed** (`results/tables/synthetic_check.csv`; 200 histories per setting):
+
+| setting | mean R | sd of R across histories | mean CI half-width | CI covers 0 | CI covers population R | Supported / Refuted / Inconclusive |
+|---|---|---|---|---|---|---|
+| no trend | −0.040 | 0.054 | 0.076 | 77.5% | 88.5% | 0% / 71.5% / 28.5% |
+| +3% per decade | +0.268 | 0.080 | 0.143 | 18.0% | 88.5% | 82% / 0% / 18% |
+
+- **Plan section 3's "CI covers 0" is the wrong target.** With no trend, E2's population R is about −0.04 (the cost
+  of estimating a slope, as the plan itself expected), not 0. The right calibration check is coverage of the
+  population R, estimated as the mean R across histories. The two 88.5% figures are a coincidence: different
+  histories miss, only 3 in common.
+- **The rules behave as intended:**
+  - with no trend, H1's rule never says Supported (0 of 200) and says Refuted in 71.5%, the right answer;
+  - with the injected trend, it says Supported in 82%.
+- **The 3-year-block intervals are too narrow.** They cover the population R in 88.5%, not 95%. Under no trend their
+  implied standard deviation is 0.72 of the spread across histories. The likely cause: E2's slope is fitted to an
+  expanding member set, so its errors persist for decades of origins, and 3-year blocks cannot carry that dependence.
+  Whole-year resampling removes the real record's multidecadal persistence, so real-data intervals could be
+  narrower still.
+
+**Change (made before the real backtest; no real-data R, slope or share has been computed).**
+`code/synthetic_blocks.py` regenerates the same 400 histories (same seed) and stores their per-year losses. It
+re-estimates coverage of the population R for block lengths 3, 5, 8 and 12 years (999 replicates each).
+
+**Selection rule (fixed here, before the run):**
+- use the smallest block length whose coverage is at least 93% in both settings;
+- if none reaches 93%, use the length with the highest minimum coverage across the two settings, and report its
+  coverage as a limit beside every interval.
+
+The chosen length replaces 3 everywhere the plan uses the block bootstrap (H1, H2, H3, the secondaries and the
+lake trends). The synthetic table above, at block length 3, stays in the report.
