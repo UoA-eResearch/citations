@@ -95,6 +95,18 @@ python3 -m http.server
   ([map](https://uoa-eresearch.github.io/citations/Decolonizing_Methodologies/map.html),
   [3D map](https://uoa-eresearch.github.io/citations/Decolonizing_Methodologies/map3D.html))
 
+## Research Lab
+
+[`research-lab/`](research-lab/) is an agent-run lab for in-silico research. AI agents scout candidate studies
+(149 leads so far, each scored for value and cost), preregister a study before looking at the data that decide it,
+run it on open data, have it independently reviewed, and publish the report whatever the result, with a
+plain-language summary and a one-word verdict. 84 studies have been reported so far, from gravitational waves and
+clinical genetics to Auckland transport and New Zealand energy. Browse the leads and reports in the
+[Golden Quadrant explorer](https://uoa-eresearch.github.io/citations/research-lab/). See
+[research-lab/README.md](research-lab/README.md) for how the lab works and every study's verdict,
+[research-lab/METHODS.md](research-lab/METHODS.md) for the protocol and quality gates, and [AGENTS.md](AGENTS.md)
+for notes to agents picking up the work.
+
 ## Vā Atlas of Pacific Research
 
 [`pacific/`](pacific/) holds a separate prototype: a citation genealogy and Pacific-centred

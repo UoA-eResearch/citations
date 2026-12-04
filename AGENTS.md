@@ -1,0 +1,358 @@
+# AGENTS.md
+
+How to pick up work in this repository, above all the **research lab** in `research-lab/`. Read this first. It covers
+what exists, the rules, how a study goes from lead to publication, what is running or due, and the mistakes not to
+repeat. Written on 2026-12-04 by the agent that ran the lab from September to December 2026. Times are New Zealand
+time (NZDT, UTC+13 in summer).
+
+The repository is **public** and served on GitHub Pages, so nothing private goes into it. The agent's own memory
+lived on the lab's virtual machine (VM), and that allocation ends on 2026-12-09. This file is the durable copy of
+what mattered.
+
+## 1. The repository
+
+| Path | What it is | Notes |
+|---|---|---|
+| `index.html`, `js/`, `css/`, `vendor/`, `data/` | Citation Network Explorer, a static site on live OpenAlex data | See `README.md`; Pages: https://uoa-eresearch.github.io/citations/ |
+| `pacific/` | Vā Atlas of Pacific Research | `pacific/README.md`; deck.gl is pinned to 9.3.11, so don't upgrade it casually |
+| `bph/` | Blue Pacific research landscape (Blue Pacific Horizons Signature Research Area) | Code only. The data are licensed Scopus/SciVal plus an internal University list: rebuilt locally, never committed |
+| `impact/` | Researcher-impact explorer | Git-ignored on `main` and private. It lives on the local branch `impact-explorer`; pushing it needs the owner's OK |
+| `research-lab/` | The autonomous research lab | Sections 3 onward |
+| `.github/workflows/` | Two data collectors for the lab | Section 6 |
+
+The lab explorer, the "Golden Quadrant", is at https://uoa-eresearch.github.io/citations/research-lab/. A copy is
+mirrored as a claude.ai artifact at https://claude.ai/artifact/FL86H7RkNAMkd4CbKserUx.
+
+## 2. Rules for every change
+
+**Secrets**
+- Credentials live outside the repo, one file per service under `~/.config/<service>/` (mode 600). Read them only at
+  run time, send them in request headers (never in URLs), and keep them out of files, logs, commits and messages.
+- Before every commit, run `sh research-lab/tools/secret_check.sh`; it must print `0`. When a new key arrives, add its
+  file to the script.
+- One exception: the Auckland Transport key may appear in `.github/workflows/at-gtfsrt-collector.yml`, and only
+  there. It is already public in UoA-eResearch/AT_realtime, and the owner approved this.
+- Two private files must never be copied into the repo: the owner's Gurobi licence (`~/gurobi.lic`) and the `age`
+  private key for the sealed forecast.
+- Elsevier's SciVal API echoes the key in its responses' `link` URLs. Scrub those before caching anything
+  (`bph/pipeline/els.py` does).
+
+**Commits and pushes**
+- Author every commit as `Claude <noreply@anthropic.com>`; a repo-local identity is set in `.git/config`. End the
+  message with the attribution trailer your harness specifies.
+- Stage explicit paths only. **Never `git add -A research-lab`**: it once swept another study's untracked review
+  files into a commit. Also check that reviewer caches stay out (`runs/*/review/reviewer_checks/cache` is ignored).
+- On `main`, push fast-forward only, never force. Don't chain `; echo pushed` after a push: a failed push then looks
+  like a success.
+- SSH push sometimes fails at random with `Permission denied (publickey)` during GitHub incidents. Check
+  https://www.githubstatus.com and retry before deciding access is lost.
+- Pushing local-only branches (`impact-explorer`, `bph-*`) needs the owner's OK.
+
+**Never commit**
+- Quoted paper text, reviewer evidence dumps or quotations: they go in a run's `data/` (git-ignored), e.g.
+  `data/attribution_quotes/`.
+- Licensed or internal data (Scopus, SciVal, University lists).
+- The sealed retraction forecast in plain text (only the `age`-encrypted file is committed).
+- Raw downloads, venvs or model weights: `runs/*/data`, `venv`, `out`, `logs` are git-ignored.
+
+**Conduct**
+- Studies are in silico only: no lab, field or human-subjects work, and no individual-level personal data.
+- Never contact researchers or anyone else on the lab's behalf.
+- Run Python that reads downloaded files with `-I`, and run third-party code in Docker without credentials.
+
+## 3. Standing instructions from the lab owner
+
+1. **Be autonomous.** When a study is published, pick the next lead (section 8), say in one line which and why, and
+   start it. Don't end with an offer or a question about what to do next.
+2. **Work in the main loop, visibly.** Launch long jobs detached (`nohup`, with the PID recorded), put a monitor on
+   their logs, and do the analysis and writing in the conversation. Use subagents only for genuinely independent
+   work, such as review, and say so.
+3. **Plain language everywhere.**
+   - Every lead has a `plain_summary` (2–4 sentences for non-experts).
+   - Every report opens with **"## In plain terms"** (150–300 words, no unexplained jargon) before the abstract.
+   - Every reported lead gets a one-word `verdict_tag` (Supported / Refuted / Unsupported / Inconclusive / Pending,
+     judged against the lead's own hypothesis) and a one-line `verdict_note`. Write "Supported/Refuted", never
+     "proven/disproven".
+4. **Independent review before any verdict is published:** a fresh Fable 5.2 reviewer, then a confirmation pass by
+   the same reviewer.
+   - At most **one Fable run per 5 hours**, counted from the previous run's start; a confirmation pass counts as a
+     run. Never run two at once.
+   - Log every run (NZ start time, study, kind, outcome) in `research-lab/REVIEW_QUEUE.md` before launching.
+   - The owner has granted one-off exemptions; they are not standing changes.
+5. **Keep the artifact in sync.** Whenever `research-lab/index.html` changes, run
+   `python3 research-lab/build_artifact.py OUT.html` and republish OUT.html to the artifact URL above (keep its icon).
+6. **Indigenous data governance is a care note, never a gate.** `needs_engagement` on a lead says what to handle
+   carefully and who would value the results. It is not a reason to skip, descope or delay a study. Public
+   institutional data is fair game at any resolution. Frame findings without stigma, and make no strong claims about
+   a named community on weak evidence.
+7. **"The Energy Movement" Signature Research Area means the energy transition, not transport.** Score transport
+   studies under `auckland-nz` or a general domain. Check a Signature Research Area's scope on the University's page
+   before scouting it.
+8. **Prefer open data and open-access literature.** Record prior art honestly in `lit_against`. Document
+   out-of-reach ideas with their requirements instead of dropping them.
+
+## 4. The research lab
+
+It generates, ranks and runs in-silico research studies. The pieces:
+
+| File | Role |
+|---|---|
+| `research-lab/README.md` | Overview, scoring rubric, the deep-dive table (every published study with its verdict), skipped leads with reasons, and the long **lessons** list |
+| `research-lab/METHODS.md` | The study protocol and quality gates G1–G7. Read it before starting a study |
+| `research-lab/leads.json` | The lead database (149 leads; schema in section 7) |
+| `research-lab/index.html` | The Golden Quadrant explorer: value against cost, with leads.json embedded |
+| `research-lab/REVIEW_QUEUE.md` | Drafts awaiting review, the Fable run log, background collections |
+| `research-lab/runs/<lead-id>/` | One folder per study (layout below) |
+| `research-lab/tools/` | Gate helpers (standard library only), the LFS archiver, `sync_index.py`, `secret_check.sh` |
+| `research-lab/templates/plausibility.md` | G3 template |
+| `research-lab/paper/` | Meta-study draft paper on the lab's own record (`meta-research-preregistration-first-self-audit`) |
+| `research-lab/scouting/`, `research-lead-scout-round*.js` | Scouting rounds and their workflow scripts |
+| `research-lab/run-avenue.js` | Early executor workflow (subagents end to end). Superseded by main-loop work (section 3, item 2); kept for reference |
+| `research-lab/related-efforts.md` | Survey of other autonomous-research efforts and how AI research goes wrong |
+| `research-lab/CLEANUP_2026-11-27.md` | What the 857 GB disk cleanup removed and kept |
+
+**Run folder layout** (newer studies; older ones vary):
+
+```
+plan.md                    preregistration, committed before the deciding data are looked at
+deviations.md              D1, D2, ... each with an NZ timestamp and whether it came before or after the results it touches
+SCOPING.md                 (optional) feasibility and timing probes done before the plan
+code/                      analysis code, committed before it runs on the deciding data;
+                           code/build_report_html.py renders report.md into report.html
+results/tables/            incl. coverage.json (G2)
+results/figures/           PNG/SVG plus a .txt caption per figure
+results/plausibility.md    G3
+results/attribution_ledger.csv   G6
+report.md, report.html     verdict first, "In plain terms", tables, what it does and does not show, deviations, how to reproduce
+review/prompt.md           reviewer brief (includes the gate-check block from METHODS.md)
+review/review.md           the review; review/confirmation_prompt.md and confirmation.md for the confirmation pass
+review/overclaim_check.md  G5
+archive/                   (only where needed) LFS bundles of irreplaceable inputs, with MANIFEST.tsv
+data/, venv/, logs/, out/  git-ignored
+```
+
+## 5. How a study runs, from lead to publication
+
+1. **Lead check.** Re-check novelty, since the literature moves fast; 9 leads have been skipped, most because a
+   2025–26 paper had done them. Check feasibility, including data access and whether an account is needed (the lab
+   cannot register for accounts; the owner sometimes can). Verify the lead's factual claims under G6. Record a skip
+   with its reason in `research-lab/README.md` and the lead's `status`.
+2. **Preregister** `plan.md`, following METHODS.md:
+   - hypotheses with Supported / Refuted / Inconclusive rules;
+   - the primary statistic, secondaries, limits stated in advance, and a stopping rule;
+   - what had already been seen;
+   - a G1 leakage audit.
+
+   Commit it before touching the deciding data.
+3. **Build and pilot** on separate data. Log frozen choices (thresholds, ladders) before the main run. Commit the code.
+4. **Run.** Launch detached with a recorded PID and a monitor that also fires on failure and on a time limit. Every
+   long job gets a hard cap.
+5. **Deviations.** Any change goes in `deviations.md` as a D-entry. Take the timestamp from `date`, never from memory.
+   Post-result changes are labelled as such in the report, and first-version outputs are kept.
+6. **Gates before writing:**
+   - G2 coverage (`python3 -I research-lab/tools/coverage.py RUN_DIR`);
+   - G3 `results/plausibility.md` (expected ranges, three hand traces, invariants);
+   - G4 error audits of any validation metric;
+   - G6 ledger (`attribution.py check RUN_DIR --show`; check each resolved title is the right work and read the
+     version of record);
+   - G7 two blind labellers for any labelled sample.
+7. **Write `report.md`.** Verdict first, then "In plain terms". Round each number once, from the stored value. Run G5
+   (`overclaim_check.py RUN_DIR`, rewrite flagged sentences, then `--verify`). Render `report.html` with the run's
+   `code/build_report_html.py`, and **check the page's meta description is this study's own**: builders copied from
+   run to run kept another study's text in 15 reports until 2026-12-04 (`research-lab/fix_meta_descriptions.py`
+   repairs it).
+8. **Review.**
+   - Write `review/prompt.md` and commit the draft.
+   - Check the 5-hour rule and log the run in REVIEW_QUEUE.md.
+   - Launch a fresh Agent with model `fable`, briefed from the prompt.
+   - Apply fixes as D-entries, then send a confirmation pass to the same reviewer (resume it; after a Claude Code
+     restart a reviewer cannot be resumed, so start a fresh one).
+   - Check every number a reviewer quotes against its own output before using it.
+9. **Publish** (section 5a).
+
+### 5a. Publishing checklist
+
+1. `leads.json`: set `status`, `report_url`, `verdict_tag`, `verdict_note`, `headline`, and refresh `plain_summary`.
+   Bump `updated`.
+2. `python3 -I research-lab/tools/sync_index.py` to copy leads.json into `index.html`; `--check` should then pass.
+3. Add a row to the deep-dive table in `research-lab/README.md` and mark the study published in `REVIEW_QUEUE.md`.
+4. Run the secret check, commit with explicit paths, and push.
+5. `python3 research-lab/build_artifact.py OUT.html`, then republish OUT.html to the Golden Quadrant artifact.
+6. Start the next lead (section 8).
+
+## 6. Live collections and dated obligations
+
+The VM's cron collectors stop on 2026-12-08. From then on, everything runs on GitHub Actions or waits for a date.
+
+| What | Where the data are | Due |
+|---|---|---|
+| Auckland Transport GTFS-Realtime feed, for `movement-akl-crl-full-timetable-reliability` (collection only) | VM archive to 2026-12-08 in LFS (`runs/movement-akl-crl-full-timetable-reliability/archive/`); afterwards the **`AT GTFS-Realtime collector`** workflow, one release asset per month (`at-gtfsrt-YYYY-MM`) | Preregister once Auckland Transport announces the full City Rail Link timetable (promised within six months of the 2026-09-13 opening). Collect until about April 2027. **The API quota is shared with the owner's public map**: 35,000 calls a week, and the map breaks if they run out. The collector holds itself to about 11,000 |
+| NZ speed-limit register snapshots, for `auckland-nz-speed-limit-reversal-crashes` | VM snapshots in LFS (`.../archive/`); afterwards the **`NZ speed-limit register snapshot`** workflow, release assets `nslr-snapshots-YYYY-MM` | Snapshots to 2027-06-30; Stage 2 re-run about October 2027 |
+| `auckland-nz-immunisation-cascade-forecast` | Frozen forecast in the run folder | Prospective test when the Dec 2026 and Mar 2027 coverage figures are published |
+| `auckland-nz-equity-adjustor-waitlist-did` | Inputs archived in LFS | Hold-out (Jul–Dec 2026 data), due Dec 2026 – Mar 2027 |
+| `auckland-nz-crl-structural-uplift-prereg` | Plan frozen 2026-10-03 | Train/bus ratio for 16 Feb – 25 Mar 2027 decides it (Supported at ≥ 0.2661, Contradicted below 0.2534); test about April 2027 |
+| `trust-retraction-risk-frozen-forecast`, H3 | `age`-encrypted forecast in LFS (`archive/*.age`); hashes in `forecast_seal.json` | Unseal on **2028-12-31**. Only the owner holds the private key; never publish the forecast before then |
+
+Notes on the collectors:
+- GitHub disables scheduled workflows in a public repository after 60 days without activity. The NSLR workflow
+  re-enables both, but check they are still running.
+- `research-lab/tools/lfs_archive.py` builds verified zstd bundles into `runs/<id>/archive/`, using the LFS rules in
+  `.gitattributes`. `lfs_archive_nightly.sh` commits only archive paths. `--final` is scheduled for 2026-12-08 18:10,
+  at the switch-over.
+
+## 7. State on 2026-12-04
+
+- **149 leads.** 84 have reports, with verdicts: 39 Inconclusive, 26 Refuted, 15 Supported, 2 Unsupported and 2
+  Pending (the City Rail Link test and the meta-study paper). 9 were skipped, 1 is in progress and 1 is collecting
+  data. 54 have not been started, 49 of them within reach.
+- **leads.json schema.** Every lead has:
+  - `id`, `title`, `domain`, `hypothesis`, `gap`;
+  - `value_score`, `cost_score` and their rationales, `est_wall_time`, `est_data_gb`;
+  - `feasibility` (`local` / `stretch` / `out_of_reach`);
+  - `datasets`, `lit_for`, `lit_against`, `method`, `plan`, `risks`, `plain_summary`.
+
+  Optional fields: `status`, `report_url`, `headline`, `verdict_tag`, `verdict_note`, `local_relevance`,
+  `needs_engagement`, `time_sensitive`, `critic_note`, `scout_*`. A lead with no `status` has not been started.
+  Skipped leads carry a `skipped · …` status.
+- **The review queue is empty.** The last Fable runs were the NIH study's review and confirmation pass on 2026-12-02.
+- **In progress: `extra-open-energy-system-modeling-specification-curve-pypsa-conclusions`.** Do five published
+  PyPSA-Eur conclusions survive a grid of 10 weather years × 3 cost years?
+  - Preregistered in `plan.md` (commit 7ad0b4e), with deviations D1–D4.
+  - Setup: PyPSA-Eur v2026.09.0 at `/mnt/work/pypsa/pypsa-eur-v2026.09.0`, with patches in `code/setup/patches/`;
+    Gurobi under the owner's academic licence.
+  - The scheduler `code/run_grid.py` logs to `results/grid_log.jsonl`. On restart it adopts the solves already
+    running, so restarting it is safe.
+  - **No new solve starts after 2026-12-06 12:00 NZDT.** Then run `code/analyse.py`, G2 coverage, G3
+    (`code/plausibility_checks.py <weather year> <cost year>` prints mechanics, never a claim number), the report
+    (including the exploratory check without weather year 2009, per D4), G5/G6, review and publication, all
+    **before the VM ends on 2026-12-09**.
+  - The solved networks exist only on the VM. If it is gone, the grid has to be re-solved elsewhere, which needs a
+    Gurobi licence and several days of compute.
+  - The lead's `status` in leads.json still says "scoping"; update it on publication.
+- **Other work on this machine** (iLand GPU fork, EDF-DNN) is in separate repositories; it doesn't belong here.
+
+## 8. Choosing the next lead
+
+Among leads with no `status` and `feasibility` other than `out_of_reach`:
+1. **Signature Research Area leads come first.** Their domains are `blue-pacific-horizons`, `ancestral-futures`,
+   `frontier-technologies`, `energy-movement`, `future-health` and `advancing-trust-in-knowledge`. Rank them by
+   `value_score − cost_score`, breaking ties by higher value.
+2. Then the general ranking, by the same rule.
+3. Exception: a lead with a deadline (`time_sensitive`) or one that needs hardware about to disappear can jump the
+   queue; say why.
+
+Check novelty before preregistering. On 2026-12-04 the top of the queue was:
+- `energy-movement-hydro-inflow-stationarity-backtest` (+4)
+- `future-health-bowel-screening-colonoscopy-crowd-out` (+4)
+- `future-health-nz-device-recall-reliance-lag` (+3)
+- `trust-plos-reviewer-verdicts-predict-amendments` (+3)
+- `energy-movement-methanex-gas-circuit-breaker` (+3)
+- `energy-movement-edb-peak-forecast-calibration` (+3)
+
+Cost scores were calibrated to the VM in section 9. Re-score them if the hardware changes.
+
+## 9. Machine and environment
+
+**The lab VM (until 2026-12-09):** 32-core Xeon, 94 GB RAM, one A100 80 GB, `/mnt` with about 1 TB.
+- The repo is at `/mnt/citations`; other checkouts and big tools are in `/mnt/work`. `/mnt/data` belongs to the owner.
+  After a reboot, run `findmnt -T /mnt/data` before writing there: it once came up as the wrong disk.
+- pixi is at `~/.pixi/bin/pixi`, with its cache moved to `/mnt/work/rattler-cache`.
+- Docker container `vllm` takes about 71 GB of the GPU and restarts itself after a reboot. Stop it (`docker stop vllm`)
+  before GPU work, and restart it afterwards if it was running.
+- A reboot kills `nohup` jobs. Cron jobs survive.
+- Inbound bandwidth from many networks is far lower than outbound. Use many parallel connections for big downloads.
+
+**What survives the VM:**
+- git, including the LFS archives;
+- GitHub release assets from the collectors;
+- the Actions workflows;
+- GitHub Pages and the artifact.
+
+**What doesn't:**
+- every run's `data/` and `venv/`;
+- solved model files;
+- cron;
+- the agent's memory;
+- the credential files.
+
+**To resume on a new machine:**
+1. Clone, then `git lfs pull` (only if you need the archives).
+2. Ask the owner for whichever credentials the next study needs.
+3. Check that the two collector workflows are enabled.
+4. Re-calibrate cost scores to the new hardware.
+5. Recreate a study's environment from its `code/requirements.txt` or the setup notes in its folder.
+
+## 10. Data sources: access notes
+
+- **OpenAlex.** The API is metered: about $0.10 a day without a key, and $1 a day with the owner's key. Use the free S3
+  Parquet snapshot (`https://openalex.s3.amazonaws.com/data/parquet/<entity>/manifest.json`) for bulk work, fetching
+  only the column chunks you need. The OpenAlex MCP tools (`resolve_references` etc.) are handy for checking
+  citations.
+- **Hugging Face.** An authenticated token is about 5× faster. Pass it only in the environment of the download
+  process.
+- **Zenodo.** About 133 requests a minute. Parallel range downloads have returned full-length but **wrong** chunks:
+  always check the md5.
+- **Internet Archive / Wayback.** Four concurrent CDX queries got the VM blocked within 30 minutes. Use Common Crawl.
+- **Others:**
+  - Semantic Scholar: slow; never save a 429 as a result.
+  - Wikimedia dumps need a descriptive User-Agent.
+  - CourtListener bulk CSVs use PostgreSQL backslash escapes (`csv.reader(escapechar="\\", doublequote=False)`).
+  - OpenNeuro works only with path-style S3 URLs.
+  - Some servers (e.g. CHC) block parallel readers: use one stream with pauses.
+  - The GitHub API is unauthenticated here (60 calls an hour); use `github.com/.../commit/<sha>.diff` URLs instead.
+  - Altmetric is paid, and Crossref Event Data is gone.
+
+## 11. Shell and process pitfalls (each one cost hours)
+
+**Processes**
+- **Wait on a recorded PID and an absolute log path,** and break on `Traceback` or `Error` as well as on success.
+  `until ! pgrep -f X`, and `pkill -f X` inside a command that itself contains X, match the waiting or killing shell:
+  they wait forever or kill themselves. Kill only recorded PIDs.
+- **Every waiter needs a timeout,** and every long run needs a completion monitor. Finished results sat idle for 13 h
+  twice because no monitor was set.
+- Background only the single `nohup` command, never a whole `cd && … &` chain.
+
+**Shell**
+- `grep` may be a shell function (ugrep) with different syntax: use `grep -E` or `/usr/bin/grep`.
+- Quote heredocs (`<<'EOF'`) when the text has `$` in it: an unquoted one turned "$0.01" into "/bin/bash.01" in a
+  deviations log.
+
+**Environments and containers**
+- Never `pip install` into the venv of a running job.
+- Docker: pass `--user $(id -u):$(id -g)` and keep worker stderr in `logs/`.
+- Many R or BLAS workers: set `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1`.
+
+**Data handling**
+- Record a failed query as an error and exit non-zero; never log it the same way as an empty result.
+- pandas reads the strings "null", "NA", "None" and "" as missing. Use `keep_default_na=False`.
+- DuckDB 1.4.1 lost about 1% of rows silently in in-place `UPDATE … FROM` on a 35-million-row table. Classify rows in
+  one SELECT, and assert that the classes add up to the input.
+- Headless Chromium (Playwright, in `impact/.venv`): drop `DISPLAY` from the environment, or WebGL fails under
+  SwiftShader.
+
+## 12. Analysis lessons (in addition to the README's list)
+
+- **Test every new null or estimator on synthetic data with a known answer, using the real data's variance and
+  dependence structure.**
+  - Exponential-key weighted sampling is not proportional to its weights; use Pareto order sampling.
+  - Resampling records with replacement under-produces records.
+- **Check duplication by content, not coordinates.** Test plots copied into the training data sat about 375 m from
+  their originals.
+- **Check whether "replicates" are copies,** and whether one submitter or one lab drives a trend.
+- **Hand traces (G3) and coverage reconciliation (G2) earn their keep.** Each caught silent data loss that every
+  summary statistic hid.
+- **Re-implement independently when reviewing.** A Theil–Sen slope built with `np.triu_indices` and a `dt > 0` mask
+  silently dropped half the pairs whenever rows were not time-sorted, and the reviewer reused the same function and missed it.
+- **Never extend a rule to new units after seeing their data,** and write "pre-committed" rules only before any related
+  result is known.
+- **Read the source of a "published parameter" before testing it.** MBIE's 3% a year was a gross figure offset by
+  drilling, not a like-for-like forecast.
+- **Report a magnitude metric beside a pattern metric,** and bound what any method could gain (an oracle) before
+  calling a method weak.
+
+## 13. Where the history is
+
+- `research-lab/README.md`: every study's verdict, the skips, and lessons from each deep dive.
+- Each run's `deviations.md` and `review/`: what changed, and what the reviewers found.
+- `research-lab/REVIEW_QUEUE.md`: the review history and pacing.
+- `git log -- research-lab/runs/<id>`: commit messages are detailed and state the verdicts.

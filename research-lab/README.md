@@ -15,7 +15,8 @@ on this machine (32-core Xeon, 94 GB RAM, A100 80 GB, ~600 GB free disk).
 | `run-avenue.js` | The executor workflow. Give it one lead from `leads.json` and it runs the entire research workflow via subagents: scope → build → execute → adversarial review → write-up. |
 | `runs/<lead-id>/` | Working directory created per executed lead: code, data, results, figures, report. |
 | `METHODS.md` | The study protocol every deep dive follows, and quality gates G1–G7 adopted on 2026-10-25 after reviewing SciTrue: leakage audit, coverage accounting with no silent fallbacks, a plausibility gate, error audits of validation metrics, an overclaim check on headlines, an attribution ledger for literature and data claims, and two independent blind labellers. |
-| `tools/` | Standard-library helpers for the gates: `coverage.py`, `overclaim_check.py`, `attribution.py`, `error_audit.py`, `agreement.py`; `templates/plausibility.md`. |
+| `tools/` | Standard-library helpers for the gates: `coverage.py`, `overclaim_check.py`, `attribution.py`, `error_audit.py`, `agreement.py`; `templates/plausibility.md`. Also `sync_index.py` (copies `leads.json` into the explorer), `secret_check.sh` (pre-commit check; must print 0) and `lfs_archive.py` (LFS bundles of irreplaceable collections). |
+| [`AGENTS.md`](../AGENTS.md) | Orientation for agents picking up the lab: rules, the owner's standing instructions, the study and publishing checklists, live collections and dated obligations, state of play, and hard-won pitfalls. |
 | `related-efforts.md` | Survey (2026-10-05) of other autonomous AI research efforts (Kosmos, Denario, Agon, data-to-paper, Agents4Science, ...) and the evidence on how AI research goes wrong, with a prioritised list of changes for this lab. |
 
 ## Lifecycle
