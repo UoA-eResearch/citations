@@ -19,6 +19,8 @@ TAB = RUN / "results" / "tables"
 LAKES = ["TPO", "WKA", "TEK", "PKI", "OHU", "HWE", "WAN", "TAU", "MAN"]
 BAD_QUALITY = {"100", "310", "330", "335", "340", "350"}       # D1: secondary 8
 SEED, REPS = 20261205, 9999
+BLOCK = 3        # D2: kept at 3 (longer blocks covered worse on synthetic histories)
+WIDEN = 1.38     # D2: no-trend synthetic ratio of the spread of R across histories to the bootstrap-implied sd
 
 
 def load():
@@ -65,8 +67,10 @@ def by_year(recs, key):
 
 
 def compare(recs, a, b, seed=SEED):
-    r, lo, hi = bt.ratio_ci(by_year(recs, a), by_year(recs, b), reps=REPS, seed=seed)
+    r, lo, hi = bt.ratio_ci(by_year(recs, a), by_year(recs, b), reps=REPS, block=BLOCK, seed=seed)
+    wlo, whi = r - WIDEN * (r - lo), r + WIDEN * (hi - r)       # D2 sensitivity, not confirmatory
     return dict(R=r, ci95=[lo, hi], verdict_rule=bt.verdict_h1(r, lo, hi),
+                ci95_widened=[wlo, whi], verdict_widened=bt.verdict_h1(r, wlo, whi),
                 n_origins=sum(1 for x in recs if not x["dropped"]), n_dropped=sum(1 for x in recs if x["dropped"]))
 
 
@@ -91,7 +95,7 @@ def h2_shares(daily_si, start):
     return rows
 
 
-def period_diff_ci(early, late, reps=REPS, block=3, seed=SEED):
+def period_diff_ci(early, late, reps=REPS, block=BLOCK, seed=SEED):
     e, l_ = np.asarray(early), np.asarray(late)
     diff = l_.mean() - e.mean()
     ie = bt.block_bootstrap_years(len(e), block, reps, seed)
@@ -101,7 +105,7 @@ def period_diff_ci(early, late, reps=REPS, block=3, seed=SEED):
     return float(diff), float(lo), float(hi)
 
 
-def trend_ci(years, vals, reps=REPS, block=3, seed=SEED):
+def trend_ci(years, vals, reps=REPS, block=BLOCK, seed=SEED):
     """Theil-Sen slope per decade, CI by circular block bootstrap of residuals around the fitted line."""
     y = np.asarray(years, float)
     v = np.asarray(vals, float)

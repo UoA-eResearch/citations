@@ -65,3 +65,26 @@ re-estimates coverage of the population R for block lengths 3, 5, 8 and 12 years
 
 The chosen length replaces 3 everywhere the plan uses the block bootstrap (H1, H2, H3, the secondaries and the
 lake trends). The synthetic table above, at block length 3, stays in the report.
+
+**D2 outcome — 2026-12-05 09:46 NZDT (still before the real backtest).** `results/tables/synthetic_blocks.csv`. Coverage of the
+population R:
+
+| block length (years) | 3 | 5 | 8 | 12 |
+|---|---|---|---|---|
+| no trend | 88.5% | 86.0% | 85.5% | 81.5% |
+| +3% per decade | 88.5% | 88.0% | 87.0% | 84.5% |
+
+- **No length reaches 93%, and longer blocks cover worse.** With 49 origin years, a 12-year block leaves about four
+  blocks, and their variance is biased down.
+- **By the rule, the block length stays at 3** (highest minimum coverage), and every interval is reported with
+  "about 88% actual coverage on synthetic histories".
+- **Probable cause:** resampling origin years cannot resample the 1932-1975 member-only record that every forecast
+  shares, so the interval is conditional on the early record.
+- **Added sensitivity (S10, not confirmatory), fixed before the real run.** Each R interval is re-stated with both
+  sides' distance from R multiplied by 1.38, and the H1 rule is re-applied (`verdict_widened` in
+  `backtest_results.json`).
+  - 1.38 is the no-trend ratio of the spread of R across histories (0.054) to the bootstrap-implied standard
+    deviation (0.039). The trend ratio is 1.09, so 1.38 is the conservative one.
+  - The preregistered verdicts use the unwidened intervals.
+  - H2's interval (period means of annual shares) was not checked on synthetic data. Whole-year resampling removes
+    the very persistence it would need, so this is stated as a limit.
