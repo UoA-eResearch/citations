@@ -211,11 +211,11 @@ Notes on the collectors:
   `.gitattributes`. `lfs_archive_nightly.sh` commits only archive paths. `--final` is scheduled for 2026-12-08 18:10,
   at the switch-over.
 
-## 7. State on 2026-12-04
+## 7. State on 2026-12-05
 
-- **149 leads.** 84 have reports, with verdicts: 39 Inconclusive, 26 Refuted, 15 Supported, 2 Unsupported and 2
-  Pending (the City Rail Link test and the meta-study paper). 9 were skipped, 1 is in progress and 1 is collecting
-  data. 54 have not been started, 49 of them within reach.
+- **149 leads.** 85 have reports, with verdicts: 39 Inconclusive, 27 Refuted, 15 Supported, 2 Unsupported and 2
+  Pending (the City Rail Link test and the meta-study paper). 9 were skipped. Three drafts await review, 1 study is
+  in progress and 1 is collecting data. 50 have not been started, 45 of them within reach.
 - **leads.json schema.** Every lead has:
   - `id`, `title`, `domain`, `hypothesis`, `gap`;
   - `value_score`, `cost_score` and their rationales, `est_wall_time`, `est_data_gb`;
@@ -225,21 +225,20 @@ Notes on the collectors:
   Optional fields: `status`, `report_url`, `headline`, `verdict_tag`, `verdict_note`, `local_relevance`,
   `needs_engagement`, `time_sensitive`, `critic_note`, `scout_*`. A lead with no `status` has not been started.
   Skipped leads carry a `skipped · …` status.
-- **The review queue is empty.** The last Fable runs were the NIH study's review and confirmation pass on 2026-12-02.
-- **In progress: `extra-open-energy-system-modeling-specification-curve-pypsa-conclusions`.** Do five published
-  PyPSA-Eur conclusions survive a grid of 10 weather years × 3 cost years?
-  - Preregistered in `plan.md` (commit 7ad0b4e), with deviations D1–D4.
-  - Setup: PyPSA-Eur v2026.09.0 at `/mnt/work/pypsa/pypsa-eur-v2026.09.0`, with patches in `code/setup/patches/`;
-    Gurobi under the owner's academic licence.
-  - The scheduler `code/run_grid.py` logs to `results/grid_log.jsonl`. On restart it adopts the solves already
-    running, so restarting it is safe.
-  - **No new solve starts after 2026-12-06 12:00 NZDT.** Then run `code/analyse.py`, G2 coverage, G3
-    (`code/plausibility_checks.py <weather year> <cost year>` prints mechanics, never a claim number), the report
-    (including the exploratory check without weather year 2009, per D4), G5/G6, review and publication, all
-    **before the VM ends on 2026-12-09**.
-  - The solved networks exist only on the VM. If it is gone, the grid has to be re-solved elsewhere, which needs a
-    Gurobi licence and several days of compute.
-  - The lead's `status` in leads.json still says "scoping"; update it on publication.
+- **Review queue (REVIEW_QUEUE.md), one Fable run per 5 h:**
+  - `future-health-bowel-screening-colonoscopy-crowd-out`: review not before 2026-12-05 16:51, confirmation about
+    02:51 on 12-06, then publish.
+  - `energy-movement-hydro-inflow-stationarity-backtest`: review not before 21:51 on 12-05, confirmation about 07:51
+    on 12-06.
+  - `trust-plos-reviewer-verdicts-predict-amendments`: review not before 12:51 on 12-06, confirmation about 17:51.
+  - All three must be published before the VM ends on 2026-12-09. Their data (`runs/*/data`) live only on the VM.
+- **Published 2026-12-05: the PyPSA specification curve** (H1 Refuted: 2 of 5 conclusions hold across 30 weather ×
+  cost cells). The solved networks were never archived and will go with the VM; the report records how to rebuild
+  them.
+- **In progress: `future-health-nz-device-recall-reliance-lag`.** How long after Australia's TGA or the US FDA does
+  Medsafe list the same device recall? Raw collection only so far (Medsafe detail pages, TGA monthly exports via
+  Playwright, openFDA, Health Canada). Nothing linked, no lag computed; `plan.md` comes before any linkage. The raw
+  data are git-ignored and VM-only: if the VM is gone, re-run the collectors in `code/`.
 - **Other work on this machine** (iLand GPU fork, EDF-DNN) is in separate repositories; it doesn't belong here.
 
 ## 8. Choosing the next lead
@@ -252,13 +251,12 @@ Among leads with no `status` and `feasibility` other than `out_of_reach`:
 3. Exception: a lead with a deadline (`time_sensitive`) or one that needs hardware about to disappear can jump the
    queue; say why.
 
-Check novelty before preregistering. On 2026-12-04 the top of the queue was:
-- `energy-movement-hydro-inflow-stationarity-backtest` (+4)
-- `future-health-bowel-screening-colonoscopy-crowd-out` (+4)
-- `future-health-nz-device-recall-reliance-lag` (+3)
-- `trust-plos-reviewer-verdicts-predict-amendments` (+3)
+Check novelty before preregistering. On 2026-12-05 the top of the queue was:
 - `energy-movement-methanex-gas-circuit-breaker` (+3)
 - `energy-movement-edb-peak-forecast-calibration` (+3)
+- `future-health-waitlist-validation-sweeps` (+3)
+- `blue-pacific-crw-bleaching-outlook-vs-persistence` (+2)
+- `frontier-xrd-domain-randomised-sim2real` (+2)
 
 Cost scores were calibrated to the VM in section 9. Re-score them if the hardware changes.
 
