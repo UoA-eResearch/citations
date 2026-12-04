@@ -104,3 +104,14 @@ edits. Changes, none of which alters a preregistered statistic, threshold or ver
    edit to `code/analyse.py` are stated; two quotations of paper text were paraphrased.
 
 First-version outputs are in git (commit 45efdd9).
+
+## D7 — edits from the confirmation pass (2026-12-05 11:53 NZDT; after review)
+
+The confirmation pass (review/confirmation.md) confirmed every D6 fix and asked for two minor edits:
+1. **Hydrogen-measure limit.** The report now says PyPSA-Eur of the C2 paper's period "appears to have modelled"
+   hydrogen as a fixed-ratio storage unit, and that this is inferred, not confirmed in that paper's code.
+2. **Ledger A13 `checked_at`.** The time written (07:20) was later than the commit that contains it (792f34a,
+   07:10:56). It did not come from the clock. It now says the check was before 07:10 and the minute was not
+   recorded.
+
+No number or verdict changed.
