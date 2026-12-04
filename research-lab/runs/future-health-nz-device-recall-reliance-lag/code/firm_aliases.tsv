@@ -1,0 +1,36 @@
+# alias (first one or two distinctive tokens of a firm name, as firm_core produces them)	core
+# Merges blocking keys only (parent, subsidiary, acquired firm); never decides a link. Built 2026-12-05 from general
+# corporate knowledge and pilot-window names, before any primary candidate was generated.
+bd	becton
+carefusion	becton
+bard	becton
+covidien	medtronic
+st jude	abbott
+alere	abbott
+thoratec	abbott
+depuy	johnson
+synthes	johnson
+ethicon	johnson
+codman	johnson
+biosense	johnson
+lifescan	johnson
+acclarent	johnson
+general electric	ge
+datex	ge
+datexohmeda	ge
+maquet	getinge
+draeger	drager
+howmedica	stryker
+biomet	zimmer
+respironics	philips
+gambro	baxter
+wilsoncook	cook
+arrow	teleflex
+vidacare	teleflex
+cordis	cardinal
+medrad	bayer
+agfagevaert	agfa
+welch	hillrom
+sorin	livanova
+cyberonics	livanova
+beckman coulter	beckman

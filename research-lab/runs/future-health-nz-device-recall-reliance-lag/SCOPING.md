@@ -40,3 +40,12 @@ primary window 2016-2025 holds about 2,994 actions and the pilot window 2012-201
   Pharmac listing.
 - The TGA export dates, IDs (which contain the year) and file names (named by month) all carry time and must be
   kept away from the matcher and from labellers (plan section 4).
+
+## TGA extraction log (added 2026-12-05, after the full extraction)
+
+The full extraction wrote all 173 monthly files (Jul 2012 to Nov 2026), one about every 10 seconds, but its log
+reported 86 months as failed with 30-second timeouts. The two cannot both come from one session. A second extractor
+session was running at the same time, probably the first launch (11:44), whose browser process outlived the `timeout`
+wrapper I stopped; it no longer runs. The files were therefore checked by content: 8,729 rows, every one dated inside
+its file's month, none undated, ten footer rows per file, and no action ID in two files. G2 counts TGA months from
+this content check (`results/tables/tga_month_checks.json`), not from the extractor's log.

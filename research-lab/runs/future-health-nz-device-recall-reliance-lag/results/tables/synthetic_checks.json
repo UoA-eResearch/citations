@@ -1,0 +1,19 @@
+{
+ "g7_weighting": {
+  "precision": 0.8728125,
+  "true_precision": 0.875,
+  "recall": 0.7114473483111723,
+  "true_recall": 0.7216494845360825,
+  "per_stratum_sample": 4000
+ },
+ "cluster_boot_coverage": {
+  "true_median": 19.981286975127674,
+  "true_share_over_90": 0.06895083341219094,
+  "coverage_median": 0.95,
+  "coverage_share": 0.9375,
+  "reps": 80,
+  "boot": 400,
+  "clusters": 150,
+  "note": "nominal 0.95; MC standard error about 0.025"
+ }
+}
