@@ -1,0 +1,61 @@
+{
+ "cells surv (all 20 districts, 2015-01 to 2026-06)": {
+  "attempted": 2760,
+  "ok": 2747,
+  "fallback": 0,
+  "dropped": 13,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "missing: zero denominator": 2,
+   "missing: masked": 11
+  }
+ },
+ "cells urg (all 20 districts, 2015-01 to 2026-06)": {
+  "attempted": 2760,
+  "ok": 2520,
+  "fallback": 0,
+  "dropped": 240,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "missing: masked": 225,
+   "missing: zero denominator": 15
+  }
+ },
+ "cells nonurg (all 20 districts, 2015-01 to 2026-06)": {
+  "attempted": 2760,
+  "ok": 2753,
+  "fallback": 0,
+  "dropped": 7,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "missing: masked": 6,
+   "missing: zero denominator": 1
+  }
+ },
+ "cells ct (all 20 districts, 2015-01 to 2026-06)": {
+  "attempted": 2760,
+  "ok": 2759,
+  "fallback": 0,
+  "dropped": 1,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "missing: zero denominator": 1
+  }
+ },
+ "cells mri (all 20 districts, 2015-01 to 2026-06)": {
+  "attempted": 2760,
+  "ok": 2687,
+  "fallback": 0,
+  "dropped": 73,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "missing: masked": 1,
+   "missing: zero denominator": 72
+  }
+ }
+}
