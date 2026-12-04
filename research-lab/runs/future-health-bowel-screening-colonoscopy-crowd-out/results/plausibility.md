@@ -54,4 +54,6 @@ comparison district's 17-point swing becomes a −16.8-point "effect".
 | no NaN in a reported statistic; no failed permutation | `results/tables/did_results.json`; S6 `n_failed` = 0 | yes |
 | the primary averages the 16 districts of cohorts 2017-07 to 2021-05 | `cohorts_in_overall` (14 cohort months, 16 districts), `t_df` 15 | yes |
 
+**The primary aggregate, recomputed by hand** (after the draft commit, before review). ATT(0-11) is rebuilt from `attgt_surv.csv` with cohort weights equal to the sum of the districts' fixed weights. The 14 cohort months with all of e = 0..11 inside the window are averaged over e. Eleven ATT(g, t) cells are missing because the treated district's month is masked (for example MidCentral, cohort 2019-11, at e = 5-7 in April-June 2020), and weights are renormalised over the cohorts present at each e. Result: −2.0895, against `did`'s −2.0895.
+
 Angiography rows (1,726) are carried in `data/panel.csv` but used by no analysis.

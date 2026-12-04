@@ -96,7 +96,7 @@ log below). A reviewer cut off by a limit is resumed, not relaunched, and the re
 | 2026-11-26 05:19 | `extra-open-neuroimaging-reanalysis-openneuro-multiverse-robustness-atlas` | confirmation pass (Fable 5.2, launched by me) | publish with edits -> edits in D11 addendum -> PUBLISHED |
 | 2026-12-02 11:12 | `trials-registries-nih-termination-results-reporting` | review (Fable 5.2, launched by me) | publish with edits -> D1 |
 | 2026-12-02 11:44 | `trials-registries-nih-termination-results-reporting` | confirmation pass (Fable 5.2, launched by me; one-off exemption from the 5 h rule granted by the owner) | publish with edits -> D1 addendum -> PUBLISHED |
-| 2026-12-05 06:51 | `extra-open-energy-system-modeling-specification-curve-pypsa-conclusions` | review (Fable 5.2, launched by me; draft 45efdd9) | (running) |
+| 2026-12-05 06:51 | `extra-open-energy-system-modeling-specification-curve-pypsa-conclusions` | review (Fable 5.2, launched by me; draft 45efdd9) | publish with edits -> D6 (792f34a) |
 
 **Pre-review gate (from 2026-10-25, METHODS.md):** before launching a draft's Fable review, run G5 (`tools/overclaim_check.py RUN --verify`) and G6 (`tools/attribution.py check RUN`) on it, fix what they find as a D-entry, and add the standard gate-check block to its `review/prompt.md`. New leads apply all of G1–G7.
 
@@ -147,6 +147,8 @@ log below). A reviewer cut off by a limit is resumed, not relaunched, and the re
 | `software-security-advisory-range-overapproximation` |  (this commit) | H1 and H2 Inconclusive (pipeline 75% and 2.18, but the G4 blind audit confirms only 10/30 over-approximations; audit-calibrated 25-55%, strict 58% and 1.35) | PUBLISHED 2026-11-10 (review fix first, fixes in D4; confirmation publish with edits, edits in D5) |
 | `ai-evaluation-science-attribution-graph-seed-replication` |  (this commit) | H1 Supported narrowly (median node replication 0.567, 0.567-0.584); H2 Supported (subspace 0.903 vs node 0.591) | PUBLISHED 2026-11-10 (review fix first, fixes in D4 incl. the A100 rebuild; confirmation publish with edits, edits in D5) |
 | `astronomy-gaia-sb1-tess-synchronization-boundary` |  9023e07 | H1 Refuted (f_cool 0.205, f_hot 0.093; credible 0.42/0.37, no clear Kraft step); H2 Inconclusive | PUBLISHED 2026-11-05 11:19 (review fix first; confirmation publish with edits) |
+| `extra-open-energy-system-modeling-specification-curve-pypsa-conclusions` | 45efdd9 -> D6 792f34a | H1 Refuted (2 of 5 claims Robust over 30 weather x cost cells at 40 nodes) | review publish with edits (D6); confirmation pass due 2026-12-05 11:51 |
+| `future-health-bowel-screening-colonoscopy-crowd-out` | 507274d | H1, H2, H3 Inconclusive (go-live -2.1 points, -12.1 to +8.0); H4 Pending (2027) | awaiting review, not before 2026-12-05 16:51 (5 h after the PyPSA confirmation) |
 
 ## Order to run them in
 
