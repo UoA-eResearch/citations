@@ -78,6 +78,11 @@ def design(df, exposure_cols, covariates=True, keep_subjects=()):
 
 def cox(df, outcome, exposure_cols, covariates=True, keep_subjects=()):
     X = design(df, exposure_cols, covariates, keep_subjects)
+    # D2: a binary covariate with no events among its carriers (or non-carriers) has no finite estimate; drop it.
+    ev = df[f"e_{outcome}"].values
+    dropped = [c for c in X.columns if c not in exposure_cols and set(np.unique(X[c])) <= {0.0, 1.0}
+               and ((X[c].values * ev).sum() == 0 or ((1 - X[c].values) * ev).sum() == 0)]
+    X = X.drop(columns=dropped)
     m = PHReg(df[f"t_{outcome}"].values, X.values, status=df[f"e_{outcome}"].values, strata=df["stratum"].values,
               ties="breslow")
     r = m.fit()
@@ -87,6 +92,7 @@ def cox(df, outcome, exposure_cols, covariates=True, keep_subjects=()):
             b, se = float(r.params[i]), float(r.bse[i])
             out[name] = dict(HR=math.exp(b), lo=math.exp(b - 1.959964 * se), hi=math.exp(b + 1.959964 * se),
                              log_hr=b, se=se, p=float(r.pvalues[i]))
+    out["_dropped_covariates"] = dropped
     out["_n"] = int(len(df))
     out["_events"] = int(df[f"e_{outcome}"].sum())
     out["_events_exposed"] = int(df.loc[df["exposure"] == 1, f"e_{outcome}"].sum())

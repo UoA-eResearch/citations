@@ -32,3 +32,12 @@ any notice was classified by the chosen classifier, and before any notice was li
 6. **Synthetic check of the Cox code** (`code/synthetic_cox.py`, committed in bbae792). Simulated outcomes use the
    real cohort's covariates and exposure. A true HR of 1.0 was estimated at 0.985 to 0.990, and 1.5 at 1.535 to
    1.539, with CI coverage of 92% to 100%. No real outcome was used.
+
+## D2 — covariates with no events are dropped (2026-12-05 11:09 NZDT; after linkage, before any hazard ratio was seen)
+
+The first run of `code/cox_analysis.py` fitted the primary model, then stopped with a singular matrix in one of the
+secondary outcome models (S1, S2, S3, S8 or S9) before printing anything. A binary covariate whose carriers (or
+non-carriers) have no events for an outcome has no finite coefficient. The fix applies one rule to every model,
+the primary included: such covariate columns are dropped, never the exposure, and each model records what it
+dropped in `_dropped_covariates` in `cox_results.json`. The report states whether the primary's covariate set
+changed.

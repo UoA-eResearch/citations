@@ -1,0 +1,43 @@
+{
+ "cutoff": "2026-12-05",
+ "cohort": 37199,
+ "events_by_kind": {
+  "corr_substantive": 193,
+  "corr_minor": 878,
+  "eoc": 77,
+  "retraction": 198,
+  "corr_unclear": 40
+ },
+ "events_by_source": {
+  "allofplos": 1140,
+  "fetched": 226,
+  "retraction_watch": 20
+ },
+ "retraction_watch_added": {
+  "retraction": 19,
+  "eoc": 1
+ },
+ "paper_mill_flagged": 19,
+ "flags": {},
+ "diagnostics": {
+  "notices_correction": 15844,
+  "links_to_non_cohort": 16551,
+  "notices_retraction": 1468,
+  "notices_to_window_research_correction": 3718,
+  "notices_expression-of-concern": 585,
+  "notices_to_window_research_retraction": 666,
+  "retracted_window_articles": 666,
+  "retracted_window_articles_with_history": 190,
+  "notices_to_window_research_expression-of-concern": 232,
+  "window_research_articles": 127668,
+  "window_articles_with_history": 46895
+ },
+ "articles_with_event": {
+  "primary": 464,
+  "S1_retraction_eoc": 273,
+  "S2_corr_substantive": 192,
+  "S3_negative_control_minor": 869,
+  "S8_unclear_as_substantive": 504,
+  "S9_paper_mill_censored": 445
+ }
+}
