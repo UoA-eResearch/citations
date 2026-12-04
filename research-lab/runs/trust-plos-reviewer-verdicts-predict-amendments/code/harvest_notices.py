@@ -63,9 +63,12 @@ def solr_list(typ, since="2026-01-01T00:00:00Z"):
     while True:
         q = f'article_type:"{typ}" AND publication_date:[{since} TO NOW]'
         url = ("https://api.plos.org/search?" + urllib.parse.urlencode(
-            {"q": q, "fq": "doc_type:full", "fl": "id,publication_date", "rows": 1000, "start": start, "wt": "json"}))
+            {"q": q, "fq": "doc_type:full", "fl": "id,publication_date", "rows": 1000, "start": start, "wt": "json",
+             "sort": "id asc"}))  # D3 addendum 2: without a sort, paging dropped and repeated documents
         r = json.loads(get(url))["response"]
         out += [d["id"].lower() for d in r["docs"]]
+        if start + 1000 >= r["numFound"]:
+            assert len(set(out)) == r["numFound"], f"listing has {len(set(out))} unique ids, numFound {r['numFound']}"
         start += 1000
         if start >= r["numFound"]:
             return out, r["numFound"]

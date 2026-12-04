@@ -2,16 +2,16 @@ TRACE 10.1371/journal.pdig.0000433 (plosdh): raw epub 2024-01-23 vs cohort 2024-
     notice 10.1371/journal.pdig.0001682 correction 2026-08-21 class substantive source fetched
     event corr_substantive 2026-08-21 (fetched)
     primary: e=1 t=941.5 (by hand: e=1 t=941.5)
-TRACE 10.1371/journal.pone.0286848 (plosone): raw epub 2024-01-16 vs cohort 2024-01-16; final round 1; Q1 1:Yes|2:Yes; Q2 1:Yes|2:Yes; exposure 0
-    notice 10.1371/journal.pone.0344338 retraction 2026-03-09 class - source fetched
-    event retraction 2026-03-09 (fetched)
-    primary: e=1 t=783.5 (by hand: e=1 t=783.5)
-TRACE 10.1371/journal.pone.0292788 (plosone): raw epub 2023-10-18 vs cohort 2023-10-18; final round 0; Q1 1:Partly|2:Yes; Q2 1:Yes|2:Yes; exposure 1
-    notice 10.1371/journal.pone.0298923 correction 2024-02-12 class minor source allofplos
-    event corr_minor 2024-02-12 (allofplos)
-    primary: e=0 t=1144.5 (by hand: e=0 t=1144.5)
-INVARIANT events dated before publication: 0 of 1386
+TRACE 10.1371/journal.pone.0285806 (plosone): raw epub 2023-07-11 vs cohort 2023-07-11; final round 0; Q1 1:Yes; Q2 1:Yes; exposure 0
+    notice 10.1371/journal.pone.0300807 retraction 2024-03-26 class - source allofplos
+    event retraction 2024-03-26 (allofplos)
+    primary: e=1 t=259.5 (by hand: e=1 t=259.5)
+TRACE 10.1371/journal.pone.0290691 (plosone): raw epub 2023-08-29 vs cohort 2023-08-29; final round 1; Q1 1:Yes|2:Yes|4:Partly; Q2 1:Yes|2:Yes|4:No; exposure 1
+    notice 10.1371/journal.pone.0327290 correction 2025-06-27 class minor source allofplos
+    event corr_minor 2025-06-27 (allofplos)
+    primary: e=0 t=1194.5 (by hand: e=0 t=1194.5)
+INVARIANT events dated before publication: 0 of 1476
 INVARIANT events dated after the cutoff: 0
-INVARIANT articles with a primary-kind event in events.csv = 464; e_primary sum = 464
+INVARIANT articles with a primary-kind event in events.csv = 480; e_primary sum = 480
 INVARIANT negative times: 0; max follow-up days 2699.5
-INFO articles with more than one primary-kind event: 4
+INFO articles with more than one primary-kind event: 5

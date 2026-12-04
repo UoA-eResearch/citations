@@ -8,6 +8,7 @@ from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
+import matplotlib.ticker  # noqa: E402
 import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 
@@ -19,12 +20,15 @@ plt.rcParams.update({"font.size": 10, "axes.edgecolor": MUTED, "axes.labelcolor"
                      "ytick.color": MUTED, "axes.spines.top": False, "axes.spines.right": False})
 
 
-def km_curve(t, e):
+def km_curve(t, e, min_at_risk=500):
+    """Cumulative incidence (%); the curve stops where fewer than min_at_risk articles remain at risk."""
     o = np.argsort(t)
     t, e = t[o], e[o]
     times = np.unique(t[e == 1])
     s, xs, ys = 1.0, [0.0], [0.0]
     for u in times:
+        if (t >= u).sum() < min_at_risk:
+            break
         s *= 1 - ((t == u) & (e == 1)).sum() / (t >= u).sum()
         xs.append(u / 365.25); ys.append(100 * (1 - s))
     return np.array(xs), np.array(ys)
@@ -37,11 +41,11 @@ lab = {0: "No standing objection", 1: "Standing objection at acceptance"}
 for g, col in ((0, C0), (1, C1)):
     d = df[df["exposure"].astype(int) == g]
     x, y = km_curve(d["t_primary"].astype(float).values, d["e_primary"].astype(int).values)
-    ax.step(x, y, where="post", color=col, lw=2)
-    ax.text(x[-1] + 0.05, y[-1], f"{lab[g]} (n = {len(d):,})", color=INK, va="center", fontsize=9)
+    ax.step(x, y, where="post", color=col, lw=2, label=f"{lab[g]} (n = {len(d):,})")
+ax.legend(loc="upper left", frameon=False, fontsize=9)
 ax.set_xlabel("Years since publication")
 ax.set_ylabel("Articles with a substantive amendment (%)")
-ax.set_xlim(0, 9.8)
+ax.set_xlim(0, 6.5)
 ax.grid(axis="y", color=GRID, lw=0.8)
 ax.set_title("Cumulative share retracted, flagged or substantively corrected", loc="left", color=INK, fontsize=11)
 fig.tight_layout()
@@ -52,7 +56,7 @@ r = json.load(open(RUN / "results" / "tables" / "cox_results.json"))
     "substantive correction) by exposure, for PLOS research articles with a published review history and parsed "
     f"questionnaire answers (n = {r['n_cohort']:,}). Exposure: in the final reviewer round at least one reviewer "
     "answered No or Partly to 'technically sound' or No to 'statistics appropriate'. Unadjusted; follow-up to the "
-    "harvest cutoff. Curves thin out after about 5 years because few articles have that much follow-up.\n")
+    "harvest cutoff. Each curve stops where fewer than 500 articles in its group remain at risk.\n")
 rows = [("H1 primary (all substantive amendments)", r["H1_primary"]["exposure"]),
         ("S1 retraction or EoC only", r["S1_retraction_eoc"]["exposure"]),
         ("S2 substantive correction only", r["S2_corr_substantive"]["exposure"]),
@@ -78,6 +82,7 @@ ax.set_yticks(range(len(rows)))
 ax.set_yticklabels([n for n, _ in rows][::-1], fontsize=8.5)
 ax.set_xscale("log")
 ax.set_xticks([0.5, 0.75, 1, 1.5, 2, 3]); ax.set_xticklabels(["0.5", "0.75", "1", "1.5", "2", "3"])
+ax.xaxis.set_minor_formatter(matplotlib.ticker.NullFormatter())
 ax.set_xlim(0.45, 3.3)
 ax.axvline(1, color=MUTED, lw=1)
 ax.axvline(1.5, color=C1, lw=1, ls=(0, (4, 3)))

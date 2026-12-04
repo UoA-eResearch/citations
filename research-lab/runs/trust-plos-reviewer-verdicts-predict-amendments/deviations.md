@@ -75,3 +75,10 @@ entry was written.
 partial (870 window articles, against 1,400–2,500 in other 2025 months). The cohort's effective end is therefore
 October 2025, not December. This changes no rule. Missing articles are absent from both arms, and their exposure
 is never observed.
+
+**D3 addendum 2 (11:28 NZDT; before any v2 linkage).** The first v2 harvest found 18,292 notices. That is
+395 more than v1, yet 405 notices were new, so 10 notices from v1 were missing. All 10 are dated 2026-05-28.
+v1's listings fit on one page per type. v2's correction listing (5,404) runs to six pages, and the query had no
+sort order, so Solr's paging returned some documents twice and dropped others. The query now sorts by id, and the
+listing asserts that its unique ids equal the API's count. The harvest is re-run; fetched XML files are cached.
+The first v2 attempt is kept in data/v2a/.

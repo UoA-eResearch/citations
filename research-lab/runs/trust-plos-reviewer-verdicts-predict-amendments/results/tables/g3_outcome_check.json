@@ -1,55 +1,55 @@
 {
  "window_research_articles": 127668,
  "retraction": {
-  "plos_notices": 666,
+  "plos_notices": 728,
   "retraction_watch": 680,
-  "both": 618,
+  "both": 680,
   "plos_only": 48,
-  "rw_only": 62
+  "rw_only": 0
  },
  "expression-of-concern": {
-  "plos_notices": 232,
+  "plos_notices": 245,
   "retraction_watch": 28,
   "both": 27,
-  "plos_only": 205,
+  "plos_only": 218,
   "rw_only": 1
  },
- "articles_with_correction": 3670,
+ "articles_with_correction": 3914,
  "by_pub_year": {
   "2019": {
    "articles": 11731,
-   "retracted_pct": 0.153,
-   "corrected_pct": 3.4
+   "retracted_pct": 0.162,
+   "corrected_pct": 3.43
   },
   "2020": {
    "articles": 19372,
-   "retracted_pct": 0.49,
-   "corrected_pct": 3.67
+   "retracted_pct": 0.506,
+   "corrected_pct": 3.7
   },
   "2021": {
    "articles": 19827,
-   "retracted_pct": 0.762,
-   "corrected_pct": 2.88
+   "retracted_pct": 0.787,
+   "corrected_pct": 2.93
   },
   "2022": {
    "articles": 19591,
-   "retracted_pct": 0.715,
-   "corrected_pct": 2.82
+   "retracted_pct": 0.755,
+   "corrected_pct": 2.85
   },
   "2023": {
    "articles": 18565,
-   "retracted_pct": 0.479,
-   "corrected_pct": 2.76
+   "retracted_pct": 0.555,
+   "corrected_pct": 2.9
   },
   "2024": {
    "articles": 20957,
-   "retracted_pct": 0.496,
-   "corrected_pct": 2.9
+   "retracted_pct": 0.62,
+   "corrected_pct": 3.06
   },
   "2025": {
    "articles": 17625,
-   "retracted_pct": 0.391,
-   "corrected_pct": 1.79
+   "retracted_pct": 0.42,
+   "corrected_pct": 2.71
   }
  }
 }

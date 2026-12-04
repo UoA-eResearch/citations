@@ -12,8 +12,8 @@
   }
  },
  "classification: correction notices (LLM)": {
-  "attempted": 15844,
-  "ok": 15844,
+  "attempted": 16145,
+  "ok": 16145,
   "fallback": 0,
   "dropped": 0,
   "unresolved": 0,
@@ -21,8 +21,8 @@
   "drop_reasons": {}
  },
  "notices (corpus + post-snapshot fetch)": {
-  "attempted": 1379,
-  "ok": 1379,
+  "attempted": 1784,
+  "ok": 1784,
   "fallback": 0,
   "dropped": 0,
   "unresolved": 0,
@@ -30,8 +30,8 @@
   "drop_reasons": {}
  },
  "notices -> cohort links": {
-  "attempted": 1366,
-  "ok": 1366,
+  "attempted": 1475,
+  "ok": 1475,
   "fallback": 0,
   "dropped": 0,
   "unresolved": 0,
