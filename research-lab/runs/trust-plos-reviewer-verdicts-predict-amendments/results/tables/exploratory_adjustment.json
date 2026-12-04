@@ -1,0 +1,160 @@
+{
+ "strata_only": {
+  "HR": 1.0833094029521257,
+  "lo": 0.8820329603918612,
+  "hi": 1.3305163358103003
+ },
+ "strata+country": {
+  "HR": 1.0648793445132196,
+  "lo": 0.86682263462492,
+  "hi": 1.3081892108892381
+ },
+ "strata+subjects": {
+  "HR": 1.0994343994639326,
+  "lo": 0.8948928439252594,
+  "hi": 1.3507270808230671
+ },
+ "strata+authors": {
+  "HR": 1.0833402504992382,
+  "lo": 0.8820578657330969,
+  "hi": 1.3305545406324641
+ },
+ "strata+rounds+reviewers": {
+  "HR": 1.0656784000937252,
+  "lo": 0.8528299170160518,
+  "hi": 1.3316494060150872
+ },
+ "strata+review time": {
+  "HR": 1.136325468364365,
+  "lo": 0.9249513163157321,
+  "hi": 1.3960038190947668
+ },
+ "full_minus_country": {
+  "HR": 1.2821039282908213,
+  "lo": 1.0225646758436047,
+  "hi": 1.6075173744708584
+ },
+ "full_minus_subjects": {
+  "HR": 1.2018982536732568,
+  "lo": 0.9578854994858128,
+  "hi": 1.5080710721252752
+ },
+ "full_minus_authors": {
+  "HR": 1.2068331385867939,
+  "lo": 0.9617133797346128,
+  "hi": 1.5144285762075613
+ },
+ "full_minus_rounds+reviewers": {
+  "HR": 1.1311668427089465,
+  "lo": 0.9202267881903804,
+  "hi": 1.3904598762662952
+ },
+ "full_minus_review time": {
+  "HR": 1.0395151221335628,
+  "lo": 0.8311301503245485,
+  "hi": 1.3001473821186673
+ },
+ "full": {
+  "HR": 1.2147053931004053,
+  "lo": 0.9680948838191236,
+  "hi": 1.5241369587724116
+ },
+ "by_country": [
+  {
+   "country_g": "other",
+   "n": 11783,
+   "exposed_pct": 25.55,
+   "primary_pct": 1.48
+  },
+  {
+   "country_g": "United States of America",
+   "n": 6126,
+   "exposed_pct": 23.25,
+   "primary_pct": 0.72
+  },
+  {
+   "country_g": "China",
+   "n": 4177,
+   "exposed_pct": 22.34,
+   "primary_pct": 2.42
+  },
+  {
+   "country_g": "United Kingdom",
+   "n": 2453,
+   "exposed_pct": 21.24,
+   "primary_pct": 0.77
+  },
+  {
+   "country_g": "Japan",
+   "n": 2061,
+   "exposed_pct": 25.47,
+   "primary_pct": 1.21
+  },
+  {
+   "country_g": "Ethiopia",
+   "n": 1477,
+   "exposed_pct": 27.62,
+   "primary_pct": 1.96
+  },
+  {
+   "country_g": "Germany",
+   "n": 1320,
+   "exposed_pct": 22.42,
+   "primary_pct": 1.52
+  },
+  {
+   "country_g": "Canada",
+   "n": 1314,
+   "exposed_pct": 20.7,
+   "primary_pct": 0.46
+  },
+  {
+   "country_g": "Australia",
+   "n": 1013,
+   "exposed_pct": 22.51,
+   "primary_pct": 0.99
+  },
+  {
+   "country_g": "Republic of Korea",
+   "n": 1002,
+   "exposed_pct": 23.45,
+   "primary_pct": 0.4
+  },
+  {
+   "country_g": "Brazil",
+   "n": 882,
+   "exposed_pct": 25.06,
+   "primary_pct": 0.79
+  },
+  {
+   "country_g": "Netherlands",
+   "n": 882,
+   "exposed_pct": 20.07,
+   "primary_pct": 0.91
+  },
+  {
+   "country_g": "France",
+   "n": 861,
+   "exposed_pct": 22.07,
+   "primary_pct": 0.81
+  },
+  {
+   "country_g": "Spain",
+   "n": 660,
+   "exposed_pct": 22.42,
+   "primary_pct": 0.61
+  },
+  {
+   "country_g": "India",
+   "n": 637,
+   "exposed_pct": 25.43,
+   "primary_pct": 2.67
+  },
+  {
+   "country_g": "Italy",
+   "n": 551,
+   "exposed_pct": 24.14,
+   "primary_pct": 0.91
+  }
+ ]
+}
