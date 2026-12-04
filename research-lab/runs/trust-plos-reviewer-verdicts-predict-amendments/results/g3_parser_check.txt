@@ -1,0 +1,4 @@
+50 of 50 articles match on final round, Q1 answers and exposure
+TRACE 10.1371/journal.pgph.0001277: final letter 2 (parser 2); Q1 own 7:Yes|8:Yes vs parser 7:Yes|8:Yes; Q2 own {'7': 'No', '8': 'Yes'} vs parser 7:No|8:Yes; exposure own 1 vs parser 1
+TRACE 10.1371/journal.pone.0296698: final letter 1 (parser 1); Q1 own 1:Yes|2:Yes vs parser 1:Yes|2:Yes; Q2 own {'1': 'Yes', '2': 'Yes'} vs parser 1:Yes|2:Yes; exposure own 0 vs parser 0
+TRACE 10.1371/journal.pgph.0002795: final letter 0 (parser 0); Q1 own 1:Yes vs parser 1:Yes; Q2 own {'1': 'N/A'} vs parser 1:N/A; exposure own 0 vs parser 0
