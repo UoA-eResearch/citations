@@ -10,11 +10,13 @@
  },
  "solves": {
   "attempted": 450,
-  "ok": 450,
-  "fallback": 0,
+  "ok": 444,
+  "fallback": 6,
   "dropped": 0,
   "unresolved": 0,
-  "fallback_reasons": {},
+  "fallback_reasons": {
+   "numeric-focus retry (planned, plan.md section 0)": 6
+  },
   "drop_reasons": {}
  },
  "claim cells": {

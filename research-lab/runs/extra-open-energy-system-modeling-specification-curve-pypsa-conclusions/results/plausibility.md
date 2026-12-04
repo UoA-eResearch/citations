@@ -18,9 +18,9 @@ all 30 cells from `code/plausibility_checks.py`).
 | C6 statistic (zero emissions, autarky against optimal transmission) | 22-35% (median 28%) | Published "beyond 40%" at 200 nodes (A6) | plausible, below published | Falls with cost year (medians 33 / 28 / 24%). The sign holds in every cell. See section 4 for the cost basis |
 | C3 statistic (95%, cost saved by +50% grid over today's) | 1.0-2.4% (median 1.8%) | Published 16% at 256 nodes (A3). The plan expected much smaller effects at 40 nodes, where intra-country bottlenecks are invisible. "Today's grid" here also includes the TYNDP 2020 and NEP projects under construction or planned | yes, as expected in advance | The +50% limit never changes the cost: cost(v1.5) = cost(vopt) within 5e-5 in all 30 cells. At 40 nodes the cost-optimal 95% grid stays within 1.5 × today's, so C3 measures the whole benefit of optimal expansion |
 | C4 statistic (zero emissions, lossless against lossy expansion volume) | 33-82% (median 60%) | Published 20% at 250 nodes (A4). Losses grow with line length; at 40 nodes lines join country centres and are long, so ignoring losses should matter more per line. Neumann et al. 2022 report consistent results across 100-250 nodes and note that aggregation lengthens lines | plausible, above published | Same sign in every cell |
-| C2 hydrogen minimum within 10% of least cost | zero (below 1e-9 of least-cost value) in 26 of 30 cells; 1.2-7.2% in the other four | Neumann & Brown 2020 found some hydrogen essential, and describe the substitute: "the cutback of hydrogen infrastructure ... goes along with building excess generation capacities and multiplied amounts of curtailment" | yes, traced below | Weather 2023 / cost year 2050: the minimise-hydrogen run has 0 GWh of hydrogen, 107 GW of offshore wind (34 GW at least cost), 673 GW onshore (472), curtailment 495 TWh (241), batteries 2.1 TWh (1.7). No load-shedding generator exists in the model, and gas capacity and output are 0 under the zero CO2 cap. Europe's existing hydro reservoirs (104 GW, 149 TWh) provide seasonal storage in every run |
+| C2 hydrogen minimum within 10% of least cost | zero (below 1e-9 of least-cost value) in 26 of 30 cells; 1.2-7.2% in the other four | Neumann & Brown 2020 found some hydrogen essential, and describe the substitute: cutting hydrogen infrastructure goes with excess generation capacity and much more curtailment | yes, traced below; at 8% slack the minimum is above zero in 11 cells (D6) | Weather 2023 / cost year 2050 (one feasible system within the budget, not a unique one): the minimise-hydrogen run has 0 GWh of hydrogen, 107 GW of offshore wind (34 GW at least cost), 673 GW onshore (472), curtailment 495 TWh (241), batteries 2.1 TWh (1.7). No load-shedding generator exists in the model, and gas capacity and output are 0 under the zero CO2 cap. Europe's existing hydro reservoirs (104 GW, 149 TWh) provide seasonal storage in every run |
 | C2 grid-expansion minimum within 10% | zero (below 2e-8 of least-cost value) in every cell | At least cost, expansion is 85-175 TWkm over today's 146 TWkm | yes, traced below | Weather 2023 / cost year 2050: the minimise-grid run keeps today's grid and builds more hydrogen (82 against 54 TWh), batteries and solar instead |
-| C2 wind minimum within 10% | 21-41% of least-cost wind (median 30%) | Neumann & Brown 2020: "more than 500 GW ... two-thirds of the optimal" at 10% | plausible, lower than published | Wind remains essential in every cell |
+| C2 wind minimum within 10% | 21-41% of least-cost wind (median 30%) | Neumann & Brown 2020: more than 500 GW, about two-thirds of the optimal wind, must stay at 10% | plausible, lower than published | Wind remains essential in every cell |
 | C2 battery minimum within 10% | median 2.7% of least-cost batteries, at most 13.5% | Published: not essential | yes | Not essential in 23 of 30 cells |
 
 ## 2. Three units traced end to end
@@ -60,14 +60,20 @@ definition intends.
 1. **Hydrogen and grid minima of zero.** Checked that this is a real substitution, not a loophole: no load-shedding
    generator exists, gas plants have zero capacity and output under the zero cap, and the hydrogen measure covers the only hydrogen storage component in the model (Stores with carrier
    H2; in the traced cell the electrolysis and fuel-cell links fall to 0.1 GW with the store at zero). The substitute is the one Neumann &
-   Brown 2020 themselves describe: more wind, more curtailment, and the existing hydro reservoirs.
+   Brown 2020 themselves describe: more wind, more curtailment, and the existing hydro reservoirs. Added after review
+   (D6): a near-optimal run's objective counts only the minimised quantity, so the rest of the system is one feasible
+   point within the budget, not a unique one, and energy can be discarded as line losses at no cost (280 TWh against
+   35 TWh at least cost in weather 2019 / cost year 2040, minimise-hydrogen run). Curtailment figures from these runs
+   are therefore not comparable. The reviewer checked a second cell (2019 / 2040) for loopholes and found none.
 2. **The C6 ratio depends on what counts as cost.** Existing hydro plants carry EUR 56.3 bn a year of annualised
    capital cost and today's grid EUR 12.5-15.1 bn, in both terms of the ratio. An exploratory re-computation (not
    preregistered, `code/exploratory.py`, run after the preregistered results were known) gives C6 holding in 27% of
-   cells with hydro excluded, and in 80% with hydro and today's grid excluded. The only cost computation in the
-   paper's public code (`cost_by_country` in fneum/equity-and-autarky, ledger A12) costs every generator, storage unit,
-   line and link at its full optimal capacity, which is the preregistered basis. The preregistered verdict stands; the
-   report shows the sensitivity.
+   cells with hydro excluded, and in 80% with hydro and today's grid excluded. Corrected after review (D6): the C6
+   paper's code (fneum/equity-and-autarky, ledger A12) uses the same full-capacity formula, but the PyPSA-Eur version
+   it pins gave reservoir hydro zero capital cost. On that basis (reservoir hydro, EUR 24.1 bn a year, excluded) C6 is
+   30.4% median and holds in 0 of 30 cells. Brown et al. 2018 treat all hydro as amortised (A13); on that basis C1 is
+   20.9% median and holds in 30 of 30. Each paper's verdict is unchanged on its own basis; C6 passes only if today's
+   grid is excluded too. The preregistered verdict stands; the report shows the sensitivity.
 3. **The +50% grid limit never binds on cost.** In every cell the cost-optimal grid at 95% fits within 1.5 × today's
    (cost(v1.5) = cost(vopt) within 5e-5), so the C3 statistic is the whole benefit of optimal expansion over today's
    grid at this resolution: 1.0-2.4%, far below 8%.

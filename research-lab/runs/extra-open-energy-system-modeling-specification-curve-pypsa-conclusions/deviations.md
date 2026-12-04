@@ -78,3 +78,29 @@ statistic, threshold or verdict:
 3. **Figures** (`code/figures.py`, from `claims.csv` only), **coverage stages** (`code/coverage_stages.py`), **hand
    traces** (`code/g3_traces.py`, seed 20261205) and the mechanics check over all 30 cells (G3): gate and
    presentation scripts, not analyses.
+
+## D6 — 2026-12-05 07:08 NZDT — changes after the independent review (all after the results)
+
+The Fable 5.2 review (`review/review.md`, 2026-12-05) found no error in any preregistered statistic and asked for
+edits. Changes, none of which alters a preregistered statistic, threshold or verdict:
+
+1. **Cost basis of the C6 paper corrected.** D5 and the report said the preregistered basis matches the C6 paper's
+   code. It matches the formula only: the PyPSA-Eur version that code pins (ae092f0, v0.1.0) gives reservoir hydro
+   zero capital cost unless configured, and its config does not configure it, while today's model charges EUR 24.1 bn
+   a year. Ledger A12 is corrected, A13 added (Brown et al. 2018 treat all hydro as amortised), and
+   `code/exploratory.py` gains a basis that excludes reservoir hydro only. On each paper's own basis its verdict is
+   unchanged (C6 0 of 30, median 30.4%; C1 30 of 30, median 20.9%). Post hoc.
+2. **C6 rule type** (`code/exploratory.py`): at half its published magnitude (20%), the rule C1 is judged by, C6
+   would hold in 30 of 30 cells and H1 would be Inconclusive. Post hoc; the plan's full 40% stands.
+3. **Hydrogen at 8% and 10% slack** (`code/exploratory.py`, from `claims.csv`): the minimum is above zero in 11
+   cells at 8% and in 4 at 10%, so dropping hydrogen costs between 8% and 10% extra in 7 cells. Reported beside C2.
+4. **Retried solves.** The six analysed solves from the preregistered numeric-focus retry are now recorded in
+   `coverage.json` as planned fallbacks (`code/coverage_stages.py`) and named in the report. Four of them are
+   non-zero hydrogen or battery minima; no verdict depends on them.
+5. **Wording.** The verdict states that Refuted counts conclusions reproduced and that none of the three failures
+   depends on weather or cost year; the substitution table is captioned as one feasible system and its curtailment
+   row dropped (near-optimal runs can discard energy as line losses at no cost); the C4 published figure, the
+   two-tangent loss model, gas at 39 of 40 nodes (none in Croatia), hydrogen measured as stored energy and the D3
+   edit to `code/analyse.py` are stated; two quotations of paper text were paraphrased.
+
+First-version outputs are in git (commit 45efdd9).

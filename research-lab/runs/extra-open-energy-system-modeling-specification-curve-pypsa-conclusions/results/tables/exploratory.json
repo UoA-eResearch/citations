@@ -68,6 +68,24 @@
   "H1": "Refuted",
   "robust_claims": 2
  },
+ "c6_rule_type": {
+  "threshold": 0.2,
+  "cells": 30,
+  "holds": 30,
+  "holds_share": 1.0,
+  "min": 0.221070662219226,
+  "verdict": "Robust"
+ },
+ "hydrogen_slack": {
+  "cells": 30,
+  "positive_at_10": 4,
+  "positive_at_8": 11,
+  "positive_at_10_not_8": 0,
+  "between_8_and_10": 7,
+  "max_at_8": 0.1595906764376836,
+  "max_at_10": 0.0715592288159781,
+  "essential_at_8": 3
+ },
  "cost_basis": {
   "C1": {
    "base": {
@@ -75,6 +93,13 @@
     "median": 0.1579907897580124,
     "min": 0.11791437740842103,
     "max": 0.20449264342742346,
+    "verdict": "Robust"
+   },
+   "br": {
+    "holds_share": 0.9666666666666667,
+    "median": 0.17621254647969253,
+    "min": 0.13321598553418523,
+    "max": 0.225828622438345,
     "verdict": "Robust"
    },
    "b1": {
@@ -98,6 +123,13 @@
     "median": 0.2766798031566652,
     "min": 0.221070662219226,
     "max": 0.3487551346550135,
+    "verdict": "Not reproduced"
+   },
+   "br": {
+    "holds_share": 0.0,
+    "median": 0.3035047045432938,
+    "min": 0.24569329051060662,
+    "max": 0.3780229266328745,
     "verdict": "Not reproduced"
    },
    "b1": {
