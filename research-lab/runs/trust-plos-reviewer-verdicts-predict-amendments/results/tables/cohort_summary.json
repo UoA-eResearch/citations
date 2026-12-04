@@ -1,0 +1,69 @@
+{
+ "xml_files": 387836,
+ "research_articles_in_window": 127668,
+ "with_review_history": 46895,
+ "with_parsed_q1": 37199,
+ "history_but_no_q1": 9696,
+ "letters_with_q1_text_but_no_answers": 1129,
+ "by_journal_with_q1": {
+  "plosone": 34887,
+  "plosgph": 1607,
+  "plosdh": 308,
+  "plosclimate": 132,
+  "plosmenthealth": 94,
+  "ploswater": 85,
+  "plosst": 51,
+  "ploscomlsys": 34,
+  "ploscomp": 1
+ },
+ "by_journal_history": {
+  "plosone": 36260,
+  "ploscomp": 2324,
+  "plosgph": 1704,
+  "plosntds": 1489,
+  "plospath": 1281,
+  "plosgen": 1223,
+  "plosbiol": 1162,
+  "plosmed": 683,
+  "plosdh": 337,
+  "plosclimate": 143,
+  "plosmenthealth": 109,
+  "ploswater": 91,
+  "plosst": 54,
+  "ploscomlsys": 35
+ },
+ "exposed": 8884,
+ "exposure_prevalence": 0.23882362429097556,
+ "final_reviewers_distribution": {
+  "1": 14087,
+  "2": 19732,
+  "3": 2806,
+  "4": 441,
+  "5": 84,
+  "6": 30,
+  "7": 11,
+  "8": 6,
+  "9": 2
+ },
+ "final_round_distribution": {
+  "0": 10640,
+  "1": 20310,
+  "2": 5014,
+  "3": 948,
+  "4": 218,
+  "5": 52,
+  "6": 9,
+  "7": 6,
+  "8": 2
+ },
+ "missing_country": 88,
+ "by_year_with_q1": {
+  "2019": 768,
+  "2020": 5711,
+  "2021": 6034,
+  "2022": 6250,
+  "2023": 6114,
+  "2024": 6813,
+  "2025": 5509
+ }
+}
