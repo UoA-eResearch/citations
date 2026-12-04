@@ -1,0 +1,1052 @@
+{"event": "start", "pid": 2196288, "stop": "2026-12-06T12:00:00+13:00", "nz": "2026-12-02T23:23:08+13:00"}
+{"event": "build_launch", "year": 2013, "horizon": 2030, "pid": 2196289, "nz": "2026-12-02T23:23:08+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e95-vopt", "horizon": 2030, "attempt": 1, "pid": 2204150, "nz": "2026-12-02T23:36:09+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e95-autarky", "horizon": 2030, "attempt": 1, "pid": 2204153, "nz": "2026-12-02T23:36:09+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e95-v1.0", "horizon": 2030, "attempt": 1, "pid": 2204154, "nz": "2026-12-02T23:36:09+13:00"}
+{"event": "build_done", "year": 2013, "horizon": 2030, "code": 0, "built": true, "nz": "2026-12-02T23:36:39+13:00"}
+{"event": "build_launch", "year": 2013, "horizon": 2040, "pid": 2204868, "nz": "2026-12-02T23:36:39+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e95-autarky", "horizon": 2030, "attempt": 1, "code": 1, "solved": false, "nz": "2026-12-02T23:36:39+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e95-autarky", "horizon": 2030, "attempt": 2, "pid": 2204869, "nz": "2026-12-02T23:36:39+13:00"}
+{"event": "restart", "reason": "root disk full: linopy LP files in /tmp; TMPDIR moved to /mnt/data, caches moved; the three failed solves and the 2040 build are rerun", "nz": "2026-12-02T23:39:16+13:00"}
+{"event": "start", "pid": 2205985, "stop": "2026-12-06T12:00:00+13:00", "nz": "2026-12-02T23:39:16+13:00"}
+{"event": "build_launch", "year": 2013, "horizon": 2040, "pid": 2205986, "nz": "2026-12-02T23:39:16+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e95-vopt", "horizon": 2030, "attempt": 1, "pid": 2205987, "nz": "2026-12-02T23:39:16+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e95-autarky", "horizon": 2030, "attempt": 1, "pid": 2205988, "nz": "2026-12-02T23:39:16+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e95-v1.0", "horizon": 2030, "attempt": 1, "pid": 2205990, "nz": "2026-12-02T23:39:16+13:00"}
+{"event": "build_done", "year": 2013, "horizon": 2040, "code": 0, "built": true, "nz": "2026-12-02T23:39:46+13:00"}
+{"event": "build_launch", "year": 2013, "horizon": 2050, "pid": 2206921, "nz": "2026-12-02T23:39:46+13:00"}
+{"event": "build_done", "year": 2013, "horizon": 2050, "code": 0, "built": true, "nz": "2026-12-02T23:40:46+13:00"}
+{"event": "build_launch", "year": 2021, "horizon": 2030, "pid": 2207362, "nz": "2026-12-02T23:40:46+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e95-autarky", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-02T23:48:16+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e95-v1.09", "horizon": 2030, "attempt": 1, "pid": 2210447, "nz": "2026-12-02T23:48:16+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e95-vopt", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-02T23:55:16+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e95-v1.5", "horizon": 2030, "attempt": 1, "pid": 2216442, "nz": "2026-12-02T23:55:16+13:00"}
+{"event": "build_done", "year": 2021, "horizon": 2030, "code": 0, "built": true, "nz": "2026-12-02T23:55:46+13:00"}
+{"event": "build_launch", "year": 2021, "horizon": 2040, "pid": 2216770, "nz": "2026-12-02T23:55:46+13:00"}
+{"event": "build_done", "year": 2021, "horizon": 2040, "code": 0, "built": true, "nz": "2026-12-02T23:56:46+13:00"}
+{"event": "build_launch", "year": 2021, "horizon": 2050, "pid": 2217174, "nz": "2026-12-02T23:56:46+13:00"}
+{"event": "build_done", "year": 2021, "horizon": 2050, "code": 0, "built": true, "nz": "2026-12-02T23:57:46+13:00"}
+{"event": "build_launch", "year": 2012, "horizon": 2030, "pid": 2217618, "nz": "2026-12-02T23:57:46+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e95-v1.0", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-02T23:58:46+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-vopt", "horizon": 2030, "attempt": 1, "pid": 2218102, "nz": "2026-12-02T23:58:46+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-vopt", "horizon": 2030, "attempt": 1, "code": 1, "solved": false, "nz": "2026-12-02T23:59:16+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-vopt", "horizon": 2030, "attempt": 2, "pid": 2218308, "nz": "2026-12-02T23:59:16+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-vopt", "horizon": 2030, "attempt": 2, "code": 1, "solved": false, "nz": "2026-12-02T23:59:46+13:00"}
+{"event": "solve_failed", "year": 2013, "variant": "e100-vopt", "horizon": 2030, "nz": "2026-12-02T23:59:46+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-autarky", "horizon": 2030, "attempt": 1, "pid": 2218678, "nz": "2026-12-02T23:59:46+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-autarky", "horizon": 2030, "attempt": 1, "code": 1, "solved": false, "nz": "2026-12-03T00:00:16+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-autarky", "horizon": 2030, "attempt": 2, "pid": 2219097, "nz": "2026-12-03T00:00:16+13:00"}
+{"event": "restart", "reason": "D1: gas plants and CO2 cap fixed; earlier solves discarded", "nz": "2026-12-03T00:04:38+13:00"}
+{"event": "start", "pid": 2220821, "stop": "2026-12-06T12:00:00+13:00", "nz": "2026-12-03T00:04:38+13:00"}
+{"event": "build_launch", "year": 2013, "horizon": 2040, "pid": 2220822, "nz": "2026-12-03T00:04:38+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e95-vopt", "horizon": 2030, "attempt": 1, "pid": 2220823, "nz": "2026-12-03T00:04:38+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e95-autarky", "horizon": 2030, "attempt": 1, "pid": 2220825, "nz": "2026-12-03T00:04:38+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e95-v1.0", "horizon": 2030, "attempt": 1, "pid": 2220826, "nz": "2026-12-03T00:04:38+13:00"}
+{"event": "build_done", "year": 2013, "horizon": 2040, "code": 0, "built": true, "nz": "2026-12-03T00:05:08+13:00"}
+{"event": "build_launch", "year": 2013, "horizon": 2050, "pid": 2221665, "nz": "2026-12-03T00:05:08+13:00"}
+{"event": "build_done", "year": 2013, "horizon": 2050, "code": 0, "built": true, "nz": "2026-12-03T00:05:38+13:00"}
+{"event": "build_launch", "year": 2021, "horizon": 2030, "pid": 2221892, "nz": "2026-12-03T00:05:38+13:00"}
+{"event": "build_done", "year": 2021, "horizon": 2030, "code": 0, "built": true, "nz": "2026-12-03T00:07:08+13:00"}
+{"event": "build_launch", "year": 2021, "horizon": 2040, "pid": 2222415, "nz": "2026-12-03T00:07:08+13:00"}
+{"event": "build_done", "year": 2021, "horizon": 2040, "code": 0, "built": true, "nz": "2026-12-03T00:07:38+13:00"}
+{"event": "build_launch", "year": 2021, "horizon": 2050, "pid": 2222632, "nz": "2026-12-03T00:07:38+13:00"}
+{"event": "build_done", "year": 2021, "horizon": 2050, "code": 0, "built": true, "nz": "2026-12-03T00:08:08+13:00"}
+{"event": "build_launch", "year": 2012, "horizon": 2030, "pid": 2222837, "nz": "2026-12-03T00:08:08+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e95-autarky", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T00:14:38+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e95-v1.09", "horizon": 2030, "attempt": 1, "pid": 2226183, "nz": "2026-12-03T00:14:38+13:00"}
+{"event": "build_done", "year": 2012, "horizon": 2030, "code": 0, "built": true, "nz": "2026-12-03T00:20:38+13:00"}
+{"event": "build_launch", "year": 2012, "horizon": 2040, "pid": 2229803, "nz": "2026-12-03T00:20:38+13:00"}
+{"event": "build_done", "year": 2012, "horizon": 2040, "code": 0, "built": true, "nz": "2026-12-03T00:21:08+13:00"}
+{"event": "build_launch", "year": 2012, "horizon": 2050, "pid": 2230052, "nz": "2026-12-03T00:21:08+13:00"}
+{"event": "build_done", "year": 2012, "horizon": 2050, "code": 0, "built": true, "nz": "2026-12-03T00:21:38+13:00"}
+{"event": "build_launch", "year": 2022, "horizon": 2030, "pid": 2230271, "nz": "2026-12-03T00:21:38+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e95-vopt", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T00:21:38+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e95-v1.5", "horizon": 2030, "attempt": 1, "pid": 2230272, "nz": "2026-12-03T00:21:38+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e95-v1.0", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T00:25:38+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-vopt", "horizon": 2030, "attempt": 1, "pid": 2232111, "nz": "2026-12-03T00:25:38+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e95-v1.09", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T00:35:08+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-autarky", "horizon": 2030, "attempt": 1, "pid": 2238772, "nz": "2026-12-03T00:35:08+13:00"}
+{"event": "build_done", "year": 2022, "horizon": 2030, "code": 0, "built": true, "nz": "2026-12-03T00:36:08+13:00"}
+{"event": "build_launch", "year": 2022, "horizon": 2040, "pid": 2239462, "nz": "2026-12-03T00:36:08+13:00"}
+{"event": "build_done", "year": 2022, "horizon": 2040, "code": 0, "built": true, "nz": "2026-12-03T00:36:38+13:00"}
+{"event": "build_launch", "year": 2022, "horizon": 2050, "pid": 2239796, "nz": "2026-12-03T00:36:38+13:00"}
+{"event": "build_done", "year": 2022, "horizon": 2050, "code": 0, "built": true, "nz": "2026-12-03T00:37:08+13:00"}
+{"event": "build_launch", "year": 2020, "horizon": 2030, "pid": 2240080, "nz": "2026-12-03T00:37:08+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e95-v1.5", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T00:38:08+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-lossless", "horizon": 2030, "attempt": 1, "pid": 2240623, "nz": "2026-12-03T00:38:08+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-vopt", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T00:40:08+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-mga10-wind", "horizon": 2030, "attempt": 1, "pid": 2241661, "nz": "2026-12-03T00:40:08+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-autarky", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T00:43:08+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-mga10-h2", "horizon": 2030, "attempt": 1, "pid": 2243154, "nz": "2026-12-03T00:43:08+13:00"}
+{"event": "build_done", "year": 2020, "horizon": 2030, "code": 0, "built": true, "nz": "2026-12-03T00:51:08+13:00"}
+{"event": "build_launch", "year": 2020, "horizon": 2040, "pid": 2248326, "nz": "2026-12-03T00:51:08+13:00"}
+{"event": "build_done", "year": 2020, "horizon": 2040, "code": 0, "built": true, "nz": "2026-12-03T00:51:38+13:00"}
+{"event": "build_launch", "year": 2020, "horizon": 2050, "pid": 2248547, "nz": "2026-12-03T00:51:38+13:00"}
+{"event": "build_done", "year": 2020, "horizon": 2050, "code": 0, "built": true, "nz": "2026-12-03T00:52:08+13:00"}
+{"event": "build_launch", "year": 2010, "horizon": 2030, "pid": 2248779, "nz": "2026-12-03T00:52:08+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-lossless", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T00:52:08+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-mga10-grid", "horizon": 2030, "attempt": 1, "pid": 2248780, "nz": "2026-12-03T00:52:08+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-mga10-h2", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T00:55:08+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-mga10-battery", "horizon": 2030, "attempt": 1, "pid": 2250396, "nz": "2026-12-03T00:55:08+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-mga10-grid", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T01:05:38+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e95-vopt", "horizon": 2040, "attempt": 1, "pid": 2256322, "nz": "2026-12-03T01:05:38+13:00"}
+{"event": "build_done", "year": 2010, "horizon": 2030, "code": 0, "built": true, "nz": "2026-12-03T01:06:38+13:00"}
+{"event": "build_launch", "year": 2010, "horizon": 2040, "pid": 2256883, "nz": "2026-12-03T01:06:38+13:00"}
+{"event": "build_done", "year": 2010, "horizon": 2040, "code": 0, "built": true, "nz": "2026-12-03T01:07:08+13:00"}
+{"event": "build_launch", "year": 2010, "horizon": 2050, "pid": 2257116, "nz": "2026-12-03T01:07:08+13:00"}
+{"event": "build_done", "year": 2010, "horizon": 2050, "code": 0, "built": true, "nz": "2026-12-03T01:07:38+13:00"}
+{"event": "build_launch", "year": 2023, "horizon": 2030, "pid": 2257340, "nz": "2026-12-03T01:07:38+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-mga10-wind", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T01:09:38+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e95-autarky", "horizon": 2040, "attempt": 1, "pid": 2258156, "nz": "2026-12-03T01:09:38+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e95-autarky", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T01:19:08+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e95-v1.0", "horizon": 2040, "attempt": 1, "pid": 2263811, "nz": "2026-12-03T01:19:08+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e95-vopt", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T01:21:08+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e95-v1.09", "horizon": 2040, "attempt": 1, "pid": 2264654, "nz": "2026-12-03T01:21:08+13:00"}
+{"event": "build_done", "year": 2023, "horizon": 2030, "code": 0, "built": true, "nz": "2026-12-03T01:21:38+13:00"}
+{"event": "build_launch", "year": 2023, "horizon": 2040, "pid": 2265031, "nz": "2026-12-03T01:21:38+13:00"}
+{"event": "build_done", "year": 2023, "horizon": 2040, "code": 0, "built": true, "nz": "2026-12-03T01:22:08+13:00"}
+{"event": "build_launch", "year": 2023, "horizon": 2050, "pid": 2265263, "nz": "2026-12-03T01:22:08+13:00"}
+{"event": "build_done", "year": 2023, "horizon": 2050, "code": 0, "built": true, "nz": "2026-12-03T01:22:38+13:00"}
+{"event": "build_launch", "year": 2024, "horizon": 2030, "pid": 2265491, "nz": "2026-12-03T01:22:38+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-mga10-battery", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T01:25:38+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e95-v1.5", "horizon": 2040, "attempt": 1, "pid": 2267271, "nz": "2026-12-03T01:25:38+13:00"}
+{"event": "build_done", "year": 2024, "horizon": 2030, "code": 1, "built": false, "nz": "2026-12-03T01:26:38+13:00"}
+{"event": "build_launch", "year": 2024, "horizon": 2030, "pid": 2267815, "nz": "2026-12-03T01:26:38+13:00"}
+{"event": "build_done", "year": 2024, "horizon": 2030, "code": 1, "built": false, "nz": "2026-12-03T01:27:08+13:00"}
+{"event": "build_failed", "year": 2024, "horizon": 2030, "solves_dropped": 15, "nz": "2026-12-03T01:27:08+13:00"}
+{"event": "build_launch", "year": 2024, "horizon": 2040, "pid": 2268023, "nz": "2026-12-03T01:27:08+13:00"}
+{"event": "build_done", "year": 2024, "horizon": 2040, "code": 1, "built": false, "nz": "2026-12-03T01:27:38+13:00"}
+{"event": "build_launch", "year": 2024, "horizon": 2040, "pid": 2268246, "nz": "2026-12-03T01:27:38+13:00"}
+{"event": "build_done", "year": 2024, "horizon": 2040, "code": 1, "built": false, "nz": "2026-12-03T01:28:38+13:00"}
+{"event": "build_failed", "year": 2024, "horizon": 2040, "solves_dropped": 15, "nz": "2026-12-03T01:28:38+13:00"}
+{"event": "build_launch", "year": 2024, "horizon": 2050, "pid": 2268649, "nz": "2026-12-03T01:28:38+13:00"}
+{"event": "build_done", "year": 2024, "horizon": 2050, "code": 1, "built": false, "nz": "2026-12-03T01:29:08+13:00"}
+{"event": "build_launch", "year": 2024, "horizon": 2050, "pid": 2268902, "nz": "2026-12-03T01:29:08+13:00"}
+{"event": "build_done", "year": 2024, "horizon": 2050, "code": 1, "built": false, "nz": "2026-12-03T01:30:08+13:00"}
+{"event": "build_failed", "year": 2024, "horizon": 2050, "solves_dropped": 15, "nz": "2026-12-03T01:30:08+13:00"}
+{"event": "build_launch", "year": 2019, "horizon": 2030, "pid": 2269281, "nz": "2026-12-03T01:30:08+13:00"}
+{"event": "restart", "reason": "D2: 2024 load without synthetic supplement (synthetic data ends 2023); running solves and build adopted", "nz": "2026-12-03T01:30:24+13:00"}
+{"event": "start", "pid": 2269479, "stop": "2026-12-06T12:00:00+13:00", "nz": "2026-12-03T01:30:24+13:00"}
+{"event": "solve_adopted", "year": 2013, "variant": "e95-v1.0", "horizon": 2040, "attempt": 1, "pid": 2263811, "nz": "2026-12-03T01:30:24+13:00"}
+{"event": "solve_adopted", "year": 2013, "variant": "e95-v1.09", "horizon": 2040, "attempt": 1, "pid": 2264654, "nz": "2026-12-03T01:30:24+13:00"}
+{"event": "solve_adopted", "year": 2013, "variant": "e95-v1.5", "horizon": 2040, "attempt": 1, "pid": 2267271, "nz": "2026-12-03T01:30:24+13:00"}
+{"event": "build_adopted", "year": 2019, "horizon": 2030, "pid": 2269281, "nz": "2026-12-03T01:30:24+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e95-v1.09", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T01:38:24+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-vopt", "horizon": 2040, "attempt": 1, "pid": 2273510, "nz": "2026-12-03T01:38:24+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e95-v1.0", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T01:39:24+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-autarky", "horizon": 2040, "attempt": 1, "pid": 2274701, "nz": "2026-12-03T01:39:24+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e95-v1.5", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T01:40:54+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-lossless", "horizon": 2040, "attempt": 1, "pid": 2276246, "nz": "2026-12-03T01:40:54+13:00"}
+{"event": "build_done", "year": 2019, "horizon": 2030, "code": 0, "built": true, "nz": "2026-12-03T01:44:54+13:00"}
+{"event": "build_launch", "year": 2024, "horizon": 2030, "pid": 2278112, "nz": "2026-12-03T01:44:54+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-autarky", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T01:48:24+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e95-vopt", "horizon": 2050, "attempt": 1, "pid": 2279573, "nz": "2026-12-03T01:48:24+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-vopt", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T01:53:54+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-mga10-wind", "horizon": 2040, "attempt": 1, "pid": 2284137, "nz": "2026-12-03T01:53:54+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-lossless", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T01:54:54+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-mga10-h2", "horizon": 2040, "attempt": 1, "pid": 2284693, "nz": "2026-12-03T01:54:54+13:00"}
+{"event": "build_done", "year": 2024, "horizon": 2030, "code": 0, "built": true, "nz": "2026-12-03T01:55:54+13:00"}
+{"event": "build_launch", "year": 2024, "horizon": 2040, "pid": 2285335, "nz": "2026-12-03T01:55:54+13:00"}
+{"event": "build_done", "year": 2024, "horizon": 2040, "code": 0, "built": true, "nz": "2026-12-03T01:56:24+13:00"}
+{"event": "build_launch", "year": 2024, "horizon": 2050, "pid": 2285563, "nz": "2026-12-03T01:56:24+13:00"}
+{"event": "build_done", "year": 2024, "horizon": 2050, "code": 0, "built": true, "nz": "2026-12-03T01:56:54+13:00"}
+{"event": "build_launch", "year": 2019, "horizon": 2040, "pid": 2285763, "nz": "2026-12-03T01:56:54+13:00"}
+{"event": "build_done", "year": 2019, "horizon": 2040, "code": 0, "built": true, "nz": "2026-12-03T01:57:24+13:00"}
+{"event": "build_launch", "year": 2019, "horizon": 2050, "pid": 2285996, "nz": "2026-12-03T01:57:24+13:00"}
+{"event": "build_done", "year": 2019, "horizon": 2050, "code": 0, "built": true, "nz": "2026-12-03T01:57:54+13:00"}
+{"event": "build_launch", "year": 2009, "horizon": 2030, "pid": 2286221, "nz": "2026-12-03T01:57:54+13:00"}
+{"event": "build_done", "year": 2009, "horizon": 2030, "code": 1, "built": false, "nz": "2026-12-03T02:01:54+13:00"}
+{"event": "build_launch", "year": 2009, "horizon": 2030, "pid": 2287754, "nz": "2026-12-03T02:01:54+13:00"}
+{"event": "build_done", "year": 2009, "horizon": 2030, "code": 1, "built": false, "nz": "2026-12-03T02:02:24+13:00"}
+{"event": "build_failed", "year": 2009, "horizon": 2030, "solves_dropped": 15, "nz": "2026-12-03T02:02:24+13:00"}
+{"event": "build_launch", "year": 2009, "horizon": 2040, "pid": 2287950, "nz": "2026-12-03T02:02:24+13:00"}
+{"event": "build_done", "year": 2009, "horizon": 2040, "code": 1, "built": false, "nz": "2026-12-03T02:02:54+13:00"}
+{"event": "build_launch", "year": 2009, "horizon": 2040, "pid": 2288201, "nz": "2026-12-03T02:02:54+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e95-vopt", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T02:02:54+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-mga10-grid", "horizon": 2040, "attempt": 1, "pid": 2288203, "nz": "2026-12-03T02:02:54+13:00"}
+{"event": "build_done", "year": 2009, "horizon": 2040, "code": 1, "built": false, "nz": "2026-12-03T02:03:24+13:00"}
+{"event": "build_failed", "year": 2009, "horizon": 2040, "solves_dropped": 15, "nz": "2026-12-03T02:03:24+13:00"}
+{"event": "build_launch", "year": 2009, "horizon": 2050, "pid": 2288601, "nz": "2026-12-03T02:03:24+13:00"}
+{"event": "build_done", "year": 2009, "horizon": 2050, "code": 1, "built": false, "nz": "2026-12-03T02:03:54+13:00"}
+{"event": "build_launch", "year": 2009, "horizon": 2050, "pid": 2288883, "nz": "2026-12-03T02:03:54+13:00"}
+{"event": "build_done", "year": 2009, "horizon": 2050, "code": 1, "built": false, "nz": "2026-12-03T02:04:54+13:00"}
+{"event": "build_failed", "year": 2009, "horizon": 2050, "solves_dropped": 15, "nz": "2026-12-03T02:04:54+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-mga10-h2", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T02:06:24+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-mga10-battery", "horizon": 2040, "attempt": 1, "pid": 2289767, "nz": "2026-12-03T02:06:24+13:00"}
+{"event": "restart", "reason": "D4: 2009 load (patch 0002, Kosovo fill); running solves adopted", "nz": "2026-12-03T02:07:57+13:00"}
+{"event": "start", "pid": 2290548, "stop": "2026-12-06T12:00:00+13:00", "nz": "2026-12-03T02:07:57+13:00"}
+{"event": "solve_adopted", "year": 2013, "variant": "e100-mga10-wind", "horizon": 2040, "attempt": 1, "pid": 2284137, "nz": "2026-12-03T02:07:57+13:00"}
+{"event": "solve_adopted", "year": 2013, "variant": "e100-mga10-grid", "horizon": 2040, "attempt": 1, "pid": 2288203, "nz": "2026-12-03T02:07:57+13:00"}
+{"event": "solve_adopted", "year": 2013, "variant": "e100-mga10-battery", "horizon": 2040, "attempt": 1, "pid": 2289767, "nz": "2026-12-03T02:07:57+13:00"}
+{"event": "build_launch", "year": 2009, "horizon": 2030, "pid": 2290549, "nz": "2026-12-03T02:07:57+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-mga10-grid", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T02:12:27+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e95-autarky", "horizon": 2050, "attempt": 1, "pid": 2292835, "nz": "2026-12-03T02:12:27+13:00"}
+{"event": "build_done", "year": 2009, "horizon": 2030, "code": 0, "built": true, "nz": "2026-12-03T02:18:57+13:00"}
+{"event": "build_launch", "year": 2009, "horizon": 2040, "pid": 2296867, "nz": "2026-12-03T02:18:57+13:00"}
+{"event": "build_done", "year": 2009, "horizon": 2040, "code": 0, "built": true, "nz": "2026-12-03T02:19:27+13:00"}
+{"event": "build_launch", "year": 2009, "horizon": 2050, "pid": 2297078, "nz": "2026-12-03T02:19:27+13:00"}
+{"event": "build_done", "year": 2009, "horizon": 2050, "code": 0, "built": true, "nz": "2026-12-03T02:20:27+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e95-autarky", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T02:22:57+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e95-v1.0", "horizon": 2050, "attempt": 1, "pid": 2298028, "nz": "2026-12-03T02:22:57+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-mga10-battery", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T02:28:57+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e95-v1.09", "horizon": 2050, "attempt": 1, "pid": 2299727, "nz": "2026-12-03T02:28:57+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-mga10-wind", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T02:38:27+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e95-v1.5", "horizon": 2050, "attempt": 1, "pid": 2302523, "nz": "2026-12-03T02:38:27+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e95-v1.0", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T02:40:27+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-vopt", "horizon": 2050, "attempt": 1, "pid": 2303223, "nz": "2026-12-03T02:40:27+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e95-v1.09", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T02:44:27+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-autarky", "horizon": 2050, "attempt": 1, "pid": 2304413, "nz": "2026-12-03T02:44:27+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-autarky", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T02:53:27+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-lossless", "horizon": 2050, "attempt": 1, "pid": 2306869, "nz": "2026-12-03T02:53:27+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e95-v1.5", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T02:54:27+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-vopt", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T02:54:27+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-mga10-wind", "horizon": 2050, "attempt": 1, "pid": 2307315, "nz": "2026-12-03T02:54:27+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-mga10-h2", "horizon": 2050, "attempt": 1, "pid": 2307316, "nz": "2026-12-03T02:54:27+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-lossless", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T03:05:27+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-mga10-grid", "horizon": 2050, "attempt": 1, "pid": 2310481, "nz": "2026-12-03T03:05:27+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-mga10-h2", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T03:06:57+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-mga10-battery", "horizon": 2050, "attempt": 1, "pid": 2311055, "nz": "2026-12-03T03:06:57+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-mga10-grid", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T03:15:57+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e95-vopt", "horizon": 2030, "attempt": 1, "pid": 2313481, "nz": "2026-12-03T03:15:57+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-mga10-battery", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T03:26:57+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e95-autarky", "horizon": 2030, "attempt": 1, "pid": 2316415, "nz": "2026-12-03T03:26:57+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e95-vopt", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T03:30:57+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e95-v1.0", "horizon": 2030, "attempt": 1, "pid": 2317616, "nz": "2026-12-03T03:30:57+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e95-autarky", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T03:36:57+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e95-v1.09", "horizon": 2030, "attempt": 1, "pid": 2319315, "nz": "2026-12-03T03:36:57+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-mga10-wind", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T03:43:27+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e95-v1.5", "horizon": 2030, "attempt": 1, "pid": 2321104, "nz": "2026-12-03T03:43:27+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e95-v1.0", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T03:49:57+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-vopt", "horizon": 2030, "attempt": 1, "pid": 2322938, "nz": "2026-12-03T03:49:57+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e95-v1.09", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T03:53:27+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-autarky", "horizon": 2030, "attempt": 1, "pid": 2324012, "nz": "2026-12-03T03:53:27+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e95-v1.5", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T03:58:27+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-lossless", "horizon": 2030, "attempt": 1, "pid": 2325466, "nz": "2026-12-03T03:58:27+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-autarky", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T04:02:27+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e95-vopt", "horizon": 2040, "attempt": 1, "pid": 2326652, "nz": "2026-12-03T04:02:27+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-vopt", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T04:04:57+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-mga10-wind", "horizon": 2030, "attempt": 1, "pid": 2327495, "nz": "2026-12-03T04:04:57+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-lossless", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T04:11:57+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-mga10-h2", "horizon": 2030, "attempt": 1, "pid": 2329439, "nz": "2026-12-03T04:11:57+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e95-vopt", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T04:15:57+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-mga10-grid", "horizon": 2030, "attempt": 1, "pid": 2330645, "nz": "2026-12-03T04:15:57+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-mga10-h2", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T04:25:27+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-mga10-battery", "horizon": 2030, "attempt": 1, "pid": 2333194, "nz": "2026-12-03T04:25:27+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-mga10-grid", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T04:25:57+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e95-autarky", "horizon": 2040, "attempt": 1, "pid": 2333511, "nz": "2026-12-03T04:25:57+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e95-autarky", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T04:36:27+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e95-v1.0", "horizon": 2040, "attempt": 1, "pid": 2336399, "nz": "2026-12-03T04:36:27+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-mga10-battery", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T04:40:57+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e95-v1.09", "horizon": 2040, "attempt": 1, "pid": 2337706, "nz": "2026-12-03T04:40:57+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e95-v1.0", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T04:55:27+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e95-v1.5", "horizon": 2040, "attempt": 1, "pid": 2341550, "nz": "2026-12-03T04:55:27+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-mga10-wind", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T04:56:27+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-vopt", "horizon": 2040, "attempt": 1, "pid": 2342067, "nz": "2026-12-03T04:56:27+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e95-v1.09", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T04:57:57+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-autarky", "horizon": 2040, "attempt": 1, "pid": 2342637, "nz": "2026-12-03T04:57:57+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-autarky", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T05:05:57+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-lossless", "horizon": 2040, "attempt": 1, "pid": 2344834, "nz": "2026-12-03T05:05:57+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e95-v1.5", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T05:09:57+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e95-vopt", "horizon": 2050, "attempt": 1, "pid": 2346027, "nz": "2026-12-03T05:09:57+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-vopt", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T05:12:57+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-mga10-wind", "horizon": 2040, "attempt": 1, "pid": 2346987, "nz": "2026-12-03T05:12:57+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-lossless", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T05:18:27+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-mga10-h2", "horizon": 2040, "attempt": 1, "pid": 2348588, "nz": "2026-12-03T05:18:27+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e95-vopt", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T05:24:27+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-mga10-grid", "horizon": 2040, "attempt": 1, "pid": 2350283, "nz": "2026-12-03T05:24:27+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-mga10-h2", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T05:29:57+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-mga10-battery", "horizon": 2040, "attempt": 1, "pid": 2351854, "nz": "2026-12-03T05:29:57+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-mga10-grid", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T05:34:27+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e95-autarky", "horizon": 2050, "attempt": 1, "pid": 2353187, "nz": "2026-12-03T05:34:27+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-mga10-wind", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T05:39:57+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e95-v1.0", "horizon": 2050, "attempt": 1, "pid": 2354748, "nz": "2026-12-03T05:39:57+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e95-autarky", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T05:45:27+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e95-v1.09", "horizon": 2050, "attempt": 1, "pid": 2356312, "nz": "2026-12-03T05:45:27+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e95-v1.0", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T06:00:57+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e95-v1.5", "horizon": 2050, "attempt": 1, "pid": 2360402, "nz": "2026-12-03T06:00:57+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-mga10-battery", "horizon": 2040, "attempt": 1, "code": 1, "solved": false, "nz": "2026-12-03T06:02:27+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-mga10-battery", "horizon": 2040, "attempt": 2, "pid": 2360967, "nz": "2026-12-03T06:02:27+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e95-v1.09", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T06:03:27+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-vopt", "horizon": 2050, "attempt": 1, "pid": 2361431, "nz": "2026-12-03T06:03:27+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e95-v1.5", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T06:15:27+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-autarky", "horizon": 2050, "attempt": 1, "pid": 2364590, "nz": "2026-12-03T06:15:27+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-vopt", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T06:19:27+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-lossless", "horizon": 2050, "attempt": 1, "pid": 2365815, "nz": "2026-12-03T06:19:27+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-autarky", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T06:24:57+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-mga10-wind", "horizon": 2050, "attempt": 1, "pid": 2367361, "nz": "2026-12-03T06:24:57+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-lossless", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T06:31:27+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-mga10-h2", "horizon": 2050, "attempt": 1, "pid": 2369233, "nz": "2026-12-03T06:31:27+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-mga10-h2", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T06:41:27+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-mga10-grid", "horizon": 2050, "attempt": 1, "pid": 2371927, "nz": "2026-12-03T06:41:27+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-mga10-grid", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T06:52:27+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-mga10-battery", "horizon": 2050, "attempt": 1, "pid": 2375536, "nz": "2026-12-03T06:52:27+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-mga10-wind", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T07:18:57+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e95-vopt", "horizon": 2030, "attempt": 1, "pid": 2382338, "nz": "2026-12-03T07:18:57+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-mga10-battery", "horizon": 2050, "attempt": 1, "code": 1, "solved": false, "nz": "2026-12-03T07:24:27+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-mga10-battery", "horizon": 2050, "attempt": 2, "pid": 2383906, "nz": "2026-12-03T07:24:27+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e95-vopt", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T07:33:27+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e95-autarky", "horizon": 2030, "attempt": 1, "pid": 2386428, "nz": "2026-12-03T07:33:27+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e95-autarky", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T07:43:57+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e95-v1.0", "horizon": 2030, "attempt": 1, "pid": 2389201, "nz": "2026-12-03T07:43:57+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e95-v1.0", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T08:03:57+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e95-v1.09", "horizon": 2030, "attempt": 1, "pid": 2394388, "nz": "2026-12-03T08:03:57+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-mga10-battery", "horizon": 2040, "attempt": 2, "code": 0, "solved": true, "nz": "2026-12-03T08:04:27+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e95-v1.5", "horizon": 2030, "attempt": 1, "pid": 2394708, "nz": "2026-12-03T08:04:27+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e95-v1.09", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T08:19:57+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e100-vopt", "horizon": 2030, "attempt": 1, "pid": 2398777, "nz": "2026-12-03T08:19:57+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e95-v1.5", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T08:20:27+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e100-autarky", "horizon": 2030, "attempt": 1, "pid": 2399112, "nz": "2026-12-03T08:20:27+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e100-autarky", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T08:29:57+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e100-lossless", "horizon": 2030, "attempt": 1, "pid": 2401646, "nz": "2026-12-03T08:29:57+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e100-vopt", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T08:39:57+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e100-mga10-wind", "horizon": 2030, "attempt": 1, "pid": 2404272, "nz": "2026-12-03T08:39:57+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e100-lossless", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T08:44:27+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e100-mga10-h2", "horizon": 2030, "attempt": 1, "pid": 2405598, "nz": "2026-12-03T08:44:27+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e100-mga10-h2", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T08:55:27+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e100-mga10-grid", "horizon": 2030, "attempt": 1, "pid": 2408554, "nz": "2026-12-03T08:55:27+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e100-mga10-grid", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T09:07:27+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e100-mga10-battery", "horizon": 2030, "attempt": 1, "pid": 2411817, "nz": "2026-12-03T09:07:27+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-mga10-battery", "horizon": 2050, "attempt": 2, "code": 0, "solved": true, "nz": "2026-12-03T09:27:27+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e95-vopt", "horizon": 2040, "attempt": 1, "pid": 2416892, "nz": "2026-12-03T09:27:27+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e95-vopt", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T09:41:57+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e95-autarky", "horizon": 2040, "attempt": 1, "pid": 2420609, "nz": "2026-12-03T09:41:57+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e100-mga10-wind", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T09:44:57+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e95-v1.0", "horizon": 2040, "attempt": 1, "pid": 2421540, "nz": "2026-12-03T09:44:57+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e100-mga10-battery", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T09:46:27+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e95-v1.09", "horizon": 2040, "attempt": 1, "pid": 2422112, "nz": "2026-12-03T09:46:27+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e95-autarky", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T09:50:27+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e95-v1.5", "horizon": 2040, "attempt": 1, "pid": 2423340, "nz": "2026-12-03T09:50:27+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e95-v1.09", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T10:02:57+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e100-vopt", "horizon": 2040, "attempt": 1, "pid": 2427216, "nz": "2026-12-03T10:02:57+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e95-v1.0", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T10:03:27+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e100-autarky", "horizon": 2040, "attempt": 1, "pid": 2427556, "nz": "2026-12-03T10:03:27+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e95-v1.5", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T10:06:27+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e100-lossless", "horizon": 2040, "attempt": 1, "pid": 2428616, "nz": "2026-12-03T10:06:27+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e100-autarky", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T10:11:57+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e95-vopt", "horizon": 2050, "attempt": 1, "pid": 2430331, "nz": "2026-12-03T10:11:57+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e100-lossless", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T10:18:27+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e95-autarky", "horizon": 2050, "attempt": 1, "pid": 2432383, "nz": "2026-12-03T10:18:27+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e100-vopt", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T10:18:57+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e100-mga10-wind", "horizon": 2040, "attempt": 1, "pid": 2432730, "nz": "2026-12-03T10:18:57+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e95-vopt", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T10:25:27+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e100-mga10-h2", "horizon": 2040, "attempt": 1, "pid": 2434741, "nz": "2026-12-03T10:25:27+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e95-autarky", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T10:27:27+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e100-mga10-grid", "horizon": 2040, "attempt": 1, "pid": 2435529, "nz": "2026-12-03T10:27:27+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e100-mga10-wind", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T10:32:57+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e100-mga10-battery", "horizon": 2040, "attempt": 1, "pid": 2437270, "nz": "2026-12-03T10:32:57+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e100-mga10-h2", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T10:34:27+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e95-v1.0", "horizon": 2050, "attempt": 1, "pid": 2437912, "nz": "2026-12-03T10:34:27+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e100-mga10-grid", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T10:35:57+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e95-v1.09", "horizon": 2050, "attempt": 1, "pid": 2438520, "nz": "2026-12-03T10:35:57+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e95-v1.09", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T10:53:27+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e95-v1.5", "horizon": 2050, "attempt": 1, "pid": 2443601, "nz": "2026-12-03T10:53:27+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e95-v1.0", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T10:54:57+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e100-vopt", "horizon": 2050, "attempt": 1, "pid": 2444219, "nz": "2026-12-03T10:54:57+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e95-v1.5", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T11:08:57+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e100-vopt", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T11:08:57+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e100-autarky", "horizon": 2050, "attempt": 1, "pid": 2448459, "nz": "2026-12-03T11:08:57+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e100-lossless", "horizon": 2050, "attempt": 1, "pid": 2448460, "nz": "2026-12-03T11:08:57+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e100-autarky", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T11:18:27+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e100-mga10-wind", "horizon": 2050, "attempt": 1, "pid": 2451536, "nz": "2026-12-03T11:18:27+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e100-mga10-battery", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T11:20:57+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e100-mga10-h2", "horizon": 2050, "attempt": 1, "pid": 2452435, "nz": "2026-12-03T11:20:57+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e100-lossless", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T11:23:27+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e100-mga10-grid", "horizon": 2050, "attempt": 1, "pid": 2453348, "nz": "2026-12-03T11:23:27+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e100-mga10-h2", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T11:30:57+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e100-mga10-battery", "horizon": 2050, "attempt": 1, "pid": 2455654, "nz": "2026-12-03T11:30:57+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e100-mga10-grid", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T11:32:57+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e95-vopt", "horizon": 2030, "attempt": 1, "pid": 2456427, "nz": "2026-12-03T11:32:57+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e95-vopt", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T11:46:57+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e95-autarky", "horizon": 2030, "attempt": 1, "pid": 2460538, "nz": "2026-12-03T11:46:57+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e95-autarky", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T11:54:57+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e95-v1.0", "horizon": 2030, "attempt": 1, "pid": 2463041, "nz": "2026-12-03T11:54:57+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e100-mga10-wind", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T11:56:57+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e95-v1.09", "horizon": 2030, "attempt": 1, "pid": 2463820, "nz": "2026-12-03T11:56:57+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e95-v1.09", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T12:14:27+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e95-v1.5", "horizon": 2030, "attempt": 1, "pid": 2468887, "nz": "2026-12-03T12:14:27+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e95-v1.0", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T12:14:57+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e100-vopt", "horizon": 2030, "attempt": 1, "pid": 2469222, "nz": "2026-12-03T12:14:57+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e100-mga10-battery", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T12:18:27+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e100-autarky", "horizon": 2030, "attempt": 1, "pid": 2470421, "nz": "2026-12-03T12:18:27+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e100-autarky", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T12:27:27+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e100-lossless", "horizon": 2030, "attempt": 1, "pid": 2473108, "nz": "2026-12-03T12:27:27+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e100-vopt", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T12:27:57+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e100-mga10-wind", "horizon": 2030, "attempt": 1, "pid": 2473442, "nz": "2026-12-03T12:27:57+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e95-v1.5", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T12:28:57+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e100-mga10-h2", "horizon": 2030, "attempt": 1, "pid": 2473953, "nz": "2026-12-03T12:28:57+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e100-lossless", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T12:43:27+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e100-mga10-grid", "horizon": 2030, "attempt": 1, "pid": 2478177, "nz": "2026-12-03T12:43:27+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e100-mga10-grid", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T12:56:57+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e100-mga10-battery", "horizon": 2030, "attempt": 1, "pid": 2482194, "nz": "2026-12-03T12:56:57+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e100-mga10-h2", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T13:03:27+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e95-vopt", "horizon": 2040, "attempt": 1, "pid": 2484389, "nz": "2026-12-03T13:03:27+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e100-mga10-battery", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T13:10:57+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e95-autarky", "horizon": 2040, "attempt": 1, "pid": 2486755, "nz": "2026-12-03T13:10:57+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e95-vopt", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T13:15:57+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e95-v1.0", "horizon": 2040, "attempt": 1, "pid": 2488350, "nz": "2026-12-03T13:15:57+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e100-mga10-wind", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T13:19:27+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e95-v1.09", "horizon": 2040, "attempt": 1, "pid": 2489557, "nz": "2026-12-03T13:19:27+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e95-autarky", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T13:20:27+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e95-v1.5", "horizon": 2040, "attempt": 1, "pid": 2490040, "nz": "2026-12-03T13:20:27+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e95-v1.0", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T13:31:57+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e100-vopt", "horizon": 2040, "attempt": 1, "pid": 2493982, "nz": "2026-12-03T13:31:57+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e95-v1.5", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T13:34:57+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e100-autarky", "horizon": 2040, "attempt": 1, "pid": 2495066, "nz": "2026-12-03T13:34:57+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e95-v1.09", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T13:35:57+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e100-lossless", "horizon": 2040, "attempt": 1, "pid": 2495567, "nz": "2026-12-03T13:35:57+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e100-autarky", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T13:43:27+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e95-vopt", "horizon": 2050, "attempt": 1, "pid": 2497954, "nz": "2026-12-03T13:43:27+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e100-vopt", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T13:47:57+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e100-mga10-wind", "horizon": 2040, "attempt": 1, "pid": 2499463, "nz": "2026-12-03T13:47:57+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e100-lossless", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T13:48:57+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e100-mga10-h2", "horizon": 2040, "attempt": 1, "pid": 2499961, "nz": "2026-12-03T13:48:57+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e95-vopt", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T13:57:27+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e100-mga10-grid", "horizon": 2040, "attempt": 1, "pid": 2502669, "nz": "2026-12-03T13:57:27+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e100-mga10-grid", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T14:06:27+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e100-mga10-battery", "horizon": 2040, "attempt": 1, "pid": 2505446, "nz": "2026-12-03T14:06:27+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e100-mga10-battery", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T14:29:27+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e95-autarky", "horizon": 2050, "attempt": 1, "pid": 2512172, "nz": "2026-12-03T14:29:27+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e100-mga10-wind", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T14:33:57+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e95-v1.0", "horizon": 2050, "attempt": 1, "pid": 2513632, "nz": "2026-12-03T14:33:57+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e100-mga10-h2", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T14:37:57+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e95-v1.09", "horizon": 2050, "attempt": 1, "pid": 2514954, "nz": "2026-12-03T14:37:57+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e95-autarky", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T14:38:27+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e95-v1.5", "horizon": 2050, "attempt": 1, "pid": 2515295, "nz": "2026-12-03T14:38:27+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e95-v1.0", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T14:52:57+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e95-v1.5", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T14:52:57+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e100-vopt", "horizon": 2050, "attempt": 1, "pid": 2519575, "nz": "2026-12-03T14:52:57+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e100-autarky", "horizon": 2050, "attempt": 1, "pid": 2519576, "nz": "2026-12-03T14:52:57+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e95-v1.09", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T14:53:57+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e100-lossless", "horizon": 2050, "attempt": 1, "pid": 2520251, "nz": "2026-12-03T14:53:57+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e100-autarky", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T15:00:57+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e95-vopt", "horizon": 2030, "attempt": 1, "pid": 2522505, "nz": "2026-12-03T15:00:57+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e100-lossless", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T15:06:57+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e95-autarky", "horizon": 2030, "attempt": 1, "pid": 2524362, "nz": "2026-12-03T15:06:57+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e100-vopt", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T15:07:57+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e100-mga10-wind", "horizon": 2050, "attempt": 1, "pid": 2524815, "nz": "2026-12-03T15:07:57+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e95-vopt", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T15:15:57+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e100-mga10-h2", "horizon": 2050, "attempt": 1, "pid": 2527258, "nz": "2026-12-03T15:15:57+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e95-autarky", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T15:16:27+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e100-mga10-grid", "horizon": 2050, "attempt": 1, "pid": 2527610, "nz": "2026-12-03T15:16:27+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e100-mga10-grid", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T15:26:57+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e100-mga10-battery", "horizon": 2050, "attempt": 1, "pid": 2530730, "nz": "2026-12-03T15:26:57+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e100-mga10-battery", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T15:55:27+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e95-v1.0", "horizon": 2030, "attempt": 1, "pid": 2538970, "nz": "2026-12-03T15:55:27+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e100-mga10-wind", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T15:57:27+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e95-v1.09", "horizon": 2030, "attempt": 1, "pid": 2539802, "nz": "2026-12-03T15:57:27+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e95-v1.0", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T16:11:57+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e95-v1.5", "horizon": 2030, "attempt": 1, "pid": 2544046, "nz": "2026-12-03T16:11:57+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e100-mga10-h2", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T16:12:57+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-vopt", "horizon": 2030, "attempt": 1, "pid": 2544527, "nz": "2026-12-03T16:12:57+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e95-v1.09", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T16:15:27+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-autarky", "horizon": 2030, "attempt": 1, "pid": 2545443, "nz": "2026-12-03T16:15:27+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-autarky", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T16:23:57+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-lossless", "horizon": 2030, "attempt": 1, "pid": 2547987, "nz": "2026-12-03T16:23:58+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e95-v1.5", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T16:26:58+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e95-vopt", "horizon": 2040, "attempt": 1, "pid": 2549018, "nz": "2026-12-03T16:26:58+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-vopt", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T16:28:58+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-mga10-wind", "horizon": 2030, "attempt": 1, "pid": 2549854, "nz": "2026-12-03T16:28:58+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-lossless", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T16:37:58+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-mga10-h2", "horizon": 2030, "attempt": 1, "pid": 2552568, "nz": "2026-12-03T16:37:58+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e95-vopt", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T16:40:58+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-mga10-grid", "horizon": 2030, "attempt": 1, "pid": 2553623, "nz": "2026-12-03T16:40:58+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-mga10-grid", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T16:54:28+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-mga10-battery", "horizon": 2030, "attempt": 1, "pid": 2557554, "nz": "2026-12-03T16:54:28+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-mga10-h2", "horizon": 2030, "attempt": 1, "code": 1, "solved": false, "nz": "2026-12-03T17:13:28+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-mga10-h2", "horizon": 2030, "attempt": 2, "pid": 2563481, "nz": "2026-12-03T17:13:28+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-mga10-wind", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T17:33:58+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e95-autarky", "horizon": 2040, "attempt": 1, "pid": 2569701, "nz": "2026-12-03T17:33:58+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e95-autarky", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T17:46:58+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e95-v1.0", "horizon": 2040, "attempt": 1, "pid": 2573767, "nz": "2026-12-03T17:46:58+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-mga10-battery", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T17:47:28+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e95-v1.09", "horizon": 2040, "attempt": 1, "pid": 2574114, "nz": "2026-12-03T17:47:28+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e95-v1.09", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T18:04:28+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e95-v1.5", "horizon": 2040, "attempt": 1, "pid": 2579144, "nz": "2026-12-03T18:04:28+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e95-v1.0", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T18:05:58+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-vopt", "horizon": 2040, "attempt": 1, "pid": 2579768, "nz": "2026-12-03T18:05:58+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e95-v1.5", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T18:18:58+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-autarky", "horizon": 2040, "attempt": 1, "pid": 2583603, "nz": "2026-12-03T18:18:58+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-vopt", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T18:22:28+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-lossless", "horizon": 2040, "attempt": 1, "pid": 2584783, "nz": "2026-12-03T18:22:28+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-autarky", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T18:27:58+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-mga10-wind", "horizon": 2040, "attempt": 1, "pid": 2586566, "nz": "2026-12-03T18:27:58+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-lossless", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T18:35:28+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-mga10-h2", "horizon": 2040, "attempt": 1, "pid": 2588899, "nz": "2026-12-03T18:35:28+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-mga10-h2", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T19:06:58+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-mga10-grid", "horizon": 2040, "attempt": 1, "pid": 2597975, "nz": "2026-12-03T19:06:58+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-mga10-wind", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T19:09:58+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-mga10-battery", "horizon": 2040, "attempt": 1, "pid": 2599016, "nz": "2026-12-03T19:09:58+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-mga10-h2", "horizon": 2030, "attempt": 2, "code": 0, "solved": true, "nz": "2026-12-03T19:16:58+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e95-vopt", "horizon": 2050, "attempt": 1, "pid": 2601148, "nz": "2026-12-03T19:16:58+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-mga10-grid", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T19:18:28+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e95-autarky", "horizon": 2050, "attempt": 1, "pid": 2601761, "nz": "2026-12-03T19:18:28+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e95-autarky", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T19:28:28+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e95-v1.0", "horizon": 2050, "attempt": 1, "pid": 2604823, "nz": "2026-12-03T19:28:28+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e95-vopt", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T19:28:58+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e95-v1.09", "horizon": 2050, "attempt": 1, "pid": 2605161, "nz": "2026-12-03T19:28:58+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-mga10-battery", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T19:36:58+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e95-v1.5", "horizon": 2050, "attempt": 1, "pid": 2607584, "nz": "2026-12-03T19:36:58+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e95-v1.09", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T19:44:58+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-vopt", "horizon": 2050, "attempt": 1, "pid": 2609999, "nz": "2026-12-03T19:44:58+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e95-v1.0", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T19:45:28+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-autarky", "horizon": 2050, "attempt": 1, "pid": 2610343, "nz": "2026-12-03T19:45:28+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e95-v1.5", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T19:48:58+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-lossless", "horizon": 2050, "attempt": 1, "pid": 2611528, "nz": "2026-12-03T19:48:58+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-autarky", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T19:52:58+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e95-vopt", "horizon": 2030, "attempt": 1, "pid": 2612832, "nz": "2026-12-03T19:52:58+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-vopt", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T19:59:28+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-mga10-wind", "horizon": 2050, "attempt": 1, "pid": 2615025, "nz": "2026-12-03T19:59:28+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-lossless", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T20:01:28+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-mga10-h2", "horizon": 2050, "attempt": 1, "pid": 2615808, "nz": "2026-12-03T20:01:28+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e95-vopt", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T20:06:28+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-mga10-grid", "horizon": 2050, "attempt": 1, "pid": 2617423, "nz": "2026-12-03T20:06:28+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-mga10-grid", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T20:14:58+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-mga10-battery", "horizon": 2050, "attempt": 1, "pid": 2619964, "nz": "2026-12-03T20:14:58+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-mga10-h2", "horizon": 2050, "attempt": 1, "code": 1, "solved": false, "nz": "2026-12-03T20:21:28+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-mga10-h2", "horizon": 2050, "attempt": 2, "pid": 2621967, "nz": "2026-12-03T20:21:28+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-mga10-battery", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T20:31:58+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e95-autarky", "horizon": 2030, "attempt": 1, "pid": 2625146, "nz": "2026-12-03T20:31:58+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e95-autarky", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T20:41:28+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e95-v1.0", "horizon": 2030, "attempt": 1, "pid": 2627965, "nz": "2026-12-03T20:41:28+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-mga10-wind", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T20:48:28+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e95-v1.09", "horizon": 2030, "attempt": 1, "pid": 2630122, "nz": "2026-12-03T20:48:28+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e95-v1.0", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T21:00:58+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e95-v1.5", "horizon": 2030, "attempt": 1, "pid": 2633876, "nz": "2026-12-03T21:00:58+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e95-v1.09", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T21:07:28+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e100-vopt", "horizon": 2030, "attempt": 1, "pid": 2635872, "nz": "2026-12-03T21:07:28+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e95-v1.5", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T21:16:28+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e100-autarky", "horizon": 2030, "attempt": 1, "pid": 2638563, "nz": "2026-12-03T21:16:28+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e100-vopt", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T21:23:58+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e100-lossless", "horizon": 2030, "attempt": 1, "pid": 2640835, "nz": "2026-12-03T21:23:58+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e100-autarky", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T21:25:28+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e100-mga10-wind", "horizon": 2030, "attempt": 1, "pid": 2641450, "nz": "2026-12-03T21:25:28+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e100-lossless", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T21:39:28+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e100-mga10-h2", "horizon": 2030, "attempt": 1, "pid": 2645252, "nz": "2026-12-03T21:39:28+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e100-mga10-h2", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T21:50:58+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e100-mga10-grid", "horizon": 2030, "attempt": 1, "pid": 2648281, "nz": "2026-12-03T21:50:58+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e100-mga10-grid", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T22:05:28+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e100-mga10-battery", "horizon": 2030, "attempt": 1, "pid": 2652072, "nz": "2026-12-03T22:05:28+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e100-mga10-wind", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T22:14:28+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e95-vopt", "horizon": 2040, "attempt": 1, "pid": 2654489, "nz": "2026-12-03T22:14:28+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e100-mga10-battery", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T22:19:28+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e95-autarky", "horizon": 2040, "attempt": 1, "pid": 2655916, "nz": "2026-12-03T22:19:28+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-mga10-h2", "horizon": 2050, "attempt": 2, "code": 0, "solved": true, "nz": "2026-12-03T22:23:58+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e95-v1.0", "horizon": 2040, "attempt": 1, "pid": 2657228, "nz": "2026-12-03T22:23:58+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e95-vopt", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T22:26:28+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e95-v1.09", "horizon": 2040, "attempt": 1, "pid": 2658058, "nz": "2026-12-03T22:26:28+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e95-autarky", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T22:29:58+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e95-v1.5", "horizon": 2040, "attempt": 1, "pid": 2659170, "nz": "2026-12-03T22:29:58+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e95-v1.0", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T22:42:28+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e100-vopt", "horizon": 2040, "attempt": 1, "pid": 2662447, "nz": "2026-12-03T22:42:28+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e95-v1.5", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T22:42:58+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e100-autarky", "horizon": 2040, "attempt": 1, "pid": 2662767, "nz": "2026-12-03T22:42:58+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e95-v1.09", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T22:44:58+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e100-lossless", "horizon": 2040, "attempt": 1, "pid": 2663482, "nz": "2026-12-03T22:44:58+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e100-autarky", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T22:52:28+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e95-vopt", "horizon": 2050, "attempt": 1, "pid": 2665520, "nz": "2026-12-03T22:52:28+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e100-vopt", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T22:58:58+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e100-mga10-wind", "horizon": 2040, "attempt": 1, "pid": 2667540, "nz": "2026-12-03T22:58:58+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e100-lossless", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T22:59:58+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e100-mga10-h2", "horizon": 2040, "attempt": 1, "pid": 2668092, "nz": "2026-12-03T22:59:58+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e95-vopt", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T23:07:58+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e100-mga10-grid", "horizon": 2040, "attempt": 1, "pid": 2670507, "nz": "2026-12-03T23:07:58+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e100-mga10-h2", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T23:12:28+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e100-mga10-battery", "horizon": 2040, "attempt": 1, "pid": 2671945, "nz": "2026-12-03T23:12:28+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e100-mga10-grid", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T23:16:58+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e95-autarky", "horizon": 2050, "attempt": 1, "pid": 2673264, "nz": "2026-12-03T23:16:58+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e95-autarky", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T23:26:58+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e95-v1.0", "horizon": 2050, "attempt": 1, "pid": 2675938, "nz": "2026-12-03T23:26:58+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e100-mga10-battery", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T23:42:28+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e95-v1.09", "horizon": 2050, "attempt": 1, "pid": 2679991, "nz": "2026-12-03T23:42:28+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e95-v1.0", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T23:46:58+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e95-v1.5", "horizon": 2050, "attempt": 1, "pid": 2681300, "nz": "2026-12-03T23:46:58+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e95-v1.09", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-03T23:58:28+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e100-vopt", "horizon": 2050, "attempt": 1, "pid": 2684412, "nz": "2026-12-03T23:58:28+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e100-mga10-wind", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T00:01:28+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e100-autarky", "horizon": 2050, "attempt": 1, "pid": 2685437, "nz": "2026-12-04T00:01:28+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e95-v1.5", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T00:02:28+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e100-lossless", "horizon": 2050, "attempt": 1, "pid": 2685881, "nz": "2026-12-04T00:02:28+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e100-autarky", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T00:10:58+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e95-vopt", "horizon": 2030, "attempt": 1, "pid": 2688191, "nz": "2026-12-04T00:10:58+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e100-vopt", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T00:13:58+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e100-mga10-wind", "horizon": 2050, "attempt": 1, "pid": 2689123, "nz": "2026-12-04T00:13:58+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e100-lossless", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T00:16:28+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e100-mga10-h2", "horizon": 2050, "attempt": 1, "pid": 2689960, "nz": "2026-12-04T00:16:28+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e95-vopt", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T00:25:28+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e100-mga10-grid", "horizon": 2050, "attempt": 1, "pid": 2692398, "nz": "2026-12-04T00:25:28+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e100-mga10-h2", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T00:25:58+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e100-mga10-battery", "horizon": 2050, "attempt": 1, "pid": 2692716, "nz": "2026-12-04T00:25:58+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e100-mga10-grid", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T00:35:28+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e95-autarky", "horizon": 2030, "attempt": 1, "pid": 2695319, "nz": "2026-12-04T00:35:28+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e100-mga10-wind", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T00:43:28+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e95-v1.0", "horizon": 2030, "attempt": 1, "pid": 2697491, "nz": "2026-12-04T00:43:28+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e95-autarky", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T00:44:58+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e95-v1.09", "horizon": 2030, "attempt": 1, "pid": 2698051, "nz": "2026-12-04T00:44:58+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e100-mga10-battery", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T00:57:58+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e95-v1.5", "horizon": 2030, "attempt": 1, "pid": 2701557, "nz": "2026-12-04T00:57:58+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e95-v1.09", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T01:02:28+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e100-vopt", "horizon": 2030, "attempt": 1, "pid": 2703062, "nz": "2026-12-04T01:02:28+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e95-v1.0", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T01:05:28+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e100-autarky", "horizon": 2030, "attempt": 1, "pid": 2704020, "nz": "2026-12-04T01:05:28+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e95-v1.5", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T01:17:58+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e100-lossless", "horizon": 2030, "attempt": 1, "pid": 2707496, "nz": "2026-12-04T01:17:58+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e100-autarky", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T01:19:58+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e95-vopt", "horizon": 2040, "attempt": 1, "pid": 2708405, "nz": "2026-12-04T01:19:58+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e100-vopt", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T01:20:58+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e100-mga10-wind", "horizon": 2030, "attempt": 1, "pid": 2708852, "nz": "2026-12-04T01:20:58+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e100-lossless", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T01:33:28+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e95-vopt", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T01:33:28+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e100-mga10-h2", "horizon": 2030, "attempt": 1, "pid": 2712240, "nz": "2026-12-04T01:33:28+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e100-mga10-grid", "horizon": 2030, "attempt": 1, "pid": 2712241, "nz": "2026-12-04T01:33:28+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e100-mga10-grid", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T01:43:28+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e100-mga10-battery", "horizon": 2030, "attempt": 1, "pid": 2715122, "nz": "2026-12-04T01:43:28+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e100-mga10-h2", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T01:46:28+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e95-autarky", "horizon": 2040, "attempt": 1, "pid": 2716066, "nz": "2026-12-04T01:46:28+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e100-mga10-wind", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T01:55:28+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e95-v1.0", "horizon": 2040, "attempt": 1, "pid": 2718458, "nz": "2026-12-04T01:55:28+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e100-mga10-battery", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T01:56:28+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e95-autarky", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T01:56:28+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e95-v1.09", "horizon": 2040, "attempt": 1, "pid": 2718902, "nz": "2026-12-04T01:56:28+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e95-v1.5", "horizon": 2040, "attempt": 1, "pid": 2718904, "nz": "2026-12-04T01:56:28+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e95-v1.5", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T02:10:28+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e100-vopt", "horizon": 2040, "attempt": 1, "pid": 2722868, "nz": "2026-12-04T02:10:28+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e95-v1.09", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T02:12:58+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e100-autarky", "horizon": 2040, "attempt": 1, "pid": 2723694, "nz": "2026-12-04T02:12:58+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e95-v1.0", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T02:13:28+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e100-lossless", "horizon": 2040, "attempt": 1, "pid": 2724015, "nz": "2026-12-04T02:13:28+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e100-autarky", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T02:21:58+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e95-vopt", "horizon": 2050, "attempt": 1, "pid": 2726313, "nz": "2026-12-04T02:21:58+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e100-vopt", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T02:25:28+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e100-mga10-wind", "horizon": 2040, "attempt": 1, "pid": 2727372, "nz": "2026-12-04T02:25:28+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e100-lossless", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T02:26:28+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e100-mga10-h2", "horizon": 2040, "attempt": 1, "pid": 2727825, "nz": "2026-12-04T02:26:28+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e95-vopt", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T02:35:58+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e100-mga10-grid", "horizon": 2040, "attempt": 1, "pid": 2730621, "nz": "2026-12-04T02:35:58+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e100-mga10-h2", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T02:39:28+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e100-mga10-battery", "horizon": 2040, "attempt": 1, "pid": 2731713, "nz": "2026-12-04T02:39:28+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e100-mga10-grid", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T02:46:58+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e95-autarky", "horizon": 2050, "attempt": 1, "pid": 2733750, "nz": "2026-12-04T02:46:58+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e100-mga10-battery", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T02:53:58+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e95-v1.0", "horizon": 2050, "attempt": 1, "pid": 2735672, "nz": "2026-12-04T02:53:58+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e95-autarky", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T02:55:58+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e95-v1.09", "horizon": 2050, "attempt": 1, "pid": 2736373, "nz": "2026-12-04T02:55:58+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e100-mga10-wind", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T03:03:58+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e95-v1.5", "horizon": 2050, "attempt": 1, "pid": 2738588, "nz": "2026-12-04T03:03:58+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e95-v1.09", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T03:09:58+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e100-vopt", "horizon": 2050, "attempt": 1, "pid": 2740283, "nz": "2026-12-04T03:09:58+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e95-v1.0", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T03:11:58+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e100-autarky", "horizon": 2050, "attempt": 1, "pid": 2740989, "nz": "2026-12-04T03:11:58+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e95-v1.5", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T03:18:28+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e100-lossless", "horizon": 2050, "attempt": 1, "pid": 2742791, "nz": "2026-12-04T03:18:28+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e100-autarky", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T03:19:28+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e95-vopt", "horizon": 2030, "attempt": 1, "pid": 2743233, "nz": "2026-12-04T03:19:28+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e100-vopt", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T03:24:28+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e100-mga10-wind", "horizon": 2050, "attempt": 1, "pid": 2744673, "nz": "2026-12-04T03:24:28+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e100-lossless", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T03:29:58+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e100-mga10-h2", "horizon": 2050, "attempt": 1, "pid": 2746304, "nz": "2026-12-04T03:29:58+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e95-vopt", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T03:33:28+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e100-mga10-grid", "horizon": 2050, "attempt": 1, "pid": 2747406, "nz": "2026-12-04T03:33:28+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e100-mga10-wind", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T03:40:28+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e100-mga10-battery", "horizon": 2050, "attempt": 1, "pid": 2749346, "nz": "2026-12-04T03:40:28+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e100-mga10-grid", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T03:42:58+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e95-autarky", "horizon": 2030, "attempt": 1, "pid": 2750156, "nz": "2026-12-04T03:42:58+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e95-autarky", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T03:53:28+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e95-v1.0", "horizon": 2030, "attempt": 1, "pid": 2752954, "nz": "2026-12-04T03:53:28+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e100-mga10-h2", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T04:06:58+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e95-v1.09", "horizon": 2030, "attempt": 1, "pid": 2756540, "nz": "2026-12-04T04:06:58+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e100-mga10-battery", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T04:08:28+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e95-v1.5", "horizon": 2030, "attempt": 1, "pid": 2757122, "nz": "2026-12-04T04:08:28+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e95-v1.0", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T04:12:58+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e100-vopt", "horizon": 2030, "attempt": 1, "pid": 2758442, "nz": "2026-12-04T04:12:58+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e95-v1.5", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T04:23:58+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e100-autarky", "horizon": 2030, "attempt": 1, "pid": 2761358, "nz": "2026-12-04T04:23:58+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e95-v1.09", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T04:24:28+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e100-lossless", "horizon": 2030, "attempt": 1, "pid": 2761677, "nz": "2026-12-04T04:24:28+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e100-vopt", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T04:28:28+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e100-mga10-wind", "horizon": 2030, "attempt": 1, "pid": 2762910, "nz": "2026-12-04T04:28:28+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e100-autarky", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T04:32:58+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e100-mga10-h2", "horizon": 2030, "attempt": 1, "pid": 2764237, "nz": "2026-12-04T04:32:58+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e100-lossless", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T04:38:28+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e100-mga10-grid", "horizon": 2030, "attempt": 1, "pid": 2765813, "nz": "2026-12-04T04:38:28+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e100-mga10-h2", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T04:44:58+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e100-mga10-battery", "horizon": 2030, "attempt": 1, "pid": 2767626, "nz": "2026-12-04T04:44:58+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e100-mga10-grid", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T04:52:58+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e95-vopt", "horizon": 2040, "attempt": 1, "pid": 2769798, "nz": "2026-12-04T04:52:58+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e100-mga10-battery", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T05:00:28+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e95-autarky", "horizon": 2040, "attempt": 1, "pid": 2771961, "nz": "2026-12-04T05:00:28+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e95-vopt", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T05:05:58+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e95-v1.0", "horizon": 2040, "attempt": 1, "pid": 2773640, "nz": "2026-12-04T05:05:58+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e95-autarky", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T05:10:28+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e95-v1.09", "horizon": 2040, "attempt": 1, "pid": 2774970, "nz": "2026-12-04T05:10:28+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e100-mga10-wind", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T05:12:28+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e95-v1.5", "horizon": 2040, "attempt": 1, "pid": 2775668, "nz": "2026-12-04T05:12:28+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e95-v1.0", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T05:24:28+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e100-vopt", "horizon": 2040, "attempt": 1, "pid": 2778836, "nz": "2026-12-04T05:24:28+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e95-v1.09", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T05:27:28+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e95-v1.5", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T05:27:28+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e100-autarky", "horizon": 2040, "attempt": 1, "pid": 2779842, "nz": "2026-12-04T05:27:28+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e100-lossless", "horizon": 2040, "attempt": 1, "pid": 2779843, "nz": "2026-12-04T05:27:28+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e100-autarky", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T05:36:58+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e95-vopt", "horizon": 2050, "attempt": 1, "pid": 2782590, "nz": "2026-12-04T05:36:58+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e100-vopt", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T05:41:28+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e100-lossless", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T05:41:28+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e100-mga10-wind", "horizon": 2040, "attempt": 1, "pid": 2783891, "nz": "2026-12-04T05:41:28+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e100-mga10-h2", "horizon": 2040, "attempt": 1, "pid": 2783893, "nz": "2026-12-04T05:41:28+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e95-vopt", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T05:51:28+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e100-mga10-grid", "horizon": 2040, "attempt": 1, "pid": 2786782, "nz": "2026-12-04T05:51:28+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e100-mga10-h2", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T05:53:28+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e100-mga10-battery", "horizon": 2040, "attempt": 1, "pid": 2787488, "nz": "2026-12-04T05:53:28+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e100-mga10-grid", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T06:03:28+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e95-autarky", "horizon": 2050, "attempt": 1, "pid": 2790221, "nz": "2026-12-04T06:03:28+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e95-autarky", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T06:12:58+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e95-v1.0", "horizon": 2050, "attempt": 1, "pid": 2792754, "nz": "2026-12-04T06:12:58+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e100-mga10-battery", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T06:16:28+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e95-v1.09", "horizon": 2050, "attempt": 1, "pid": 2793815, "nz": "2026-12-04T06:16:28+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e100-mga10-wind", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T06:21:58+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e95-v1.5", "horizon": 2050, "attempt": 1, "pid": 2795367, "nz": "2026-12-04T06:21:58+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e95-v1.0", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T06:30:58+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e100-vopt", "horizon": 2050, "attempt": 1, "pid": 2797870, "nz": "2026-12-04T06:30:58+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e95-v1.09", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T06:32:58+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e100-autarky", "horizon": 2050, "attempt": 1, "pid": 2798567, "nz": "2026-12-04T06:32:58+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e95-v1.5", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T06:36:58+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e100-lossless", "horizon": 2050, "attempt": 1, "pid": 2799864, "nz": "2026-12-04T06:36:58+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e100-autarky", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T06:40:28+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e95-vopt", "horizon": 2030, "attempt": 1, "pid": 2800925, "nz": "2026-12-04T06:40:28+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e100-vopt", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T06:45:28+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e100-mga10-wind", "horizon": 2050, "attempt": 1, "pid": 2802355, "nz": "2026-12-04T06:45:28+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e100-lossless", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T06:51:58+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e100-mga10-h2", "horizon": 2050, "attempt": 1, "pid": 2804171, "nz": "2026-12-04T06:51:58+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e95-vopt", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T06:55:28+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e100-mga10-grid", "horizon": 2050, "attempt": 1, "pid": 2805256, "nz": "2026-12-04T06:55:28+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e100-mga10-h2", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T07:03:28+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e100-mga10-battery", "horizon": 2050, "attempt": 1, "pid": 2807485, "nz": "2026-12-04T07:03:28+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e100-mga10-grid", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T07:05:28+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e95-autarky", "horizon": 2030, "attempt": 1, "pid": 2808207, "nz": "2026-12-04T07:05:28+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e95-autarky", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T07:15:28+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e95-v1.0", "horizon": 2030, "attempt": 1, "pid": 2810875, "nz": "2026-12-04T07:15:28+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e100-mga10-wind", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T07:31:58+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e95-v1.09", "horizon": 2030, "attempt": 1, "pid": 2815185, "nz": "2026-12-04T07:31:58+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e95-v1.0", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T07:32:28+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e95-v1.5", "horizon": 2030, "attempt": 1, "pid": 2815510, "nz": "2026-12-04T07:32:28+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e100-mga10-battery", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T07:37:58+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e100-vopt", "horizon": 2030, "attempt": 1, "pid": 2817072, "nz": "2026-12-04T07:37:58+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e95-v1.5", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T07:47:58+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e100-autarky", "horizon": 2030, "attempt": 1, "pid": 2819728, "nz": "2026-12-04T07:47:58+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e95-v1.09", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T07:49:28+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e100-lossless", "horizon": 2030, "attempt": 1, "pid": 2820307, "nz": "2026-12-04T07:49:28+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e100-vopt", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T07:53:58+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e100-mga10-wind", "horizon": 2030, "attempt": 1, "pid": 2821614, "nz": "2026-12-04T07:53:58+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e100-autarky", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T07:55:58+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e100-mga10-h2", "horizon": 2030, "attempt": 1, "pid": 2822327, "nz": "2026-12-04T07:55:58+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e100-lossless", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T08:03:58+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e100-mga10-grid", "horizon": 2030, "attempt": 1, "pid": 2824575, "nz": "2026-12-04T08:03:58+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e100-mga10-h2", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T08:12:58+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e100-mga10-battery", "horizon": 2030, "attempt": 1, "pid": 2827003, "nz": "2026-12-04T08:12:58+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e100-mga10-grid", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T08:16:28+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e95-vopt", "horizon": 2040, "attempt": 1, "pid": 2828079, "nz": "2026-12-04T08:16:28+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e100-mga10-battery", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T08:26:28+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e95-autarky", "horizon": 2040, "attempt": 1, "pid": 2830761, "nz": "2026-12-04T08:26:28+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e95-vopt", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T08:30:28+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e95-v1.0", "horizon": 2040, "attempt": 1, "pid": 2832006, "nz": "2026-12-04T08:30:28+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e95-autarky", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T08:35:28+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e95-v1.09", "horizon": 2040, "attempt": 1, "pid": 2833438, "nz": "2026-12-04T08:35:28+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e100-mga10-wind", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T08:37:28+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e95-v1.5", "horizon": 2040, "attempt": 1, "pid": 2834133, "nz": "2026-12-04T08:37:28+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e95-v1.0", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T08:47:58+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e100-vopt", "horizon": 2040, "attempt": 1, "pid": 2836965, "nz": "2026-12-04T08:47:58+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e95-v1.09", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T08:51:28+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e100-autarky", "horizon": 2040, "attempt": 1, "pid": 2838035, "nz": "2026-12-04T08:51:28+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e95-v1.5", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T08:52:58+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e100-lossless", "horizon": 2040, "attempt": 1, "pid": 2838608, "nz": "2026-12-04T08:52:58+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e100-autarky", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T08:59:58+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e95-vopt", "horizon": 2050, "attempt": 1, "pid": 2840578, "nz": "2026-12-04T08:59:58+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e100-vopt", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T09:02:28+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e100-mga10-wind", "horizon": 2040, "attempt": 1, "pid": 2841409, "nz": "2026-12-04T09:02:28+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e100-lossless", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T09:06:28+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e100-mga10-h2", "horizon": 2040, "attempt": 1, "pid": 2842616, "nz": "2026-12-04T09:06:28+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e95-vopt", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T09:14:58+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e100-mga10-grid", "horizon": 2040, "attempt": 1, "pid": 2844903, "nz": "2026-12-04T09:14:58+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e100-mga10-h2", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T09:21:58+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e100-mga10-battery", "horizon": 2040, "attempt": 1, "pid": 2846998, "nz": "2026-12-04T09:21:58+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e100-mga10-grid", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T09:25:59+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e95-autarky", "horizon": 2050, "attempt": 1, "pid": 2848191, "nz": "2026-12-04T09:25:59+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e95-autarky", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T09:35:29+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e95-v1.0", "horizon": 2050, "attempt": 1, "pid": 2851052, "nz": "2026-12-04T09:35:29+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e100-mga10-battery", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T09:47:59+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e95-v1.09", "horizon": 2050, "attempt": 1, "pid": 2854546, "nz": "2026-12-04T09:47:59+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e100-mga10-wind", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T09:51:29+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e95-v1.5", "horizon": 2050, "attempt": 1, "pid": 2855628, "nz": "2026-12-04T09:51:29+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e95-v1.0", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T09:52:29+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e100-vopt", "horizon": 2050, "attempt": 1, "pid": 2856081, "nz": "2026-12-04T09:52:29+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e95-v1.09", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T10:03:59+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e100-autarky", "horizon": 2050, "attempt": 1, "pid": 2859236, "nz": "2026-12-04T10:03:59+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e95-v1.5", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T10:06:29+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e100-lossless", "horizon": 2050, "attempt": 1, "pid": 2860079, "nz": "2026-12-04T10:06:29+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e100-vopt", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T10:07:29+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e100-mga10-wind", "horizon": 2050, "attempt": 1, "pid": 2860537, "nz": "2026-12-04T10:07:29+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e100-autarky", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T10:11:59+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e100-mga10-h2", "horizon": 2050, "attempt": 1, "pid": 2861881, "nz": "2026-12-04T10:11:59+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e100-lossless", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T10:19:29+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e100-mga10-grid", "horizon": 2050, "attempt": 1, "pid": 2863989, "nz": "2026-12-04T10:19:29+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e100-mga10-h2", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T10:28:59+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e100-mga10-battery", "horizon": 2050, "attempt": 1, "pid": 2866587, "nz": "2026-12-04T10:28:59+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e100-mga10-grid", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T10:30:29+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e95-vopt", "horizon": 2030, "attempt": 1, "pid": 2867176, "nz": "2026-12-04T10:30:29+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e95-vopt", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T10:42:59+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e95-autarky", "horizon": 2030, "attempt": 1, "pid": 2870473, "nz": "2026-12-04T10:42:59+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e100-mga10-wind", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T10:51:29+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e95-v1.0", "horizon": 2030, "attempt": 1, "pid": 2872840, "nz": "2026-12-04T10:51:29+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e95-autarky", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T10:52:59+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e95-v1.09", "horizon": 2030, "attempt": 1, "pid": 2873414, "nz": "2026-12-04T10:52:59+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e100-mga10-battery", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T11:02:29+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e95-v1.5", "horizon": 2030, "attempt": 1, "pid": 2876094, "nz": "2026-12-04T11:02:29+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e95-v1.09", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T11:09:29+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e100-vopt", "horizon": 2030, "attempt": 1, "pid": 2878167, "nz": "2026-12-04T11:09:29+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e95-v1.0", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T11:11:59+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e100-autarky", "horizon": 2030, "attempt": 1, "pid": 2879230, "nz": "2026-12-04T11:11:59+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e95-v1.5", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T11:18:29+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e100-lossless", "horizon": 2030, "attempt": 1, "pid": 2881056, "nz": "2026-12-04T11:18:29+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e100-autarky", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T11:21:29+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e95-vopt", "horizon": 2040, "attempt": 1, "pid": 2882049, "nz": "2026-12-04T11:21:29+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e100-vopt", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T11:25:29+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e100-mga10-wind", "horizon": 2030, "attempt": 1, "pid": 2884275, "nz": "2026-12-04T11:25:29+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e100-lossless", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T11:29:59+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e100-mga10-h2", "horizon": 2030, "attempt": 1, "pid": 2886241, "nz": "2026-12-04T11:29:59+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e95-vopt", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T11:34:59+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e100-mga10-grid", "horizon": 2030, "attempt": 1, "pid": 2888081, "nz": "2026-12-04T11:34:59+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e100-mga10-h2", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T11:41:59+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e100-mga10-battery", "horizon": 2030, "attempt": 1, "pid": 2891006, "nz": "2026-12-04T11:41:59+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e100-mga10-grid", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T11:48:29+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e95-autarky", "horizon": 2040, "attempt": 1, "pid": 2893053, "nz": "2026-12-04T11:48:29+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e100-mga10-battery", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T11:54:29+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e95-v1.0", "horizon": 2040, "attempt": 1, "pid": 2894943, "nz": "2026-12-04T11:54:29+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e95-autarky", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T11:56:59+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e95-v1.09", "horizon": 2040, "attempt": 1, "pid": 2896256, "nz": "2026-12-04T11:56:59+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e100-mga10-wind", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T12:05:29+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e95-v1.5", "horizon": 2040, "attempt": 1, "pid": 2899374, "nz": "2026-12-04T12:05:29+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e95-v1.09", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T12:12:29+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e100-vopt", "horizon": 2040, "attempt": 1, "pid": 2901680, "nz": "2026-12-04T12:12:29+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e95-v1.0", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T12:12:59+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e100-autarky", "horizon": 2040, "attempt": 1, "pid": 2902018, "nz": "2026-12-04T12:12:59+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e95-v1.5", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T12:18:59+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e100-lossless", "horizon": 2040, "attempt": 1, "pid": 2904097, "nz": "2026-12-04T12:18:59+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e100-autarky", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T12:20:29+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e95-vopt", "horizon": 2050, "attempt": 1, "pid": 2904764, "nz": "2026-12-04T12:20:29+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e100-vopt", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T12:25:29+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e100-mga10-wind", "horizon": 2040, "attempt": 1, "pid": 2906494, "nz": "2026-12-04T12:25:29+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e100-lossless", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T12:30:29+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e100-mga10-h2", "horizon": 2040, "attempt": 1, "pid": 2908225, "nz": "2026-12-04T12:30:29+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e95-vopt", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T12:32:59+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e100-mga10-grid", "horizon": 2040, "attempt": 1, "pid": 2909146, "nz": "2026-12-04T12:32:59+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e100-mga10-h2", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T12:42:29+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e100-mga10-battery", "horizon": 2040, "attempt": 1, "pid": 2914092, "nz": "2026-12-04T12:42:29+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e100-mga10-grid", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T12:43:29+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e95-autarky", "horizon": 2050, "attempt": 1, "pid": 2915118, "nz": "2026-12-04T12:43:29+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e95-autarky", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T12:53:29+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e95-v1.0", "horizon": 2050, "attempt": 1, "pid": 2920224, "nz": "2026-12-04T12:53:29+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e100-mga10-battery", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T13:00:59+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e95-v1.09", "horizon": 2050, "attempt": 1, "pid": 2924281, "nz": "2026-12-04T13:00:59+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e100-mga10-wind", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T13:09:59+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e95-v1.5", "horizon": 2050, "attempt": 1, "pid": 2927070, "nz": "2026-12-04T13:09:59+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e95-v1.0", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T13:10:29+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e100-vopt", "horizon": 2050, "attempt": 1, "pid": 2927417, "nz": "2026-12-04T13:10:29+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e95-v1.09", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T13:15:59+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e100-autarky", "horizon": 2050, "attempt": 1, "pid": 2929776, "nz": "2026-12-04T13:15:59+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e100-vopt", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T13:22:59+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e100-lossless", "horizon": 2050, "attempt": 1, "pid": 2932101, "nz": "2026-12-04T13:22:59+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e95-v1.5", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T13:23:29+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e100-autarky", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T13:23:29+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e100-mga10-wind", "horizon": 2050, "attempt": 1, "pid": 2932451, "nz": "2026-12-04T13:23:29+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e100-mga10-h2", "horizon": 2050, "attempt": 1, "pid": 2932453, "nz": "2026-12-04T13:23:29+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e100-mga10-h2", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T13:32:59+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e100-mga10-grid", "horizon": 2050, "attempt": 1, "pid": 2935606, "nz": "2026-12-04T13:32:59+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e100-lossless", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T13:33:59+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e100-mga10-battery", "horizon": 2050, "attempt": 1, "pid": 2936099, "nz": "2026-12-04T13:33:59+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e100-mga10-grid", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T13:43:29+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-mga8-wind", "horizon": 2030, "attempt": 1, "pid": 2938968, "nz": "2026-12-04T13:43:29+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e100-mga10-battery", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T14:02:29+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-mga8-h2", "horizon": 2030, "attempt": 1, "pid": 2944549, "nz": "2026-12-04T14:02:29+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e100-mga10-wind", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T14:07:29+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-mga8-grid", "horizon": 2030, "attempt": 1, "pid": 2946137, "nz": "2026-12-04T14:07:29+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-mga8-h2", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T14:16:59+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-mga8-wind", "horizon": 2040, "attempt": 1, "pid": 2948981, "nz": "2026-12-04T14:16:59+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-mga8-grid", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T14:25:29+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-mga8-h2", "horizon": 2040, "attempt": 1, "pid": 2951604, "nz": "2026-12-04T14:25:29+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-mga8-wind", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T14:28:59+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-mga8-grid", "horizon": 2040, "attempt": 1, "pid": 2952841, "nz": "2026-12-04T14:28:59+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-mga8-h2", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T14:38:59+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-mga8-wind", "horizon": 2050, "attempt": 1, "pid": 2956197, "nz": "2026-12-04T14:38:59+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-mga8-grid", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T14:41:29+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-mga8-h2", "horizon": 2050, "attempt": 1, "pid": 2957100, "nz": "2026-12-04T14:41:29+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-mga8-h2", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T14:57:59+13:00"}
+{"event": "solve_launch", "year": 2013, "variant": "e100-mga8-grid", "horizon": 2050, "attempt": 1, "pid": 2962110, "nz": "2026-12-04T14:57:59+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-mga8-wind", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T15:06:59+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-mga8-wind", "horizon": 2030, "attempt": 1, "pid": 2965815, "nz": "2026-12-04T15:06:59+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-mga8-grid", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T15:08:29+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-mga8-h2", "horizon": 2030, "attempt": 1, "pid": 2966445, "nz": "2026-12-04T15:08:29+13:00"}
+{"event": "solve_done", "year": 2013, "variant": "e100-mga8-wind", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T15:18:59+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-mga8-grid", "horizon": 2030, "attempt": 1, "pid": 2969556, "nz": "2026-12-04T15:18:59+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-mga8-grid", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T15:32:59+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-mga8-wind", "horizon": 2040, "attempt": 1, "pid": 2973727, "nz": "2026-12-04T15:32:59+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-mga8-wind", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T15:47:59+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-mga8-h2", "horizon": 2040, "attempt": 1, "pid": 2979638, "nz": "2026-12-04T15:47:59+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-mga8-h2", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T15:59:59+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-mga8-grid", "horizon": 2040, "attempt": 1, "pid": 2983862, "nz": "2026-12-04T15:59:59+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-mga8-h2", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T16:00:59+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-mga8-wind", "horizon": 2050, "attempt": 1, "pid": 2984427, "nz": "2026-12-04T16:00:59+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-mga8-grid", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T16:14:59+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-mga8-h2", "horizon": 2050, "attempt": 1, "pid": 2989016, "nz": "2026-12-04T16:14:59+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-mga8-wind", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T16:24:29+13:00"}
+{"event": "solve_launch", "year": 2021, "variant": "e100-mga8-grid", "horizon": 2050, "attempt": 1, "pid": 2992240, "nz": "2026-12-04T16:24:29+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-mga8-h2", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T16:26:29+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e100-mga8-wind", "horizon": 2030, "attempt": 1, "pid": 2993034, "nz": "2026-12-04T16:26:29+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-mga8-grid", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T16:34:59+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e100-mga8-h2", "horizon": 2030, "attempt": 1, "pid": 2995645, "nz": "2026-12-04T16:34:59+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e100-mga8-h2", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T16:47:59+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e100-mga8-grid", "horizon": 2030, "attempt": 1, "pid": 2999440, "nz": "2026-12-04T16:47:59+13:00"}
+{"event": "solve_done", "year": 2021, "variant": "e100-mga8-wind", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T16:50:59+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e100-mga8-wind", "horizon": 2040, "attempt": 1, "pid": 3000500, "nz": "2026-12-04T16:50:59+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e100-mga8-grid", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T17:00:29+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e100-mga8-h2", "horizon": 2040, "attempt": 1, "pid": 3003415, "nz": "2026-12-04T17:00:29+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e100-mga8-wind", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T17:00:59+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e100-mga8-grid", "horizon": 2040, "attempt": 1, "pid": 3003759, "nz": "2026-12-04T17:00:59+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e100-mga8-h2", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T17:09:29+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e100-mga8-grid", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T17:09:29+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e100-mga8-wind", "horizon": 2050, "attempt": 1, "pid": 3006346, "nz": "2026-12-04T17:09:29+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e100-mga8-h2", "horizon": 2050, "attempt": 1, "pid": 3006348, "nz": "2026-12-04T17:09:29+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e100-mga8-h2", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T17:19:59+13:00"}
+{"event": "solve_launch", "year": 2012, "variant": "e100-mga8-grid", "horizon": 2050, "attempt": 1, "pid": 3009697, "nz": "2026-12-04T17:19:59+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e100-mga8-grid", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T17:28:59+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e100-mga8-wind", "horizon": 2030, "attempt": 1, "pid": 3012484, "nz": "2026-12-04T17:28:59+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e100-mga8-wind", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T17:51:59+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e100-mga8-h2", "horizon": 2030, "attempt": 1, "pid": 3019141, "nz": "2026-12-04T17:51:59+13:00"}
+{"event": "solve_done", "year": 2012, "variant": "e100-mga8-wind", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T18:03:59+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e100-mga8-grid", "horizon": 2030, "attempt": 1, "pid": 3022723, "nz": "2026-12-04T18:03:59+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e100-mga8-wind", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T18:10:59+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e100-mga8-wind", "horizon": 2040, "attempt": 1, "pid": 3024881, "nz": "2026-12-04T18:10:59+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e100-mga8-grid", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T18:16:29+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e100-mga8-h2", "horizon": 2040, "attempt": 1, "pid": 3026626, "nz": "2026-12-04T18:16:29+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e100-mga8-h2", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T18:43:29+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e100-mga8-grid", "horizon": 2040, "attempt": 1, "pid": 3034395, "nz": "2026-12-04T18:43:29+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e100-mga8-grid", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T18:54:29+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e100-mga8-wind", "horizon": 2050, "attempt": 1, "pid": 3037693, "nz": "2026-12-04T18:54:29+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e100-mga8-wind", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T18:57:29+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e100-mga8-h2", "horizon": 2050, "attempt": 1, "pid": 3038750, "nz": "2026-12-04T18:57:29+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e100-mga8-h2", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T19:00:59+13:00"}
+{"event": "solve_launch", "year": 2022, "variant": "e100-mga8-grid", "horizon": 2050, "attempt": 1, "pid": 3039959, "nz": "2026-12-04T19:00:59+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e100-mga8-grid", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T19:11:29+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-mga8-wind", "horizon": 2030, "attempt": 1, "pid": 3043092, "nz": "2026-12-04T19:11:29+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e100-mga8-h2", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T19:34:29+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-mga8-h2", "horizon": 2030, "attempt": 1, "pid": 3049736, "nz": "2026-12-04T19:34:29+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-mga8-wind", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T19:39:59+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-mga8-grid", "horizon": 2030, "attempt": 1, "pid": 3051548, "nz": "2026-12-04T19:39:59+13:00"}
+{"event": "solve_done", "year": 2022, "variant": "e100-mga8-wind", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T19:40:59+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-mga8-wind", "horizon": 2040, "attempt": 1, "pid": 3052034, "nz": "2026-12-04T19:40:59+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-mga8-h2", "horizon": 2030, "attempt": 1, "code": 1, "solved": false, "nz": "2026-12-04T19:49:59+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-mga8-h2", "horizon": 2030, "attempt": 2, "pid": 3054746, "nz": "2026-12-04T19:49:59+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-mga8-grid", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T19:52:59+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-mga8-h2", "horizon": 2040, "attempt": 1, "pid": 3055795, "nz": "2026-12-04T19:52:59+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-mga8-wind", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T20:24:29+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-mga8-grid", "horizon": 2040, "attempt": 1, "pid": 3064292, "nz": "2026-12-04T20:24:29+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-mga8-grid", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T20:35:59+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-mga8-wind", "horizon": 2050, "attempt": 1, "pid": 3067835, "nz": "2026-12-04T20:35:59+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-mga8-h2", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T20:43:59+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-mga8-h2", "horizon": 2050, "attempt": 1, "pid": 3070799, "nz": "2026-12-04T20:43:59+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-mga8-wind", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T21:31:29+13:00"}
+{"event": "solve_launch", "year": 2020, "variant": "e100-mga8-grid", "horizon": 2050, "attempt": 1, "pid": 3087972, "nz": "2026-12-04T21:31:29+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-mga8-h2", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T21:31:59+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e100-mga8-wind", "horizon": 2030, "attempt": 1, "pid": 3088313, "nz": "2026-12-04T21:31:59+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-mga8-grid", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T21:42:59+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e100-mga8-h2", "horizon": 2030, "attempt": 1, "pid": 3092469, "nz": "2026-12-04T21:42:59+13:00"}
+{"event": "solve_done", "year": 2020, "variant": "e100-mga8-h2", "horizon": 2030, "attempt": 2, "code": 0, "solved": true, "nz": "2026-12-04T21:52:59+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e100-mga8-grid", "horizon": 2030, "attempt": 1, "pid": 3096855, "nz": "2026-12-04T21:52:59+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e100-mga8-h2", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T21:55:29+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e100-mga8-wind", "horizon": 2040, "attempt": 1, "pid": 3098272, "nz": "2026-12-04T21:55:29+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e100-mga8-grid", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T22:13:29+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e100-mga8-h2", "horizon": 2040, "attempt": 1, "pid": 3106735, "nz": "2026-12-04T22:13:29+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e100-mga8-wind", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T22:16:59+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e100-mga8-grid", "horizon": 2040, "attempt": 1, "pid": 3108715, "nz": "2026-12-04T22:16:59+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e100-mga8-h2", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T22:23:29+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e100-mga8-wind", "horizon": 2050, "attempt": 1, "pid": 3111316, "nz": "2026-12-04T22:23:29+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e100-mga8-grid", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T22:27:29+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e100-mga8-h2", "horizon": 2050, "attempt": 1, "pid": 3112769, "nz": "2026-12-04T22:27:29+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e100-mga8-wind", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T22:35:59+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e100-mga8-h2", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T22:35:59+13:00"}
+{"event": "solve_launch", "year": 2010, "variant": "e100-mga8-grid", "horizon": 2050, "attempt": 1, "pid": 3115849, "nz": "2026-12-04T22:35:59+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e100-mga8-wind", "horizon": 2030, "attempt": 1, "pid": 3115851, "nz": "2026-12-04T22:35:59+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e100-mga8-grid", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T22:46:59+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e100-mga8-h2", "horizon": 2030, "attempt": 1, "pid": 3120328, "nz": "2026-12-04T22:46:59+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e100-mga8-h2", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T23:01:59+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e100-mga8-grid", "horizon": 2030, "attempt": 1, "pid": 3124567, "nz": "2026-12-04T23:01:59+13:00"}
+{"event": "solve_done", "year": 2010, "variant": "e100-mga8-wind", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T23:12:29+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e100-mga8-wind", "horizon": 2040, "attempt": 1, "pid": 3127346, "nz": "2026-12-04T23:12:29+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e100-mga8-grid", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T23:14:29+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e100-mga8-h2", "horizon": 2040, "attempt": 1, "pid": 3128044, "nz": "2026-12-04T23:14:29+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e100-mga8-wind", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T23:20:59+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e100-mga8-grid", "horizon": 2040, "attempt": 1, "pid": 3129954, "nz": "2026-12-04T23:20:59+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e100-mga8-h2", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T23:35:29+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e100-mga8-wind", "horizon": 2050, "attempt": 1, "pid": 3134310, "nz": "2026-12-04T23:35:29+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e100-mga8-grid", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T23:36:29+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e100-mga8-h2", "horizon": 2050, "attempt": 1, "pid": 3134834, "nz": "2026-12-04T23:36:29+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e100-mga8-wind", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-04T23:56:29+13:00"}
+{"event": "solve_launch", "year": 2023, "variant": "e100-mga8-grid", "horizon": 2050, "attempt": 1, "pid": 3140177, "nz": "2026-12-04T23:56:29+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e100-mga8-grid", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-05T00:07:29+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e100-mga8-wind", "horizon": 2030, "attempt": 1, "pid": 3143056, "nz": "2026-12-05T00:07:29+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e100-mga8-wind", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-05T00:17:29+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e100-mga8-h2", "horizon": 2030, "attempt": 1, "pid": 3145416, "nz": "2026-12-05T00:17:29+13:00"}
+{"event": "solve_done", "year": 2023, "variant": "e100-mga8-h2", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-05T00:20:59+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e100-mga8-grid", "horizon": 2030, "attempt": 1, "pid": 3146403, "nz": "2026-12-05T00:20:59+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e100-mga8-h2", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-05T00:32:30+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e100-mga8-wind", "horizon": 2040, "attempt": 1, "pid": 3149089, "nz": "2026-12-05T00:32:30+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e100-mga8-grid", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-05T00:35:30+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e100-mga8-h2", "horizon": 2040, "attempt": 1, "pid": 3149954, "nz": "2026-12-05T00:35:30+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e100-mga8-h2", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-05T00:49:30+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e100-mga8-grid", "horizon": 2040, "attempt": 1, "pid": 3153180, "nz": "2026-12-05T00:49:30+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e100-mga8-wind", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-05T00:52:00+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e100-mga8-wind", "horizon": 2050, "attempt": 1, "pid": 3153947, "nz": "2026-12-05T00:52:00+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e100-mga8-grid", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-05T01:03:00+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e100-mga8-h2", "horizon": 2050, "attempt": 1, "pid": 3156598, "nz": "2026-12-05T01:03:00+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e100-mga8-wind", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-05T01:08:30+13:00"}
+{"event": "solve_launch", "year": 2024, "variant": "e100-mga8-grid", "horizon": 2050, "attempt": 1, "pid": 3158058, "nz": "2026-12-05T01:08:30+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e100-mga8-wind", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-05T01:11:30+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e100-mga8-wind", "horizon": 2030, "attempt": 1, "pid": 3158996, "nz": "2026-12-05T01:11:30+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e100-mga8-h2", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-05T01:14:00+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e100-mga8-h2", "horizon": 2030, "attempt": 1, "pid": 3159912, "nz": "2026-12-05T01:14:00+13:00"}
+{"event": "solve_done", "year": 2024, "variant": "e100-mga8-grid", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-05T01:19:30+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e100-mga8-grid", "horizon": 2030, "attempt": 1, "pid": 3161420, "nz": "2026-12-05T01:19:30+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e100-mga8-grid", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-05T01:39:30+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e100-mga8-wind", "horizon": 2040, "attempt": 1, "pid": 3166685, "nz": "2026-12-05T01:39:30+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e100-mga8-wind", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-05T02:14:00+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e100-mga8-h2", "horizon": 2040, "attempt": 1, "pid": 3176200, "nz": "2026-12-05T02:14:00+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e100-mga8-h2", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-05T02:25:00+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e100-mga8-grid", "horizon": 2040, "attempt": 1, "pid": 3179345, "nz": "2026-12-05T02:25:00+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e100-mga8-grid", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-05T02:48:00+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e100-mga8-wind", "horizon": 2050, "attempt": 1, "pid": 3185507, "nz": "2026-12-05T02:48:00+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e100-mga8-h2", "horizon": 2040, "attempt": 1, "code": 1, "solved": false, "nz": "2026-12-05T02:53:30+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e100-mga8-h2", "horizon": 2040, "attempt": 2, "pid": 3186992, "nz": "2026-12-05T02:53:30+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e100-mga8-wind", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-05T03:12:30+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e100-mga8-h2", "horizon": 2050, "attempt": 1, "pid": 3192322, "nz": "2026-12-05T03:12:30+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e100-mga8-wind", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-05T03:53:30+13:00"}
+{"event": "solve_launch", "year": 2019, "variant": "e100-mga8-grid", "horizon": 2050, "attempt": 1, "pid": 3202795, "nz": "2026-12-05T03:53:30+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e100-mga8-grid", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-05T04:10:30+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e100-mga8-wind", "horizon": 2030, "attempt": 1, "pid": 3207346, "nz": "2026-12-05T04:10:30+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e100-mga8-h2", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-05T04:18:30+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e100-mga8-h2", "horizon": 2030, "attempt": 1, "pid": 3209392, "nz": "2026-12-05T04:18:30+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e100-mga8-h2", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-05T04:30:30+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e100-mga8-grid", "horizon": 2030, "attempt": 1, "pid": 3212420, "nz": "2026-12-05T04:30:30+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e100-mga8-grid", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-05T04:47:00+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e100-mga8-wind", "horizon": 2040, "attempt": 1, "pid": 3216977, "nz": "2026-12-05T04:47:00+13:00"}
+{"event": "solve_done", "year": 2019, "variant": "e100-mga8-h2", "horizon": 2040, "attempt": 2, "code": 0, "solved": true, "nz": "2026-12-05T04:56:00+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e100-mga8-h2", "horizon": 2040, "attempt": 1, "pid": 3219978, "nz": "2026-12-05T04:56:00+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e100-mga8-wind", "horizon": 2030, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-05T05:05:30+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e100-mga8-grid", "horizon": 2040, "attempt": 1, "pid": 3222661, "nz": "2026-12-05T05:05:30+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e100-mga8-wind", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-05T05:09:00+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e100-mga8-wind", "horizon": 2050, "attempt": 1, "pid": 3223844, "nz": "2026-12-05T05:09:00+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e100-mga8-h2", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-05T05:12:00+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e100-mga8-h2", "horizon": 2050, "attempt": 1, "pid": 3224810, "nz": "2026-12-05T05:12:00+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e100-mga8-grid", "horizon": 2040, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-05T05:16:00+13:00"}
+{"event": "solve_launch", "year": 2009, "variant": "e100-mga8-grid", "horizon": 2050, "attempt": 1, "pid": 3226152, "nz": "2026-12-05T05:16:00+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e100-mga8-h2", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-05T05:23:30+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e100-mga8-grid", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-05T05:27:00+13:00"}
+{"event": "solve_done", "year": 2009, "variant": "e100-mga8-wind", "horizon": 2050, "attempt": 1, "code": 0, "solved": true, "nz": "2026-12-05T05:52:00+13:00"}
+{"event": "end", "remaining": 0, "past_stop": false, "nz": "2026-12-05T05:52:00+13:00"}
