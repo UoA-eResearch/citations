@@ -15,7 +15,7 @@ was looked at.*
   below 0. For Refuted, the interval had to exclude a 5-point drop. The interval does neither.
 - **The pre-go-live guard was not triggered, but the pre-period is too noisy for that to reassure.** The average
   pre-period effect, 12 to 2 months before go-live, was +5.3 points (−10.3 to +21.0). With base month g−7 instead of
-  g−1 (preregistered check S3, made binding by D1), the estimate is −11.1 (−26.7 to +4.4), also Inconclusive. Most
+  g−1 (preregistered check S3, made binding by D1), the estimate is −11.1 (−26.7 to +4.4), also Inconclusive. Much
   of that is a steady slide over the six months before go-live (average −5.9, −14.9 to +3.1; reported after review,
   D3), not a change after it.
 - **Urgent colonoscopy (H2) was not shown to be unaffected.** Its estimate is −6.2 points (95% CI −15.9 to +3.6;
@@ -61,7 +61,7 @@ sudden jumps that may reflect changes in recording, and by 2021-22 almost no dis
 We also looked at the recent lowering of the screening age to 58, which began in the north and the South Island
 five months before the rest of the country. There, the on-time share barely moved (down 1 point) while it
 rose 8 points elsewhere. But about one in six random groupings of districts gives a
-gap at least that large, and with only four regions the test could never have been decisive.
+gap at least that large, and a test by region, with only four regions, could never have been decisive.
 
 Nationally, the on-time share for follow-up colonoscopies fell from 64% in 2017 to 46% in 2025. This study cannot
 say how much of that, if any, was due to screening. A further test, of the move to age 56 that began in eight
@@ -123,12 +123,12 @@ Plan: [plan.md](plan.md), committed as 7fde05f before any outcome value was view
 | **H1: surveillance within 84 days** | **−2.1** | −12.1 to +8.0 | +5.3 (−10.3 to +21.0) | 16 of 19 |
 | H1 check, base month g−7 (S3; D1) | −11.1 | −26.7 to +4.4 | −6.3 (−16.0 to +3.4)† | 16 of 19 |
 | **H2: urgent within 14 days** (90% CI −14.2 to +1.8) | **−6.2** | −15.9 to +3.6 | +1.0 (−6.3 to +8.3) | 16 of 19‡ |
-| H2 check, base month g−7 (S3b; D1) | −10.5 | −20.3 to −0.7 | −4.2 (−10.8 to +2.5)† | 16 of 19 |
+| H2 check, base month g−7 (S3b; D1) | −10.5 | −20.3 to −0.7 | −4.2 (−10.8 to +2.5)† | 16 of 19‡ |
 | S1 non-urgent within 42 days | −5.5 | −22.9 to +11.9 | −0.3 (−6.4 to +5.8) | 16 of 19 |
 | S4 surveillance, before COVID-19 (to Feb 2020) | +10.0 | −11.4 to +31.5 | +26.4 (−3.6 to +56.4) | 7 of 19 |
 | S5 surveillance, unweighted | −5.4 | −13.5 to +2.7 | +5.1 (−5.7 to +15.9) | 16 of 19 |
 | S7 log(1 + surveillance waiting list), unweighted | +0.28 | −0.25 to +0.81 | −0.12 (−0.77 to +0.53) | 16 of 19 |
-| S8 surveillance minus urgent | +10.1 | −6.4 to +26.6 | +10.0 (−1.6 to +21.7) | 16 of 19 |
+| S8 surveillance minus urgent | +10.1 | −6.4 to +26.6 | +10.0 (−1.6 to +21.7) | 16 of 19‡ |
 | S9 placebo: CT within 42 days | −3.0 | −9.9 to +3.8 | −2.1 (−9.6 to +5.5) | 16 of 19 |
 | S9 placebo: MRI within 42 days | +5.6 | −3.1 to +14.4 | +7.9 (+0.4 to +15.3) | 16 of 19 |
 
@@ -136,10 +136,11 @@ Plan: [plan.md](plan.md), committed as 7fde05f before any outcome value was view
 usual sense. The second half of preregistered secondary S3, the average over e = −6 to −1, is −5.9 (−14.9 to +3.1;
 reported after review, D3).
 
-‡ West Coast contributes no urgent cell (its base month is masked), and only 9 of the 16 districts have the base
-month and all twelve months. `did` treats an unbalanced panel as repeated cross-sections, so different sets of
-districts enter different months. Using only districts observed in both months of each comparison gives −7.8;
-dropping the seven incomplete districts gives −6.5 (D3). Neither changes H2's verdict.
+‡ In the rows that use urgent data (H2, S3b, S8), West Coast contributes no urgent cell (its base month is masked).
+For H2, only 9 of the 16 districts have the base month and all twelve months. `did` treats an unbalanced panel as
+repeated cross-sections, so different sets of districts enter different months. Using only districts observed in
+both months of each comparison gives −7.8; dropping the seven incomplete districts gives −6.5 (D3). Neither changes
+H2's verdict.
 
 - **S6 randomisation inference.** Two-sided p = 0.80 over 2,000 shuffles of go-live months. The shuffled estimates
   have mean −0.2 and sd 7.9; 95% of them lie within −13.8 to +16.0 (figure 3).

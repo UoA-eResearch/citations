@@ -202,6 +202,7 @@ The VM's cron collectors stop on 2026-12-08. From then on, everything runs on Gi
 | `auckland-nz-immunisation-cascade-forecast` | Frozen forecast in the run folder | Prospective test when the Dec 2026 and Mar 2027 coverage figures are published |
 | `auckland-nz-equity-adjustor-waitlist-did` | Inputs archived in LFS | Hold-out (Jul–Dec 2026 data), due Dec 2026 – Mar 2027 |
 | `auckland-nz-crl-structural-uplift-prereg` | Plan frozen 2026-10-03 | Train/bus ratio for 16 Feb – 25 Mar 2027 decides it (Supported at ≥ 0.2661, Contradicted below 0.2534); test about April 2027 |
+| `future-health-bowel-screening-colonoscopy-crowd-out`, H4 | Rules in `plan.md` (H4); needs a fresh snapshot of Health NZ's diagnostic wait-time dashboard | Age-56 extension (8 districts from late Sep 2026): D56 over Oct 2026 – Mar 2027 against Apr – Sep 2026, other 12 districts as controls. Score once the dashboard publishes March 2027 (expected mid to late 2027). Supported if D56 ≤ −3.0 and p < 0.05; Refuted if D56 ≥ 0 |
 | `trust-retraction-risk-frozen-forecast`, H3 | `age`-encrypted forecast in LFS (`archive/*.age`); hashes in `forecast_seal.json` | Unseal on **2028-12-31**. Only the owner holds the private key; never publish the forecast before then |
 
 Notes on the collectors:
@@ -211,12 +212,12 @@ Notes on the collectors:
   `.gitattributes`. `lfs_archive_nightly.sh` commits only archive paths. `--final` is scheduled for 2026-12-08 18:10,
   at the switch-over.
 
-## 7. State on 2026-12-05
+## 7. State on 2026-12-06
 
-- **149 leads.** 85 have reports, with verdicts: 39 Inconclusive, 27 Refuted, 15 Supported, 2 Unsupported and 2
-  Pending (the City Rail Link test and the meta-study paper). 9 were skipped. Seven drafts await review (the waitlist draft is not yet in
-  these verdict counts), 1 study is collecting data, and the next lead is starting. 46 have not been started, 41 of
-  them within reach.
+- **149 leads.** 86 have reports, with verdicts: 40 Inconclusive, 27 Refuted, 15 Supported, 2 Unsupported and 2
+  Pending (the City Rail Link test and the meta-study paper). 9 were skipped. Six drafts await review (not yet in
+  these counts), 1 study is collecting data, and 1 is running (`frontier-xrd-domain-randomised-sim2real`). 46 have
+  not been started, 41 of them within reach.
 - **leads.json schema.** Every lead has:
   - `id`, `title`, `domain`, `hypothesis`, `gap`;
   - `value_score`, `cost_score` and their rationales, `est_wall_time`, `est_data_gb`;
@@ -230,7 +231,7 @@ Notes on the collectors:
 
   | Study | Review | Confirmation |
   |---|---|---|
-  | `future-health-bowel-screening-colonoscopy-crowd-out` | 12-05 16:51 | 12-06 02:51 |
+  | `future-health-bowel-screening-colonoscopy-crowd-out` | 12-05 16:51 (done) | 12-06 02:51 (done; published 12-06) |
   | `energy-movement-hydro-inflow-stationarity-backtest` | 12-05 21:51 | 12-06 07:51 |
   | `trust-plos-reviewer-verdicts-predict-amendments` | 12-06 12:51 | 12-06 17:51 |
   | `future-health-nz-device-recall-reliance-lag` | 12-06 22:51 | 12-07 03:51 |
@@ -239,10 +240,12 @@ Notes on the collectors:
   | `future-health-waitlist-validation-sweeps` | 12-08 04:51 | 12-08 09:51 |
 
   - Publish each study after its confirmation.
-  - All seven must be published before the VM ends on 2026-12-09, because their data (`runs/*/data`) live only on the
+  - All must be published before the VM ends on 2026-12-09, because their data (`runs/*/data`) live only on the
     VM.
   - The device study adds H4 (scored after 2028-05-01) to section 6 when published.
   - The EDB study's frozen forecasts (`prospective_frozen.csv`, S8) can be scored each August from 2027 to 2031.
+- **Published 2026-12-06: bowel screening and colonoscopy crowd-out** (H1 Inconclusive: −2.1 points, −12.1 to
+  +8.0; H2, H3 Inconclusive; H4 Pending, in section 6).
 - **Published 2026-12-05: the PyPSA specification curve** (H1 Refuted: 2 of 5 conclusions hold across 30 weather ×
   cost cells). The solved networks were never archived and will go with the VM; the report records how to rebuild
   them.

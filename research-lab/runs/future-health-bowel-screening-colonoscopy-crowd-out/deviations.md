@@ -112,3 +112,12 @@ The Fable 5.2 review (`review/review.md`, verdict "publish with edits") was chec
     - G3's "16 districts" invariant is marked as partly true.
     - G6 roles are filled in for B1-B5.
     - G5 re-labels from the review are applied to the overclaim check, which was re-run.
+
+## D4 — 2026-12-06 02:52 NZDT — wording touches from the confirmation pass (post-result; no number or verdict changes)
+
+The confirmation pass (`review/confirmation.md`, verdict "publish"; all eleven findings fixed) suggested three
+optional touches, all applied:
+1. The ‡ footnote (West Coast's masked base month) now also marks the S3b and S8 rows, which use urgent data.
+2. "Most of that is a steady slide" became "Much of that", given the interval widths.
+3. "In plain terms": the four-region remark now says it applies to a test by region, not to the preregistered
+   district-level test.
