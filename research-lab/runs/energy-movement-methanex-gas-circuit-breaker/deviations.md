@@ -44,3 +44,18 @@
      for 60 days in 2024.
    - Field production F averaged 408 TJ/day in 2018, below the expected 450-600. The range was set from gross
      production, while F is net metered injection at welded points. See `results/plausibility.md`.
+
+## D3 (2026-12-05 14:22 NZDT; after the results; no verdict changes)
+
+1. **Cosmetic fix.** `analysis.json` serialised `passthrough_arm` as 0.0, because a numpy boolean fell through
+   `default=float`. `analyse.py` now casts both arms with `bool()`. The first output is kept as
+   `results/tables/analysis_v1.json`, and every other value is identical.
+2. **Exploratory checks, labelled as such** (`code/explore_checks.py` -> `results/tables/explore_checks.json`):
+   - In the H1 window, four days carry 92.7% of the sum of squared day-to-day changes in Methanex's offtake. They
+     are 14-15 August, as Methanex shut down, and 30-31 October, as it restarted. This explains the width of the
+     H1 pass-through interval.
+   - An independent least-squares re-fit reproduces all six pass-through estimates to 6 decimal places.
+3. **Descriptive facts read after the results, reported in "What this does and does not show"** and not used in any
+   test:
+   - the dates of Methanex's idle spells in 2025 and 2026;
+   - storage in May-June 2025, which stayed above its 10th percentile.

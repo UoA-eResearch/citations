@@ -52,7 +52,7 @@ elif (not a_ok) or h1["beta_ci"][1] < 0.75:
     v = "Refuted"
 else:
     v = "Inconclusive"
-h1.update(volume_arm=a_ok, passthrough_arm=b_ok, verdict=v)
+h1.update(volume_arm=bool(a_ok), passthrough_arm=bool(b_ok), verdict=v)
 res["H1"] = h1
 
 # ---- H2 and per-episode -------------------------------------------------------------------------------------------

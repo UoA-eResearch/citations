@@ -1,0 +1,123 @@
+{
+ "workbook days -> panel (M, G, F all defined)": {
+  "attempted": 3259,
+  "ok": 3259,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "a component cell missing or non-numeric": 0
+  }
+ },
+ "HMD storage days 2018-2025 (all seven lakes defined)": {
+  "attempted": 2922,
+  "ok": 2922,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "a lake missing after 3-day fill": 0
+  }
+ },
+ "HMD storage days 2000-2025 (percentile base)": {
+  "attempted": 9497,
+  "ok": 9497,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "a lake missing after 3-day fill": 0
+  }
+ },
+ "dry episodes -> H2 release (baseline >= 81 of 90 days, D2)": {
+  "attempted": 5,
+  "ok": 4,
+  "fallback": 0,
+  "dropped": 1,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "no GIC data before 2018-01-01 (left edge)": 1
+  }
+ },
+ "regression days: H1 winter 2024": {
+  "attempted": 123,
+  "ok": 123,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "first difference undefined (day before the panel)": 0
+  }
+ },
+ "regression days: episode 2018-01-01..2018-02-01": {
+  "attempted": 32,
+  "ok": 31,
+  "fallback": 0,
+  "dropped": 1,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "first difference undefined (day before the panel)": 1
+  }
+ },
+ "regression days: episode 2018-10-16..2018-11-09": {
+  "attempted": 25,
+  "ok": 25,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "first difference undefined (day before the panel)": 0
+  }
+ },
+ "regression days: episode 2020-08-19..2020-09-22": {
+  "attempted": 35,
+  "ok": 35,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "first difference undefined (day before the panel)": 0
+  }
+ },
+ "regression days: episode 2021-02-23..2021-06-06": {
+  "attempted": 104,
+  "ok": 104,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "first difference undefined (day before the panel)": 0
+  }
+ },
+ "regression days: episode 2024-07-09..2024-08-30": {
+  "attempted": 53,
+  "ok": 53,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "first difference undefined (day before the panel)": 0
+  }
+ },
+ "regression days: S4 May-June 2026 (descriptive)": {
+  "attempted": 61,
+  "ok": 61,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "first difference undefined (day before the panel)": 0
+  }
+ }
+}

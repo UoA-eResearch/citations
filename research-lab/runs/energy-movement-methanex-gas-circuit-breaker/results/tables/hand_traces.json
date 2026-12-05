@@ -1,0 +1,49 @@
+{
+ "hand_traces": [
+  {
+   "date": "2018-03-01",
+   "raw_M": 163.32,
+   "raw_G": 83.794,
+   "raw_F": 408.08799999999997,
+   "panel_M": 163.32,
+   "panel_G": 83.794,
+   "panel_F": 408.0879999999999,
+   "match": true
+  },
+  {
+   "date": "2022-07-29",
+   "raw_M": 71.744,
+   "raw_G": 104.42099999999999,
+   "raw_F": 396.161,
+   "panel_M": 71.744,
+   "panel_G": 104.42099999999999,
+   "panel_F": 396.16100000000006,
+   "match": true
+  },
+  {
+   "date": "2026-02-20",
+   "raw_M": 61.176,
+   "raw_G": 37.819,
+   "raw_F": 234.5615,
+   "panel_M": 61.176,
+   "panel_G": 37.819,
+   "panel_F": 234.56150000000002,
+   "match": true
+  }
+ ],
+ "invariants": {
+  "h1_release_lib": 6.6104769999999995,
+  "h1_release_hand": 6.610476999999999,
+  "h1_match": true,
+  "h1_base_lib": 78.02799999999999,
+  "h1_base_hand": 78.02799999999999,
+  "ep2024_release_lib": 1.899894,
+  "ep2024_release_hand": 1.8998940000000002,
+  "ep2024_match": true,
+  "release_equals_days_x_mean_gap": true,
+  "episodes_inside_2018_2025": true,
+  "no_nan_in_computable_releases": true,
+  "raw_days": 3259,
+  "panel_days": 3259
+ }
+}

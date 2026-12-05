@@ -173,6 +173,8 @@ main code { font: 14px "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace
 main pre { background: var(--code-bg); padding: 14px 16px; border-radius: 8px; overflow-x: auto; }
 main pre code { background: none; padding: 0; font-size: 13.5px; }
 .table-wrap { max-width: 860px; margin: 8px auto 20px; overflow-x: auto; }
+main p, main li, main figcaption, main code { overflow-wrap: anywhere; }
+.table-wrap td code, .table-wrap th code { overflow-wrap: normal; }
 table { border-collapse: collapse; width: 100%; font: 14.5px/1.45 "IBM Plex Sans", system-ui, sans-serif; }
 th, td { text-align: left; padding: 7px 12px; border-bottom: 1px solid var(--rule); vertical-align: top; }
 th { font-weight: 600; font-size: 13.5px; color: var(--ink-2); border-bottom: 1.5px solid var(--rule); }

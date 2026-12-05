@@ -1,0 +1,361 @@
+{
+ "H1": {
+  "label": "H1 winter 2024",
+  "start": "2024-07-01",
+  "end": "2024-10-31",
+  "baseline_tj_day": 78.02799999999999,
+  "baseline_kind": "primary 90-day median",
+  "baseline_days": 90,
+  "release_pj": 6.6104769999999995,
+  "release_days": 123,
+  "window_days": 123,
+  "beta": 0.6714481699883135,
+  "beta_ci": [
+   -0.7865543708523005,
+   1.1542803208308503
+  ],
+  "boot_valid": 2000,
+  "reg_days": 123,
+  "mean_M": 24.28428455284553,
+  "mean_G": 86.5577847398374,
+  "mean_F": 283.13080565040644,
+  "pre_mean_M": 79.0641110888889,
+  "pre_mean_G": 81.64971111111112,
+  "pre_mean_F": 303.5241768,
+  "baseline_computable": true,
+  "mass_balance_change": {
+   "dF": -20.393371149593577,
+   "dM": -54.77982653604336,
+   "dG": 4.908073628726285,
+   "d_residual": 29.478381757723497
+  },
+  "volume_arm": false,
+  "passthrough_arm": false,
+  "verdict": "Refuted"
+ },
+ "H2": {
+  "episodes": [
+   {
+    "label": "episode 2018-01-01..2018-02-01",
+    "start": "2018-01-01",
+    "end": "2018-02-01",
+    "baseline_tj_day": NaN,
+    "baseline_kind": "primary 90-day median",
+    "baseline_days": 0,
+    "release_pj": 0.0,
+    "release_days": 0,
+    "window_days": 32,
+    "beta": 0.39783111687556083,
+    "beta_ci": [
+     -0.8679428778733431,
+     1.2172411624184722
+    ],
+    "boot_valid": 2000,
+    "reg_days": 31,
+    "mean_M": 224.5625625,
+    "mean_G": 166.09303125,
+    "mean_F": 522.5393750000001,
+    "pre_mean_M": NaN,
+    "pre_mean_G": NaN,
+    "pre_mean_F": NaN,
+    "baseline_computable": false,
+    "mass_balance_change": {
+     "dF": NaN,
+     "dM": NaN,
+     "dG": NaN,
+     "d_residual": NaN
+    },
+    "overlaps_W": false
+   },
+   {
+    "label": "episode 2018-10-16..2018-11-09",
+    "start": "2018-10-16",
+    "end": "2018-11-09",
+    "baseline_tj_day": 176.75,
+    "baseline_kind": "primary 90-day median",
+    "baseline_days": 90,
+    "release_pj": 1.1277780000000002,
+    "release_days": 25,
+    "window_days": 25,
+    "beta": 0.42169216253718234,
+    "beta_ci": [
+     -0.7613196585092608,
+     1.1993389799666987
+    ],
+    "boot_valid": 2000,
+    "reg_days": 25,
+    "mean_M": 131.63888,
+    "mean_G": 57.122080000000004,
+    "mean_F": 361.25888,
+    "pre_mean_M": 173.20988888888888,
+    "pre_mean_G": 88.08744444444443,
+    "pre_mean_F": 443.01907777777774,
+    "baseline_computable": true,
+    "mass_balance_change": {
+     "dF": -81.76019777777776,
+     "dM": -41.57100888888888,
+     "dG": -30.965364444444425,
+     "d_residual": -9.22382444444446
+    },
+    "overlaps_W": false
+   },
+   {
+    "label": "episode 2020-08-19..2020-09-22",
+    "start": "2020-08-19",
+    "end": "2020-09-22",
+    "baseline_tj_day": 165.68900000000002,
+    "baseline_kind": "primary 90-day median",
+    "baseline_days": 90,
+    "release_pj": 1.094430000000001,
+    "release_days": 35,
+    "window_days": 35,
+    "beta": 0.1999390231229956,
+    "beta_ci": [
+     -0.23495414311335994,
+     0.8642741742531785
+    ],
+    "boot_valid": 2000,
+    "reg_days": 35,
+    "mean_M": 134.41957142857143,
+    "mean_G": 121.00905714285715,
+    "mean_F": 440.9970571428571,
+    "pre_mean_M": 162.49025555555554,
+    "pre_mean_G": 136.39975555555554,
+    "pre_mean_F": 463.7175111111111,
+    "baseline_computable": true,
+    "mass_balance_change": {
+     "dF": -22.72045396825399,
+     "dM": -28.070684126984105,
+     "dG": -15.390698412698399,
+     "d_residual": 20.740928571428526
+    },
+    "overlaps_W": false
+   },
+   {
+    "label": "episode 2021-02-23..2021-06-06",
+    "start": "2021-02-23",
+    "end": "2021-06-06",
+    "baseline_tj_day": 178.859,
+    "baseline_kind": "primary 90-day median",
+    "baseline_days": 90,
+    "release_pj": 2.825566000000001,
+    "release_days": 104,
+    "window_days": 104,
+    "beta": 0.14529428567368008,
+    "beta_ci": [
+     -0.027699906945394835,
+     0.37472292535620116
+    ],
+    "boot_valid": 2000,
+    "reg_days": 104,
+    "mean_M": 151.69009615384616,
+    "mean_G": 88.21710576923078,
+    "mean_F": 384.83784615384616,
+    "pre_mean_M": 176.22016666666664,
+    "pre_mean_G": 80.53672222222222,
+    "pre_mean_F": 404.1130222222222,
+    "baseline_computable": true,
+    "mass_balance_change": {
+     "dF": -19.275176068376027,
+     "dM": -24.530070512820487,
+     "dG": 7.68038354700856,
+     "d_residual": -2.4254891025641143
+    },
+    "overlaps_W": false
+   },
+   {
+    "label": "episode 2024-07-09..2024-08-30",
+    "start": "2024-07-09",
+    "end": "2024-08-30",
+    "baseline_tj_day": 78.626,
+    "baseline_kind": "primary 90-day median",
+    "baseline_days": 90,
+    "release_pj": 1.899894,
+    "release_days": 53,
+    "window_days": 53,
+    "beta": 1.0883755201188419,
+    "beta_ci": [
+     -0.4670524545499322,
+     1.2885547384988747
+    ],
+    "boot_valid": 2000,
+    "reg_days": 53,
+    "mean_M": 42.77894339622642,
+    "mean_G": 103.47126415094337,
+    "mean_F": 294.04173130188684,
+    "pre_mean_M": 79.32428886666666,
+    "pre_mean_G": 81.40511111111113,
+    "pre_mean_F": 305.2239207666667,
+    "baseline_computable": true,
+    "mass_balance_change": {
+     "dF": -11.182189464779867,
+     "dM": -36.545345470440246,
+     "dG": 22.066153039832244,
+     "d_residual": 3.297002965828142
+    },
+    "overlaps_W": true
+   }
+  ],
+  "n_other": 3,
+  "not_computable": [
+   "episode 2018-01-01..2018-02-01"
+  ],
+  "max_other_release_pj": 2.825566000000001,
+  "storage_share_defined": 1.0,
+  "verdict": "Supported"
+ },
+ "H3": {
+  "beta": 0.2638035116384314,
+  "beta_ci": [
+   0.09379696240742955,
+   0.4624937720882633
+  ],
+  "boot_valid": 2000,
+  "reg_days": 248,
+  "episodes": 5,
+  "verdict": "Refuted"
+ },
+ "S1": {
+  "same_months_2023": {
+   "release_pj": 11.11395107,
+   "monthly_base": {
+    "7": 97.51109677419355,
+    "8": 96.58709677419354,
+    "9": 108.19146666666667,
+    "10": 156.0687119354839
+   }
+  },
+  "floor_50": {
+   "release_pj": 3.82923
+  },
+  "q1_2024_median": {
+   "baseline_tj_day": 128.116,
+   "release_pj": 12.771301000000001
+  }
+ },
+ "S2": {
+  "before": {
+   "M": 59.098000000000006,
+   "G": 95.24171428571428,
+   "F": 295.4709174642857
+  },
+  "after": {
+   "M": 2.867285714285714,
+   "G": 109.08317857142855,
+   "F": 290.63344892857145
+  },
+  "ratio": 0.2461548721466404,
+  "ratio_ci": [
+   -0.24185911322217102,
+   0.7446470447200874
+  ]
+ },
+ "S3": {
+  "beta_sum": 0.2904514267953281,
+  "ci": [
+   -0.9258015652779078,
+   1.1535727320128297
+  ],
+  "boot_valid": 2000
+ },
+ "S4": {
+  "label": "S4 May-June 2026 (descriptive)",
+  "start": "2026-05-01",
+  "end": "2026-06-30",
+  "baseline_tj_day": 61.18,
+  "baseline_kind": "primary 90-day median",
+  "baseline_days": 90,
+  "release_pj": 3.6023770000000006,
+  "release_days": 61,
+  "window_days": 61,
+  "beta": 0.26849243685718704,
+  "beta_ci": [
+   -5.547742654959029,
+   1303.7920786523098
+  ],
+  "boot_valid": 2000,
+  "reg_days": 61,
+  "mean_M": 2.1246393442622953,
+  "mean_G": 52.61554098360655,
+  "mean_F": 195.54647022950826,
+  "pre_mean_M": 64.29317842222223,
+  "pre_mean_G": 48.54063333333333,
+  "pre_mean_F": 221.26031033333336,
+  "baseline_computable": true,
+  "mass_balance_change": {
+   "dF": -25.713840103825106,
+   "dM": -62.168539077959935,
+   "dG": 4.074907650273218,
+   "d_residual": 32.37979132386157
+  }
+ },
+ "S5": {
+  "H1": {
+   "release_pj": 6.6104769999999995,
+   "gwh_at_7": 944.3538571428571,
+   "gwh_at_11": 600.9524545454545
+  },
+  "S4": {
+   "release_pj": 3.6023770000000006,
+   "gwh_at_7": 514.6252857142857,
+   "gwh_at_11": 327.4888181818182
+  },
+  "episode 2018-01-01..2018-02-01": {
+   "release_pj": 0.0,
+   "gwh_at_7": 0.0,
+   "gwh_at_11": 0.0
+  },
+  "episode 2018-10-16..2018-11-09": {
+   "release_pj": 1.1277780000000002,
+   "gwh_at_7": 161.11114285714288,
+   "gwh_at_11": 102.52527272727275
+  },
+  "episode 2020-08-19..2020-09-22": {
+   "release_pj": 1.094430000000001,
+   "gwh_at_7": 156.34714285714298,
+   "gwh_at_11": 99.49363636363645
+  },
+  "episode 2021-02-23..2021-06-06": {
+   "release_pj": 2.825566000000001,
+   "gwh_at_7": 403.6522857142859,
+   "gwh_at_11": 256.86963636363646
+  },
+  "episode 2024-07-09..2024-08-30": {
+   "release_pj": 1.899894,
+   "gwh_at_7": 271.4134285714286,
+   "gwh_at_11": 172.71763636363636
+  }
+ },
+ "S7": [
+  {
+   "episode": "episode 2018-01-01..2018-02-01",
+   "start": "2018-01-01",
+   "first_M_below_80pct": null,
+   "days_from_start": null
+  },
+  {
+   "episode": "episode 2018-10-16..2018-11-09",
+   "start": "2018-10-16",
+   "first_M_below_80pct": "2018-09-17",
+   "days_from_start": -29
+  },
+  {
+   "episode": "episode 2020-08-19..2020-09-22",
+   "start": "2020-08-19",
+   "first_M_below_80pct": "2020-08-02",
+   "days_from_start": -17
+  },
+  {
+   "episode": "episode 2021-02-23..2021-06-06",
+   "start": "2021-02-23",
+   "first_M_below_80pct": "2021-02-16",
+   "days_from_start": -7
+  },
+  {
+   "episode": "episode 2024-07-09..2024-08-30",
+   "start": "2024-07-09",
+   "first_M_below_80pct": "2024-06-21",
+   "days_from_start": -18
+  }
+ ]
+}
