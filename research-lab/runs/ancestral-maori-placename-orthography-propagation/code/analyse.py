@@ -16,7 +16,7 @@ from pyproj import Transformer
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from match import group_of, km  # noqa: E402
-from names import classify, fold  # noqa: E402
+from names import classify, fold, has_macron  # noqa: E402
 
 RUN = Path(__file__).resolve().parent.parent
 TAB = RUN / "results" / "tables"
@@ -264,7 +264,30 @@ def share(group, col):
     return dict(n=n, exact=k, share=(k / n if n else None))
 
 
+def overture_index():
+    """fold(names.primary) -> [(name, lat, lon)] over Overture places, divisions and division points (plan S1)."""
+    import duckdb
+    idx = {}
+    for f in ("places", "divisions", "divisions_points"):
+        p = RUN / "data" / "raw" / "overture" / f"{f}.parquet"
+        if not p.exists():
+            continue
+        for nm, la, lo in duckdb.sql(f"SELECT name, lat, lon FROM '{p}' WHERE name IS NOT NULL").fetchall():
+            idx.setdefault(fold(nm), []).append((nm, la, lo))
+    return idx
+
+
+def all_official_macronised():
+    """S1's third group: every official Gazetteer name with a macron (3,031 on the 2026-12-06 extract)."""
+    gz = RUN / "data" / "raw" / "gazetteer" / "gaz_20261206.csv"
+    rows = list(csv.DictReader(open(gz, encoding="utf-8-sig")))
+    return [dict(name_id=r["name_id"], name=r["name"], lat=r["crd_latitude"], lon=r["crd_longitude"], cohort="ALL")
+            for r in rows if r["status"].startswith("Official") and has_macron(r["name"]) and r["crd_latitude"]]
+
+
 def other_platforms(cohort):
+    cohort = list(cohort) + all_official_macronised()
+    ov = overture_index()
     wd = {}
     for row in json.loads((RUN / "data" / "wikidata_p5104.json").read_text()):
         wd.setdefault(row["name_id"], []).append(row)
@@ -278,8 +301,9 @@ def other_platforms(cohort):
         for v in [nm] + alts:
             gidx.setdefault(fold(v), set()).add(k)
     res = {}
-    for c in ("R", "P"):
+    for c in ("R", "P", "ALL"):
         g = [r for r in cohort if r["cohort"] == c]
+        ovc = Counter()
         en = Counter()
         mi = Counter()
         gname = Counter()
@@ -301,7 +325,14 @@ def other_platforms(cohort):
                      else "not exact anywhere"] += 1
             else:
                 gname["no match"] += 1
-        res[c] = dict(wikidata_en=dict(en), wikidata_mi=dict(mi), geonames_name=dict(gname), geonames_any=dict(galt))
+            oc = [q for q in ov.get(fold(r["name"]), ()) if km(float(r["lat"]), float(r["lon"]), q[1], q[2]) <= 5.0]
+            if oc:
+                q = min(oc, key=lambda q: km(float(r["lat"]), float(r["lon"]), q[1], q[2]))
+                ovc[classify(q[0], r["name"])] += 1
+            else:
+                ovc["no match"] += 1
+        res[c] = dict(n=len(g), wikidata_en=dict(en), wikidata_mi=dict(mi), geonames_name=dict(gname),
+                      geonames_any=dict(galt), overture=dict(ovc))
     return res
 
 

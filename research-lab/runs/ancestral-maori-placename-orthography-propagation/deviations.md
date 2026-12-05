@@ -59,3 +59,11 @@ fetches two extra elements that the analysis ignores.
 identify individual mappers, and the lab keeps no individual-level personal data in the repository. They now go to
 `data/name_states_full.csv` (git-ignored, used only to compute S6's counts); the committed table omits both
 columns. S6 reports counts only (names, changesets, distinct mappers, the largest single changeset's share).
+
+## D6 (2026-12-06 09:53 NZDT, before the deciding run)
+
+S1 in `analyse.py` covered only the R and P cohorts and had no Overture column, while plan S1 lists Overture
+(`names.primary`) and a third group, all 3,031 official macronised names. Both are added as the plan states. An
+Overture name counts if its folded form matches within 5 km (nearest wins), the same rule as GeoNames. No rule
+changed. The Kaplan-Meier and cluster-bootstrap helpers were checked on synthetic cases with known answers first.
+History pull: 1,797 of 1,797 elements fetched, 0 errors.
