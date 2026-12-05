@@ -10,6 +10,7 @@ data/harvest/xml_errors.tsv and retried on the next run.
 """
 import gzip
 import json
+import re
 import random
 import sys
 import threading
@@ -17,6 +18,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -145,6 +147,54 @@ def select():
           sum(r[1] == "RO" for r in rows), "RO", flush=True)
 
 
+S3 = "https://pmc-oa-opendata.s3.amazonaws.com"
+
+
+def s3_get(url):
+    for k in range(4):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+                return r.status, r.read()
+        except urllib.error.HTTPError as e:
+            if e.code in (403, 404):
+                return e.code, b""
+        except Exception:  # noqa: BLE001
+            pass
+        time.sleep(3 * 2 ** k)
+    raise RuntimeError("s3 unreachable")
+
+
+def fetch_s3(p):
+    """D4: latest version of the article in PMC's open-access S3 bucket; None if absent."""
+    s, b = s3_get(f"{S3}/?list-type=2&delimiter=/&prefix={p}.")
+    vers = [int(v) for v in re.findall(r"<Prefix>%s\.(\d+)/</Prefix>" % p, b.decode())] if s == 200 else []
+    if not vers:
+        return None, None
+    v = max(vers)
+    s, b = s3_get(f"{S3}/{p}.{v}/{p}.{v}.xml")
+    return (b, v) if s == 200 and b else (None, None)
+
+
+def fetch_one_s3(p, outdir=None):
+    out = (outdir or X) / f"{p}.xml.gz"
+    if out.exists():
+        return p, "cached"
+    try:
+        b, v = fetch_s3(p)
+    except RuntimeError as e:
+        return p, f"error {e}"
+    src = f"s3 v{v}"
+    if b is None:   # not in the bucket: Europe PMC
+        if outdir:
+            return p, "absent"
+        return fetch_one(p)
+    tmp = out.with_suffix(".tmp")
+    with gzip.open(tmp, "wb") as fh:
+        fh.write(b)
+    tmp.rename(out)
+    return p, "ok " + src
+
+
 def fetch_one(p):
     out = X / f"{p}.xml.gz"
     if out.exists():
@@ -170,13 +220,15 @@ def xml(pilot=False):
     else:
         ps = sorted({l.split("\t")[0] for l in list(open(H / "selected.tsv"))[1:]})
     errs, n = [], 0
-    with ThreadPoolExecutor(8) as ex:
-        for p, st in ex.map(fetch_one, ps):
+    src = Counter()
+    with ThreadPoolExecutor(16) as ex:   # D4: S3 first
+        for p, st in ex.map(fetch_one_s3, ps):
             n += 1
+            src[st.split(" v")[0]] += 1
             if st.startswith("error"):
                 errs.append((p, st))
             if n % 1000 == 0:
-                print(f"xml {n}/{len(ps)} errors {len(errs)}", flush=True)
+                print(f"xml {n}/{len(ps)} errors {len(errs)} {dict(src)}", flush=True)
     with open(H / ("pilot_xml_errors.tsv" if pilot else "xml_errors.tsv"), "w") as fh:
         for p, st in errs:
             fh.write(f"{p}\t{st}\n")
@@ -190,13 +242,15 @@ def xml_ro():
     ps = sorted({json.loads(l)["pmcid"] for k, v in QUERIES.items() if v[1] == "RO"
                  for l in open(H / f"{k}.jsonl") if json.loads(l).get("pmcid")} - probe)
     errs, n = [], 0
-    with ThreadPoolExecutor(8) as ex:
-        for p, st in ex.map(fetch_one, ps):
+    src = Counter()
+    with ThreadPoolExecutor(16) as ex:   # D4: S3 first
+        for p, st in ex.map(fetch_one_s3, ps):
             n += 1
+            src[st.split(" v")[0]] += 1
             if st.startswith("error"):
                 errs.append((p, st))
             if n % 1000 == 0:
-                print(f"xml_ro {n}/{len(ps)} errors {len(errs)}", flush=True)
+                print(f"xml_ro {n}/{len(ps)} errors {len(errs)} {dict(src)}", flush=True)
     print(f"xml_ro done {n} articles, {len(errs)} errors", flush=True)
 
 

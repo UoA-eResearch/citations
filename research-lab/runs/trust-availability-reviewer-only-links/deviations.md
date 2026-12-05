@@ -54,3 +54,15 @@ Times are NZDT, taken from `date`. Each entry says whether it came before or aft
     files are skipped.
 - **Environment.** `numpy` runs from the run's own venv (`venv/`, `code/requirements.txt`), because `python3 -I`
   ignores user site-packages.
+
+## D4 — 2026-12-06 11:15. Full-text source: PMC's open-access S3 bucket first (before any confirmatory check)
+
+- **Why.** Europe PMC's `fullTextXML` slowed to 14-23 s per request (0.5 articles a second, about 11 h for the RO
+  group). The PMC open-access bucket (`pmc-oa-opendata`, latest article version) answers in about 1 s.
+- **Change.** XML now comes from the bucket's latest version. Europe PMC is the fallback for articles not in the
+  bucket. The source of each file is logged.
+- **Equivalence test.** The 1,116 articles already fetched from Europe PMC (2014 pilot, probe, and RO-group articles
+  fetched before the switch) were fetched again from the bucket. Both sources gave identical pointer sets for all
+  1,116, in scope and outside it. No check had run on any confirmatory pointer. The Europe PMC copies are kept;
+  the bucket copies of that test are in `data/xml_s3cmp/`.
+- `harvest.py` uses 16 threads for the bucket.
