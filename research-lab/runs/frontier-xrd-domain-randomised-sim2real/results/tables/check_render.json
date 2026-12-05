@@ -1,0 +1,253 @@
+{
+ "structures_loaded": 1000,
+ "ideal_vs_sticks": [
+  {
+   "id": "mp-759877",
+   "peaks": [
+    {
+     "stick_2theta": 18.394241333007812,
+     "rendered_max_2theta": 18.39,
+     "pos_err_deg": 0.0042413330078119316,
+     "stick_I": 100.0,
+     "area": 12.364750862121582,
+     "ratio_stick": 1.0,
+     "ratio_area": 1.0,
+     "ratio_rel_err": 0.0
+    },
+    {
+     "stick_2theta": 21.270681381225586,
+     "rendered_max_2theta": 21.27,
+     "pos_err_deg": 0.0006813812255863638,
+     "stick_I": 67.54651641845703,
+     "area": 8.356664657592773,
+     "ratio_stick": 0.6754651641845704,
+     "ratio_area": 0.6758457773049631,
+     "ratio_rel_err": 0.000563482975250329
+    },
+    {
+     "stick_2theta": 43.322120666503906,
+     "rendered_max_2theta": 43.32,
+     "pos_err_deg": 0.0021206665039059658,
+     "stick_I": 39.120052337646484,
+     "area": 4.834725379943848,
+     "ratio_stick": 0.3912005233764648,
+     "ratio_area": 0.39100871775384,
+     "ratio_rel_err": 0.0004903000153715364
+    },
+    {
+     "stick_2theta": 62.93405532836914,
+     "rendered_max_2theta": 62.93,
+     "pos_err_deg": 0.004055328369140909,
+     "stick_I": 30.786226272583008,
+     "area": 3.8052453994750977,
+     "ratio_stick": 0.30786226272583006,
+     "ratio_area": 0.3077494598886064,
+     "ratio_rel_err": 0.0003664068347477567
+    },
+    {
+     "stick_2theta": 57.304813385009766,
+     "rendered_max_2theta": 57.300000000000004,
+     "pos_err_deg": 0.004813385009761362,
+     "stick_I": 22.415464401245117,
+     "area": 2.7702600955963135,
+     "ratio_stick": 0.22415464401245117,
+     "ratio_area": 0.22404495864795643,
+     "ratio_rel_err": 0.0004893289852546667
+    }
+   ],
+   "dense_reimplementation_max_abs_diff": 0.0001351099011400683,
+   "pass": true
+  },
+  {
+   "id": "mp-1517829",
+   "peaks": [
+    {
+     "stick_2theta": 29.838281631469727,
+     "rendered_max_2theta": 29.84,
+     "pos_err_deg": 0.0017183685302732954,
+     "stick_I": 100.0,
+     "area": 12.299135208129883,
+     "ratio_stick": 1.0,
+     "ratio_area": 1.0,
+     "ratio_rel_err": 0.0
+    },
+    {
+     "stick_2theta": 52.96522903442383,
+     "rendered_max_2theta": 52.97,
+     "pos_err_deg": 0.004770965576170738,
+     "stick_I": 38.93907165527344,
+     "area": 4.7891845703125,
+     "ratio_stick": 0.3893907165527344,
+     "ratio_area": 0.3893919766933523,
+     "ratio_rel_err": 3.2361855697438102e-06
+    },
+    {
+     "stick_2theta": 42.70406723022461,
+     "rendered_max_2theta": 42.7,
+     "pos_err_deg": 0.004067230224606533,
+     "stick_I": 34.70382308959961,
+     "area": 4.268275260925293,
+     "ratio_stick": 0.3470382308959961,
+     "ratio_area": 0.3470386485469246,
+     "ratio_rel_err": 1.2034723881892972e-06
+    },
+    {
+     "stick_2theta": 18.142051696777344,
+     "rendered_max_2theta": 18.14,
+     "pos_err_deg": 0.0020516967773431816,
+     "stick_I": 34.26325225830078,
+     "area": 4.214854717254639,
+     "ratio_stick": 0.3426325225830078,
+     "ratio_area": 0.3426952095354287,
+     "ratio_rel_err": 0.000182956807334822
+    },
+    {
+     "stick_2theta": 61.98304748535156,
+     "rendered_max_2theta": 61.980000000000004,
+     "pos_err_deg": 0.003047485351558521,
+     "stick_I": 20.59369659423828,
+     "area": 2.5331592559814453,
+     "ratio_stick": 0.2059369659423828,
+     "ratio_area": 0.2059623878520333,
+     "ratio_rel_err": 0.00012344510143758036
+    }
+   ],
+   "dense_reimplementation_max_abs_diff": 0.00012517332776714954,
+   "pass": true
+  },
+  {
+   "id": "mp-1226325",
+   "peaks": [
+    {
+     "stick_2theta": 50.630855560302734,
+     "rendered_max_2theta": 50.63,
+     "pos_err_deg": 0.000855560302731817,
+     "stick_I": 73.81595611572266,
+     "area": 9.078621864318848,
+     "ratio_stick": 1.0,
+     "ratio_area": 1.0,
+     "ratio_rel_err": 0.0
+    },
+    {
+     "stick_2theta": 46.25479507446289,
+     "rendered_max_2theta": 46.25,
+     "pos_err_deg": 0.004795074462890625,
+     "stick_I": 49.94812774658203,
+     "area": 6.144979000091553,
+     "ratio_stick": 0.6766576005366295,
+     "ratio_area": 0.6768625339758656,
+     "ratio_rel_err": 0.0003028613571673944
+    },
+    {
+     "stick_2theta": 24.69034767150879,
+     "rendered_max_2theta": 24.69,
+     "pos_err_deg": 0.0003476715087877835,
+     "stick_I": 48.852176666259766,
+     "area": 6.008241176605225,
+     "ratio_stick": 0.6618105249449495,
+     "ratio_area": 0.6618010163215463,
+     "ratio_rel_err": 1.4367591697039828e-05
+    },
+    {
+     "stick_2theta": 35.19878387451172,
+     "rendered_max_2theta": 35.2,
+     "pos_err_deg": 0.0012161254882840922,
+     "stick_I": 24.780132293701172,
+     "area": 3.0477960109710693,
+     "ratio_stick": 0.3357015691140394,
+     "ratio_area": 0.3357113069054716,
+     "ratio_rel_err": 2.900728601851199e-05
+    },
+    {
+     "stick_2theta": 43.46991729736328,
+     "rendered_max_2theta": 43.47,
+     "pos_err_deg": 8.270263671761313e-05,
+     "stick_I": 18.236196517944336,
+     "area": 2.2481086254119873,
+     "ratio_stick": 0.2470495198809741,
+     "ratio_area": 0.2476266397048203,
+     "ratio_rel_err": 0.0023360491618209522
+    }
+   ],
+   "dense_reimplementation_max_abs_diff": 0.00015490190248691751,
+   "pass": true
+  }
+ ],
+ "invariants": {
+  "A": {
+   "finite": true,
+   "min": 0.0,
+   "max_row_min": 1.0,
+   "max_row_max": 1.0
+  },
+  "B": {
+   "finite": true,
+   "min": 0.0,
+   "max_row_min": 1.0,
+   "max_row_max": 1.0
+  },
+  "C1": {
+   "finite": true,
+   "min": 0.0,
+   "max_row_min": 1.0,
+   "max_row_max": 1.0
+  },
+  "C2": {
+   "finite": true,
+   "min": 0.0,
+   "max_row_min": 1.0,
+   "max_row_max": 1.0
+  },
+  "C3": {
+   "finite": true,
+   "min": 0.0,
+   "max_row_min": 1.0,
+   "max_row_max": 1.0
+  },
+  "C4": {
+   "finite": true,
+   "min": 0.0,
+   "max_row_min": 1.0,
+   "max_row_max": 1.0
+  },
+  "C5": {
+   "finite": true,
+   "min": 0.0,
+   "max_row_min": 1.0,
+   "max_row_max": 1.0
+  },
+  "C6": {
+   "finite": true,
+   "min": 0.0,
+   "max_row_min": 1.0,
+   "max_row_max": 1.0
+  },
+  "C7": {
+   "finite": true,
+   "min": 0.0,
+   "max_row_min": 1.0,
+   "max_row_max": 1.0
+  },
+  "C8": {
+   "finite": true,
+   "min": 0.0,
+   "max_row_min": 1.0,
+   "max_row_max": 1.0
+  },
+  "C9": {
+   "finite": true,
+   "min": 0.0,
+   "max_row_min": 1.0,
+   "max_row_max": 1.0
+  },
+  "C10": {
+   "finite": true,
+   "min": 0.0,
+   "max_row_min": 1.0,
+   "max_row_max": 1.0
+  }
+ },
+ "invariants_pass": true,
+ "render_patterns_per_s_armA": 8872.550157661975,
+ "peak_mem_gb": 1.42878464
+}

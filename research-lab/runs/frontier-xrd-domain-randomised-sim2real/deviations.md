@@ -49,3 +49,49 @@ oracle.
 **Side note.** In the checkpoint export, the `top1_symbol` field disagrees with `top1_candidate_space_groups` (group 4
 is shown as "P 42/n - -" with space group 14). Only the integer groups are used here, so this does not affect any
 number.
+
+## D2. Implementation choices the plan left open (2026-12-05 16:08, before any arm is trained; only synthetic data used)
+
+**Rendering (`code/render.py`):**
+- **Peak profile.** The pseudo-Voigt is area-normalised, so each peak's integrated intensity equals pymatgen's stick
+  intensity.
+- **Scherrer broadening (factor 6)** joins the instrument profile as FWHM = f_inst + β, with
+  η = (η_inst·f_inst + β)/(f_inst + β). The Lorentzian share grows with β.
+- **Preferred orientation (factor 5).** The direction is one of the 13 low-index vectors, one per ± pair.
+- **Impurity phase (factor 7).** It uses the same draws as the main phase (instrument, shift, lattice scale,
+  orientation, size). Each phase is normalised to its own maximum before mixing.
+- **Background (factor 4).** Degree 0 is a constant level equal to the drawn height.
+
+**Pairing across arms.**
+- Every factor is drawn for every pattern from one generator per seed, then a switched-off factor is overwritten with
+  its ideal value. For one seed, every arm sees the same structures, impurity partners and draws.
+- Poisson noise uses its own generator, so switching noise off does not shift later draws.
+- Model initialisation is the same for every arm with the same seed.
+
+**G3 check of the renderer (`code/check_render.py`).** pymatgen has no profile function, so "against pymatgen's own
+profile" (plan section 3) is done in two parts.
+- **Against pymatgen's sticks,** for three structures. Rendered maxima must lie within 0.01° of the stick 2θ, and
+  isolated-peak area ratios must agree within 5%.
+- **Against an independent dense re-implementation** in numpy without the window, to within 0.01 absolute.
+- **Fix to the test.** The first isolation rule (no stick within 0.5°) let neighbours' tails into the comparison box
+  (errors up to 18%). It was replaced by "no stick carrying ≥ 1% of this one's intensity within 2°". With that rule,
+  all three traces pass: positions within 0.005°, ratios within 0.2%, dense difference ≤ 0.0002.
+
+**Speed.** The renderer now evaluates windows only for real peaks. Padded peaks had piled their atomics onto the
+grid's edge bins. The output is unchanged (the same checks give the same numbers), and throughput rose from about
+1,300 to about 8,900 patterns a second.
+
+**Other choices:**
+- **Synthetic validation (S8):** 4,096 patterns from the validation structures, rendered with generator seed 20261205,
+  the same for every arm.
+- **opXRD-98:** placed on the grid by linear interpolation, then max-normalised again.
+
+**Pilot.** It runs on a partial merge (the first 28 peak shards, 14,000 structures), because the full build was still
+running on a shared, busy CPU. Pilot models are never scored on real data.
+
+**Pilot outcome (16:12).** Both arms' training loss fell: A from 3.28 to 1.82, B to 0.003, since B memorises 13,306
+fixed patterns. Synthetic validation with each arm's own recipe: A 40.3% Top-1 and 73.8% Top-5, B 44.8% and 75.3%.
+Throughput on one process was about 3,200 patterns a second for A and 4,400 for B, so 40,000 steps take about 55 and
+40 minutes. The 36 runs fit before the deadline at the planned budget, and the step budget is unchanged. The
+`vllm` container will be stopped for the main runs (AGENTS.md section 9) so that 4 runs can share the GPU. It will be
+restarted afterwards.
