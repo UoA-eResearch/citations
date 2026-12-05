@@ -67,3 +67,20 @@ S1 in `analyse.py` covered only the R and P cohorts and had no Overture column, 
 Overture name counts if its folded form matches within 5 km (nearest wins), the same rule as GeoNames. No rule
 changed. The Kaplan-Meier and cluster-bootstrap helpers were checked on synthetic cases with known answers first.
 History pull: 1,797 of 1,797 elements fetched, 0 errors.
+
+## D7 (2026-12-06 09:53 NZDT, crash fix)
+
+The deciding run (started 2026-12-06 09:53 NZDT) crashed at the figure step: matplotlib was not installed
+in the run's venv. It was installed and the run repeated unchanged (fixed seeds). The crashed run's log is kept as
+`logs/analyse_crash1.log`. (A first repeat crashed the same way because `pip` is absent from this uv-made venv
+(`logs/analyse_crash2.log`); matplotlib 3.11.2 was installed with `uv pip`.)
+
+## D8 (2026-12-06 09:58 NZDT, after the deciding run; what was not done)
+
+- **Wikidata label history** (plan section 0, "label history from the MediaWiki revision API") was not fetched.
+  No preregistered statistic uses it: S1 reports labels at the query time (2026-12-05 19:38 UTC).
+- **S7, Hawaiian replication** ("if time allows before the VM ends") was not done. It is recorded in the report as
+  an open extension.
+- **Post-result exploratory checks** (`code/exploratory.py`, labelled in the report): P180 by notice, the share
+  resting on the largest changeset, streams against other features, and counts of distinct mappers and changesets.
+  None changes H1's rule or verdict.

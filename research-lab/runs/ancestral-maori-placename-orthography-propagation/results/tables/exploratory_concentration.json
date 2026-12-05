@@ -1,0 +1,76 @@
+{
+ "E1_notice_2025_ln5442": {
+  "n": 283,
+  "exact": 164,
+  "share": 0.58
+ },
+ "E1_other_notices": {
+  "n": 42,
+  "exact": 32,
+  "share": 0.762
+ },
+ "E1_other_notices_count": 11,
+ "E2_adopted_by_180": 172,
+ "E2_largest_changeset_names": 151,
+ "E2_exact_d180_without_largest_changeset": 45,
+ "E2_d180_denominator": 325,
+ "E3": {
+  "streams": {
+   "m1": {
+    "n": 132,
+    "exact": 2,
+    "share": 0.015
+   },
+   "d30": {
+    "n": 132,
+    "exact": 6,
+    "share": 0.045
+   },
+   "d90": {
+    "n": 132,
+    "exact": 6,
+    "share": 0.045
+   },
+   "d180": {
+    "n": 133,
+    "exact": 10,
+    "share": 0.075
+   },
+   "snap": {
+    "n": 178,
+    "exact": 173,
+    "share": 0.972
+   }
+  },
+  "other features": {
+   "m1": {
+    "n": 185,
+    "exact": 15,
+    "share": 0.081
+   },
+   "d30": {
+    "n": 187,
+    "exact": 173,
+    "share": 0.925
+   },
+   "d90": {
+    "n": 187,
+    "exact": 177,
+    "share": 0.947
+   },
+   "d180": {
+    "n": 192,
+    "exact": 186,
+    "share": 0.969
+   },
+   "snap": {
+    "n": 193,
+    "exact": 192,
+    "share": 0.995
+   }
+  }
+ },
+ "E4_all_R_adoptions_to_snapshot": 294,
+ "E4_distinct_mappers": 6,
+ "E4_distinct_changesets": 110
+}

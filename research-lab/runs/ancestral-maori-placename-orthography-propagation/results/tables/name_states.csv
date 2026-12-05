@@ -1,0 +1,996 @@
+name_id,name,cohort,feat_type,group,notice,notice_date,n_elements,routes,cell,m1_state,m1_n,m1_classes,d30_state,d30_n,d30_classes,d90_state,d90_n,d90_classes,d180_state,d180_n,d180_classes,snap_state,snap_n,snap_classes,km_days,km_event
+15205,Ahuriri Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+15243,Akatārere Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+15252,Ākina,R,Suburb,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_224,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+15545,Āpiti Bay,R,Bay,coast-water,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+15548,Āpiti Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,6,name+place;ref:linz:place_id,78_228,,0,,,0,,,0,,,0,,exact,6,exact;exact;exact;exact;exact;exact,,
+15567,Apungi Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_244,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+15578,Āraiwhenua Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,66_242,,0,,,0,,,0,,,0,,,0,,,
+15890,Awahōhonu Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,4,name+place;ref:linz:place_id,76_226,,0,,,0,,,0,,,0,,exact,4,exact;exact;exact;exact,,
+15941,Awangārara Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,18,name+place;ref:linz:place_id,76_224,,0,,,0,,,0,,,0,,exact,18,exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact,,
+58151,Castle Island / Ngātūturu,P,Island,coast-land,2026-ln4856,2026-08-31,1,ref:linz:place_id,74_236,not,1,other,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,48,1
+55337,Clutha River / Kōau Branch,R,Stream,water-flow,2025-ln5446,2025-10-23,1,wikidata,53_194,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,407,0
+19735,Dog Island / Motu-whāngai-kīrehe Island,P,Island,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,not,1,other,not,1,other,not,1,other,not,1,other,not,1,other,17,0
+20328,Emauhā Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+22003,Hāhangarua Bay,P,Bay,coast-water,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+22007,Haikai Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_244,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+22011,Haimama Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_244,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+22150,Hangūnui Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_242,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+22177,Hāponga,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+22198,Hāpuawai River,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,67_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+22207,Hapūmateroto Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,64_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+22208,Hapūrua Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,66_242,,0,,,0,,,0,,,0,,,0,,,
+22305,Haruru Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+22445,Hāwea Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,7,name+place;ref:linz:place_id,77_223,not,1,absent,not,1,absent,not,1,absent,not,1,absent,exact,7,exact;exact;exact;exact;exact;exact;exact,295,1
+22718,Hīkaka,R,Lake,water-body,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_227,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+22747,Hikurangi Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_244,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+22988,Hōnui Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,80_227,,0,,,0,,,0,,,0,,exact,3,exact;exact;exact,,
+22987,Hōnui Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,13,name+place;wikidata,79_226,not,10,absent;absent;absent;absent;absent;absent;absent;absent;absent;absent,not,10,absent;absent;absent;absent;absent;absent;absent;absent;absent;absent,not,10,absent;absent;absent;absent;absent;absent;absent;absent;absent;absent,not,10,absent;absent;absent;absent;absent;absent;absent;absent;absent;absent,exact,13,exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact,218,1
+61906,Hopuāruahine,P,Historic Site,historic,2026-ln6473,2026-11-16,0,,78_228,,0,,,0,,,0,,,0,,,0,,,
+61905,Hopuāruahine Stream,P,Stream,water-flow,2026-ln6473,2026-11-16,0,,78_228,,0,,,0,,,0,,,0,,,0,,,
+23074,Horokōkako Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,67_242,,0,,,0,,,0,,,0,,,0,,,
+55749,Hūhārua,R,Peninsula,coast-land,2025-ln3334,2025-06-24,1,ref:linz:place_id,74_233,,0,,,0,,,0,,exact,1,exact,exact,1,exact,,
+23274,Hukahuka Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+23302,Hūmanga Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,65_243,,0,,,0,,,0,,,0,,,0,,,
+23366,Hūpara,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+23372,Hūraunui Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+23436,Hūtia Creek,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,67_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+23655,Iwitea Pā,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,79_226,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+23942,Kāeo,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_244,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+23943,Kāeo River,P,Stream,water-flow,2026-ln6468,2026-11-17,2,wikidata,66_244,not,2,other;other,exact,2,exact;exact,exact,2,exact;exact,exact,2,exact;exact,exact,2,exact;exact,10,1
+23960,Kāheka Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+23975,Kahikātoa,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+23976,Kahikātoa Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,65_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+23991,Kāhuitara,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,79_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+24000,Kahupūtoi,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+24020,Kahuwhera Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+59816,Kaiārahi,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,75_225,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+24032,Kaiārahi Creek,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,75_225,not,1,absent,not,1,absent,not,1,absent,not,1,absent,exact,3,exact;exact;exact,278,1
+24092,Kāikatia Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,5,name+place,64_245,not,5,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,5,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,5,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,5,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,5,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,17,0
+24095,Kaikereū,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,79_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+24105,Kaikōmako Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+24162,Kāingapipiwai,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+24164,Kāingaroa,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+24189,Kaipātiki Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,67_243,,0,,,0,,,0,,,0,,,0,,,
+24190,Kaipāua,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+24191,Kaipāua Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,65_245,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+24199,Kaipō Creek,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,68_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+24206,Kaipōhue Island,P,Island,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_246,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+24200,Kaipō Lagoon,R,Lake,water-body,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+24204,Kaipō Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,78_228,,0,,,0,,,0,,,0,,exact,3,exact;exact;exact,,
+24211,Kaipōwhata Creek,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,79_227,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,217,1
+24220,Kairākau Beach,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_222,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+24243,Kaitāia,P,Town,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_244,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+24244,Kaitaka Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_244,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+24286,Kaitīeke Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_242,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+24360,Kaiwhetū,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_245,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+24361,Kaiwhetū Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+24434,Kākāpōnui Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,76_226,not,1,absent,not,1,absent,not,1,absent,not,1,absent,exact,3,exact;exact;exact,254,1
+24445,Kākāriki,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,79_227,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+24452,Kākāriki Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,11,name+place;ref:linz:place_id,77_226,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,11,exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact,216,1
+61715,Kākata,P,Historic Site,historic,2026-ln6474,2026-11-16,0,,71_224,,0,,,0,,,0,,,0,,,0,,,
+24455,Kākātahi Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,65_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+59768,Kā Pūtahi,R,Stream,water-flow,2025-ln5673,2025-10-16,26,name+place,62_207,not,26,absent;absent;absent;absent;absent;other;other;other;other;other;other;other;other;other;other;other;other;other;other;other;other;other;other;other;other;other,exact,26,exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact,exact,26,exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact,exact,26,exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact,exact,26,exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact,14,1
+24606,Karamū,R,Locality,populated,2025-ln5442,2025-10-23,2,name+place;ref:linz:place_id,77_224,not,2,other;unmacronised,exact,2,exact;other,exact,2,exact;other,exact,2,exact;other,exact,2,exact;other,24,1
+24663,Kāretu,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+24665,Kāretu Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_243,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+24667,Kāretu River,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,68_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+24668,Kāretu Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,68_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+24694,Karitūwhenua Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,14,name+place;ref:linz:place_id,77_224,not,8,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,8,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,8,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,8,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,exact,14,exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact,284,1
+24705,Kāruhiruhi,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+24748,Kauaeparāoa Stream / Te Paki Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,3,name+place;wikidata,63_247,not,3,exact;other;other,not,3,exact;other;other,not,3,exact;other;other,not,3,exact;other;other,not,3,exact;other;other,17,0
+24762,Kāuauarau Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,67_242,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+24809,Kauwaiorangi Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_244,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+24963,Kererū,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,75_224,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+25024,Kihitū Pā,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,79_226,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+25028,Kīkīpaku Beach,P,Beach,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_245,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+25227,Kōaro Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,75_226,,0,,,0,,,0,,not,1,unmacronised,exact,3,exact;exact;exact,,
+25241,Kōhangakawau Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,67_244,,0,,,0,,,0,,,0,,,0,,,
+25254,Kōheke,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+25255,Kōheke Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,77_228,,0,,,0,,,0,,,0,,exact,3,exact;exact;exact,,
+25277,Kohinurākau Range,R,Range,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_223,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+25294,Kohupātiki,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_224,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+25315,Kōkako,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_227,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+25326,Kōkakowhāia Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,4,name+place;ref:linz:place_id,78_227,,0,,,0,,,0,,,0,,exact,4,exact;exact;exact;exact,,
+25329,Kokinga Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+25330,Kokipō,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+61812,Kōkiri a Koinaki,R,Cliff,relief,2026-ln2464,2026-05-18,1,ref:linz:place_id,70_226,not,1,other,not,1,other,not,1,other,exact,1,exact,exact,1,exact,153,1
+25354,Kōkopurāwaru Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,wikidata,64_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+25357,Kōkota / The Sandspit,P,Peninsula,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+58465,Kōkōwai Stream,R,Stream,water-flow,2025-ln1347,2025-04-02,1,name+place,67_226,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,1,exact,420,1
+25375,Kōmataoneone,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+25430,Kōpua,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,76_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+25439,Kōpuapounamu Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,5,name+place;wikidata,78_228,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,5,exact;exact;exact;exact;exact,189,1
+25444,Kōpuaroa Pā,R,Historic Site,historic,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_224,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+25450,Kōpuawhara Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,80_226,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,3,exact;exact;exact,,
+25461,Kōpuni Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,13,name+place;wikidata,80_226,not,1,absent,not,1,absent,not,1,absent,not,1,absent,exact,13,exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact,200,1
+25463,Kōpūokai,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+25474,Kōpūwaiū Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,4,name+place;ref:linz:place_id,77_228,,0,,,0,,,0,,,0,,exact,4,exact;exact;exact;exact,,
+25510,Korongatā Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,14,name+place;ref:linz:place_id,76_224,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,14,exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact,277,1
+25537,Kōtare Range,R,Range,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_227,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+25567,Kōtore Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,11,name+place;ref:linz:place_id,77_227,,0,,,0,,,0,,,0,,exact,11,exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact,,
+25580,Kōtukutuku Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,67_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+25590,Kōturetāwhenua Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,65_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+25595,Kōuranui Hill,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+25594,Kōura Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_245,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+25614,Kōwaro Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,76_226,,0,,,0,,,0,,,0,,exact,3,exact;exact;exact,,
+25616,Kōwhai Beach,P,Beach,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_246,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+25630,Kōwhairoa,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_245,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+25631,Kōwhairoa Creek,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,65_243,,0,,,0,,,0,,,0,,,0,,,
+25680,Kupe Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_242,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+25682,Kurahaupō Rocks,P,Rock,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+25703,Kurīriki Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,67_244,,0,,,0,,,0,,,0,,,0,,,
+25942,Lake Kīhōnā,P,Lake,water-body,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_246,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+26030,Lake Mōrehurehu,P,Lake,water-body,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_246,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+26041,Lake Ngākapua,P,Lake,water-body,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+26156,Lake Rotokererū,P,Lake,water-body,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+26165,Lake Rotomātā,P,Lake,water-body,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+26267,Lake Waikaramū,P,Lake,water-body,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_245,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+26274,Lake Waikōpiro,R,Lake,water-body,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_225,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+26276,Lake Waimīmiha,P,Lake,water-body,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+27138,Māhanga,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,80_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+27140,Māhanga Beach,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,80_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+59147,Māharakeke,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,75_222,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+27150,Māharakeke Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,75_222,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,291,1
+27275,Mākahakaha Creek,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,78_227,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,216,1
+27318,Makakurī Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,64_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+27319,Mākapua Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,78_227,,0,,,0,,,0,,,0,,exact,3,exact;exact;exact,,
+27350,Mākareao Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,11,name+place;ref:linz:place_id,79_227,,0,,,0,,,0,,,0,,exact,11,exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact,,
+27351,Mākāretu,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,75_223,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+27358,Mākāreturetu Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,75_225,,0,,,0,,,0,,,0,,exact,3,exact;exact;exact,,
+27353,Mākāretu River,R,Stream,water-flow,2025-ln5442,2025-10-23,2,name+place;ref:linz:place_id,75_222,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,2,exact;exact,288,1
+32783,Mākāretu River North Branch,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,74_222,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,exact,3,exact;exact;exact,216,1
+27354,Mākāretu Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,7,name+place;ref:linz:place_id,80_227,not,3,absent;absent;absent,not,3,absent;absent;absent,not,3,absent;absent;absent,not,3,absent;absent;absent,exact,7,exact;exact;exact;exact;exact;exact;exact,215,1
+27362,Mākari Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,5,name+place;ref:linz:place_id,80_226,,0,,,0,,,0,,,0,,exact,5,exact;exact;exact;exact;exact,,
+27369,Mākaroro River,R,Stream,water-flow,2025-ln5442,2025-10-23,2,name+place;ref:linz:place_id,75_223,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,exact,2,exact;exact,291,1
+27401,Mākino River,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;wikidata,75_226,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,exact,3,exact;exact;exact,250,1
+27415,Mākirikiri,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,74_224,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+27422,Mākirikiri Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,74_224,,0,,,0,,,0,,,0,,exact,3,exact;exact;exact,,
+27443,Mākōkōmuka Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,4,name+place;ref:linz:place_id,79_228,not,1,absent,not,1,absent,not,1,absent,not,1,absent,exact,4,exact;exact;exact;exact,214,1
+61962,Mākōura Scenic Reserve,R,Scenic Reserve,protected,2026-ln2464,2026-05-18,1,ref:linz:place_id,71_226,,0,,,0,,,0,,exact,1,exact,exact,1,exact,,
+27517,Māminga,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,75_225,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+27657,Mangahōpai Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,8,name+place;ref:linz:place_id,77_227,not,1,absent,not,1,absent,not,1,absent,not,1,absent,exact,8,exact;exact;exact;exact;exact;exact;exact;exact,222,1
+27669,Mangahōuta Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,65_244,,0,,,0,,,0,,,0,,,0,,,
+27795,Mangakōrari Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_242,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+27802,Mangakōtukutuku Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,65_244,,0,,,0,,,0,,,0,,,0,,,
+27826,Mangakurī Beach,R,Beach,coast-land,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_222,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+27827,Mangakurī River,R,Stream,water-flow,2025-ln5442,2025-10-23,2,name+place;ref:linz:place_id,77_222,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,exact,2,exact;exact,298,1
+27837,Mangamāhoe Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,5,name+place,66_244,not,5,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,5,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,5,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,5,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,5,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,17,0
+27930,Mangangārara Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,7,name+place;ref:linz:place_id,75_221,not,2,absent;unmacronised,not,2,absent;unmacronised,not,2,absent;unmacronised,not,2,absent;unmacronised,exact,7,exact;exact;exact;exact;exact;exact;exact,305,1
+27931,Mangangārara Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,5,name+place;ref:linz:place_id,77_226,,0,,,0,,,0,,,0,,exact,5,exact;exact;exact;exact;exact,,
+27934,Mangangārara Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,5,name+place;ref:linz:place_id,77_223,,0,,,0,,,0,,,0,,exact,5,exact;exact;exact;exact;exact,,
+28078,Mangapā,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+28185,Mangapōuri Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,4,name+place;ref:linz:place_id,78_227,,0,,,0,,,0,,,0,,exact,4,exact;exact;exact;exact,,
+28186,Mangapōuri Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,10,name+place;ref:linz:place_id,78_227,,0,,,0,,,0,,,0,,exact,10,exact;exact;exact;exact;exact;exact;exact;exact;exact;exact,,
+28195,Mangapūkahukahu Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,2,wikidata,66_244,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,17,0
+28205,Mangapūrākau Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,4,name+place;ref:linz:place_id,75_222,,0,,,0,,,0,,,0,,exact,4,exact;exact;exact;exact,,
+28218,Mangapūwerawera Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,78_228,,0,,,0,,,0,,,0,,exact,3,exact;exact;exact,,
+28226,Mangarākau Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,75_224,,0,,,0,,,0,,,0,,exact,3,exact;exact;exact,,
+28255,Mangaraupō Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,66_242,,0,,,0,,,0,,,0,,,0,,,
+28310,Mangatāhae Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,5,name+place;ref:linz:place_id,79_228,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,5,exact;exact;exact;exact;exact,214,1
+28324,Mangataipā,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+28325,Mangataipā Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,65_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+28406,Mangatētē River,P,Stream,water-flow,2026-ln6468,2026-11-17,2,wikidata,65_244,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,17,0
+28518,Mangatūpae Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;wikidata,81_226,,0,,,0,,,0,,,0,,exact,3,exact;exact;exact,,
+28519,Mangatūpō Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,7,name+place;wikidata,79_228,,0,,,0,,,0,,,0,,exact,7,exact;exact;exact;exact;exact;exact;exact,,
+28522,Mangatūranga Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,7,name+place;wikidata,78_226,,0,,,0,,,0,,,0,,exact,7,exact;exact;exact;exact;exact;exact;exact,,
+28571,Mangawhekī Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,67_242,,0,,,0,,,0,,,0,,,0,,,
+28622,Mānginangina,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+28632,Mangōnuiowae River,P,Stream,water-flow,2026-ln6468,2026-11-17,2,wikidata,65_243,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,17,0
+58461,Mangōraukawa / Lake Dive,R,Lake,water-body,2025-ln1347,2025-04-02,1,ref:linz:place_id,67_225,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,7,1
+28639,Mangōwhata Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,6,name+place;ref:linz:place_id,76_226,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,exact,6,exact;exact;exact;exact;exact;exact,254,1
+28750,Māori Gully,R,Valley,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,76_225,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+28773,Māori Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,77_226,,0,,,0,,,0,,,0,,exact,3,exact;exact;exact,,
+59810,Māpouriki,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+28788,Māpunanui Reef,P,Reef,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+28794,Maraekākaho,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,76_224,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+28795,Maraekākaho River,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;wikidata,76_223,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,exact,3,exact;exact;unmacronised,216,1
+28820,Maraetōtara River,R,Stream,water-flow,2025-ln5442,2025-10-23,2,name+place;ref:linz:place_id,77_223,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,exact,2,exact;exact,298,1
+28923,Maromākū,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_242,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+61809,Matahānea,R,Locality,populated,2026-ln2464,2026-05-18,1,ref:linz:place_id,72_227,not,1,other,not,1,other,not,1,other,exact,1,exact,exact,1,exact,153,1
+29056,Mātāhuna Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,3,name+place,66_244,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,17,0
+29087,Matakana Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+29101,Mātaki,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+29145,Mātaotao Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,5,name+place;ref:linz:place_id,78_226,,0,,,0,,,0,,,0,,exact,5,exact;exact;exact;exact;exact,,
+29034,Mata Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+29230,Matawhero Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+29270,Mātihetihe,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+29271,Mātihetihe Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,65_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+29286,Mātoitoi Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,4,name+place;ref:linz:place_id,79_227,not,1,absent,not,1,absent,not,1,absent,not,1,absent,exact,4,exact;exact;exact;exact,215,1
+29317,Maukoro Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_242,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+29374,Maungaperehere Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_244,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+29378,Maungapōhatu,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+29377,Maungapōhatu,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+29409,Maungatapere Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_244,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+29432,Maungatūroto,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+30073,Mōhaka,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+30074,Mōhaka,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+30075,Mōhaka River,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;wikidata,76_226,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,exact,3,exact;exact;exact,216,1
+30086,Mohitōnui Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,66_243,,0,,,0,,,0,,,0,,,0,,,
+30109,Mōkau Pā,R,Historic Site,historic,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_228,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+62044,Mokohīnau Islands High Protection Area,R,Marine Feature,other,2025-ln6286,2025-11-10,1,ref:linz:place_id,71_241,,0,,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+62035,Mokohīnau Islands Seafloor Protection Area,R,Marine Feature,other,2025-ln6286,2025-11-10,1,ref:linz:place_id,71_240,,0,,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+30137,Mokomokomā Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,76_227,,0,,,0,,,0,,,0,,exact,3,exact;exact;exact,,
+30179,Mōmonanui Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,5,name+place;ref:linz:place_id,76_226,,0,,,0,,,0,,,0,,exact,5,exact;exact;exact;exact;exact,,
+62128,Mōtītī Shoal,P,Bank,coast-land,2026-ln4266,2026-08-06,1,ref:linz:place_id,75_233,not,1,other,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,73,1
+30363,Motuārahi Island,P,Island,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+30414,Motukauri Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+30435,Motukōrari Island,P,Island,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+30445,Motukūkupa Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_245,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+30451,Motumāhanga Island,P,Island,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_245,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+58159,Motumāhanga / The Twins,P,Island,coast-land,2026-ln4856,2026-08-31,1,ref:linz:place_id,74_237,not,1,other,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,48,1
+30457,Motumāpau Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+30479,Motungārara,R,Point,coast-land,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_227,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+30481,Motungārara Island,R,Island,coast-land,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+30490,Motuōi Island,P,Island,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+30590,Motutī,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+30592,Motutī Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+30593,Motutī River,P,Stream,water-flow,2026-ln6468,2026-11-17,6,name+place,65_243,not,6,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,6,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,6,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,6,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,6,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,17,0
+30601,Motutūī Island,P,Island,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+30603,Motutūpapakau Rocks,P,Rock,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_245,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+30607,Motu-whakauru-rākau Island,P,Island,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_245,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+31930,Mourea Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_244,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+62127,Moutohorā Escarpment,P,Scarp,other,2026-ln4266,2026-08-06,1,ref:linz:place_id,78_232,not,1,other,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,73,1
+31945,Moutōtara Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,79_228,,0,,,0,,,0,,,0,,exact,3,exact;exact;exact,,
+31981,Muiata Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_245,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+32284,Ngāhape Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,6,name+place;wikidata,75_222,,0,,,0,,,0,,,0,,exact,6,exact;exact;exact;exact;exact;exact,,
+32290,Ngāheni Ridge,R,Ridge,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+61904,Ngā-Hina-o-Te-Pūrewa,P,Historic Site,historic,2026-ln6473,2026-11-16,0,,77_228,,0,,,0,,,0,,,0,,,0,,,
+32302,Ngāhuirangi Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,65_244,,0,,,0,,,0,,,0,,,0,,,
+32316,Ngāire Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,4,name+place,64_244,not,4,unmacronised;unmacronised;unmacronised;unmacronised,not,4,unmacronised;unmacronised;unmacronised;unmacronised,not,4,unmacronised;unmacronised;unmacronised;unmacronised,not,4,unmacronised;unmacronised;unmacronised;unmacronised,not,4,unmacronised;unmacronised;unmacronised;unmacronised,17,0
+32317,Ngāiwituararoa Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+32320,Ngākahu Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,63_247,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+32321,Ngākākahi,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+32323,Ngākapua Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+32325,Ngākārapu Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,3,name+place,63_246,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,17,0
+32326,Ngākaroro Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,64_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+32330,Ngākauwai Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+32334,Ngākawekaiti,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,75_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+32335,Ngākengo Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,wikidata,63_247,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+32337,Ngākiriparauri Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,67_244,,0,,,0,,,0,,,0,,,0,,,
+32361,Ngāmāhanga Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,78_226,,0,,,0,,,0,,,0,,exact,3,exact;exact;exact,,
+61978,Ngā Māipi-e-Waru-a-Kupe,R,Hill,relief,2025-ln2253,2025-05-05,1,ref:linz:place_id,73_217,not,1,other,not,1,other,not,1,other,not,1,other,exact,1,exact,195,1
+32369,Ngāmangatawa Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,10,name+place;ref:linz:place_id,77_223,,0,,,0,,,0,,,0,,exact,10,exact;exact;exact;exact;exact;exact;exact;exact;exact;exact,,
+32370,Ngāmangu Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+32371,Ngāmaru Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+32376,Ngāmehaua Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,65_243,,0,,,0,,,0,,,0,,,0,,,
+32378,Ngāmoko,R,Hill,relief,2025-ln5442,2025-10-23,2,name+place;ref:linz:place_id,78_228,not,2,other;unmacronised,exact,2,exact;other,exact,2,exact;other,exact,2,exact;other,exact,2,exact;other,24,1
+32382,Ngāmoko Range,R,Range,relief,2025-ln5442,2025-10-23,0,,78_228,,0,,,0,,,0,,,0,,,0,,,
+32383,Ngāmoko Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,wikidata,67_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+55870,Ngāmotu,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,79_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+32389,Ngāmotu Lagoon,R,Lake,water-body,2025-ln5442,2025-10-23,1,ref:linz:place_id,79_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+32393,Ngāmura Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+32401,Ngaoko Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_244,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+32405,Ngāpākira,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+32411,Ngāpipito,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+32412,Ngāpiri Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+32419,Ngāpuhi,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+32425,Ngāpukehāua,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_242,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+32273,Ngā Pukepango Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,not,1,other,not,1,other,not,1,other,not,1,other,not,1,other,17,0
+32433,Ngāpuketūrua,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+32440,Ngārahu,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+32443,Ngārangipukahu,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_242,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+61841,Ngā-rangi-pūkohukohu,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_244,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+32455,Ngāraratahi Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+32458,Ngāraumaunu Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+32459,Ngārawhi,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+32460,Ngāreakumakuma Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,63_247,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+32467,Ngārōku Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,wikidata,64_247,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+32479,Ngāruariki Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,wikidata,63_247,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+61975,Ngāruawāhia Domain Recreation Reserve,R,Recreation Reserve,protected,2025-ln2255,2025-05-05,2,name+place;ref:linz:place_id,71_233,not,2,absent;unmacronised,not,2,absent;unmacronised,exact,2,absent;exact,exact,2,absent;exact,exact,2,exact;exact,42,1
+32481,Ngāruawahine Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,2,name+place,68_242,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,17,0
+32492,Ngātaiparirua Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+32493,Ngātairahi Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+32494,Ngātaki,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_246,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+32495,Ngātaki Flat,P,Flat,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_246,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+32496,Ngātaki Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,3,name+place,64_246,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,17,0
+32505,Ngātapa Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;wikidata,78_228,,0,,,0,,,0,,,0,,exact,3,exact;exact;exact,,
+32507,Ngatapō Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,65_242,,0,,,0,,,0,,,0,,,0,,,
+32512,Ngātauhē Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,64_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+32519,Ngatēhuru Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,63_246,,0,,,0,,,0,,,0,,,0,,,
+32523,Ngātieke,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+32525,Ngātimana Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,13,name+place;ref:linz:place_id,77_228,,0,,,0,,,0,,,0,,exact,13,exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact,,
+32530,Ngātitara,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_242,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+32536,Ngātokaihoa,R,Place,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,75_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+32539,Ngātokarārangi Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,3,name+place,63_247,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,17,0
+61553,Ngātokoerua Scenic Reserve,R,Scenic Reserve,protected,2025-ln2127,2025-05-14,2,name+place;ref:linz:place_id,72_226,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,2,exact;exact,14,1
+32542,Ngātongareko Channel,P,Channel,coast-water,2026-ln6468,2026-11-17,1,name+place,63_247,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+32548,Ngātuaka Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,65_242,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+32552,Ngātuna Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,64_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+55756,Ngāumuwahine River,R,Stream,water-flow,2025-ln3334,2025-06-24,15,name+place;wikidata,74_232,not,14,absent;absent;absent;absent;absent;other;other;other;other;other;other;other;other;other,not,14,absent;absent;absent;absent;absent;other;other;other;other;other;other;other;other;other,not,14,absent;absent;absent;absent;absent;other;other;other;other;other;other;other;other;other,exact,15,exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact,exact,15,exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact,116,1
+32565,Ngaungau Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+32568,Ngāupoko Rocks,P,Rock,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+32590,Ngāwhā,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+32592,Ngāwhā Springs,P,Locality,populated,2026-ln6468,2026-11-17,2,ref:linz:place_id;wikidata,67_243,exact,2,exact;exact,exact,2,exact;exact,exact,2,exact;exact,exact,2,exact;exact,exact,2,exact;exact,,
+32593,Ngāwhā Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,67_243,,0,,,0,,,0,,,0,,,0,,,
+32605,Ngāwhenua Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,wikidata,64_247,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+32628,Ngutukōrari Bay,P,Bay,coast-water,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+32629,Ngutukōrari Channel,P,Channel,coast-water,2026-ln6468,2026-11-17,1,name+place,63_247,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+32685,Nīkauponuponu Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,66_244,,0,,,0,,,0,,,0,,,0,,,
+32683,Nīkau Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,66_244,,0,,,0,,,0,,,0,,,0,,,
+58466,Ōākuramatapū River,R,Stream,water-flow,2025-ln1347,2025-04-02,1,wikidata,67_226,not,1,other,not,1,other,not,1,other,not,1,other,not,1,other,611,0
+32993,Ōhaereiti Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,66_242,,0,,,0,,,0,,,0,,,0,,,
+33003,Ōhakiri,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+33022,Ōhapehape,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+33027,Ōhara Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,75_224,,0,,,0,,,0,,,0,,exact,3,exact;exact;exact,,
+33040,Ōhau Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_243,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+33062,Ōhaupea Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,66_242,,0,,,0,,,0,,,0,,,0,,,
+33064,Ōhaureko Island,P,Island,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_245,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+33067,Ōhawai,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,75_224,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+61808,Ōheao Stream,R,Stream,water-flow,2026-ln2464,2026-05-18,0,,70_227,,0,,,0,,,0,,,0,,,0,,,
+33091,Ōhinemaemae,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,79_227,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+33097,Ōhinemutu Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,wikidata,65_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+33108,Ōhinepara Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,67_242,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+33138,Ōhiringa Bluff,R,Cliff,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_227,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+33139,Ōhiritoa Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,65_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+33142,Ohiti Pā,R,Historic Site,historic,2025-ln5442,2025-10-23,1,ref:linz:place_id,76_224,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+33146,Ōhiwa Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,4,name+place;ref:linz:place_id,76_224,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,4,exact;exact;exact;exact,216,1
+33169,Ōhuia Lagoon,R,Lake,water-body,2025-ln5442,2025-10-23,1,ref:linz:place_id,79_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+59815,Ōhuinga,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,74_223,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+33171,Ōhuka,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_227,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+33174,Ōhuka Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,66_243,,0,,,0,,,0,,,0,,,0,,,
+33177,Ōhura,R,Locality,populated,2026-ln2464,2026-05-18,1,ref:linz:place_id,70_227,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+33178,Ōhura River,R,Stream,water-flow,2026-ln2464,2026-05-18,3,name+place;wikidata,71_228,exact,3,exact;exact;exact,exact,3,exact;exact;exact,exact,3,exact;exact;exact,exact,3,exact;exact;exact,exact,3,exact;exact;exact,,
+33179,Ōhura Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,67_242,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+33182,Ōhuri,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+33183,Ōhuri River,P,Stream,water-flow,2026-ln6468,2026-11-17,3,name+place,66_243,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,17,0
+33192,Ōingo Lake,R,Lake,water-body,2025-ln5442,2025-10-23,1,ref:linz:place_id,76_224,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+33214,Ōkahu,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+33220,Ōkahu Passage,P,Channel,coast-water,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+33228,Ōkahu Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,wikidata,65_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+33227,Ōkahu Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,64_244,,0,,,0,,,0,,,0,,,0,,,
+33250,Ōkaihau Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_243,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+33256,Ōkaituna Bay,P,Bay,coast-water,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_245,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+33257,Ōkākā,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+33258,Ōkākā Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,wikidata,66_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+33269,Ōkapa,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_242,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+33271,Ōkapiti Channel,P,Channel,coast-water,2026-ln6468,2026-11-17,1,name+place,65_245,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+33274,Ōkapua Creek,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,65_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+33283,Ōkarari Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,67_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+33284,Ōkare,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,79_227,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+33285,Ōkare Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_245,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+33295,Ōkariroa Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,wikidata,65_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+33299,Ōkatakata Islands,P,Island,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_245,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+33310,Ōkauawa Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,75_224,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,276,1
+33316,Ōkawa Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,2,name+place;ref:linz:place_id,76_224,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,2,exact;exact,216,1
+33337,Ōkiato,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+33338,Ōkiato Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+33342,Ōkiore Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_245,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+33365,Ōkōhine Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,4,name+place,64_245,not,4,unmacronised;unmacronised;unmacronised;unmacronised,not,4,unmacronised;unmacronised;unmacronised;unmacronised,not,4,unmacronised;unmacronised;unmacronised;unmacronised,not,4,unmacronised;unmacronised;unmacronised;unmacronised,not,4,unmacronised;unmacronised;unmacronised;unmacronised,17,0
+33368,Ōkohunga Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,wikidata,66_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+33374,Ōkōkako Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,67_243,,0,,,0,,,0,,,0,,,0,,,
+33381,Ōkōkiri Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,3,name+place,66_245,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,17,0
+33383,Okokōhua,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_242,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+33384,Ōkōpako Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,3,name+place,65_242,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,17,0
+33407,Ōkuia Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+33425,Ōkura Bay,P,Bay,coast-water,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_244,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+33427,Ōkura Creek,P,Stream,water-flow,2026-ln6468,2026-11-17,1,wikidata,64_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+33429,Ōkura River,P,Stream,water-flow,2026-ln6468,2026-11-17,3,name+place,67_243,exact,3,exact;exact;exact,exact,3,exact;exact;exact,exact,3,exact;exact;exact,exact,3,exact;exact;exact,exact,3,exact;exact;exact,,
+33437,Ōkuratope Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+33507,Ōmahuta,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+33508,Ōmahuta,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+33509,Ōmāia Island,P,Island,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_245,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+33512,Ōmaiki Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+33519,Ōmakere,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,76_222,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+33518,Ōmakere,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,76_222,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+33520,Ōmakere Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,4,name+place;ref:linz:place_id,76_222,not,2,absent;unmacronised,not,2,absent;unmacronised,not,2,absent;unmacronised,not,2,absent;unmacronised,exact,4,exact;exact;exact;exact,216,1
+33534,Ōmanaia,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+33536,Ōmanaia River,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,65_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+33588,Ōmātai,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+33594,Ōmataroa Ridge,P,Ridge,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+33585,Ōmata Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_245,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+33599,Ōmaunu,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+33601,Ōmaunu Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,3,name+place,66_243,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,17,0
+33600,Ōmaunu Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+33603,Ōmāwake Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,4,name+place;ref:linz:place_id,77_228,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,4,exact;exact;exact;exact,221,1
+33621,Ōmiru Bay,P,Bay,coast-water,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_245,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+33740,Onetī Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,65_245,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+61811,Ōngaaruhe River,R,Stream,water-flow,2026-ln2464,2026-05-18,0,,72_229,,0,,,0,,,0,,,0,,,0,,,
+33763,Ōngaru,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+33796,Ōpahi,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_242,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+33800,Ōpākau Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_245,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+33812,Ōpango,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+33820,Ōpaopao Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,wikidata,66_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+33824,Ōpara,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+33825,Ōpara Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,64_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+33831,Ōpare,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+33844,Ōpau Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,8,name+place;ref:linz:place_id,76_225,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,8,exact;exact;exact;exact;exact;exact;exact;exact,280,1
+33864,Ōpepe Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_244,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+33876,Ōpipi Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_245,not,1,other,not,1,other,not,1,other,not,1,other,not,1,other,17,0
+33877,Ōpiri Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,wikidata,67_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+33882,Ōpito Bay,P,Bay,coast-water,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+33881,Ōpito Bay,P,Bay,coast-water,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_244,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+33895,Ōpoho Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,7,name+place;wikidata,80_226,not,3,absent;absent;absent,not,3,absent;absent;absent,not,3,absent;absent;absent,not,3,absent;absent;absent,exact,7,exact;exact;exact;exact;exact;exact;exact,210,1
+33896,Ōpoi Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,65_245,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+33907,Ōpopo Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+33925,Ōpouiti Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,4,name+place;ref:linz:place_id,78_226,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,4,exact;exact;exact;exact,247,1
+33927,Ōpounui Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_245,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+59103,Ōpoutama,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,80_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+33936,Ōpoutama Beach,R,Beach,coast-land,2025-ln5442,2025-10-23,1,ref:linz:place_id,80_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+33937,Ōpoutama Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,5,name+place;wikidata,80_226,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,5,exact;exact;exact;exact;exact,208,1
+33946,Ōpua,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+33960,Ōpuhi Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,66_243,,0,,,0,,,0,,,0,,,0,,,
+33982,Ōpūreke Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,77_228,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,221,1
+59794,Ōraka Beach,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,80_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+34014,Ōrangihīkoia Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,13,name+place;ref:linz:place_id,77_228,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,13,exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact,235,1
+34015,Ōrangihukia Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,7,name+place;ref:linz:place_id,76_223,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,exact,7,exact;exact;exact;exact;exact;exact;exact,284,1
+34025,Ōrangitūtaetutu Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place,78_228,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,407,0
+34050,Ōrauta,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+34051,Ōrauta Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,2,name+place,67_243,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,17,0
+34127,Oromāhoe,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+59094,Ōrongo Bay,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+34137,Ōrongo Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_244,not,1,other,not,1,other,not,1,other,not,1,other,not,1,other,17,0
+34220,Orupū,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,74_223,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+34223,Ōruru,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+34221,Ōruru,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+58963,Ōruru Maunga,R,Hill,relief,2025-ln2127,2025-05-14,1,ref:linz:place_id,71_226,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,14,1
+34240,Ōtaenga,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_242,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+34241,Ōtaenga Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_242,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+34248,Ōtaha,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+34250,Ōtaha Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,67_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+34249,Ōtaha Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,65_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+34264,Otahuta pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_244,not,1,other,not,1,other,not,1,other,not,1,other,not,1,other,17,0
+34342,Ōtamarangi Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+34347,Ōtamatai Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,3,name+place,66_244,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,17,0
+34357,Ōtamatītī Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_245,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+34359,Ōtamauri,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,76_224,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+34360,Ōtamauri Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,75_224,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,276,1
+34370,Ōtānenui Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_245,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+34371,Ōtānenui Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,5,name+place,65_245,not,5,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,5,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,5,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,5,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,5,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,17,0
+34373,Ōtāneroa Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+34374,Ōtāneroa Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,3,name+place,65_244,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,17,0
+34384,Ōtangaroa,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+34387,Ōtangaroa Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,66_243,,0,,,0,,,0,,,0,,,0,,,
+34385,Ōtangaroa Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,64_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+34386,Ōtangaroa Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,65_243,,0,,,0,,,0,,,0,,,0,,,
+34391,Ōtangihia,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,76_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+34393,Ōtangimoana Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,4,name+place;ref:linz:place_id,77_228,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,4,exact;exact;exact;exact,216,1
+34390,Ōtangi Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_245,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+34397,Ōtanguru,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+34398,Ōtanguru Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_245,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+34402,Ōtao,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+34459,Ōtātara Pā,R,Historic Site,historic,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_224,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+34485,Ōtautū Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,9,name+place,66_243,not,9,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,9,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,9,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,9,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,9,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,17,0
+34493,Ōtāwhao,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,75_222,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+34495,Ōtāwhao Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,77_228,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,216,1
+34499,Ōtawhiti,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+34504,Ōteākau Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,4,name+place;ref:linz:place_id,76_226,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,4,exact;exact;exact;exact,257,1
+34523,Ōteko Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+34527,Ōtekurī Bay,R,Bay,coast-water,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+34556,Ōtīau Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,7,name+place;ref:linz:place_id,78_228,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,7,exact;exact;exact;exact;exact;exact;exact,234,1
+34562,Ōtio Rock,P,Rock,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+34571,Ōtiria,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+34573,Ōtiria Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,2,name+place,67_243,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,17,0
+34595,Ōtonga Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_245,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+34604,Ōtorehinaiti River,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,75_226,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,248,1
+34605,Ōtorehinaiti Saddle,R,Pass,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,75_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+34608,Ōtoroa,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+34613,Ōtōtara Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,12,name+place;ref:linz:place_id,76_224,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,12,exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact,277,1
+34618,Ōtotope,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+34628,Ōtū Hill,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+34662,Otūkere Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+61716,Ōtukopiri,P,Locality,populated,2026-ln6474,2026-11-16,1,name+place,71_224,not,1,other,not,1,other,not,1,other,not,1,other,not,1,other,18,0
+34678,Ōtumu Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,6,name+place;ref:linz:place_id,76_226,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,6,exact;exact;exact;exact;exact;exact,251,1
+34682,Ōtunua Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,4,name+place;wikidata,80_225,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,4,exact;exact;exact;exact,201,1
+34703,Ōtūria,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+34707,Ōturu,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+34709,Ōturu Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_244,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+34717,Ōtūtātahi Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,4,name+place;ref:linz:place_id,75_222,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,exact,4,exact;exact;exact;exact,291,1
+34738,Ōue,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+34739,Ōue Creek,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,65_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+34742,Ōuepoto Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,77_222,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,301,1
+34744,Ōueroa,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,76_222,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+34740,Ōue Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,11,name+place,65_242,not,11,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,11,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,11,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,11,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,11,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,17,0
+34767,Ōutu Bay,P,Bay,coast-water,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+34820,Ōwhakatū Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,78_227,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,229,1
+34824,Ōwhango,R,Locality,populated,2026-ln2464,2026-05-18,1,ref:linz:place_id,72_227,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+61976,Ōwhango Domain Recreation Reserve,R,Recreation Reserve,protected,2025-ln2255,2025-05-05,1,ref:linz:place_id,72_227,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,1,exact,195,1
+34827,Ōwharau Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,4,name+place;ref:linz:place_id,76_226,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,4,exact;exact;exact;exact,258,1
+34840,Ōwhero Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+34841,Ōwhetū Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,5,name+place,65_245,not,5,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,5,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,5,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,5,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,5,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,17,0
+34842,Ōwhio Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,4,name+place;ref:linz:place_id,78_227,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,4,exact;exact;exact;exact,216,1
+34843,Ōwhiria Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,5,name+place;ref:linz:place_id,76_226,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,5,exact;exact;exact;exact;exact,254,1
+34937,Paeroa Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_244,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+34945,Paetōtara Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+34963,Pāhangahanga,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+34964,Pāhangahanga Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+62107,Pāhaoa Bank,P,Bank,coast-land,2026-ln4266,2026-08-06,1,ref:linz:place_id,72_215,not,1,other,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,73,1
+34972,Pāharakeke Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,65_243,,0,,,0,,,0,,,0,,,0,,,
+34998,Pāhora Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_244,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+35001,Pāhuapē Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+35016,Pāihikokurī,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+35017,Pāihikokurī Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,65_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+35018,Pāika Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,65_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+35033,Paitū Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+35038,Pākahau Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,3,name+place,66_243,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,17,0
+35043,Pākanae,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_242,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+35044,Pākanae Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,65_242,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+35049,Pākaraka,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+35073,Pākeretū Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+35074,Pākewakewa,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+35110,Pākirikiri Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+35111,Pākiwaha Bay,R,Bay,coast-water,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+35113,Pākōhatu,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+35114,Pākohu Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,2,name+place,63_247,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,17,0
+35139,Pākuru Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_245,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+35165,Pānaki,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+35166,Pānaki Island,P,Island,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_245,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+35209,Paoeone Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_244,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+35221,Papahāuri Creek,P,Stream,water-flow,2026-ln6468,2026-11-17,3,name+place,67_242,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,17,0
+35248,Papakōrito Falls,R,Waterfall,water-flow,2025-ln5442,2025-10-23,2,name+place;ref:linz:place_id,78_228,not,2,unmacronised;unmacronised,exact,2,exact;unmacronised,exact,2,exact;unmacronised,exact,2,exact;unmacronised,exact,2,exact;unmacronised,24,1
+62071,Papakura Pā Scientific Reserve,R,Scientific Reserve,protected,2026-ln899,2026-03-06,1,ref:linz:place_id,70_237,,0,,,0,,,0,,,0,,exact,1,exact,,
+35327,Pāpata,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+35362,Pāponga,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+35364,Pāpouaru Point,R,Point,coast-land,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+35382,Pāraeroa Bay,R,Bay,coast-water,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+35390,Pāraharaha Bay,R,Bay,coast-water,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+35391,Pāraharaha Point,R,Point,coast-land,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+35396,Pārahi Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_243,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+35398,Pārahirahi,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+35460,Pārarataio Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,3,name+place,67_243,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,17,0
+35471,Paratāiko Range,P,Range,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_242,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+35524,Pareroa Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+35545,Parikōhatu Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,wikidata,65_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+35553,Pāringaringa Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,not,1,other,not,1,other,not,1,other,not,1,other,not,1,other,17,0
+35612,Pāroa Bay,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+35615,Pāroanui,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+35613,Pāroa Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_243,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+35634,Pārua Bay,P,Bay,coast-water,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_244,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+35637,Pārua Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,67_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+35674,Pātangata,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,76_223,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+35675,Pātangata Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,7,name+place;ref:linz:place_id,76_223,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,7,exact;exact;exact;exact;exact;exact;exact,284,1
+61717,Pātapu Spit,P,Spit,coast-land,2026-ln6474,2026-11-16,0,,70_223,,0,,,0,,,0,,,0,,,0,,,
+35679,Pātatanga Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,78_227,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,216,1
+35691,Pātekaha,R,Point,coast-land,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+35697,Pāteretere Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,67_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+35708,Pātiki,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,74_223,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+35709,Pātiki Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,66_244,,0,,,0,,,0,,,0,,,0,,,
+35719,Pātoka,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,76_225,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+35720,Pātoka Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,5,name+place;ref:linz:place_id,76_225,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,5,exact;exact;exact;exact;exact,281,1
+58456,Patuhā,R,Hill,relief,2025-ln1347,2025-04-02,1,ref:linz:place_id,67_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,7,1
+58457,Patuhā Pā,R,Site,other,2025-ln1347,2025-04-02,1,ref:linz:place_id,67_226,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,7,1
+35742,Pātūkōhatu,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+35761,Patuwahine Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_244,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+35764,Pāua,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+59093,Pāua,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+35769,Pāuanui,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+35782,Pawakatūtū,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_242,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+35914,Pēria,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+35931,Pētaka Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_242,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+59345,Pīhoe,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+36070,Pīkaungaehe,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_227,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+36086,Pīkiwi Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,3,name+place,67_242,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,17,0
+36214,Pirikāhu Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+36221,Piripāua,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_227,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+36264,Pīwakawaka,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_242,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+36326,Pōhangina Saddle,R,Pass,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,74_222,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+36331,Pōhatanui Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;wikidata,80_226,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,210,1
+36339,Pōhatupapa Point,R,Point,coast-land,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_221,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+36346,Pōhoi,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,79_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+36361,Pōhuenui Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,4,name+place;ref:linz:place_id,78_226,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,4,exact;exact;exact;exact,216,1
+36357,Pōhue Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,4,name+place;ref:linz:place_id,78_226,,0,,,0,,,0,,,0,,exact,4,exact;exact;exact;exact,,
+36364,Pōhuetahi Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,3,name+place,67_242,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,17,0
+36409,Pōkaitoki Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,3,name+place,67_242,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,17,0
+36412,Pōkākā,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+36417,Pokapū,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+36418,Pokapū Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,67_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+36425,Pōkere,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_242,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+36463,Pōmare Bay,P,Bay,coast-water,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+36469,Pōnaki Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,wikidata,63_247,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+36496,Pōnui Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;wikidata,79_228,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,exact,3,exact;exact;exact,179,1
+36497,Pōnui Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,6,name+place;ref:linz:place_id,77_222,,0,,,0,,,0,,,0,,exact,6,exact;exact;exact;exact;exact;exact,,
+36518,Pōpōrangi Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,2,name+place;ref:linz:place_id,75_224,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,2,exact;exact,274,1
+36529,Pōraenui Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+36534,Pōreanui Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,65_242,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+36564,Porotū Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,2,name+place;wikidata,63_247,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,17,0
+36624,Pōtae,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,74_224,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+36627,Pōtaka,R,Lake,water-body,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_227,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+36629,Pōtaka Lake,R,Lake,water-body,2025-ln5442,2025-10-23,1,ref:linz:place_id,76_224,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+58453,Pouākai,R,Hill,relief,2025-ln1347,2025-04-02,2,name+place;ref:linz:place_id,67_226,exact,2,exact;other,exact,2,exact;other,exact,2,exact;other,exact,2,exact;other,exact,2,exact;other,,
+58454,Pouākai Range,R,Range,relief,2025-ln1347,2025-04-02,0,,67_226,,0,,,0,,,0,,,0,,,0,,,
+36695,Pourērere,R,Locality,populated,2025-ln5442,2025-10-23,1,wikidata,77_222,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+36696,Pourērere Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,77_222,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,216,1
+36715,Poutawhera Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+36835,Puakāinga Creek,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,68_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+36911,Pūkahu,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_224,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+36910,Pūkahu,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+59811,Pūkākaramea,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_227,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+36938,Pūkawa,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_242,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+36975,Pukehīnau,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+36974,Pukehīnau,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+37001,Pukehuia Pā,R,Historic Site,historic,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_228,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+37012,Pukekaikākāpō,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+37037,Pūkeko Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_244,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+61979,Pukekōwhai,R,Hill,relief,2025-ln2253,2025-05-05,1,ref:linz:place_id,73_217,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,1,exact,195,1
+37059,Pukekōwhai,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_242,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+37066,Pukekura Pā,R,Historic Site,historic,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_224,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+37079,Pukemāpau Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,3,name+place,66_242,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,17,0
+37083,Pukemataī Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,6,name+place;ref:linz:place_id,77_227,,0,,,0,,,0,,,0,,exact,6,exact;exact;exact;exact;exact;exact,,
+37137,Pukeotū Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,4,name+place;ref:linz:place_id,78_228,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,exact,4,exact;exact;exact;exact,235,1
+37224,Puketapu Pā,R,Historic Site,historic,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_224,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+37234,Puketauanui Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+37255,Puketī,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+37269,Puketoa Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+37274,Puketohunga Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+37283,Puketona Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+37294,Puketōtara Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,67_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+60131,Puketūtū,P,Hill,relief,2026-ln6474,2026-11-16,0,,71_223,,0,,,0,,,0,,,0,,,0,,,
+37313,Puketutu Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_244,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+37336,Pukewhau Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_244,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+37335,Pukewhau Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+62069,Pūkorokoro / Miranda Scenic Reserve,R,Scenic Reserve,protected,2026-ln899,2026-03-06,1,ref:linz:place_id,72_235,not,1,other,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,62,1
+62070,Pūkorokoro / Miranda Scientific Reserve,R,Scientific Reserve,protected,2026-ln899,2026-03-06,1,ref:linz:place_id,72_235,not,1,other,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,62,1
+62068,Pūkorokoro / Miranda Taramaire Government Purpose Reserve Wildlife Management Area,R,Government Purpose Reserve,protected,2026-ln899,2026-03-06,1,ref:linz:place_id,72_235,not,1,other,not,1,other,not,1,other,not,1,other,not,1,other,273,0
+37349,Pūkorokoro Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,65_242,,0,,,0,,,0,,,0,,,0,,,
+61902,Puna-hōkio,P,Wetland,water-body,2026-ln6473,2026-11-16,0,,78_228,,0,,,0,,,0,,,0,,,0,,,
+37396,Pūnehu,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+37401,Pūngaere,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+37402,Pūngaere Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,2,name+place,67_244,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,17,0
+37422,Pūngaungau Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_244,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+37436,Pūnui Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,65_242,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+37440,Pūponga Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+37449,Pūpūwai Creek,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,65_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+37490,Purere Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+37496,Pūrimu Lake,R,Lake,water-body,2025-ln5442,2025-10-23,1,ref:linz:place_id,75_222,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+37498,Pūrimu Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,4,name+place;ref:linz:place_id,75_222,,0,,,0,,,0,,,0,,exact,4,exact;exact;exact;exact,,
+37529,Pūtahataha Island,P,Island,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+37530,Pūtahi,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+37532,Pūtaka Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,66_242,,0,,,0,,,0,,,0,,,0,,,
+37535,Putakōkota Bay,P,Bay,coast-water,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+60130,Pūtikiwharanui-a-Tamatea-pōkai-whenua,P,Historic Site,historic,2026-ln6474,2026-11-16,0,,70_223,,0,,,0,,,0,,,0,,,0,,,
+37560,Pūtōrino,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+37723,Rāhiri,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+37737,Rāhui Island,R,Island,coast-land,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+37738,Rāhui Islands,P,Island,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_244,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+59817,Rāhuimōkairoa,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,80_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+37742,Rāhuinui Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,4,name+place;ref:linz:place_id,78_228,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,exact,4,exact;exact;exact;exact,235,1
+37743,Rāhuirapa,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+37739,Rāhui Rock,P,Rock,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_245,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+37776,Raiō,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_245,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+37782,Rākaiaho Bay,R,Bay,coast-water,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+37783,Rākaiaho Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,4,name+place;ref:linz:place_id,78_228,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,exact,4,exact;exact;exact;exact,235,1
+37784,Rākaitā,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+37790,Rākaukākā,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_227,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+37808,Rākautao,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+37809,Rākautaonga,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,75_224,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+37811,Rākautapu,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+37815,Rākautātahi,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,75_222,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+37816,Rākautihiau Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,6,name+place;ref:linz:place_id,75_222,not,5,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,5,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,5,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,5,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,exact,6,exact;exact;exact;exact;exact;exact,288,1
+37817,Rākauwāhi Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+37819,Rākauwhakatangitangi,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,80_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+37822,Rākāwhia,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,79_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+37906,Rangihāmama Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_244,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+37908,Rangiheke Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_244,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+37913,Rangihoua Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_244,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+37914,Rangihoua Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+37943,Rangipuketū,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,75_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+37961,Rangitāne Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+37962,Rangitāne River,P,Stream,water-flow,2026-ln6468,2026-11-17,4,name+place,67_244,not,4,unmacronised;unmacronised;unmacronised;unmacronised,not,4,unmacronised;unmacronised;unmacronised;unmacronised,not,4,unmacronised;unmacronised;unmacronised;unmacronised,not,4,unmacronised;unmacronised;unmacronised;unmacronised,not,4,unmacronised;unmacronised;unmacronised;unmacronised,17,0
+38014,Rangiwhakahāroa Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,76_226,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,254,1
+38113,Rātāroa Creek,P,Stream,water-flow,2026-ln6468,2026-11-17,3,name+place,66_244,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,17,0
+55686,Raumānawa Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+38173,Rautōiti Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,4,name+place;ref:linz:place_id,77_225,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,4,exact;exact;exact;exact,265,1
+38174,Rauwirikōkōmuka Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,4,name+place;ref:linz:place_id,77_225,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,4,exact;exact;exact;exact,263,1
+38182,Rāwene,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+38183,Rāwene,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+38187,Rāwhiti,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+38188,Rāwhiti Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_244,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+38396,Reremāpere Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,wikidata,65_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+61806,Rere Tāruke,R,Locality,populated,2026-ln2464,2026-05-18,1,ref:linz:place_id,71_226,not,1,other,not,1,other,not,1,other,exact,1,exact,exact,1,exact,153,1
+38506,Rīmanaua Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,5,name+place;ref:linz:place_id,79_228,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,5,exact;exact;exact;exact;exact,214,1
+38782,Rongomaipāpā,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+38835,Rotokākahi,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+38836,Rotokākahi River,P,Stream,water-flow,2026-ln6468,2026-11-17,2,wikidata,64_243,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,17,0
+38990,Ruahāpia Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,11,name+place;ref:linz:place_id,77_224,not,8,absent;absent;absent;absent;absent;absent;unmacronised;unmacronised,not,8,absent;absent;absent;absent;absent;absent;unmacronised;unmacronised,not,8,absent;absent;absent;absent;absent;absent;unmacronised;unmacronised,not,8,absent;absent;absent;absent;absent;absent;unmacronised;unmacronised,exact,11,exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact,284,1
+55755,Ruangārara Stream,R,Stream,water-flow,2025-ln3334,2025-06-24,4,name+place;wikidata,74_232,not,3,other;other;other,not,3,other;other;other,not,3,other;other;other,exact,4,exact;exact;exact;exact,exact,4,exact;exact;exact;exact,116,1
+39044,Ruapāpaka Island,P,Island,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+39067,Ruatāhuna Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;wikidata,80_226,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,200,1
+39090,Ruatō Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,66_243,,0,,,0,,,0,,,0,,,0,,,
+41090,Taemārō,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_245,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+41092,Taemārō Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_245,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+41098,Tāhaenui,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,80_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+41099,Tāhaenui River,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,80_226,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,exact,3,exact;exact;exact,210,1
+41107,Tāharewaewae,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_227,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+41112,Tāhau,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,76_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+41115,Tāheke,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+41125,Tāhekenui Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,4,name+place;ref:linz:place_id,78_226,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,4,exact;exact;exact;exact,238,1
+41117,Tāheke River,P,Stream,water-flow,2026-ln6468,2026-11-17,2,name+place;wikidata,66_243,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,17,0
+41120,Tāheke Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,65_244,,0,,,0,,,0,,,0,,,0,,,
+61961,Tāhere Kākā Scenic Reserve,R,Scenic Reserve,protected,2026-ln2464,2026-05-18,1,ref:linz:place_id,71_226,,0,,,0,,,0,,exact,1,exact,exact,1,exact,,
+58962,Tahorapāroa,R,Locality,populated,2025-ln2127,2025-05-14,1,ref:linz:place_id,70_227,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,14,1
+58527,Tahorapāroa Saddle,R,Pass,relief,2025-ln2127,2025-05-14,1,ref:linz:place_id,70_226,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,14,1
+41151,Tāhuna,P,Place,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+41152,Tāhuna Channel,P,Channel,coast-water,2026-ln6468,2026-11-17,1,name+place,63_247,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+41155,Tāhuna Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_245,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+41179,Taiauē Bay,P,Bay,coast-water,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+41207,Tāikirau,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_242,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+41208,Tāikirau Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,6,name+place,67_243,not,6,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,6,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,6,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,6,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,6,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,17,0
+61963,Tāiki Scenic Reserve,R,Scenic Reserve,protected,2026-ln2464,2026-05-18,1,ref:linz:place_id,71_227,,0,,,0,,,0,,exact,1,exact,exact,1,exact,,
+41219,Tāingamata,R,Point,coast-land,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_223,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+41224,Taipā,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_245,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+41226,Taipā River,P,Stream,water-flow,2026-ln6468,2026-11-17,2,name+place;wikidata,65_245,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,17,0
+41251,Taitā,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+41253,Taitā Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+41254,Taitā Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,65_242,,0,,,0,,,0,,,0,,,0,,,
+41279,Takakurī Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,wikidata,66_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+41306,Takapōruruku Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+41319,Takapuna Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+41327,Takapūtīraha Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,63_247,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+41342,Takatowhātui Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,wikidata,65_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+41345,Tākeke Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,3,name+place,65_244,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,17,0
+41357,Tākiritau,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+41366,Takiwhetū,P,Place,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+41368,Tākorokoro,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_242,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+41389,Tāmaka,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_242,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+41408,Tamatia Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+41416,Tāmingimingi Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,4,name+place;ref:linz:place_id,77_225,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,exact,4,exact;exact;exact;exact,264,1
+41429,Tānekaha,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_227,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+41445,Tāngarēwai Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,75_222,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,288,1
+41450,Tāngatūpura Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,76_222,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,294,1
+41451,Tāngawā Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;wikidata,80_226,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,196,1
+41466,Tangikōkō Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,wikidata,65_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+41474,Tangitū,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+41511,Taopō Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,5,name+place;wikidata,79_228,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,exact,5,exact;exact;exact;exact;exact,214,1
+41520,Tapahuarau Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+41527,Tāpapa Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,wikidata,65_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+41535,Tāparawera Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,16,name+place;ref:linz:place_id,78_228,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,16,exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact,234,1
+41539,Tāpeka Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_243,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+41549,Tāpotupotu Bay,P,Bay,coast-water,2026-ln6468,2026-11-17,1,ref:linz:place_id,62_247,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+41550,Tāpotupotu Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,4,name+place;wikidata,62_247,not,4,unmacronised;unmacronised;unmacronised;unmacronised,not,4,unmacronised;unmacronised;unmacronised;unmacronised,not,4,unmacronised;unmacronised;unmacronised;unmacronised,not,4,unmacronised;unmacronised;unmacronised;unmacronised,not,4,unmacronised;unmacronised;unmacronised;unmacronised,17,0
+41609,Tarahī,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+41615,Tarakāhu,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+41614,Tarakāhu,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_242,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+41657,Tarapōnui,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,76_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+41690,Tārawamaomao Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,62_247,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+41714,Tārewarewa Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,66_244,,0,,,0,,,0,,,0,,,0,,,
+41710,Tārewa Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;wikidata,80_227,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,190,1
+41745,Tārure Hill,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+41789,Tātua Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,77_227,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,216,1
+41811,Taumahapū Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,75_223,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,291,1
+41822,Taumārere,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+41834,Taumatahīnau,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+41838,Taumatakaramū,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+41839,Taumatamāhoe,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+41855,Taumātara Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_245,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+41903,Tāupeupe Saddle,R,Pass,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+41904,Tāupeupe Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,13,name+place;ref:linz:place_id,78_228,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,13,exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact,234,1
+41915,Taupō Bay / West Bay,P,Bay,coast-water,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_245,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+41959,Taurangatira Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,62_247,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+41978,Taurikura Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+41994,Tautāwhiorau Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+41998,Tautōtara,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_227,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+42026,Tauwharepōkoru,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,75_224,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+42028,Tauwhareraurēkau,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+42048,Tāwaka Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,65_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+42050,Tāwakewake Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,63_247,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+42074,Tāwhaihoroiwai Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,63_247,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+55751,Te Āhuru Stream,R,Stream,water-flow,2025-ln3334,2025-06-24,7,name+place;wikidata,74_232,not,6,absent;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,6,absent;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,6,absent;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,exact,7,exact;exact;exact;exact;exact;exact;exact,exact,7,exact;exact;exact;exact;exact;exact;exact,116,1
+42160,Te Āiorua Creek,P,Stream,water-flow,2026-ln6468,2026-11-17,1,wikidata,67_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+42207,Te Ānina Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_245,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+42214,Te Āpiti Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,4,name+place,77_223,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,4,exact;exact;exact;exact,216,1
+42218,Te Ārai,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+42222,Te Ārai Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_245,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+42225,Te Arakānihi,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+42227,Te Arakōau Island,R,Island,coast-land,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+42261,Te Aupōuri Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_243,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+61807,Te Awa o Rere Tāruke,R,Stream,water-flow,2026-ln2464,2026-05-18,7,wikidata,71_226,not,7,other;other;other;other;other;other;other,not,7,other;other;other;other;other;other;other,not,7,other;other;other;other;other;other;other,not,7,other;other;other;other;other;other;other,not,7,other;other;other;other;other;other;other,200,0
+59806,Te Awapūtahi,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,75_220,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+42319,Te Hārua Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,wikidata,66_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+58462,Te Hēnui Stream,R,Stream,water-flow,2025-ln1347,2025-04-02,3,name+place,67_226,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,exact,3,exact;exact;exact,214,1
+43414,Tehepōuto Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,62_247,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+42353,Te Hīwera,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,79_227,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+42358,Te Hōanga Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,67_242,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+42361,Te Hoe Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_244,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+42369,Te Hora Pā,R,Historic Site,historic,2025-ln5442,2025-10-23,1,ref:linz:place_id,76_224,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+42392,Te Hue Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+58468,Te Ikapārua River,R,Stream,water-flow,2025-ln1347,2025-04-02,0,,67_226,,0,,,0,,,0,,,0,,,0,,,
+42463,Te Kai-a-te-whetū,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_242,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+42497,Te Kārae,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+42498,Te Kārae Creek,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,65_243,,0,,,0,,,0,,,0,,,0,,,
+42499,Te Kārae Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,wikidata,65_243,not,1,other,not,1,other,not,1,other,not,1,other,not,1,other,17,0
+42496,Te Kara Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+42520,Te Kāretu Inlet,R,Bay,coast-water,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+42522,Te Kāretu Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,6,name+place;ref:linz:place_id,78_228,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,exact,6,exact;exact;exact;exact;exact;exact,236,1
+42563,Te Kia Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+42584,Te Kōhatu Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,62_247,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+42601,Te Kōpua Bay,R,Bay,coast-water,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+43428,Te Kōpua-o-Rangiriri Creek,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,65_245,,0,,,0,,,0,,,0,,,0,,,
+42616,Te Kōrepo Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,63_247,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+42624,Te Kōtuku Creek,P,Stream,water-flow,2026-ln6468,2026-11-17,1,wikidata,65_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+42637,Te Kōwhai Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,66_244,,0,,,0,,,0,,,0,,,0,,,
+42663,Te Māhanga Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,77_227,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,222,1
+42669,Te Māhuna,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_227,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+42713,Te Mārihi,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_242,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+42766,Te Moetī Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_244,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+42804,Te Ōi,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+42820,Te Ōpou Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,67_242,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+42854,Te Papakōpuru,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,75_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+42900,Te Pokere Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+62139,Te Punawaitī,P,Spring,other,2026-ln5298,2026-09-21,1,ref:linz:place_id,67_217,,0,,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+42975,Te Rāhui,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+42976,Te Rāhui,R,Point,coast-land,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_223,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+42979,Te Rāhui Point,R,Point,coast-land,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_227,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,1,exact,229,1
+43018,Te Rātā,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_227,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+43019,Te Rātā Bay,R,Bay,coast-water,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+43026,Te Rauparaore Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_245,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+43027,Te Raupō,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_246,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+43037,Te Rēinga,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+43039,Te Rēinga,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,79_227,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+43040,Te Rēinga Falls,R,Waterfall,water-flow,2025-ln5442,2025-10-23,1,ref:linz:place_id,79_227,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+43103,Te Rua-haonga Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+43107,Te Ruakōkopu Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,2,name+place,67_242,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,17,0
+43113,Te Ruapōhatu Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,78_228,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,232,1
+56651,Te Tāhuna-o-Tūtawa,R,Hill,relief,2025-ln1347,2025-04-02,1,ref:linz:place_id,67_225,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,7,1
+43497,Tētēhakehake Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,63_247,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+43165,Te Tī Bay,P,Bay,coast-water,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+43193,Te Tōpito Head,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_247,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+43199,Te Tōtara Bay,R,Bay,coast-water,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+43200,Te Tōtara Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,6,name+place;ref:linz:place_id,77_228,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,6,exact;exact;exact;exact;exact;exact,216,1
+43221,Te Umakurī Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+43224,Te Umukūkupa,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_245,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+43228,Te Umutītī Point,R,Point,coast-land,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_227,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+55759,Te Wahapū o Te Hopuni Wildlife Management Reserve,R,Government Purpose Reserve,protected,2025-ln3334,2025-06-24,1,ref:linz:place_id,74_233,not,1,other,not,1,other,not,1,other,exact,1,exact,exact,1,exact,145,1
+43251,Te Wāhiawa Passage,P,Channel,coast-water,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+43268,Te Waiorapopō Creek,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,63_247,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+55737,Te Whāngai-a-Tamarāwaho,R,Historic Site,historic,2025-ln3334,2025-06-24,1,ref:linz:place_id,75_233,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+43370,Te Whau Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+43377,Te Whāwhā Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_242,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+43388,Te Wī Bay,P,Bay,coast-water,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+61943,Tiakiriri Kūkupa Scenic Reserve,R,Scenic Reserve,protected,2025-ln6679,2025-11-25,1,ref:linz:place_id,68_241,not,1,other,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,39,1
+44053,Tikorangi Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_244,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+43976,Tī Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+44131,Tīraha,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,74_223,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+44183,Tirotirowhetū,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+44186,Tītaha,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+44199,Tītīhuatahu,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+44294,Tokakōpura Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,3,name+place,66_243,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,17,0
+44403,Tōmoana,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_224,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+44405,Tomokanga Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+44510,Tōtara,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+44530,Tōtara North,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_244,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+44543,Tōtara Spur,R,Ridge,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,75_224,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+44548,Tōtara Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,66_243,,0,,,0,,,0,,,0,,,0,,,
+44578,Toukohe Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+44584,Tōwai,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_242,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+44760,Tūhara,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,79_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+44774,Tūhoatea Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_245,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+44798,Tukemōkihi Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,4,name+place;ref:linz:place_id,80_227,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,4,exact;exact;exact;exact,215,1
+44803,Tukipō River,R,Stream,water-flow,2025-ln5442,2025-10-23,2,name+place;ref:linz:place_id,75_222,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,exact,2,exact;exact,287,1
+44833,Tūmokonui Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;wikidata,79_227,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,188,1
+44838,Tūmutu,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+44894,Tūpari,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,74_224,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+44898,Tūpou Bay,P,Bay,coast-water,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_245,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+44899,Tūpou Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_245,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+44901,Tūpurupuru Pā,R,Historic Site,historic,2025-ln5442,2025-10-23,1,ref:linz:place_id,76_226,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+44910,Tūrangahou,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+44911,Tūrangakumu Summit,R,Hill,relief,2025-ln5442,2025-10-23,2,name+place;ref:linz:place_id,76_226,not,2,unmacronised;unmacronised,exact,2,exact;unmacronised,exact,2,exact;unmacronised,exact,2,exact;unmacronised,exact,2,exact;unmacronised,24,1
+44990,Tūtaekurī River,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,78_227,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,exact,3,exact;exact;exact,216,1
+44993,Tūtaemārō,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_227,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+44996,Tūtaemātuatua Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;wikidata,80_227,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,210,1
+45002,Tūtaenui Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,5,name+place;ref:linz:place_id,77_226,not,2,absent;absent,not,2,absent;absent,not,2,absent;absent,not,2,absent;absent,exact,5,exact;exact;exact;exact;exact,248,1
+45008,Tūtaetohia Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,wikidata,65_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+45029,Tūtekēhua,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+45031,Tūtira,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+61977,Tūtira Domain Recreation Reserve,R,Recreation Reserve,protected,2025-ln2255,2025-05-05,1,ref:linz:place_id,77_226,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,1,exact,195,1
+45033,Tūtonu Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_245,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+45049,Tūtūmaru Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,5,name+place;ref:linz:place_id,78_226,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,5,exact;exact;exact;exact;exact,243,1
+45054,Tūturi Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,4,name+place;wikidata,79_227,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,4,exact;exact;exact;exact,188,1
+61901,Tūwai,P,Locality,populated,2026-ln6473,2026-11-16,0,,78_227,,0,,,0,,,0,,,0,,,0,,,
+45226,Upokowhāwhā,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_242,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+45294,Urumātui Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,4,name+place;wikidata,80_226,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,4,exact;exact;exact;exact,194,1
+45447,Wahapararā Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,65_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+45485,Waiāniwaniwa Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;wikidata,80_226,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,196,1
+45589,Waihākari Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,63_247,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+45603,Waihapūrua Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,3,name+place,65_245,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,17,0
+45654,Waihī Dam,R,Facility,other,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_227,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+45683,Waihihī Bay,P,Bay,coast-water,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+45685,Waihihī Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_245,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+45660,Waihī Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_244,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+45695,Waihīrere Bluff,R,Cliff,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+45696,Waihīrere Falls,R,Waterfall,water-flow,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+45700,Waihīrere Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,10,name+place;ref:linz:place_id,78_228,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,exact,10,exact;exact;exact;exact;exact;exact;exact;exact;exact;exact,216,1
+45704,Waihīrore Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,67_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+45667,Waihī Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,63_247,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+45680,Waihī Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,78_226,,0,,,0,,,0,,,0,,exact,3,exact;exact;exact,,
+45666,Waihī Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,78_227,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,216,1
+45668,Waihī Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,3,name+place,64_245,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,17,0
+45711,Waihōanga Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+58153,Waikaiā / Rabbit Island,P,Island,coast-land,2026-ln4856,2026-08-31,1,ref:linz:place_id,74_235,not,1,other,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,48,1
+45818,Waikākā Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,67_242,,0,,,0,,,0,,,0,,,0,,,
+45817,Waikākā Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,66_243,,0,,,0,,,0,,,0,,,0,,,
+45862,Waikaramū Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,67_243,,0,,,0,,,0,,,0,,,0,,,
+45982,Waikōau,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+45984,Waikōau River,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,77_226,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,216,1
+45986,Waikōau Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,77_226,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,216,1
+45988,Waikōhatu Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_242,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+46002,Waikōkopu,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,80_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+58427,Waikōkopu Harbour,R,Bay,coast-water,2025-ln5442,2025-10-23,1,ref:linz:place_id,80_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+46007,Waikōkopu Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,8,name+place;wikidata,80_226,not,5,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,5,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,5,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,5,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,exact,8,exact;exact;exact;exact;exact;exact;exact;exact,210,1
+46006,Waikōkopu Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,12,name+place;ref:linz:place_id,77_228,,0,,,0,,,0,,,0,,exact,12,exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact,,
+55871,Waikōkō Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,5,name+place;ref:linz:place_id,79_226,not,1,absent,not,1,absent,not,1,absent,not,1,absent,exact,5,exact;exact;exact;exact;exact,218,1
+46010,Waikōnini Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,76_224,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,280,1
+46018,Waikōpiro Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,2,name+place,78_228,,0,,,0,,,0,,,0,,exact,2,exact;exact,,
+46017,Waikōpiro Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,78_227,,0,,,0,,,0,,,0,,exact,3,exact;exact;exact,,
+46039,Waikoropupūnoa Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,63_247,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+46041,Waikōrure River,R,Stream,water-flow,2025-ln5442,2025-10-23,6,name+place;ref:linz:place_id,76_223,not,6,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,6,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,6,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,6,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,6,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,407,0
+46058,Waikōura Creek,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+46096,Waimāhaki Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,80_225,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,200,1
+46119,Waimāhutahuta Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+46129,Waimako Pā,R,Historic Site,historic,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_227,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+46148,Waimangō Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,65_245,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+46255,Waingārara,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+46258,Waingārara Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,64_245,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+46272,Waingatēpua Channel,P,Channel,coast-water,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+46277,Waingāwhā Creek,P,Stream,water-flow,2026-ln6468,2026-11-17,3,name+place,64_244,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,17,0
+46399,Waionepū Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,66_244,,0,,,0,,,0,,,0,,,0,,,
+46400,Waionepū Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,66_243,,0,,,0,,,0,,,0,,,0,,,
+46401,Waionepū Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,66_242,,0,,,0,,,0,,,0,,,0,,,
+58901,Waiotāne Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,65_242,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+46451,Waiotehōanga Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,67_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+46468,Waiotū River,P,Stream,water-flow,2026-ln6468,2026-11-17,2,name+place,68_242,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,17,0
+46502,Waipahīrere Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,63_247,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+46583,Waipapakauri Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+46604,Waipārera,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+46630,Waipatukāhu Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,67_243,,0,,,0,,,0,,,0,,,0,,,
+46631,Waipatukākā Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,77_228,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,221,1
+46647,Waipekakōura River,P,Stream,water-flow,2026-ln6468,2026-11-17,9,name+place,67_244,not,9,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,9,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,9,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,9,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,9,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,17,0
+46670,Waipōhutukawa Bay,P,Bay,coast-water,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+46674,Waipōkau Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+46701,Waipuakākaho Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,65_244,,0,,,0,,,0,,,0,,,0,,,
+46702,Waipuakākaho Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,67_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+59814,Wairākai,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,75_222,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+46896,Wairoa Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_247,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+46968,Waitāhere Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+46972,Waitāhora Lagoon,P,Lake,water-body,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+46973,Waitāhora Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,3,name+place,63_247,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,17,0
+46990,Waitāia Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,67_243,,0,,,0,,,0,,,0,,,0,,,
+47081,Waitāpuke Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,12,name+place;ref:linz:place_id,76_223,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,12,exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact;exact,295,1
+47095,Waitāroro Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,wikidata,66_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+47096,Waitāroto Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,wikidata,66_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+47097,Waitāruke,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+47117,Waitāwhai Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,8,name+place;ref:linz:place_id,77_223,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,exact,8,exact;exact;exact;exact;exact;exact;exact;exact,298,1
+47171,Waitī Bay,P,Bay,coast-water,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+47193,Waitōhara Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,6,name+place,67_244,not,6,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,6,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,6,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,6,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,not,6,unmacronised;unmacronised;unmacronised;unmacronised;unmacronised;unmacronised,17,0
+47234,Waitōtara Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,77_228,,0,,,0,,,0,,,0,,exact,3,exact;exact;exact,,
+47233,Waitōtara Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,76_221,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,216,1
+47238,Waitōtata Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+47240,Waitōtoki Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,64_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+47255,Waitūī Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,2,name+place,68_244,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,17,0
+47268,Waitūpatu Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,5,name+place;ref:linz:place_id,81_226,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,exact,5,exact;exact;exact;exact;exact,193,1
+47303,Waiwhakahīrere Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,65_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+47312,Waiwhākare Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_245,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+47317,Waiwhāpuku Bay,P,Bay,coast-water,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_244,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+47638,Wekakū Bay,R,Bay,coast-water,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+47822,Whakaari Pā,R,Historic Site,historic,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_228,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+61964,Whakahīrangi Scenic Reserve,R,Scenic Reserve,protected,2026-ln2464,2026-05-18,1,ref:linz:place_id,71_227,,0,,,0,,,0,,exact,1,exact,exact,1,exact,,
+47846,Whakakī,R,Locality,populated,2025-ln5442,2025-10-23,1,ref:linz:place_id,79_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+47847,Whakakī Lagoon,R,Lake,water-body,2025-ln5442,2025-10-23,1,ref:linz:place_id,79_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+47890,Whakapaku Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,63_247,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+47918,Whakapū Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_244,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+47925,Whākare Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,66_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+47949,Whakataha Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+48000,Whākawakawa Bay,R,Bay,coast-water,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_227,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+48006,Whākenepuru Bay,R,Bay,coast-water,2025-ln5442,2025-10-23,1,ref:linz:place_id,77_227,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+48007,Whākenepuru Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,5,name+place;ref:linz:place_id,77_227,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,5,exact;exact;exact;exact;exact,229,1
+48048,Whāngae,P,Locality,populated,2026-ln6468,2026-11-17,1,ref:linz:place_id,67_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+48058,Whāngai Range,R,Range,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,75_221,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+48059,Whāngai Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,0,,67_243,,0,,,0,,,0,,,0,,,0,,,
+48060,Whāngai Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,6,name+place;ref:linz:place_id,75_221,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,6,exact;exact;exact;exact;exact;exact,306,1
+48074,Whāngaiwahine Point,P,Point,coast-land,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_243,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+48158,Whangatāne Spillway,P,Canal,water-flow,2026-ln6468,2026-11-17,2,name+place,64_244,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,not,2,unmacronised;unmacronised,17,0
+48159,Whangatauatia Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_244,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+48161,Whangatāwhia Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,3,name+place;ref:linz:place_id,77_228,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,3,exact;exact;exact,217,1
+48172,Whānui Creek,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,65_242,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+48174,Whāpukapirau Bay,P,Bay,coast-water,2026-ln6468,2026-11-17,1,ref:linz:place_id,68_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+48257,Wharemaru Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_245,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+48290,Wharepūkākahu Stream,R,Stream,water-flow,2025-ln5442,2025-10-23,6,name+place;ref:linz:place_id,77_222,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,exact,6,exact;exact;exact;exact;exact;exact,301,1
+48338,Whāruarua,P,Hill,relief,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_244,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+48345,Whatapō Bay,R,Bay,coast-water,2025-ln5442,2025-10-23,1,ref:linz:place_id,78_228,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+48399,Whāwhākou Channel,P,Channel,coast-water,2026-ln6468,2026-11-17,1,name+place,63_246,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+48398,Whāwhā Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,3,wikidata,66_244,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,not,3,unmacronised;unmacronised;unmacronised,17,0
+48436,Whēoki Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,65_243,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0
+48444,Whetū,R,Hill,relief,2025-ln5442,2025-10-23,1,ref:linz:place_id,75_226,not,1,unmacronised,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,24,1
+48451,Whīnau Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,64_244,not,1,other,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,11,1
+48457,Whiria Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,65_242,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+48601,Whitinui Pā,P,Historic Site,historic,2026-ln6468,2026-11-17,1,ref:linz:place_id,66_245,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,exact,1,exact,,
+48612,Whīwhero Stream,P,Stream,water-flow,2026-ln6468,2026-11-17,1,name+place,65_244,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,not,1,unmacronised,17,0

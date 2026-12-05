@@ -1,0 +1,242 @@
+{
+ "missing_histories": 0,
+ "match_rates": {
+  "R": {
+   "names": 376,
+   "matched": 371
+  },
+  "P": {
+   "names": 619,
+   "matched": 559
+  }
+ },
+ "H1": {
+  "n": 325,
+  "exact": 196,
+  "p180": 0.6030769230769231,
+  "lo": 0.5488572724915738,
+  "hi": 0.6549356483729966,
+  "clusters": 54,
+  "verdict": "Refuted",
+  "wilson": [
+   0.5489787394123302,
+   0.6547668595396117
+  ],
+  "exact_before_day0": 17,
+  "existing_before_day0": 317,
+  "by_route": {
+   "ref:linz:place_id": {
+    "n": 291,
+    "exact": 189,
+    "share": 0.6494845360824743
+   },
+   "wikidata": {
+    "n": 29,
+    "exact": 6,
+    "share": 0.20689655172413793
+   },
+   "name+place": {
+    "n": 134,
+    "exact": 14,
+    "share": 0.1044776119402985
+   }
+  },
+  "classes_d180": {
+   "exact": 248,
+   "unmacronised": 177,
+   "absent": 35,
+   "other": 13
+  }
+ },
+ "S2": {
+  "m1": {
+   "n": 317,
+   "exact": 17,
+   "share": 0.05362776025236593
+  },
+  "d30": {
+   "n": 319,
+   "exact": 179,
+   "share": 0.5611285266457681
+  },
+  "d90": {
+   "n": 319,
+   "exact": 183,
+   "share": 0.5736677115987461
+  },
+  "d180": {
+   "n": 325,
+   "exact": 196,
+   "share": 0.6030769230769231
+  },
+  "snap": {
+   "n": 371,
+   "exact": 365,
+   "share": 0.9838274932614556
+  },
+  "km_n": 300,
+  "km_adopted_by_180": 0.5733333333333333,
+  "km_events": 294
+ },
+ "S3": {
+  "coast-land": {
+   "n": 15,
+   "exact": 14,
+   "share": 0.9333333333333333
+  },
+  "coast-water": {
+   "n": 15,
+   "exact": 15,
+   "share": 1.0
+  },
+  "historic": {
+   "n": 12,
+   "exact": 12,
+   "share": 1.0
+  },
+  "other": {
+   "n": 4,
+   "exact": 4,
+   "share": 1.0
+  },
+  "populated": {
+   "n": 42,
+   "exact": 42,
+   "share": 1.0
+  },
+  "protected": {
+   "n": 13,
+   "exact": 10,
+   "share": 0.7692307692307693
+  },
+  "relief": {
+   "n": 80,
+   "exact": 78,
+   "share": 0.975
+  },
+  "water-body": {
+   "n": 11,
+   "exact": 11,
+   "share": 1.0
+  },
+  "water-flow": {
+   "n": 133,
+   "exact": 10,
+   "share": 0.07518796992481203
+  }
+ },
+ "S6": {
+  "names_adopted_by_180": 172,
+  "changesets": 13,
+  "users": 5,
+  "top_changeset_names": 151
+ },
+ "H2_baseline": {
+  "snap": {
+   "n": 559,
+   "exact": 328,
+   "share": 0.5867620751341681
+  },
+  "day_minus1": {
+   "n": 558,
+   "exact": 103,
+   "share": 0.18458781362007168
+  },
+  "matched": 559,
+  "names": 619
+ },
+ "S1": {
+  "R": {
+   "n": 376,
+   "wikidata_en": {
+    "exact": 336,
+    "no item": 36,
+    "other": 1,
+    "unmacronised": 3
+   },
+   "wikidata_mi": {
+    "absent": 265,
+    "exact": 66,
+    "no item": 36,
+    "other": 9
+   },
+   "geonames_name": {
+    "unmacronised": 328,
+    "other": 4,
+    "no match": 44
+   },
+   "geonames_any": {
+    "not exact anywhere": 331,
+    "exact in name or alternates": 1
+   },
+   "overture": {
+    "exact": 20,
+    "no match": 348,
+    "unmacronised": 8
+   }
+  },
+  "P": {
+   "n": 619,
+   "wikidata_en": {
+    "unmacronised": 465,
+    "no item": 132,
+    "other": 6,
+    "exact": 16
+   },
+   "wikidata_mi": {
+    "absent": 408,
+    "no item": 132,
+    "other": 10,
+    "unmacronised": 59,
+    "exact": 10
+   },
+   "geonames_name": {
+    "unmacronised": 583,
+    "no match": 25,
+    "other": 10,
+    "exact": 1
+   },
+   "geonames_any": {
+    "not exact anywhere": 592,
+    "exact in name or alternates": 2
+   },
+   "overture": {
+    "no match": 578,
+    "unmacronised": 41
+   }
+  },
+  "ALL": {
+   "n": 3031,
+   "wikidata_en": {
+    "exact": 1847,
+    "unmacronised": 784,
+    "other": 72,
+    "no item": 327,
+    "absent": 1
+   },
+   "wikidata_mi": {
+    "exact": 361,
+    "absent": 2009,
+    "other": 248,
+    "unmacronised": 86,
+    "no item": 327
+   },
+   "geonames_name": {
+    "unmacronised": 2201,
+    "no match": 713,
+    "exact": 16,
+    "other": 101
+   },
+   "geonames_any": {
+    "not exact anywhere": 2294,
+    "exact in name or alternates": 24
+   },
+   "overture": {
+    "exact": 187,
+    "no match": 2671,
+    "unmacronised": 172,
+    "other": 1
+   }
+  }
+ }
+}

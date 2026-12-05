@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Official Names on the Open Map</title>
+<meta name="description" content="New Zealand&#x27;s Geographic Board makes hundreds of Māori place names official each year, many with macrons that mark long vowels. This study asked whether the exact official spelling reaches OpenStreetMap (OSM), the volunteer-built open world map, within 180 days of the Gazette notice. It followed">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>%E2%97%8E</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root {
+  --ground: #fbfbf9; --surface: #ffffff; --ink: #141413; --ink-2: #4f4e4a; --muted: #85847e;
+  --rule: #e4e3dd; --accent: #2a78d6; --accent-ink: #1c5cab; --observed: #d95926; --tile: #f3f2ee;
+  --code-bg: #f1f0eb; --shadow: 0 1px 2px rgba(20,20,19,.05);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ground: #121312; --surface: #1a1b1a; --ink: #ecebe6; --ink-2: #bcbbb3; --muted: #8a8983;
+    --rule: #2c2d2b; --accent: #5598e7; --accent-ink: #86b6ef; --observed: #eb6834; --tile: #1f201f;
+    --code-bg: #232422; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --ground: #121312; --surface: #1a1b1a; --ink: #ecebe6; --ink-2: #bcbbb3; --muted: #8a8983;
+  --rule: #2c2d2b; --accent: #5598e7; --accent-ink: #86b6ef; --observed: #eb6834; --tile: #1f201f;
+  --code-bg: #232422; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--ground); color: var(--ink);
+  font: 17px/1.62 "IBM Plex Serif", Georgia, "Times New Roman", serif; }
+.page { max-width: 1040px; margin: 0 auto; padding: 40px 24px 96px; }
+header.masthead { max-width: 760px; margin: 0 auto 28px; }
+.eyebrow { font: 600 12px/1.4 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: .09em; text-transform: uppercase;
+  color: var(--accent-ink); margin-bottom: 10px; }
+h1 { font: 700 38px/1.15 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: -.02em; margin: 0 0 10px; text-wrap: balance; }
+.subtitle { font-style: italic; color: var(--ink-2); margin: 0 0 16px; font-size: 18px; }
+.meta { font: 13px/1.6 "IBM Plex Sans", system-ui, sans-serif; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.meta a { color: var(--accent-ink); text-decoration: none; } .meta a:hover { text-decoration: underline; }
+.tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 26px auto 34px; max-width: 880px; }
+@media (max-width: 720px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 440px) { .tiles { grid-template-columns: 1fr; } }
+.tile { background: var(--tile); border-radius: 10px; padding: 14px 16px; }
+.tile-label { font: 600 12.5px/1.3 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: .01em; color: var(--muted); }
+.tile-value { font: 600 26px/1.25 "IBM Plex Sans", system-ui, sans-serif; margin: 6px 0 4px; letter-spacing: -.01em; }
+.tile-value.text { font-size: 20px; line-height: 1.3; padding-top: 3px; }
+.tile-note { font: 12.5px/1.4 "IBM Plex Sans", system-ui, sans-serif; color: var(--ink-2); }
+main > * { max-width: 760px; margin-left: auto; margin-right: auto; }
+main h2 { font: 650 24px/1.25 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: -.01em; margin: 44px auto 10px;
+  padding-top: 18px; border-top: 1px solid var(--rule); text-wrap: balance; }
+main h3 { font: 600 18.5px/1.3 "IBM Plex Sans", system-ui, sans-serif; margin: 30px auto 6px; text-wrap: balance; }
+main p, main li { color: var(--ink); }
+main p { margin-top: 0; margin-bottom: 14px; }
+main strong { font-weight: 600; }
+main a { color: var(--accent-ink); }
+main code { font: 14px "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace; background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }
+main pre { background: var(--code-bg); padding: 14px 16px; border-radius: 8px; overflow-x: auto; }
+main pre code { background: none; padding: 0; font-size: 13.5px; }
+.table-wrap { max-width: 860px; margin: 8px auto 20px; overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font: 14.5px/1.45 "IBM Plex Sans", system-ui, sans-serif; }
+th, td { text-align: left; padding: 7px 12px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font-weight: 600; font-size: 13.5px; color: var(--ink-2); border-bottom: 1.5px solid var(--rule); }
+td { font-variant-numeric: tabular-nums; }
+figure { max-width: 1000px !important; margin: 22px auto 30px; }
+figure img { display: block; max-width: 100%; width: auto; height: auto; margin: 0 auto; border-radius: 6px; background: #ffffff; box-shadow: var(--shadow); }
+figure a { display: block; }
+figcaption { max-width: 760px; margin: 10px auto 0; font: 13.5px/1.55 "IBM Plex Sans", system-ui, sans-serif; color: var(--ink-2); }
+footer { max-width: 760px; margin: 60px auto 0; padding-top: 16px; border-top: 1px solid var(--rule);
+  font: 13px/1.6 "IBM Plex Sans", system-ui, sans-serif; color: var(--muted); }
+footer a { color: var(--accent-ink); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+@media (max-width: 640px) { body { font-size: 16px; } h1 { font-size: 30px; } .tile-value { font-size: 22px; } }
+</style>
+</head>
+<body>
+<div class="page">
+<header class="masthead">
+  <div class="eyebrow">Research Lab · Deep dive · Metascience</div>
+  <h1>Do newly official Māori place names reach OpenStreetMap within 180 days? Yes for 60% (95% CI 55 to 65%), but one bulk edit made most of the change, and streams lagged until long after day 180</h1>
+  <p class="subtitle">New Zealand&#x27;s Geographic Board makes hundreds of Māori place names official each year, many with macrons that mark long vowels. This study asked whether the exact official spelling reaches OpenStreetMap (OSM), the volunteer-built open world map, within 180 days of the Gazette notice. It followed 376 names gazetted from 2025 to 7 June 2026 through the full edit history of every matched map element. It also took a baseline for 619 names gazetted since (mostly the Far North notice of 17 November 2026), which will be scored after 16 May 2027. It compared Wikidata, GeoNames and Overture Maps at one date. The plan was committed before any platform&#x27;s name for a cohort feature was read.</p>
+  <div class="meta">
+    <span>Report · 2026-12-06 · pre-review draft</span>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/ancestral-maori-placename-orthography-propagation/plan.md">Preregistration</a>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/ancestral-maori-placename-orthography-propagation/deviations.md">Deviations log</a>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/ancestral-maori-placename-orthography-propagation/code">Code</a>
+    <a href="../../index.html">All research leads</a>
+  </div>
+</header>
+<section class="tiles" aria-label="Key results"></section>
+<main>
+<p><strong>Verdict: H1 Refuted. H2 Pending (prospective, scored after 2027-05-16).</strong></p>
+<ul>
+<li><strong>Primary (H1).</strong> 180 days after gazettal, <strong>60.3%</strong> of the retrospective-cohort names with a matched OSM element
+  carried the exact official form (196 of 325; 95% CI 54.9% to 65.5%, bootstrap over 54 map cells of 25 km).<ul>
+<li>The hypothesis was that fewer than half would. The whole interval lies above 50%, so H1 is Refuted.</li>
+</ul>
+</li>
+<li><strong>One edit did most of it</strong> (post-result, exploratory). 172 names became exact between gazettal and day 180. <strong>151</strong>
+  of them changed in a single OSM changeset on 2025-11-16, 24 days after the Hawke's Bay notice that holds 329 of the
+  376 names. Five mappers made all 172 changes. Leaving out the names that changeset made exact, 45 of the 325 names (14%)
+  were exact at day 180.</li>
+<li><strong>Streams lagged.</strong> Only <strong>10 of 133</strong> stream names (7.5%) were exact at day 180, against <strong>186 of 192</strong> (96.9%) for
+  every other feature type. Streams were named later: 117 of the 125 stream names adopted by the extract changed after day 180, mostly from May
+  to August 2026, in 102 smaller changesets.
+  By the extract of 4 December 2026, 173 of 178 matched stream names were exact.</li>
+<li><strong>By the end, OSM had caught up:</strong> 365 of 371 matched names (98.4%) were exact on 4 December 2026.</li>
+<li><strong>The other platforms differ a lot</strong> (S1, all 3,031 official macronised names, at one date):<ul>
+<li>Wikidata English labels were exact for 68.3% of names with an item (1,847 of 2,704).</li>
+<li>GeoNames' main name was exact for 0.7% (16 of 2,318 matched); 95.0% were unmacronised.</li>
+<li>Overture Maps had a matching name for only 360 names; 187 of those (51.9%) were exact.</li>
+</ul>
+</li>
+<li><strong>H2 baseline.</strong> Of the 619 names gazetted since 8 June 2026, 559 matched an OSM element. On 4 December 2026, 17
+  days after the Far North notice, 328 of them (58.7%) were already exact, but only 2 of 192 streams.</li>
+</ul>
+<h2>In plain terms</h2>
+<p>When the New Zealand Geographic Board makes a Māori place name official, it publishes the exact spelling, macrons
+included. We asked whether that spelling reaches the free, open databases that maps and apps can draw on, and how
+fast.</p>
+<p>We took 376 names made official between early 2025 and June 2026. Most came from one list of Hawke's Bay names
+published in October 2025. We found each one in OpenStreetMap, the volunteer world map, and read
+the full edit history of every matching map feature. We then checked what each name looked like 180 days after it
+became official.</p>
+<p>About 60% carried the exact official spelling by then. We had predicted fewer than half, so our prediction was
+wrong. But the speed came from very few people: one map edit, made 24 days after the list came out, updated 151 names at
+once. It included only 3 stream names. Only about 1 in 13 stream names was right at 180 days, and
+most were fixed months later. By December 2026 nearly all were right.</p>
+<p>Other databases vary. Wikidata had about two thirds of all official macronised names exactly right. GeoNames, another
+open place-name database, had almost none.</p>
+<p>So the official spelling did reach OpenStreetMap, but in this group of names it depended on a handful of mappers,
+and streams waited a long time.</p>
+<h2>What was asked</h2>
+<ul>
+<li><strong>H1.</strong> Among names gazetted from 2025 to 7 June 2026 (cohort R), fewer than half of those with a matched OSM
+  element carry the exact official form 180 days after the notice.<ul>
+<li>The statistic is P180: the share of names whose matched elements existing on day 180 are at least half exact.</li>
+<li><strong>Supported</strong> if the 95% CI upper bound is below 0.5; <strong>Refuted</strong> if the lower bound is at or above 0.5;
+<strong>Inconclusive</strong> otherwise. The CI is a percentile bootstrap (2,000 replicates) over 25 km NZTM grid cells.</li>
+</ul>
+</li>
+<li><strong>H2.</strong> The same rule for names gazetted from 8 June to 6 December 2026 (cohort P), scored after day 180 of the
+  last of them (2027-05-16) on a fresh OSM extract. Pending.</li>
+<li><strong>Secondaries:</strong><ul>
+<li>S1, other platforms at one date;</li>
+<li>S2, the time course and a Kaplan-Meier adoption curve;</li>
+<li>S3, H1 by feature group;</li>
+<li>S6, how many edits and mappers made the changes, counts only.</li>
+<li>S7, a Hawaiian replication, was optional and was not done (D8).</li>
+</ul>
+</li>
+</ul>
+<p>The lead's own wording used a Kaplan-Meier estimate. The plan (<code>plan.md</code>) fixed P180 as the primary statistic before
+any data were read. The Kaplan-Meier figure is S2 and agrees: 57.3% adopted by day 180.</p>
+<h2>Data and method</h2>
+<ul>
+<li><strong>Names.</strong> The NZ Gazetteer extract of 6 December 2026 has 25,262 official names, 3,031 with a macron. A name is
+  in a cohort if it is official, has a macron and cites a 2025 or 2026 Gazette notice. Notice dates come from the
+  saved Gazette pages; day 0 is the publication date. 11 undersea names are excluded (no OSM features).<ul>
+<li>R: 376 names, 329 of them from notice 2025-ln5442 (Hawke's Bay Region, 2025-10-23).</li>
+<li>P: 619 names, 602 from notice 2026-ln6468 (Far North District, 2026-11-17).</li>
+</ul>
+</li>
+<li><strong>Matching to OSM</strong> (Geofabrik's NZ extract of 2026-12-04):
+  1. <strong>Identifier.</strong> The element's <code>ref:linz:place_id</code> equals the name's Gazetteer <code>name_id</code> (D3), or its
+     <code>wikidata</code> tag is the item holding that ID in Wikidata (P5104). Identifier matches more than 50 km away are
+     rejected as tagging errors (D4).
+  2. <strong>Name and place.</strong> Otherwise, the element's name tags match after folding away macrons, double vowels, case
+     and punctuation, it lies within 5 km, and its map class fits the feature type.
+  3. A name may match several elements (a stream split into several ways). An element claimed by two names goes to
+     the nearer.</li>
+<li><strong>Fidelity.</strong> Each element's <code>name</code> tag on a given day is classed against the official form:<ul>
+<li>exact;</li>
+<li>double-vowel (aa for ā);</li>
+<li>unmacronised;</li>
+<li>other;</li>
+<li>absent (an element with no name).</li>
+</ul>
+</li>
+</ul>
+<p>A name is exact on a day if at least half of its matched elements existing that day are exact.
+- <strong>History.</strong> The full version history of all 1,797 matched elements comes from the OSM API; none failed.
+- <strong>Match audit (G7).</strong> Two independent labellers, blind to the matcher's decisions:
+    - <strong>Pilot</strong> (300 non-macron names from 2017-2024, outside every cohort): precision 0.98 (147 of 150 sampled
+    matches; Cohen's kappa 0.98). The three errors were identifier collisions; the fix (D3) was made before the
+    cohorts were matched.
+    - <strong>Pilot near misses:</strong> they judged 16 of the 49 they agreed on to be the same feature, so the matcher misses
+    some true matches. It was not tuned on that.
+    - <strong>Cohort:</strong> 150 sampled cohort matches, judged by the same labellers. Both called all 150 the same feature
+    (precision 1.00, 95% CI 0.975 to 1.00).
+- <strong>Other platforms (S1).</strong> Wikidata labels (SPARQL on P5104, 2026-12-05), GeoNames' NZ dump (2026-12-06) and
+  Overture Maps release 2026-11-18.0, each matched by folded name within 5 km where no identifier exists.</p>
+<h2>Results</h2>
+<h3>Primary (H1) and time course (S2)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Day after notice</th>
+<th>Names with an element</th>
+<th>Exact</th>
+<th>Share</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>−1</td>
+<td>317</td>
+<td>17</td>
+<td>5.4%</td>
+</tr>
+<tr>
+<td>30</td>
+<td>319</td>
+<td>179</td>
+<td>56.1%</td>
+</tr>
+<tr>
+<td>90</td>
+<td>319</td>
+<td>183</td>
+<td>57.4%</td>
+</tr>
+<tr>
+<td><strong>180 (H1)</strong></td>
+<td><strong>325</strong></td>
+<td><strong>196</strong></td>
+<td><strong>60.3%</strong> (CI 54.9 to 65.5)</td>
+</tr>
+<tr>
+<td>4 Dec 2026 extract</td>
+<td>371</td>
+<td>365</td>
+<td>98.4%</td>
+</tr>
+</tbody>
+</table></div>
+<figure><a href="results/figures/f1_osm_exact_over_time.png"><img src="results/figures/f1_osm_exact_over_time.png" alt="Share of names exact in OSM by day after the notice"></a><figcaption>Share of retrospective-cohort names (official macronised Māori place names gazetted 2025 to 7 June 2026) whose
+matched OpenStreetMap elements carry the exact official form, by days after the Gazette notice. Denominator:
+names with at least one matched element existing on that day. Dashed line: H1&#x27;s 50% threshold.</figcaption></figure>
+<p><em>Figure 1. Share of retrospective-cohort names whose matched OSM elements carry the exact official form, by day after
+the Gazette notice. Denominator: names with at least one matched element existing that day. Dashed line: H1's 50%
+threshold.</em></p>
+<ul>
+<li>Of the 300 names that were not exact the day before their notice, the Kaplan-Meier estimate of adoption by day
+  180 is 57.3%. 294 of the 300 were exact by the extract date.</li>
+<li>At day 180, the 473 matched elements of the 325 names read:<ul>
+<li>exact 248;</li>
+<li>unmacronised 177;</li>
+<li>absent 35 (mapped but unnamed);</li>
+<li>other 13.</li>
+</ul>
+</li>
+</ul>
+<p>No element used a double-vowel form.</p>
+<h3>By feature group (S3) and by how the match was made</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Group</th>
+<th>Names</th>
+<th>Exact at day 180</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Streams and rivers</td>
+<td>133</td>
+<td>10 (7.5%)</td>
+</tr>
+<tr>
+<td>Hills, ranges, saddles and other relief</td>
+<td>80</td>
+<td>78</td>
+</tr>
+<tr>
+<td>Localities and settlements</td>
+<td>42</td>
+<td>42</td>
+</tr>
+<tr>
+<td>Points, beaches, islands and rocks</td>
+<td>15</td>
+<td>14</td>
+</tr>
+<tr>
+<td>Bays and other coastal water</td>
+<td>15</td>
+<td>15</td>
+</tr>
+<tr>
+<td>Pā and historic sites</td>
+<td>12</td>
+<td>12</td>
+</tr>
+<tr>
+<td>Reserves and forests</td>
+<td>13</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Lakes and wetlands</td>
+<td>11</td>
+<td>11</td>
+</tr>
+<tr>
+<td>Other</td>
+<td>4</td>
+<td>4</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>By match route</strong> (a name can match by more than one route):<ul>
+<li>names with an element carrying the Gazetteer ID: 189 of 291 exact (64.9%);</li>
+<li>names matched through Wikidata: 6 of 29 (20.7%);</li>
+<li>names matched by name and place only: 14 of 134 (10.4%), mostly streams.</li>
+</ul>
+</li>
+</ul>
+<h3>Who made the changes (S6, counts only)</h3>
+<ul>
+<li>172 names became exact between their notice and day 180, through 13 changesets by 5 mappers.</li>
+<li>The largest changeset changed 151 of the 172.</li>
+</ul>
+<figure><a href="results/figures/f2_streams_vs_other.png"><img src="results/figures/f2_streams_vs_other.png" alt="Streams against other features"></a><figcaption>Exploratory (not preregistered). Share of retrospective-cohort names exact in OpenStreetMap by days after the Gazette notice, streams (Gazetteer feature types stream, river, creek and similar) against every other feature group. Denominator: names with at least one matched element existing on that day. Dashed line: H1&#x27;s 50% threshold.</figcaption></figure>
+<p><em>Figure 2 (exploratory, not preregistered). The same shares, split into streams and every other feature group.</em></p>
+<h3>Exploratory checks (after the result; not preregistered)</h3>
+<ul>
+<li><strong>E1, by notice:</strong><ul>
+<li>the Hawke's Bay notice: 164 of 283 names with an element at day 180 (58.0%);</li>
+<li>the 11 other notices together: 32 of 42 (76.2%).</li>
+</ul>
+</li>
+<li><strong>E2, one changeset.</strong><ul>
+<li>The changeset of 2025-11-16 accounts for 151 of the 196 exact names at day 180.</li>
+<li>The other 45 include the 17 names that were exact before their notice.</li>
+<li>It changed 3 stream names. The rest were hills and other relief (70), localities (35), coastal features (28)
+and others.</li>
+</ul>
+</li>
+<li><strong>E3, streams</strong> (Figure 2):<ul>
+<li><strong>Streams:</strong> exact for 2 of 132 the day before the notice, 6 at day 30, 10 at day 180, and 173 of 178 by the
+extract.</li>
+<li><strong>Other features:</strong> 15 of 185, 173, 186 and 192 of 193 at the same points.</li>
+<li>Hand trace 2 in <code>results/plausibility.md</code> shows the usual pattern: a stream mapped years earlier without a name
+receives the official name many months after the notice.</li>
+</ul>
+</li>
+<li><strong>E4, all adoptions.</strong> All 294 R-cohort adoptions up to the extract came from 110 changesets by 6 mappers.</li>
+</ul>
+<h3>Other platforms at one date (S1)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Platform</th>
+<th>R (376)</th>
+<th>P (619)</th>
+<th>All 3,031 official macronised names</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wikidata English label exact, of items</td>
+<td>336 of 340</td>
+<td>16 of 487</td>
+<td>1,847 of 2,704 (68.3%)</td>
+</tr>
+<tr>
+<td>Wikidata Māori label present and exact</td>
+<td>66</td>
+<td>10</td>
+<td>361</td>
+</tr>
+<tr>
+<td>GeoNames main name exact, of matched</td>
+<td>0 of 332</td>
+<td>1 of 594</td>
+<td>16 of 2,318 (0.7%)</td>
+</tr>
+<tr>
+<td>GeoNames: exact in name or any alternate</td>
+<td>1</td>
+<td>2</td>
+<td>24</td>
+</tr>
+<tr>
+<td>Overture name exact, of matched</td>
+<td>20 of 28</td>
+<td>0 of 41</td>
+<td>187 of 360 (51.9%)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Wikidata.</strong> The R cohort's items carried the exact English label by December 2026. The P cohort's, three weeks
+  after the Far North notice, mostly did not yet (465 of 487 unmacronised).</li>
+<li><strong>GeoNames</strong> is unmacronised almost everywhere (2,201 of 2,318 matched names, 95.0%). This matches the lead's
+  scouting pilot. It reflects the database's coverage more than a lag.</li>
+<li><strong>Overture</strong> has no matching feature for most of these names: 2,671 of 3,031 have none within 5 km.</li>
+</ul>
+<h3>H2 baseline (P cohort)</h3>
+<ul>
+<li>559 of 619 names matched an OSM element.</li>
+<li><strong>Day before the notice:</strong> 103 of 558 (18.5%) were already exact.</li>
+<li><strong>On 4 December 2026,</strong> 17 days after the Far North notice: 328 of 559 (58.7%) were exact.</li>
+<li><strong>Streams:</strong> 2 of 192 exact on 4 December, against 328 − 2 = 326 of 367 for every other group.</li>
+<li>H2 is scored after 2027-05-16 on a fresh extract, with the same rule (<code>analyse.py prospective</code>).</li>
+</ul>
+<h2>What this does and does not show</h2>
+<p><strong>It shows:</strong>
+- For names gazetted from 2025 to mid-2026, most matched OSM features carried the exact official spelling within
+  180 days. By December 2026 almost all did.
+- The fast part of that came from very few edits: one changeset made 151 of the 172 changes before day 180.
+- Streams were the exception at day 180. They caught up later.
+- GeoNames carries almost none of the official macronised spellings; Wikidata carries about two thirds.</p>
+<p><strong>It does not show:</strong>
+- <strong>How OSM handles official names in general.</strong> The cohort is dominated by one notice, and that notice by one
+  mapper's edit. The bootstrap over map cells does not capture that dependence. Each name stays at its location,
+  but the edit that changed most of them was a single event. Another region, or a year in which nobody runs such
+  an update, could look very different. H2's Far North cohort is a second, independent test.
+- <strong>That the map is wrong where it is not exact.</strong> An unnamed or unmacronised map feature was not checked against
+  local usage. Some iwi prefer double vowels, though none appeared here.
+- <strong>What happens on other platforms over time.</strong> S1 is one date per platform.
+- <strong>Anything about the communities named.</strong> It measures databases, not people. The names belong to hapū and iwi of
+  Hawke's Bay (including Wairoa) and Te Tai Tokerau, who may value these figures as a check on how their restored names
+  travel. The New Zealand Geographic Board and the OSM and Wikidata communities may value them too.</p>
+<h2>Limits</h2>
+<ul>
+<li><strong>Matching.</strong> Names the matcher could not link to any element (5 in R, 60 in P) are outside H1 and H2.<ul>
+<li>The pilot near misses suggest the matcher also misses some true elements of matched names.</li>
+<li>If missed elements are less often exact (for example unlinked stream ways), P180 is an upper bound for those
+names.</li>
+</ul>
+</li>
+<li><strong>The 50% element rule.</strong> A name with two stream ways, one exact and one unnamed, counts as exact. At day 180,
+  248 of the 473 elements were exact, close to the name-level share.</li>
+<li><strong>One 25 km cell holds many names.</strong> The cluster bootstrap allows for spatial dependence, not for one edit
+  touching names in many cells (above).</li>
+<li><strong>Absent names.</strong> An element with no name tag counts as not exact (plan section 0). For streams this mixes "mapped
+  but unnamed" with "named wrongly". Both mean the official name is not on the map.</li>
+<li><strong>GeoNames and Overture</strong> are matched by name and distance only. Overture's coverage of natural features is thin,
+  so its share rests on 360 names.</li>
+<li><strong>The pilot is non-macron names.</strong> Precision on macron names was checked separately by the cohort audit.</li>
+</ul>
+<h2>Deviations</h2>
+<p>All are in <code>deviations.md</code>, with NZ timestamps.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>When</th>
+<th>What</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D1</td>
+<td>before any cohort match</td>
+<td>Pilot pool restricted to Gazette page-style references (2017-2024); undersea notice 2026-ln6418 excluded</td>
+</tr>
+<tr>
+<td>D2</td>
+<td>before any label</td>
+<td>G7 precision rule fixed; Overture places schema has no categories column</td>
+</tr>
+<tr>
+<td>D3</td>
+<td>after pilot labels, before any cohort match</td>
+<td>Identifier route uses <code>name_id</code> only (the three pilot errors were <code>feat_id</code> collisions)</td>
+</tr>
+<tr>
+<td>D4</td>
+<td>after the cohort match, before fidelity</td>
+<td>Identifier matches beyond 50 km rejected (two cohort elements); audit sample redrawn before labelling</td>
+</tr>
+<tr>
+<td>D5</td>
+<td>before the deciding run</td>
+<td>Mapper names and changeset ids kept out of committed files</td>
+</tr>
+<tr>
+<td>D6</td>
+<td>before the deciding run</td>
+<td>S1 completed as the plan states (Overture; all 3,031 names)</td>
+</tr>
+<tr>
+<td>D7</td>
+<td>crash fix</td>
+<td>The first run stopped at the figure step (matplotlib missing); re-run unchanged</td>
+</tr>
+<tr>
+<td>D8</td>
+<td>after the result</td>
+<td>Wikidata label history and S7 not done; exploratory checks E1-E4 added and labelled</td>
+</tr>
+</tbody>
+</table></div>
+<h2>How to reproduce</h2>
+<pre><code>cd research-lab/runs/ancestral-maori-placename-orthography-propagation
+python3 -m venv venv &amp;&amp; venv/bin/pip install osmium pyproj numpy duckdb matplotlib markdown
+# inputs: NZ Gazetteer gaz.csv -&gt; data/raw/gazetteer/gaz_20261206.csv; Gazette notice pages -&gt; data/raw/gazette/;
+# Geofabrik new-zealand-261204.osm.pbf -&gt; data/raw/osm/; GeoNames NZ.zip -&gt; data/raw/geonames/
+venv/bin/python -I code/fetch_wikidata.py &amp;&amp; venv/bin/python -I code/fetch_overture.py
+venv/bin/python -I code/cohort.py
+venv/bin/python -I code/osm_extract.py
+venv/bin/python -I code/match.py pilot &amp;&amp; venv/bin/python -I code/match.py cohort
+venv/bin/python -I code/history.py results/tables/cohort_matches.csv     # about 30 min at 1 request a second
+venv/bin/python -I code/analyse.py          # H1, S1-S6, H2 baseline -&gt; results/summary.json
+venv/bin/python -I code/exploratory.py      # E1-E4 (post-result)
+venv/bin/python -I code/build_report_html.py
+</code></pre>
+<p>The histories change as mappers edit, so a re-run after 2026-12-06 will see later versions. The day-180 states are
+fixed by timestamps and should not change unless history is redacted. <code>results/name_states.csv</code> holds every name's
+state at each time point.</p>
+<ul>
+<li><strong>Gates:</strong> coverage (G2) in <code>results/tables/coverage.json</code>; plausibility, hand traces and invariants (G3) in
+  <code>results/plausibility.md</code>; attribution (G6) in <code>results/attribution_ledger.csv</code>; labeller audits (G7) in
+  <code>results/tables/g7_pilot.json</code> and <code>g7_cohort.json</code>.</li>
+</ul>
+</main>
+<footer>Produced by an AI-agent research workflow (scouting, preregistration, pipeline, calibration, independent review) on one
+A100 machine. Data: the open public sources named in the preregistration. Every departure from the preregistration is recorded in the
+<a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/ancestral-maori-placename-orthography-propagation/deviations.md">deviations log</a>.</footer>
+</div>
+</body>
+</html>
