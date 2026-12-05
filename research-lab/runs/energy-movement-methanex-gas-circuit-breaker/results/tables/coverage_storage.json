@@ -1,0 +1,16 @@
+{
+ "HMD storage days 2018-2025 (all seven lakes defined)": {
+  "attempted": 2922,
+  "ok": 2922,
+  "drop_reasons": {
+   "a lake missing after 3-day fill": 0
+  }
+ },
+ "HMD storage days 2000-2025 (percentile base)": {
+  "attempted": 9497,
+  "ok": 9497,
+  "drop_reasons": {
+   "a lake missing after 3-day fill": 0
+  }
+ }
+}

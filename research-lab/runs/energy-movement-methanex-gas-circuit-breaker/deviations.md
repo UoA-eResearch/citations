@@ -20,3 +20,27 @@
 4. **Episode rule, implementation note.** The first draft of `code/storage.py` merged runs before applying the
    21-day filter. It was corrected before any run to the plan's order: keep runs of at least 21 days, then merge
    runs separated by fewer than 7 days.
+
+## D2 (2026-12-05 14:14 NZDT; after `build_panel.py` and `storage.py` ran, before `analyse.py` ran, so no release, pass-through or verdict had been computed)
+
+1. **Episodes found.** `storage.py` found five dry episodes in 2018-2025:
+   - 2018-01-01 to 02-01;
+   - 2018-10-16 to 11-09;
+   - 2020-08-19 to 09-22;
+   - 2021-02-23 to 06-06;
+   - 2024-07-09 to 08-30.
+
+   Storage is defined on 100% of days.
+2. **The first episode has no baseline.** It starts on the first day of the GIC panel, so its 90-day pre-episode
+   baseline has no data. Its release would be NaN, and the H2 test "every release ≤ 7 PJ" would then count it as a
+   failure.
+   - **Rule added:** an episode's release counts toward H2 only if at least 81 of its 90 baseline days (90%) have M.
+     Otherwise it is listed as "not computable" and kept out of H2.
+   - The episode is still reported, and it stays in H3's pooled pass-through, which needs no baseline.
+   - The episode is also left-censored: storage may have been below its 10th percentile before 2018.
+3. **Panel checks** (`results/tables/panel_checks.json`).
+   - The workbook has no blank cells. A missing value is therefore indistinguishable from a recorded zero.
+   - Long zero runs match known facts: Junction Road before 2020; Waitara Valley closed from 2021; Motunui idle
+     for 60 days in 2024.
+   - Field production F averaged 408 TJ/day in 2018, below the expected 450-600. The range was set from gross
+     production, while F is net metered injection at welded points. See `results/plausibility.md`.

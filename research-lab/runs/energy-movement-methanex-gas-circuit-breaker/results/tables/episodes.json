@@ -1,0 +1,68 @@
+{
+ "episodes": [
+  {
+   "start": "2018-01-01",
+   "end": "2018-02-01",
+   "days": 32
+  },
+  {
+   "start": "2018-10-16",
+   "end": "2018-11-09",
+   "days": 25
+  },
+  {
+   "start": "2020-08-19",
+   "end": "2020-09-22",
+   "days": 35
+  },
+  {
+   "start": "2021-02-23",
+   "end": "2021-06-06",
+   "days": 104
+  },
+  {
+   "start": "2024-07-09",
+   "end": "2024-08-30",
+   "days": 53
+  }
+ ],
+ "runs_before_merge": 13,
+ "lakes": {
+  "TPO": {
+   "days": 9497,
+   "raw_days": 9497,
+   "after_ffill": 9497
+  },
+  "WKA": {
+   "days": 9497,
+   "raw_days": 9497,
+   "after_ffill": 9497
+  },
+  "TKA": {
+   "days": 9497,
+   "raw_days": 9497,
+   "after_ffill": 9497
+  },
+  "PKI": {
+   "days": 9497,
+   "raw_days": 9497,
+   "after_ffill": 9497
+  },
+  "HWE": {
+   "days": 9497,
+   "raw_days": 9497,
+   "after_ffill": 9497
+  },
+  "TAU": {
+   "days": 9497,
+   "raw_days": 9497,
+   "after_ffill": 9497
+  },
+  "MAN": {
+   "days": 9497,
+   "raw_days": 9497,
+   "after_ffill": 9497
+  }
+ },
+ "share_2018_2025_defined": 1.0
+}

@@ -34,6 +34,7 @@ def window_block(label, start, end, base=None, kind="primary 90-day median"):
                release_pj=r, release_days=nd, window_days=nw, beta=beta, beta_ci=[lo, hi], boot_valid=nboot, reg_days=len(y),
                mean_M=float(w["M"].mean()), mean_G=float(w["G"].mean()), mean_F=float(w["F"].mean()),
                pre_mean_M=float(pre["M"].mean()), pre_mean_G=float(pre["G"].mean()), pre_mean_F=float(pre["F"].mean()))
+    out["baseline_computable"] = bool(nb is None or nb >= 81)  # D2: need >= 90% of the 90 pre-window days
     out["mass_balance_change"] = dict(dF=out["mean_F"] - out["pre_mean_F"], dM=out["mean_M"] - out["pre_mean_M"],
                                       dG=out["mean_G"] - out["pre_mean_G"],
                                       d_residual=(out["mean_F"] - out["mean_M"] - out["mean_G"]) - (out["pre_mean_F"] - out["pre_mean_M"] - out["pre_mean_G"]))
@@ -60,13 +61,14 @@ for e in EPS:
     o = window_block(f"episode {e['start']}..{e['end']}", e["start"], e["end"])
     o["overlaps_W"] = not (e["end"] < W0 or e["start"] > W1)
     ep_res.append(o)
-others = [o for o in ep_res if not o["overlaps_W"]]
+others = [o for o in ep_res if not o["overlaps_W"] and o["baseline_computable"]]   # D2
+not_computable = [o["label"] for o in ep_res if not o["baseline_computable"]]
 sto = json.loads((L.TAB / "episodes.json").read_text())
 if sto["share_2018_2025_defined"] < 0.90 or not others:
     v2 = "Inconclusive"
 else:
     v2 = "Supported" if all(o["release_pj"] <= BAR for o in others) else "Refuted"
-res["H2"] = dict(episodes=ep_res, n_other=len(others), max_other_release_pj=max((o["release_pj"] for o in others), default=None),
+res["H2"] = dict(episodes=ep_res, n_other=len(others), not_computable=not_computable, max_other_release_pj=max((o["release_pj"] for o in others), default=None),
                  storage_share_defined=sto["share_2018_2025_defined"], verdict=v2)
 
 # ---- H3 pooled pass-through with episode fixed effects -------------------------------------------------------------
