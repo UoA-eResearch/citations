@@ -1,0 +1,19 @@
+{
+ "items": 400,
+ "missing_in_one": [],
+ "percent_agreement": 0.9925,
+ "cohen_kappa": 0.9831,
+ "label_counts_a": {
+  "SAME": 135,
+  "DIFFERENT": 265
+ },
+ "label_counts_b": {
+  "SAME": 132,
+  "DIFFERENT": 268
+ },
+ "disagreements": [
+  "p0228",
+  "p0256",
+  "p0367"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "sampled_false_links": 20,
+ "false_links_in_sample": 27,
+ "misses_in_sample": 2,
+ "seed": 20261205,
+ "causes_false_links": {
+  "sibling recall: same firm and same kind of fault, different product line or software version": [
+   "p0203",
+   "p0014",
+   "p0172",
+   "p0325",
+   "p0099",
+   "p0094",
+   "p0366",
+   "p0252",
+   "p0073",
+   "p0024",
+   "p0036",
+   "p0238",
+   "p0210"
+  ],
+  "repeat recall: same device, different fault": [
+   "p0391",
+   "p0253",
+   "p0146",
+   "p0381",
+   "p0200",
+   "p0338",
+   "p0085"
+  ]
+ },
+ "causes_misses": {
+  "LLM said DIFFERENT in at least one order despite shared catalogue numbers or the same product family": [
+   "p0290",
+   "p0388"
+  ]
+ },
+ "false_links_by_stratum": {
+  "s2_llm_link": 24,
+  "s1_rule_link": 3
+ },
+ "note": "Read by the agent from data/g7 records (not committed: notice text). Item IDs refer to data/g7/key.json."
+}

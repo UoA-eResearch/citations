@@ -72,3 +72,27 @@ All of these were made on pilot NZ actions (2012-07-01 to 2015-12-31) and are fr
   - The plan's wording ("fresh subagents, same brief") allows this. A and B never shared an agent.
   - The items were copied to a workspace outside the study folder, so labellers had no path to scores, decisions or
     the key.
+
+## D3 — G7 matcher validation results (2026-12-05 13:51 NZDT; logged before any lag is computed, as plan section 4 requires)
+
+- **Agreement.** The two blind labellers agreed on 397 of 400 pairs (99.25%, Cohen's kappa 0.98). A fresh blind
+  adjudicator labelled the 3 disagreements, all SAME.
+- **Validated precision of links:** 0.838 (95% CI 0.783 to 0.889), weighted by stratum. Recall within blocked pairs:
+  0.938 (0.855 to 1.000).
+- **By stratum.** SAME share: rule links 96.3%, LLM links 70.0%, band not linked 2.5%, below-band strata 0%.
+- **Each labeller alone (S8).** Precision 0.838 (A) and 0.818 (B); recall 0.938 and 0.937.
+- **Matcher gate (plan section 1).** It passes: precision 0.838 ≥ 0.80 and 2,591 ≥ 300 linked NZ actions. The gate
+  uses the point estimate, as written, but the CI's lower bound (0.783) is below 0.80. The report says so, and S6's
+  rule-only sensitivity (96% precise) carries weight.
+- **Error audit (G4)** of 20 false links (seeded sample of the 27) and both misses
+  (`results/tables/g7_error_audit.json`):
+  - 13 false links are sibling recalls: the same firm and the same kind of fault, but another product line or
+    software version.
+  - 7 are repeat recalls: the same device with a different fault.
+  - Both misses are pairs the LLM rejected in at least one order.
+- **What this means for lags (stated before any lag).** A false link comes from the same firm within ±365 days. The
+  lag uses the earliest linked overseas action, so a false link can only move that date earlier and the lag longer
+  (or leave it unchanged). The full-matcher median is therefore expected to be biased upward, if at all. S6
+  rule-only is the check.
+- **Labeller independence.** Both labellers are the same model with the same brief, so their agreement overstates
+  independent confirmation.

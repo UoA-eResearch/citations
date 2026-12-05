@@ -1,0 +1,51 @@
+{
+ "precision_adjudicated": 0.8375066207627119,
+ "precision_ci": [
+  0.7827462923728814,
+  0.8893173993644065
+ ],
+ "recall_adjusted": 0.9380130459822674,
+ "recall_ci": [
+  0.8553030914986671,
+  1.0
+ ],
+ "recall_scope": "blocked pairs only (true matches missed by blocking are not counted)",
+ "same_rate_by_stratum": {
+  "s1_rule_link": {
+   "rate": 0.9625,
+   "n": 80,
+   "population": 2967
+  },
+  "s2_llm_link": {
+   "rate": 0.7,
+   "n": 80,
+   "population": 2697
+  },
+  "s3_band_not_linked": {
+   "rate": 0.025,
+   "n": 80,
+   "population": 12539
+  },
+  "s4_below_band_P30": {
+   "rate": 0.0,
+   "n": 80,
+   "population": 103298
+  },
+  "s5_other_blocked": {
+   "rate": 0.0,
+   "n": 80,
+   "population": 100335
+  }
+ },
+ "n_labelled": 400,
+ "labeller_A": {
+  "precision": 0.8375066207627119,
+  "recall": 0.9380130459822674
+ },
+ "labeller_B": {
+  "precision": 0.818458686440678,
+  "recall": 0.93666180058494
+ },
+ "false_links_in_sample": 27,
+ "misses_in_sample": 2
+}
