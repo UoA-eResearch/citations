@@ -74,6 +74,9 @@ def main(sample, reps):
                                product_version=d["product_version"],
                                week02=d["week_windows"]["CRW_BAA_Week_02"],
                                week17=d["week_windows"]["CRW_BAA_Week_17"]))
+        if (start, stop) != L.crw_window(t0):
+            cov_is.drop(ic, "composite window differs from the D4 rule")
+            continue
         if as_issued_rule and lag > 14:
             cov_is.drop(ic, "date_issued more than 14 days after IC")
             continue

@@ -1,480 +1,480 @@
 {
- "block": 26,
+ "block": 52,
  "pairs": {
   "A1_baseline_vs_climatology": {
-   "population_bss": 0.22511061991696457,
+   "population_bss": 0.225761343607069,
    "unwidened": {
-    "coverage": 0.885,
-    "truth_above_upper": 0.0625,
-    "truth_below_lower": 0.0525
+    "coverage": 0.8675,
+    "truth_above_upper": 0.0675,
+    "truth_below_lower": 0.065
    },
-   "median_halfwidth": 0.056621576388266925,
+   "median_halfwidth": 0.05602873987545375,
    "by_k": {
     "1.0": {
-     "coverage": 0.885,
-     "truth_above_upper": 0.0625,
-     "truth_below_lower": 0.0525
+     "coverage": 0.8675,
+     "truth_above_upper": 0.0675,
+     "truth_below_lower": 0.065
     },
     "1.05": {
-     "coverage": 0.895,
-     "truth_above_upper": 0.0575,
-     "truth_below_lower": 0.0475
+     "coverage": 0.88,
+     "truth_above_upper": 0.0625,
+     "truth_below_lower": 0.0575
     },
     "1.1": {
-     "coverage": 0.905,
-     "truth_above_upper": 0.0525,
-     "truth_below_lower": 0.0425
+     "coverage": 0.9,
+     "truth_above_upper": 0.05,
+     "truth_below_lower": 0.05
     },
     "1.15": {
      "coverage": 0.9075,
-     "truth_above_upper": 0.0525,
-     "truth_below_lower": 0.04
+     "truth_above_upper": 0.0475,
+     "truth_below_lower": 0.045
     },
     "1.2": {
-     "coverage": 0.9175,
-     "truth_above_upper": 0.045,
-     "truth_below_lower": 0.0375
+     "coverage": 0.91,
+     "truth_above_upper": 0.0475,
+     "truth_below_lower": 0.0425
     },
     "1.25": {
-     "coverage": 0.9225,
-     "truth_above_upper": 0.04,
-     "truth_below_lower": 0.0375
+     "coverage": 0.92,
+     "truth_above_upper": 0.045,
+     "truth_below_lower": 0.035
     },
     "1.3": {
-     "coverage": 0.935,
-     "truth_above_upper": 0.035,
+     "coverage": 0.925,
+     "truth_above_upper": 0.045,
      "truth_below_lower": 0.03
     },
     "1.35": {
-     "coverage": 0.935,
-     "truth_above_upper": 0.035,
+     "coverage": 0.9325,
+     "truth_above_upper": 0.0375,
      "truth_below_lower": 0.03
     },
     "1.4": {
-     "coverage": 0.95,
-     "truth_above_upper": 0.03,
-     "truth_below_lower": 0.02
+     "coverage": 0.94,
+     "truth_above_upper": 0.0325,
+     "truth_below_lower": 0.0275
     },
     "1.45": {
-     "coverage": 0.95,
-     "truth_above_upper": 0.03,
-     "truth_below_lower": 0.02
+     "coverage": 0.94,
+     "truth_above_upper": 0.0325,
+     "truth_below_lower": 0.0275
     },
     "1.5": {
+     "coverage": 0.945,
+     "truth_above_upper": 0.03,
+     "truth_below_lower": 0.025
+    },
+    "1.55": {
+     "coverage": 0.945,
+     "truth_above_upper": 0.03,
+     "truth_below_lower": 0.025
+    },
+    "1.6": {
+     "coverage": 0.95,
+     "truth_above_upper": 0.0275,
+     "truth_below_lower": 0.0225
+    },
+    "1.65": {
+     "coverage": 0.9525,
+     "truth_above_upper": 0.0275,
+     "truth_below_lower": 0.02
+    },
+    "1.7": {
      "coverage": 0.955,
      "truth_above_upper": 0.0275,
      "truth_below_lower": 0.0175
     },
-    "1.55": {
-     "coverage": 0.96,
+    "1.75": {
+     "coverage": 0.9575,
      "truth_above_upper": 0.0275,
-     "truth_below_lower": 0.0125
+     "truth_below_lower": 0.015
     },
-    "1.6": {
+    "1.8": {
      "coverage": 0.9625,
      "truth_above_upper": 0.025,
      "truth_below_lower": 0.0125
     },
-    "1.65": {
-     "coverage": 0.965,
+    "1.85": {
+     "coverage": 0.9675,
      "truth_above_upper": 0.0225,
-     "truth_below_lower": 0.0125
-    },
-    "1.7": {
-     "coverage": 0.97,
-     "truth_above_upper": 0.02,
      "truth_below_lower": 0.01
     },
-    "1.75": {
-     "coverage": 0.975,
+    "1.9": {
+     "coverage": 0.9725,
      "truth_above_upper": 0.0175,
+     "truth_below_lower": 0.01
+    },
+    "1.95": {
+     "coverage": 0.975,
+     "truth_above_upper": 0.015,
+     "truth_below_lower": 0.01
+    },
+    "2.0": {
+     "coverage": 0.975,
+     "truth_above_upper": 0.015,
+     "truth_below_lower": 0.01
+    },
+    "2.05": {
+     "coverage": 0.9775,
+     "truth_above_upper": 0.0125,
+     "truth_below_lower": 0.01
+    },
+    "2.1": {
+     "coverage": 0.98,
+     "truth_above_upper": 0.0125,
      "truth_below_lower": 0.0075
     },
-    "1.8": {
-     "coverage": 0.9775,
-     "truth_above_upper": 0.0175,
-     "truth_below_lower": 0.005
-    },
-    "1.85": {
-     "coverage": 0.98,
-     "truth_above_upper": 0.015,
-     "truth_below_lower": 0.005
-    },
-    "1.9": {
+    "2.15": {
      "coverage": 0.9825,
      "truth_above_upper": 0.0125,
      "truth_below_lower": 0.005
     },
-    "1.95": {
-     "coverage": 0.985,
-     "truth_above_upper": 0.0125,
-     "truth_below_lower": 0.0025
-    },
-    "2.0": {
-     "coverage": 0.99,
-     "truth_above_upper": 0.0075,
-     "truth_below_lower": 0.0025
-    },
-    "2.05": {
-     "coverage": 0.99,
-     "truth_above_upper": 0.0075,
-     "truth_below_lower": 0.0025
-    },
-    "2.1": {
-     "coverage": 0.99,
-     "truth_above_upper": 0.0075,
-     "truth_below_lower": 0.0025
-    },
-    "2.15": {
-     "coverage": 0.99,
-     "truth_above_upper": 0.0075,
-     "truth_below_lower": 0.0025
-    },
     "2.2": {
-     "coverage": 0.99,
-     "truth_above_upper": 0.0075,
-     "truth_below_lower": 0.0025
+     "coverage": 0.9825,
+     "truth_above_upper": 0.0125,
+     "truth_below_lower": 0.005
     },
     "2.25": {
-     "coverage": 0.99,
-     "truth_above_upper": 0.0075,
-     "truth_below_lower": 0.0025
+     "coverage": 0.9825,
+     "truth_above_upper": 0.0125,
+     "truth_below_lower": 0.005
     },
     "2.3": {
-     "coverage": 0.99,
-     "truth_above_upper": 0.0075,
-     "truth_below_lower": 0.0025
+     "coverage": 0.985,
+     "truth_above_upper": 0.01,
+     "truth_below_lower": 0.005
     },
     "2.35": {
-     "coverage": 0.99,
+     "coverage": 0.9875,
      "truth_above_upper": 0.0075,
-     "truth_below_lower": 0.0025
+     "truth_below_lower": 0.005
     },
     "2.4": {
-     "coverage": 0.9925,
-     "truth_above_upper": 0.005,
-     "truth_below_lower": 0.0025
+     "coverage": 0.9875,
+     "truth_above_upper": 0.0075,
+     "truth_below_lower": 0.005
     },
     "2.45": {
-     "coverage": 0.9925,
+     "coverage": 0.99,
      "truth_above_upper": 0.005,
-     "truth_below_lower": 0.0025
+     "truth_below_lower": 0.005
     },
     "2.5": {
-     "coverage": 0.9925,
+     "coverage": 0.99,
      "truth_above_upper": 0.005,
-     "truth_below_lower": 0.0025
+     "truth_below_lower": 0.005
     },
     "2.55": {
+     "coverage": 0.99,
+     "truth_above_upper": 0.005,
+     "truth_below_lower": 0.005
+    },
+    "2.6": {
+     "coverage": 0.99,
+     "truth_above_upper": 0.005,
+     "truth_below_lower": 0.005
+    },
+    "2.65": {
+     "coverage": 0.99,
+     "truth_above_upper": 0.005,
+     "truth_below_lower": 0.005
+    },
+    "2.7": {
+     "coverage": 0.99,
+     "truth_above_upper": 0.005,
+     "truth_below_lower": 0.005
+    },
+    "2.75": {
+     "coverage": 0.99,
+     "truth_above_upper": 0.005,
+     "truth_below_lower": 0.005
+    },
+    "2.8": {
+     "coverage": 0.99,
+     "truth_above_upper": 0.005,
+     "truth_below_lower": 0.005
+    },
+    "2.85": {
+     "coverage": 0.99,
+     "truth_above_upper": 0.005,
+     "truth_below_lower": 0.005
+    },
+    "2.9": {
      "coverage": 0.9925,
      "truth_above_upper": 0.005,
      "truth_below_lower": 0.0025
     },
-    "2.6": {
-     "coverage": 0.995,
-     "truth_above_upper": 0.005,
-     "truth_below_lower": 0.0
-    },
-    "2.65": {
-     "coverage": 0.9975,
-     "truth_above_upper": 0.0025,
-     "truth_below_lower": 0.0
-    },
-    "2.7": {
-     "coverage": 0.9975,
-     "truth_above_upper": 0.0025,
-     "truth_below_lower": 0.0
-    },
-    "2.75": {
-     "coverage": 0.9975,
-     "truth_above_upper": 0.0025,
-     "truth_below_lower": 0.0
-    },
-    "2.8": {
-     "coverage": 0.9975,
-     "truth_above_upper": 0.0025,
-     "truth_below_lower": 0.0
-    },
-    "2.85": {
-     "coverage": 0.9975,
-     "truth_above_upper": 0.0025,
-     "truth_below_lower": 0.0
-    },
-    "2.9": {
-     "coverage": 0.9975,
-     "truth_above_upper": 0.0025,
-     "truth_below_lower": 0.0
-    },
     "2.95": {
-     "coverage": 0.9975,
-     "truth_above_upper": 0.0025,
-     "truth_below_lower": 0.0
+     "coverage": 0.9925,
+     "truth_above_upper": 0.005,
+     "truth_below_lower": 0.0025
     },
     "3.0": {
-     "coverage": 0.9975,
-     "truth_above_upper": 0.0025,
-     "truth_below_lower": 0.0
+     "coverage": 0.9925,
+     "truth_above_upper": 0.005,
+     "truth_below_lower": 0.0025
     },
     "3.05": {
-     "coverage": 0.9975,
-     "truth_above_upper": 0.0025,
-     "truth_below_lower": 0.0
+     "coverage": 0.9925,
+     "truth_above_upper": 0.005,
+     "truth_below_lower": 0.0025
     },
     "3.1": {
-     "coverage": 0.9975,
-     "truth_above_upper": 0.0025,
-     "truth_below_lower": 0.0
+     "coverage": 0.9925,
+     "truth_above_upper": 0.005,
+     "truth_below_lower": 0.0025
     },
     "3.15": {
-     "coverage": 0.9975,
-     "truth_above_upper": 0.0025,
-     "truth_below_lower": 0.0
+     "coverage": 0.9925,
+     "truth_above_upper": 0.005,
+     "truth_below_lower": 0.0025
     },
     "3.2": {
-     "coverage": 0.9975,
-     "truth_above_upper": 0.0025,
-     "truth_below_lower": 0.0
+     "coverage": 0.9925,
+     "truth_above_upper": 0.005,
+     "truth_below_lower": 0.0025
     },
     "3.25": {
-     "coverage": 0.9975,
-     "truth_above_upper": 0.0025,
-     "truth_below_lower": 0.0
+     "coverage": 0.9925,
+     "truth_above_upper": 0.005,
+     "truth_below_lower": 0.0025
     },
     "3.3": {
-     "coverage": 0.9975,
-     "truth_above_upper": 0.0025,
-     "truth_below_lower": 0.0
+     "coverage": 0.9925,
+     "truth_above_upper": 0.005,
+     "truth_below_lower": 0.0025
     },
     "3.35": {
-     "coverage": 0.9975,
-     "truth_above_upper": 0.0025,
-     "truth_below_lower": 0.0
+     "coverage": 0.9925,
+     "truth_above_upper": 0.005,
+     "truth_below_lower": 0.0025
     },
     "3.4": {
-     "coverage": 0.9975,
-     "truth_above_upper": 0.0025,
-     "truth_below_lower": 0.0
+     "coverage": 0.9925,
+     "truth_above_upper": 0.005,
+     "truth_below_lower": 0.0025
     },
     "3.45": {
-     "coverage": 0.9975,
-     "truth_above_upper": 0.0025,
-     "truth_below_lower": 0.0
+     "coverage": 0.9925,
+     "truth_above_upper": 0.005,
+     "truth_below_lower": 0.0025
     },
     "3.5": {
-     "coverage": 0.9975,
-     "truth_above_upper": 0.0025,
-     "truth_below_lower": 0.0
+     "coverage": 0.9925,
+     "truth_above_upper": 0.005,
+     "truth_below_lower": 0.0025
     },
     "3.55": {
-     "coverage": 0.9975,
+     "coverage": 0.995,
      "truth_above_upper": 0.0025,
-     "truth_below_lower": 0.0
+     "truth_below_lower": 0.0025
     },
     "3.6": {
-     "coverage": 0.9975,
+     "coverage": 0.995,
      "truth_above_upper": 0.0025,
-     "truth_below_lower": 0.0
+     "truth_below_lower": 0.0025
     },
     "3.65": {
-     "coverage": 1.0,
-     "truth_above_upper": 0.0,
-     "truth_below_lower": 0.0
+     "coverage": 0.995,
+     "truth_above_upper": 0.0025,
+     "truth_below_lower": 0.0025
     },
     "3.7": {
-     "coverage": 1.0,
-     "truth_above_upper": 0.0,
+     "coverage": 0.9975,
+     "truth_above_upper": 0.0025,
      "truth_below_lower": 0.0
     },
     "3.75": {
-     "coverage": 1.0,
-     "truth_above_upper": 0.0,
+     "coverage": 0.9975,
+     "truth_above_upper": 0.0025,
      "truth_below_lower": 0.0
     },
     "3.8": {
-     "coverage": 1.0,
-     "truth_above_upper": 0.0,
+     "coverage": 0.9975,
+     "truth_above_upper": 0.0025,
      "truth_below_lower": 0.0
     },
     "3.85": {
-     "coverage": 1.0,
-     "truth_above_upper": 0.0,
+     "coverage": 0.9975,
+     "truth_above_upper": 0.0025,
      "truth_below_lower": 0.0
     },
     "3.9": {
-     "coverage": 1.0,
-     "truth_above_upper": 0.0,
+     "coverage": 0.9975,
+     "truth_above_upper": 0.0025,
      "truth_below_lower": 0.0
     },
     "3.95": {
-     "coverage": 1.0,
-     "truth_above_upper": 0.0,
+     "coverage": 0.9975,
+     "truth_above_upper": 0.0025,
      "truth_below_lower": 0.0
     },
     "4.0": {
-     "coverage": 1.0,
-     "truth_above_upper": 0.0,
+     "coverage": 0.9975,
+     "truth_above_upper": 0.0025,
      "truth_below_lower": 0.0
     }
    }
   },
   "A0_climatology_plus_noise_vs_climatology": {
-   "population_bss": -0.0036991895355154014,
+   "population_bss": -0.0036122114992116483,
    "unwidened": {
-    "coverage": 0.8125,
-    "truth_above_upper": 0.1275,
-    "truth_below_lower": 0.06
+    "coverage": 0.8075,
+    "truth_above_upper": 0.14,
+    "truth_below_lower": 0.0525
    },
-   "median_halfwidth": 0.007023024163374726,
+   "median_halfwidth": 0.007863297088596781,
    "by_k": {
     "1.0": {
-     "coverage": 0.8125,
-     "truth_above_upper": 0.1275,
-     "truth_below_lower": 0.06
-    },
-    "1.05": {
-     "coverage": 0.825,
-     "truth_above_upper": 0.1175,
-     "truth_below_lower": 0.0575
-    },
-    "1.1": {
-     "coverage": 0.8325,
-     "truth_above_upper": 0.115,
+     "coverage": 0.8075,
+     "truth_above_upper": 0.14,
      "truth_below_lower": 0.0525
     },
-    "1.15": {
-     "coverage": 0.8375,
-     "truth_above_upper": 0.1125,
-     "truth_below_lower": 0.05
+    "1.05": {
+     "coverage": 0.8225,
+     "truth_above_upper": 0.13,
+     "truth_below_lower": 0.0475
     },
-    "1.2": {
-     "coverage": 0.86,
-     "truth_above_upper": 0.095,
+    "1.1": {
+     "coverage": 0.835,
+     "truth_above_upper": 0.12,
      "truth_below_lower": 0.045
     },
-    "1.25": {
-     "coverage": 0.88,
-     "truth_above_upper": 0.0825,
+    "1.15": {
+     "coverage": 0.845,
+     "truth_above_upper": 0.1175,
      "truth_below_lower": 0.0375
     },
+    "1.2": {
+     "coverage": 0.8525,
+     "truth_above_upper": 0.1125,
+     "truth_below_lower": 0.035
+    },
+    "1.25": {
+     "coverage": 0.8625,
+     "truth_above_upper": 0.1075,
+     "truth_below_lower": 0.03
+    },
     "1.3": {
-     "coverage": 0.8925,
-     "truth_above_upper": 0.075,
-     "truth_below_lower": 0.0325
+     "coverage": 0.87,
+     "truth_above_upper": 0.1025,
+     "truth_below_lower": 0.0275
     },
     "1.35": {
-     "coverage": 0.8975,
-     "truth_above_upper": 0.07,
-     "truth_below_lower": 0.0325
+     "coverage": 0.89,
+     "truth_above_upper": 0.0925,
+     "truth_below_lower": 0.0175
     },
     "1.4": {
-     "coverage": 0.9125,
-     "truth_above_upper": 0.0575,
-     "truth_below_lower": 0.03
+     "coverage": 0.9,
+     "truth_above_upper": 0.085,
+     "truth_below_lower": 0.015
     },
     "1.45": {
-     "coverage": 0.92,
-     "truth_above_upper": 0.05,
-     "truth_below_lower": 0.03
+     "coverage": 0.91,
+     "truth_above_upper": 0.075,
+     "truth_below_lower": 0.015
     },
     "1.5": {
-     "coverage": 0.92,
-     "truth_above_upper": 0.05,
-     "truth_below_lower": 0.03
+     "coverage": 0.9175,
+     "truth_above_upper": 0.0675,
+     "truth_below_lower": 0.015
     },
     "1.55": {
-     "coverage": 0.93,
-     "truth_above_upper": 0.0425,
-     "truth_below_lower": 0.0275
+     "coverage": 0.9225,
+     "truth_above_upper": 0.065,
+     "truth_below_lower": 0.0125
     },
     "1.6": {
      "coverage": 0.935,
-     "truth_above_upper": 0.0375,
-     "truth_below_lower": 0.0275
+     "truth_above_upper": 0.055,
+     "truth_below_lower": 0.01
     },
     "1.65": {
-     "coverage": 0.94,
-     "truth_above_upper": 0.0375,
-     "truth_below_lower": 0.0225
+     "coverage": 0.9425,
+     "truth_above_upper": 0.0475,
+     "truth_below_lower": 0.01
     },
     "1.7": {
      "coverage": 0.945,
-     "truth_above_upper": 0.035,
-     "truth_below_lower": 0.02
+     "truth_above_upper": 0.045,
+     "truth_below_lower": 0.01
     },
     "1.75": {
-     "coverage": 0.955,
-     "truth_above_upper": 0.0325,
-     "truth_below_lower": 0.0125
+     "coverage": 0.9525,
+     "truth_above_upper": 0.0375,
+     "truth_below_lower": 0.01
     },
     "1.8": {
-     "coverage": 0.965,
-     "truth_above_upper": 0.025,
+     "coverage": 0.9525,
+     "truth_above_upper": 0.0375,
      "truth_below_lower": 0.01
     },
     "1.85": {
-     "coverage": 0.97,
-     "truth_above_upper": 0.02,
-     "truth_below_lower": 0.01
+     "coverage": 0.955,
+     "truth_above_upper": 0.0375,
+     "truth_below_lower": 0.0075
     },
     "1.9": {
-     "coverage": 0.9725,
-     "truth_above_upper": 0.0175,
-     "truth_below_lower": 0.01
-    },
-    "1.95": {
-     "coverage": 0.9725,
-     "truth_above_upper": 0.0175,
-     "truth_below_lower": 0.01
-    },
-    "2.0": {
-     "coverage": 0.9775,
-     "truth_above_upper": 0.0175,
+     "coverage": 0.9625,
+     "truth_above_upper": 0.0325,
      "truth_below_lower": 0.005
     },
+    "1.95": {
+     "coverage": 0.965,
+     "truth_above_upper": 0.03,
+     "truth_below_lower": 0.005
+    },
+    "2.0": {
+     "coverage": 0.97,
+     "truth_above_upper": 0.0275,
+     "truth_below_lower": 0.0025
+    },
     "2.05": {
+     "coverage": 0.9725,
+     "truth_above_upper": 0.025,
+     "truth_below_lower": 0.0025
+    },
+    "2.1": {
+     "coverage": 0.975,
+     "truth_above_upper": 0.0225,
+     "truth_below_lower": 0.0025
+    },
+    "2.15": {
+     "coverage": 0.9775,
+     "truth_above_upper": 0.02,
+     "truth_below_lower": 0.0025
+    },
+    "2.2": {
      "coverage": 0.98,
      "truth_above_upper": 0.0175,
      "truth_below_lower": 0.0025
     },
-    "2.1": {
-     "coverage": 0.9825,
-     "truth_above_upper": 0.015,
-     "truth_below_lower": 0.0025
-    },
-    "2.15": {
-     "coverage": 0.9825,
-     "truth_above_upper": 0.015,
-     "truth_below_lower": 0.0025
-    },
-    "2.2": {
-     "coverage": 0.9875,
-     "truth_above_upper": 0.01,
-     "truth_below_lower": 0.0025
-    },
     "2.25": {
-     "coverage": 0.9875,
-     "truth_above_upper": 0.01,
+     "coverage": 0.98,
+     "truth_above_upper": 0.0175,
      "truth_below_lower": 0.0025
     },
     "2.3": {
-     "coverage": 0.99,
-     "truth_above_upper": 0.0075,
-     "truth_below_lower": 0.0025
+     "coverage": 0.985,
+     "truth_above_upper": 0.015,
+     "truth_below_lower": 0.0
     },
     "2.35": {
-     "coverage": 0.9925,
-     "truth_above_upper": 0.005,
-     "truth_below_lower": 0.0025
+     "coverage": 0.9875,
+     "truth_above_upper": 0.0125,
+     "truth_below_lower": 0.0
     },
     "2.4": {
-     "coverage": 0.9925,
-     "truth_above_upper": 0.005,
-     "truth_below_lower": 0.0025
+     "coverage": 0.9875,
+     "truth_above_upper": 0.0125,
+     "truth_below_lower": 0.0
     },
     "2.45": {
-     "coverage": 0.9925,
-     "truth_above_upper": 0.005,
-     "truth_below_lower": 0.0025
+     "coverage": 0.99,
+     "truth_above_upper": 0.01,
+     "truth_below_lower": 0.0
     },
     "2.5": {
      "coverage": 0.995,
@@ -482,38 +482,38 @@
      "truth_below_lower": 0.0
     },
     "2.55": {
-     "coverage": 0.995,
-     "truth_above_upper": 0.005,
+     "coverage": 0.9975,
+     "truth_above_upper": 0.0025,
      "truth_below_lower": 0.0
     },
     "2.6": {
-     "coverage": 0.995,
-     "truth_above_upper": 0.005,
+     "coverage": 0.9975,
+     "truth_above_upper": 0.0025,
      "truth_below_lower": 0.0
     },
     "2.65": {
-     "coverage": 0.995,
-     "truth_above_upper": 0.005,
+     "coverage": 0.9975,
+     "truth_above_upper": 0.0025,
      "truth_below_lower": 0.0
     },
     "2.7": {
-     "coverage": 0.995,
-     "truth_above_upper": 0.005,
+     "coverage": 0.9975,
+     "truth_above_upper": 0.0025,
      "truth_below_lower": 0.0
     },
     "2.75": {
-     "coverage": 0.9975,
-     "truth_above_upper": 0.0025,
+     "coverage": 1.0,
+     "truth_above_upper": 0.0,
      "truth_below_lower": 0.0
     },
     "2.8": {
-     "coverage": 0.9975,
-     "truth_above_upper": 0.0025,
+     "coverage": 1.0,
+     "truth_above_upper": 0.0,
      "truth_below_lower": 0.0
     },
     "2.85": {
-     "coverage": 0.9975,
-     "truth_above_upper": 0.0025,
+     "coverage": 1.0,
+     "truth_above_upper": 0.0,
      "truth_below_lower": 0.0
     },
     "2.9": {
@@ -635,5 +635,5 @@
   }
  },
  "k_95": 1.75,
- "k_93": 1.55
+ "k_93": 1.6
 }

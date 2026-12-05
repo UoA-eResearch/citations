@@ -50,3 +50,41 @@ BSS in at least 95% of histories in both pairs.
 - The report also applies the same rule to the interval widened by k = 1.75.
 - If the two disagree, the verdict is labelled **fragile** and both are reported.
 - The same widened interval is shown for H2 when it is scored.
+
+## D4 — Composite window rule from the pilot; synthetic check rerun (2026-12-06 03:41 NZDT, before any primary result)
+
+**What the pilot found** (plan section 5 check; 26 issues of 2011, secondary sample).
+- The composite always starts 8 days after the IC Sunday (the Monday that begins weekly layer 2).
+- It does **not** always last 112 days. The 2011 issues ran 98, 105, 112, 119 or 126 days.
+- The rule: the composite ends on the last Sunday of the fourth calendar month, counting from the month that holds
+  the Sunday ending the first composite week. The stop time is that Sunday plus one day.
+- The rule reproduces every pilot issue's `start_time` / `stop_time`. It also reproduces the window dates in the file
+  names of all 288 issues in the year listings fetched so far (2011, 2012, 2019, 2021, 2023, 2025). The names give
+  the first week-ending Sunday and the last Sunday.
+
+**Changes, as plan section 5 provides.**
+- Pseudo-issue windows for the baseline follow this rule (`crw_lib.crw_window`) instead of a fixed 112 days.
+- The scoring code checks every issue's attributes against the rule and drops (and counts) any issue that differs.
+- Truth windows were already taken from each file's attributes, so they are unchanged.
+- Lead-month windows (S5) stay fixed 28-day blocks, which match the weekly layers.
+
+**Synthetic check rerun with these windows.** Its first outputs are kept as `*_v1_fixed112d.json`.
+- Panel: 34,195 rows, 977 weeks, event rate 0.142.
+- Coverage at L = 13 / 26 / 52:
+  - A1 0.883 / 0.885 / 0.868;
+  - A0 0.743 / 0.800 / 0.808.
+- Again no block reached 93% in both pairs. The fallback rule now picks **L = 52**: its minimum coverage is 0.808,
+  against 0.800 at L = 26. This is a near tie; the rule is applied as written.
+- Widening at L = 52: **k95 = 1.75** (unchanged). At k = 1.75, coverage is A1 0.958 (truth above / below the
+  interval 0.028 / 0.015) and A0 0.953 (0.038 / 0.010). k93 = 1.60.
+- **These values replace D3's L = 26.** The D3 rule (unwidened interval decides; widened by 1.75 as a check; label
+  "fragile" if the two disagree) is unchanged.
+
+**Pilot checks.**
+- No monotonicity violations.
+- Nauru is the only study station whose polygon holds no valid 0.5-degree cell; it falls back to the nearest cell.
+- A hand trace (Solomon Islands, IC 2011-10-02) reproduced the pipeline's P_O = 0.9 and E = 0.
+
+**What the pilot showed.** In the reprocessed 2011 issues the outlook scored far below the baseline (BSS −2.06 on 26
+issues, event rate 0.034). This was seen before the primary run. It is secondary-sample (S9) material and changes
+nothing in the primary analysis.

@@ -1,8 +1,9 @@
 """Persistence-plus-ENSO baseline (plan.md section 0): pseudo-issue panel, annual refit, prediction.
 
-The panel has one row per (station, Sunday t0) with features 1-6 and the event in the pseudo-window
-[t0 + start_off, t0 + start_off + length). The primary window is [t0 + 8 days, t0 + 120 days). Features 7-9 depend
-on the window start and on the training set, so they are added when a model is fit or used.
+The panel has one row per (station, Sunday t0) with features 1-6 and the event in the pseudo-window. The primary
+pseudo-window follows the CRW composite rule (D4): it starts at t0 + 8 days and ends on the last Sunday of the fourth
+calendar month (98-126 days). Features 7-9 depend on the window start and on the training set, so they are added
+when a model is fit or used.
 """
 from datetime import date, timedelta
 
@@ -12,11 +13,9 @@ from sklearn.preprocessing import StandardScaler
 
 import crw_lib as L
 
-PSEUDO_START, PSEUDO_LEN = 8, 112      # days after t0, window length (checked against primary files in the pilot)
-
-
-def build_panel(stations, roni, thr=3, start_off=PSEUDO_START, length=PSEUDO_LEN, first=date(1985, 1, 1),
-                last=None):
+def build_panel(stations, roni, thr=3, start_off=None, length=None, first=date(1985, 1, 1), last=None):
+    """start_off=None: the CRW composite window rule (crw_lib.crw_window, D4). Otherwise a fixed window
+    [t0 + start_off, t0 + start_off + length) (lead months, S5)."""
     rows, n_missing = [], 0
     for s in stations:
         st = stations[s]
@@ -27,8 +26,11 @@ def build_panel(stations, roni, thr=3, start_off=PSEUDO_START, length=PSEUDO_LEN
             if f is None or r is None:
                 n_missing += 1
                 continue
-            start = t0 + timedelta(start_off)
-            stop = start + timedelta(length)
+            if start_off is None:
+                start, stop = L.crw_window(t0)
+            else:
+                start = t0 + timedelta(start_off)
+                stop = start + timedelta(length)
             e = st.event(start, stop, thr)
             if e is None:
                 n_missing += 1

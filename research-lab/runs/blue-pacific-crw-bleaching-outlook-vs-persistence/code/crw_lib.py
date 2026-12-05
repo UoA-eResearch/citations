@@ -261,6 +261,21 @@ def nbhd_max(pgrid, cell):
 
 
 # ---------------------------------------------------------------- baseline
+def crw_window(t0):
+    """The Four-Month Outlook composite window for IC Sunday t0 (found in the pilot, D4): it starts 8 days after t0
+    (the Monday that begins weekly layer 2) and ends on the last Sunday of the fourth calendar month, counting from
+    the month that holds the Sunday ending the first composite week. Returns (start, stop) with stop exclusive."""
+    import calendar
+    start = t0 + timedelta(8)
+    m0 = start + timedelta(6)
+    y, m = m0.year, m0.month + 3
+    if m > 12:
+        y, m = y + 1, m - 12
+    last = date(y, m, calendar.monthrange(y, m)[1])
+    last_sun = last - timedelta((last.weekday() - 6) % 7)
+    return start, last_sun + timedelta(1)
+
+
 def sundays(first, last):
     d = first + timedelta((6 - first.weekday()) % 7)
     while d <= last:

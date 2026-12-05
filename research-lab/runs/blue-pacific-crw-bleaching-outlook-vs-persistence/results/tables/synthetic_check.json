@@ -1,19 +1,19 @@
 {
- "panel_rows": 34125,
- "weeks": 975,
- "event_rate": 0.14332600732600734,
- "train_rows": 26355,
+ "panel_rows": 34195,
+ "weeks": 977,
+ "event_rate": 0.14171662523760784,
+ "train_rows": 26425,
  "histories": 400,
  "years_per_history": 7,
  "bootstrap_reps": 999,
  "pairs": {
   "A1_baseline_vs_climatology": {
-   "population_bss": 0.22511061991696457,
+   "population_bss": 0.225761343607069,
    "by_block": {
     "13": {
-     "coverage": 0.89,
+     "coverage": 0.8825,
      "truth_above_upper": 0.06,
-     "truth_below_lower": 0.05
+     "truth_below_lower": 0.0575
     },
     "26": {
      "coverage": 0.885,
@@ -21,33 +21,33 @@
      "truth_below_lower": 0.0525
     },
     "52": {
-     "coverage": 0.875,
-     "truth_above_upper": 0.07,
-     "truth_below_lower": 0.055
+     "coverage": 0.8675,
+     "truth_above_upper": 0.0675,
+     "truth_below_lower": 0.065
     }
    }
   },
   "A0_climatology_plus_noise_vs_climatology": {
-   "population_bss": -0.0036991895355154014,
+   "population_bss": -0.0036122114992116483,
    "by_block": {
     "13": {
-     "coverage": 0.7475,
-     "truth_above_upper": 0.15,
-     "truth_below_lower": 0.1025
+     "coverage": 0.7425,
+     "truth_above_upper": 0.1425,
+     "truth_below_lower": 0.115
     },
     "26": {
-     "coverage": 0.8125,
-     "truth_above_upper": 0.1275,
-     "truth_below_lower": 0.06
+     "coverage": 0.8,
+     "truth_above_upper": 0.13,
+     "truth_below_lower": 0.07
     },
     "52": {
-     "coverage": 0.7975,
-     "truth_above_upper": 0.15,
+     "coverage": 0.8075,
+     "truth_above_upper": 0.14,
      "truth_below_lower": 0.0525
     }
    }
   }
  },
- "chosen_block": 26,
+ "chosen_block": 52,
  "rule_applied": "no block reached 93% in both pairs; highest minimum coverage"
 }
