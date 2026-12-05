@@ -117,8 +117,11 @@ def wald():
 
 
 def bootstrap():
-    with Pool(8) as pool:
-        rows = list(pool.imap_unordered(boot_one, [(r,) for r in range(100)]))
+    with Pool(12) as pool:
+        rows = []
+        for n, row in enumerate(pool.imap_unordered(boot_one, [(r,) for r in range(100)])):
+            rows.append(row)
+            print(n, row, flush=True)
     d = pd.DataFrame(rows).sort_values("rep")
     d.to_csv(TAB / "synthetic_bootstrap.csv", index=False)
     cover = float(((d.lo <= 2.0) & (d.hi >= 2.0)).mean())

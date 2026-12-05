@@ -7,6 +7,7 @@ horizon from the DEM. About 4 requests a second. A failed call is recorded as an
 """
 import csv
 import json
+import sys
 import time
 import urllib.parse
 import urllib.request
@@ -35,6 +36,8 @@ def sa2_points():
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     pts = sa2_points()
+    if "--reverse" in sys.argv:  # a second fetcher from the other end; a final plain run writes the full yields.csv
+        pts = pts.iloc[::-1]
     rows = []
     for k, r in pts.iterrows():
         f = OUT / f"{r.sa2}.json"

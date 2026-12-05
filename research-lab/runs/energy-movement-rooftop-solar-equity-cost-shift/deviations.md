@@ -70,3 +70,34 @@ residential ICPs 1.997 million, revenue within 5% in 29 of 29 EDBs, and TLC DY20
    secondary, DY2021 pilot) a group is residential if its price-category code (after the first " - ", without a
    trailing parenthesis) is one of that EDB's DY2025 residential codes, or its label contains resid, domes or low
    user. Electra's old labels are all "All - <name>"; every one is residential except industrial and lighting groups.
+
+## D3 (2026-12-06 08:25 NZDT, before the deciding run: no solar-covariate join, no DY2025 or DY2022 value read)
+
+**Synthetic check (plan.md section 3) results,** 200 replicates per RR, real SA2 structure
+(`results/tables/synthetic_summary.json`, `synthetic_wald.csv`):
+
+| True RR | Midpoint: mean RR (bias) | Lower: bias | Upper: bias | Wald coverage: true counts / midpoint |
+|---|---|---|---|---|
+| 1.5 | 1.435 (−4.3%) | +4.4% | −9.5% | 0.905 / 0.805 |
+| 2.0 | 1.875 (−6.2%) | +8.7% | −14.6% | 0.875 / 0.655 |
+| 2.5 | 2.273 (−9.1%) | +10.5% | −19.4% | 0.905 / 0.450 |
+
+- Suppression ("3 or less") pulls the midpoint and upper treatments toward 1 and pushes the lower treatment away from
+  1. The true RR lay between the upper and lower estimates in the synthetic replicates. The synthetic data had about
+  18,600 suppressed streets per replicate.
+- **Rule applied as written:** Wald coverage at RR = 2.0 under the midpoint is 0.655 < 0.93, so H1's primary CI is
+  now the TA cluster bootstrap (999 replicates, percentile). Its coverage is being checked on 100 synthetic
+  replicates (`synthetic_check.py bootstrap`). The midpoint's bias at RR = 2.0 is −6.2%, under the 10% flag, but
+  the report states it beside H1. Bias is not corrected.
+- **Change, decided now:** the S1 treatments (lower, upper, calibrated) also get the TA cluster bootstrap (same
+  seed, so the resampled TAs match), because the fragile label compares their verdicts with the primary's and should
+  compare like with like. S2-S4 and S10 keep TA-clustered Wald intervals; the report says that these undercover
+  (0.875-0.905 with true counts).
+- A dry run of `analyse.py` on synthetic counts and a fake EDB table (in a scratch copy, B = 20) ran end to end.
+  In that example, with a true RR of 2.0, the midpoint estimate was 1.82 with an interval below 2.0 (a false
+  Refuted), and the lower treatment gave Supported, so the fragile label applied. This is the failure mode the
+  fragile label exists for.
+
+**Operational, no effect on results:** a second PVGIS fetcher runs from the other end of the SA2 list
+(`pvgis.py --reverse`), and a final plain run of `pvgis.py` writes the complete `yields.csv` from the saved files.
+The synthetic check uses 8 workers (Wald) and 12 (bootstrap), because the VM is shared.

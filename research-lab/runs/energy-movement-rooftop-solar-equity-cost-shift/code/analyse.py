@@ -7,6 +7,7 @@ Run once, after build.py full and the synthetic check. Reads sa2_covariates.csv,
 import json
 import os
 import sys
+from multiprocessing import Pool
 from pathlib import Path
 
 os.environ["OPENBLAS_NUM_THREADS"] = "1"
@@ -29,6 +30,11 @@ FIG = RUN / "results" / "figures"
 SHARES = (0.25, 0.40, 0.60)
 BAR = 10.0
 NEED = 25
+
+
+def _boot(args):
+    a, y = args
+    return M.cluster_bootstrap(a, y, B=999, seed=20261206)
 
 
 def h1_verdict(r):
@@ -90,20 +96,21 @@ def main():
         else:
             cv.fallback(rw.treatment, "Poisson QMLE fallback")
     cv.save()
+    h1t["wald_lo"], h1t["wald_hi"] = h1t["lo"], h1t["hi"]
+    h1t["ci"] = "Wald, TA-clustered"
+    if use_boot:  # D3: every suppression treatment (S1) gets the same CI method as the primary
+        with Pool(len(treat)) as pool:
+            boots = pool.map(_boot, [(a, a[tr].to_numpy()) for tr in treat])
+        for k, b in enumerate(boots):
+            h1t.loc[k, ["lo", "hi", "ci", "boot_ok"]] = [b["lo"], b["hi"], "TA cluster bootstrap (999)", b["n_ok"]]
     primary = h1t.iloc[0].to_dict()
-    if use_boot:
-        b = M.cluster_bootstrap(a, a["mid"], B=999, seed=20261206)
-        primary["wald_lo"], primary["wald_hi"] = primary["lo"], primary["hi"]
-        primary["lo"], primary["hi"], primary["ci"] = b["lo"], b["hi"], "TA cluster bootstrap (999)"
-        h1t.loc[0, ["lo", "hi"]] = [b["lo"], b["hi"]]
-    else:
-        primary["ci"] = "Wald, TA-clustered"
     for i, rr in h1t.iterrows():
         h1t.loc[i, "verdict"] = h1_verdict(rr)
     h1t.to_csv(TAB / "h1_rr.csv", index=False)
     v1 = h1_verdict(primary)
     s1 = [h1t.loc[h1t.treatment == tr, "verdict"].iloc[0] for tr in treat[1:]]
-    out["H1"] = dict(primary={k: primary[k] for k in ("rr", "lo", "hi", "ci", "method", "rr_q2", "rr_q3", "rr_q4", "alpha")},
+    out["H1"] = dict(primary={k: primary[k] for k in ("rr", "lo", "hi", "ci", "wald_lo", "wald_hi", "method", "rr_q2",
+                                                      "rr_q3", "rr_q4", "alpha")},
                      verdict=v1, fragile=bool(any(v != v1 for v in s1)),
                      s1={tr: dict(rr=float(h1t.loc[h1t.treatment == tr, "rr"].iloc[0]),
                                   lo=float(h1t.loc[h1t.treatment == tr, "lo"].iloc[0]),
