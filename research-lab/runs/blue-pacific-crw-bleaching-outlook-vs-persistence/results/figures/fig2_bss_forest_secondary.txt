@@ -1,0 +1,5 @@
+Brier skill score of the CRW Four-Month Outlook against the persistence-plus-ENSO baseline (unless the label says
+otherwise), with 95% block-bootstrap intervals (blocks of 52 weekly issues). In the synthetic check such
+intervals covered the truth 81-87% of the time, not 95% (D4). The dashed line marks the H1 bar of +0.05; positive
+values mean the outlook scored better. A hollow point has no interval: the subset holds fewer issues than one block
+(D5). secondary sample.

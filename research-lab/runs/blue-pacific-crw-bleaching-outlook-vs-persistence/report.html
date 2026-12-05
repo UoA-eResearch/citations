@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coral Heat-Stress Outlook Check</title>
+<meta name="description" content="NOAA Coral Reef Watch issues a weekly Four-Month Coral Bleaching Heat Stress Outlook. This study scored 380 of those outlooks, issued from April 2019 to August 2026, at 35 Pacific island reef regions against what the regions&#x27; satellite heat-stress records then showed. The comparison was a simple">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>%E2%97%8E</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root {
+  --ground: #fbfbf9; --surface: #ffffff; --ink: #141413; --ink-2: #4f4e4a; --muted: #85847e;
+  --rule: #e4e3dd; --accent: #2a78d6; --accent-ink: #1c5cab; --observed: #d95926; --tile: #f3f2ee;
+  --code-bg: #f1f0eb; --shadow: 0 1px 2px rgba(20,20,19,.05);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ground: #121312; --surface: #1a1b1a; --ink: #ecebe6; --ink-2: #bcbbb3; --muted: #8a8983;
+    --rule: #2c2d2b; --accent: #5598e7; --accent-ink: #86b6ef; --observed: #eb6834; --tile: #1f201f;
+    --code-bg: #232422; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --ground: #121312; --surface: #1a1b1a; --ink: #ecebe6; --ink-2: #bcbbb3; --muted: #8a8983;
+  --rule: #2c2d2b; --accent: #5598e7; --accent-ink: #86b6ef; --observed: #eb6834; --tile: #1f201f;
+  --code-bg: #232422; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--ground); color: var(--ink);
+  font: 17px/1.62 "IBM Plex Serif", Georgia, "Times New Roman", serif; }
+.page { max-width: 1040px; margin: 0 auto; padding: 40px 24px 96px; }
+header.masthead { max-width: 760px; margin: 0 auto 28px; }
+.eyebrow { font: 600 12px/1.4 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: .09em; text-transform: uppercase;
+  color: var(--accent-ink); margin-bottom: 10px; }
+h1 { font: 700 38px/1.15 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: -.02em; margin: 0 0 10px; text-wrap: balance; }
+.subtitle { font-style: italic; color: var(--ink-2); margin: 0 0 16px; font-size: 18px; }
+.meta { font: 13px/1.6 "IBM Plex Sans", system-ui, sans-serif; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.meta a { color: var(--accent-ink); text-decoration: none; } .meta a:hover { text-decoration: underline; }
+.tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 26px auto 34px; max-width: 880px; }
+@media (max-width: 720px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 440px) { .tiles { grid-template-columns: 1fr; } }
+.tile { background: var(--tile); border-radius: 10px; padding: 14px 16px; }
+.tile-label { font: 600 12.5px/1.3 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: .01em; color: var(--muted); }
+.tile-value { font: 600 26px/1.25 "IBM Plex Sans", system-ui, sans-serif; margin: 6px 0 4px; letter-spacing: -.01em; }
+.tile-value.text { font-size: 20px; line-height: 1.3; padding-top: 3px; }
+.tile-note { font: 12.5px/1.4 "IBM Plex Sans", system-ui, sans-serif; color: var(--ink-2); }
+main > * { max-width: 760px; margin-left: auto; margin-right: auto; }
+main h2 { font: 650 24px/1.25 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: -.01em; margin: 44px auto 10px;
+  padding-top: 18px; border-top: 1px solid var(--rule); text-wrap: balance; }
+main h3 { font: 600 18.5px/1.3 "IBM Plex Sans", system-ui, sans-serif; margin: 30px auto 6px; text-wrap: balance; }
+main p, main li { color: var(--ink); }
+main p { margin-top: 0; margin-bottom: 14px; }
+main strong { font-weight: 600; }
+main a { color: var(--accent-ink); }
+main code { font: 14px "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace; background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }
+main pre { background: var(--code-bg); padding: 14px 16px; border-radius: 8px; overflow-x: auto; }
+main pre code { background: none; padding: 0; font-size: 13.5px; }
+.table-wrap { max-width: 860px; margin: 8px auto 20px; overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font: 14.5px/1.45 "IBM Plex Sans", system-ui, sans-serif; }
+th, td { text-align: left; padding: 7px 12px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font-weight: 600; font-size: 13.5px; color: var(--ink-2); border-bottom: 1.5px solid var(--rule); }
+td { font-variant-numeric: tabular-nums; }
+figure { max-width: 1000px !important; margin: 22px auto 30px; }
+figure img { display: block; max-width: 100%; width: auto; height: auto; margin: 0 auto; border-radius: 6px; background: #ffffff; box-shadow: var(--shadow); }
+figure a { display: block; }
+figcaption { max-width: 760px; margin: 10px auto 0; font: 13.5px/1.55 "IBM Plex Sans", system-ui, sans-serif; color: var(--ink-2); }
+footer { max-width: 760px; margin: 60px auto 0; padding-top: 16px; border-top: 1px solid var(--rule);
+  font: 13px/1.6 "IBM Plex Sans", system-ui, sans-serif; color: var(--muted); }
+footer a { color: var(--accent-ink); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+@media (max-width: 640px) { body { font-size: 16px; } h1 { font-size: 30px; } .tile-value { font-size: 22px; } }
+</style>
+</head>
+<body>
+<div class="page">
+<header class="masthead">
+  <div class="eyebrow">Research Lab · Deep dive · Metascience</div>
+  <h1>Does NOAA&#x27;s four-month coral heat-stress outlook beat persistence at Pacific island reefs? Not shown: Brier skill −0.18 (95% CI −0.64 to +0.17) against a persistence-plus-ENSO baseline, 2019-2026</h1>
+  <p class="subtitle">NOAA Coral Reef Watch issues a weekly Four-Month Coral Bleaching Heat Stress Outlook. This study scored 380 of those outlooks, issued from April 2019 to August 2026, at 35 Pacific island reef regions against what the regions&#x27; satellite heat-stress records then showed. The comparison was a simple statistical forecast that uses only the heat stress at issue, the El Niño state, the season and each region&#x27;s past record. The plan was committed before any primary-sample outlook was downloaded, and the scoring code before it ran.</p>
+  <div class="meta">
+    <span>Report · 2026-12-06 · pre-review draft</span>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/blue-pacific-crw-bleaching-outlook-vs-persistence/plan.md">Preregistration</a>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/blue-pacific-crw-bleaching-outlook-vs-persistence/deviations.md">Deviations log</a>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/blue-pacific-crw-bleaching-outlook-vs-persistence/code">Code</a>
+    <a href="../../index.html">All research leads</a>
+  </div>
+</header>
+<section class="tiles" aria-label="Key results"></section>
+<main>
+<p><strong>Verdict: H1 Inconclusive. H2 (prospective) Pending, to be scored in about July 2027.</strong></p>
+<ul>
+<li><strong>Primary (H1).</strong> The outlook's Brier skill score against the persistence-plus-ENSO baseline was <strong>−0.181</strong>.<ul>
+<li>95% CI −0.639 to +0.169, from a block bootstrap over issue weeks (blocks of 52 issues).</li>
+<li>The sample was 380 weekly issues and 35 stations, or 12,389 issue-station pairs. In 25.2% of them the region
+reached Alert Level 1 or higher during the four-month window.</li>
+<li>Negative means the outlook scored worse than the baseline. Supported needed the upper bound below +0.05;
+Refuted needed the lower bound above +0.05. The interval contains +0.05, so H1 is Inconclusive.</li>
+<li>11.3% of bootstrap replicates reach +0.05 or more, and 82.4% are at or below 0.</li>
+</ul>
+</li>
+<li><strong>The intervals are too narrow, and that does not change the verdict.</strong> In the synthetic check, intervals of this
+  kind covered the truth 81-87% of the time, not 95% (D4). Widened ×1.75, the factor that restored at least 95%
+  coverage in the synthetic histories, the interval runs from −0.982 to +0.432. That is still Inconclusive, so the
+  verdict is not fragile under the rule fixed before the run (D3).</li>
+<li><strong>Calibration explains most of the gap.</strong><ul>
+<li>The outlook gives high probabilities too often. When it said 90%, an event followed in 67% of pairs; when it
+said 50%, in 28%.</li>
+<li>The baseline errs the other way. Trained on 1985 onward, when events were rarer, its 50% forecasts verified 71%
+of the time.</li>
+<li>Both rank pairs well, and almost equally: ROC AUC 0.901 for the outlook and 0.914 for the baseline (difference
+−0.014, −0.034 to +0.011).</li>
+<li>Brier scores: outlook 0.131, baseline 0.111, a climatology of past seasons 0.174.</li>
+</ul>
+</li>
+<li><strong>Against climatology</strong> the outlook gains +0.243 (−0.109 to +0.489). The baseline gains +0.360 (0.299 to 0.410).</li>
+<li><strong>Exploratory, after the results (D5).</strong><ul>
+<li>E1 re-reads each outlook probability through a table of how often it verified in the reprocessed 2011-2019
+outlooks. Recalibrated this way, the outlook scores <strong>+0.029 (−0.126 to +0.155)</strong> against the baseline,
+roughly level.</li>
+<li>E2 recalibrates both forecasts on the primary pairs themselves, an upper bound that no forecaster could have
+issued. On that bound the outlook still scores slightly below the baseline (−0.073).</li>
+</ul>
+</li>
+<li><strong>Patterns (secondary, not confirmatory):</strong><ul>
+<li>The outlook's deficit grows with lead time: −0.05 in the first month of the window and −0.47 in the third and
+fourth.</li>
+<li>It scored better than the baseline when El Niño was under way at issue (+0.46). That is a point estimate from 49
+issues, too few for an interval.</li>
+<li>In the 2023-25 global bleaching event it scored +0.15 (−0.37 to +0.48).</li>
+<li>At the two Hawaiian stations it scored −0.81 (−2.44 to −0.07).</li>
+</ul>
+</li>
+</ul>
+<h2>In plain terms</h2>
+<p>Coral reefs bleach when the sea stays unusually warm for weeks. Every week, the United States agency NOAA publishes a
+forecast of where reefs are likely to face bleaching-level heat over the next four months. Reef managers use it to
+plan monitoring and protection.</p>
+<p>We asked whether that forecast beat a much simpler one. The simple forecast looks only at how hot a reef region
+already is, the state of El Niño, the time of year and the region's own past record. We scored both against what the regions' satellite
+temperature records later showed, at 35 Pacific island reef regions, for 380 weekly forecasts from 2019 to 2026.</p>
+<p>On average the simple forecast scored better, but the margin is uncertain. We could not rule out that NOAA's
+forecast is slightly better, so the test is inconclusive.</p>
+<p>The clearest finding is about how to read the forecast. NOAA's forecast rarely misses a heat event: fewer than 3 in
+100 came when it had given no chance at all. But it gives high chances too often. When it said 90%, heat came about
+two times in three; when it said 50%, a little more than one time in four. The simple forecast had the opposite problem. It
+learned from earlier decades, when heat events were rarer, so it gave chances that were too low.</p>
+<p>NOAA's forecast scored better than the simple one when El Niño was already under way and during the record 2023-25
+bleaching years, though these smaller samples are less certain. It did worse further ahead and around Hawai'i.</p>
+<p>This checks heat forecasts, not bleaching itself. We are also scoring this summer's forecasts, frozen now, once the
+results are in (about July 2027).</p>
+<h2>What was asked</h2>
+<p><strong>H1 (primary, retrospective).</strong> Over the primary sample, is the outlook's Brier skill score (BSS) against the
+baseline below +0.05? Supported if the 95% interval's upper bound is below +0.05, Refuted if its lower bound is
+above +0.05, Inconclusive otherwise.</p>
+<p><strong>H2 (prospective).</strong> The same statistic and rule for issues whose initial-condition Sunday falls between
+2026-12-06 and 2027-02-28. It is scored with the same code once station data cover every window, in about July 2027.</p>
+<p><strong>Why this question.</strong> The only published evaluation of this outlook found high hit rates and low miss rates over
+most reef areas in 2011-2015, with high false-alarm rates in some regions (Liu et al. 2018). That analysis was
+qualitative, compared with CRW's own satellite products. It used no proper score and no reference forecast. Other
+work has scored different systems in hindcast:
+- a 108-member Japanese ensemble for Degree Heating Weeks (Doi et al. 2025);
+- the Bureau of Meteorology's ACCESS-S1 forecasts for Australia (Spillman &amp; Smith 2021);
+- statistical early predictors for Curaçao (Galochkina et al. 2026) and three Florida sites (Arcodia et al. 2025).</p>
+<p>None scored this operational outlook as issued against a persistence-plus-ENSO reference at Pacific island reefs. The
+reference is pitched at persistence plus ENSO, not climatology, because ENSO-driven skill against climatology is
+expected in the tropical Pacific.</p>
+<h2>Data and method</h2>
+<ul>
+<li><strong>Outlooks.</strong> CRW's Four-Month Outlook, version 5.<ul>
+<li>Ten files per weekly issue give the alert level reached at each probability from 10% to 100%, on a 0.5-degree
+grid.</li>
+<li>The archive is "as issued" only from the issue with initial condition 2019-04-28. Earlier files were all
+written in July-August 2019, so the primary sample starts there (SCOPING.md; a correction to the lead, which
+assumed January 2018).</li>
+<li>One issue (IC 2019-08-11) was written 268 days late and is excluded by the 14-day rule. Fifteen end after the
+station data do.</li>
+<li>Every issue's four-month window follows one rule (D4). It starts 8 days after the initial-condition Sunday and
+ends on the last Sunday of the fourth calendar month, so windows run 98-126 days.</li>
+</ul>
+</li>
+<li><strong>Forecast probability.</strong> For each grid cell, the probability is the highest level (10%, 20%, ... 100%) at which
+  the outlook shows Alert Level 1 or higher in the window, or 0 if none does. A station's probability P_O is the 90th
+  percentile over the valid cells inside its polygon. This mirrors the stations' own 90th-percentile construction.
+  Nauru's polygon holds no cell, so it uses the nearest one.</li>
+<li><strong>Truth.</strong> CRW's Regional Virtual Stations: daily 5 km satellite heat stress summarised per reef region.<ul>
+<li>The 35 stations are CRW's Pacific island regions (Melanesia, Micronesia, Polynesia and the US Pacific Remote
+Islands) without Hawai'i, which is a separate stratum. There are 37 such stations in all, not the 50 or more the
+lead assumed.</li>
+<li>An event is a 7-day maximum Bleaching Alert Area of Alert Level 1 or higher on any day whose 7-day span lies
+inside the window.</li>
+<li>Pairs with a missing station day in the window are left out (683 pairs). Most of these come from a one-day gap
+on 2025-01-05 at 17 stations and a 22-day gap at the Solomon Islands in October 2025.</li>
+</ul>
+</li>
+<li><strong>Baseline.</strong> A logistic regression on information available at issue:<ul>
+<li>Degree Heating Weeks, the alert level, the 28-day mean HotSpot, the 7-day mean SST anomaly, and SST minus the
+station's maximum monthly mean, all at the initial-condition Sunday;</li>
+<li>CPC's Relative Oceanic Niño Index for the season ending two months earlier;</li>
+<li>the season (sine and cosine);</li>
+<li>the station's base rate for that time of year.</li>
+</ul>
+</li>
+</ul>
+<p>It is refitted each January on weekly pseudo-issues from 1985 to the end of the previous year. Their windows
+  follow the same rule as the outlook's.
+- <strong>Score.</strong> BSS = 1 − BS(outlook) / BS(baseline) over all pairs.
+    - The 95% interval comes from a circular block bootstrap over issue weeks (all stations of an issue together;
+    9,999 replicates; seed 20261206).
+    - The block length of 52 issues was chosen before the primary run, on synthetic histories built from 2000-2018
+    station records (D3, D4). No length reached the planned 93% coverage, so the plan's fallback rule (highest
+    minimum coverage) applied.
+    - A widening factor of 1.75, also fixed before the run, restores at least 95% coverage in those histories. It is
+    applied as a check: if the widened and unwidened intervals give different verdicts, the verdict is labelled
+    fragile.</p>
+<h2>Results</h2>
+<h3>Primary</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Issues, stations, pairs</td>
+<td>380 (IC 2019-04-28 to 2026-08-16), 35, 12,389</td>
+</tr>
+<tr>
+<td>Event rate</td>
+<td>0.252 (by year 0.146 in 2021 to 0.417 in 2024)</td>
+</tr>
+<tr>
+<td>Brier score: outlook / baseline / climatology</td>
+<td>0.131 / 0.111 / 0.174</td>
+</tr>
+<tr>
+<td><strong>BSS, outlook vs baseline (H1)</strong></td>
+<td><strong>−0.181 (−0.639 to +0.169)</strong>; widened ×1.75: −0.982 to +0.432</td>
+</tr>
+<tr>
+<td>Bootstrap share ≥ +0.05 / ≤ 0</td>
+<td>0.113 / 0.824</td>
+</tr>
+<tr>
+<td>Two-way bootstrap, issue blocks × stations (S12)</td>
+<td>−0.181 (−0.757 to +0.194)</td>
+</tr>
+<tr>
+<td><strong>Verdict</strong></td>
+<td><strong>Inconclusive</strong> (not fragile: the widened interval agrees)</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Calibration and discrimination (S3, S4)</h3>
+<figure><a href="results/figures/fig1_reliability_primary.png"><img src="results/figures/fig1_reliability_primary.png" alt="Reliability"></a><figcaption>Reliability of the three forecasts of Alert Level 1 or higher within the four-month window, primary sample
+(12389 issue-station pairs, 380 weekly issues, 35 stations). Each point is one of 11
+probability bins (marker area proportional to the number of pairs); the dashed line is perfect reliability.</figcaption></figure>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Forecast probability (bin)</th>
+<th>Outlook: pairs, observed frequency</th>
+<th>Baseline: pairs, observed frequency</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>5,749, 0.015</td>
+<td>6,676, 0.033</td>
+</tr>
+<tr>
+<td>0.1</td>
+<td>614, 0.104</td>
+<td>1,853, 0.216</td>
+</tr>
+<tr>
+<td>0.3</td>
+<td>443, 0.194</td>
+<td>634, 0.497</td>
+</tr>
+<tr>
+<td>0.5</td>
+<td>353, 0.283</td>
+<td>348, 0.710</td>
+</tr>
+<tr>
+<td>0.7</td>
+<td>641, 0.381</td>
+<td>276, 0.837</td>
+</tr>
+<tr>
+<td>0.9</td>
+<td>992, 0.670</td>
+<td>370, 0.922</td>
+</tr>
+<tr>
+<td>1.0</td>
+<td>1,392, 0.827</td>
+<td>238, 0.966</td>
+</tr>
+</tbody>
+</table></div>
+<p>Selected rows; all 11 bins are in <code>results/tables/primary/summary.json</code> (<code>S4_murphy</code>).</p>
+<ul>
+<li><strong>Brier decomposition (11 bins).</strong> Reliability (lower is better): outlook 0.026, baseline 0.012. Resolution
+  (higher is better): outlook 0.083, baseline 0.088. Uncertainty: 0.189.</li>
+<li><strong>Mean probability.</strong> The outlook's mean probability was 0.349 and the baseline's 0.174, against an event rate of
+  0.252.</li>
+<li><strong>Misses and false alarms.</strong> The outlook seldom misses: of 3,125 events, 89 came after an outlook probability of
+  0, while 442 came after a baseline probability below 0.1. But of the 3,174 pairs where the outlook gave 0.8 or
+  more, 2,193 (69%) were followed by an event.</li>
+<li><strong>ROC AUC.</strong> Outlook 0.901, baseline 0.914; difference −0.014 (−0.034 to +0.011; 1,999 block replicates).</li>
+</ul>
+<h3>Secondary comparisons (reported, not confirmatory)</h3>
+<figure><a href="results/figures/fig2_bss_forest_primary.png"><img src="results/figures/fig2_bss_forest_primary.png" alt="BSS across analyses"></a><figcaption>Brier skill score of the CRW Four-Month Outlook against the persistence-plus-ENSO baseline (unless the label says
+otherwise), with 95% block-bootstrap intervals (blocks of 52 weekly issues). In the synthetic check such
+intervals covered the truth 81-87% of the time, not 95% (D4). The dashed line marks the H1 bar of +0.05; positive
+values mean the outlook scored better. A hollow point has no interval: the subset holds fewer issues than one block
+(D5). primary sample.</figcaption></figure>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Analysis</th>
+<th>BSS (95% interval)</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S1 outlook vs climatology</td>
+<td>+0.243 (−0.109 to +0.489)</td>
+<td></td>
+</tr>
+<tr>
+<td>S1 baseline vs climatology</td>
+<td>+0.360 (0.299 to 0.410)</td>
+<td></td>
+</tr>
+<tr>
+<td>S2 Alert Level 2 event (rate 0.145)</td>
+<td>−0.017 (−0.384 to +0.218)</td>
+<td></td>
+</tr>
+<tr>
+<td>S5 lead month 1</td>
+<td>−0.051 (−0.269 to +0.124)</td>
+<td>weeks 1-4 of the window; event rate 0.137</td>
+</tr>
+<tr>
+<td>S5 lead month 2</td>
+<td>−0.273 (−0.745 to +0.058)</td>
+<td></td>
+</tr>
+<tr>
+<td>S5 lead month 3</td>
+<td>−0.472 (−1.147 to −0.023)</td>
+<td></td>
+</tr>
+<tr>
+<td>S5 lead month 4</td>
+<td>−0.467 (−1.168 to −0.018)</td>
+<td>378 issues</td>
+</tr>
+<tr>
+<td>S6 El Niño at issue (RONI ≥ 0.5)</td>
+<td>+0.458, no interval</td>
+<td>49 issues, fewer than one block (D5)</td>
+</tr>
+<tr>
+<td>S6 ENSO-neutral</td>
+<td>−0.657 (−1.380 to +0.078)</td>
+<td>110 issues</td>
+</tr>
+<tr>
+<td>S6 La Niña at issue (RONI ≤ −0.5)</td>
+<td>−0.259 (−0.625 to +0.031)</td>
+<td>221 issues</td>
+</tr>
+<tr>
+<td>S7 2023-25 global event (IC 2023-01 to 2025-06)</td>
+<td>+0.152 (−0.370 to +0.475)</td>
+<td>131 issues, about two and a half blocks</td>
+</tr>
+<tr>
+<td>S8 Hawai'i (2 stations)</td>
+<td>−0.810 (−2.442 to −0.072)</td>
+<td>event rate 0.143</td>
+</tr>
+<tr>
+<td>S10 maximum over cells</td>
+<td>−0.315 (−0.846 to +0.088)</td>
+<td></td>
+</tr>
+<tr>
+<td>S10 centroid cell</td>
+<td>−0.080 (−0.374 to +0.153)</td>
+<td></td>
+</tr>
+<tr>
+<td>S10 3 × 3 maximum at the centroid</td>
+<td>−0.110 (−0.478 to +0.177)</td>
+<td></td>
+</tr>
+<tr>
+<td>S11 boosted-tree baseline</td>
+<td>−0.280 (−0.787 to +0.114)</td>
+<td>outlook vs a gradient-boosted baseline</td>
+</tr>
+</tbody>
+</table></div>
+<p>All intervals carry the coverage caveat above.</p>
+<h3>Reprocessed 2011-2019 sample (S9) and exploratory recalibration (E1, E2)</h3>
+<ul>
+<li><strong>S9, the reprocessed sample</strong> (IC 2011-07-03 to 2019-04-21). These are 408 issues whose files were written in
+  2019, so they are not as issued; 14,280 pairs with an event rate of 0.198.<ul>
+<li>The outlook scores <strong>−0.230 (−0.683 to +0.041)</strong> against the baseline (widened ×1.75: −1.023 to +0.244).</li>
+<li>Against climatology: outlook +0.103, baseline +0.271.</li>
+<li>AUC: outlook 0.870, baseline 0.857.</li>
+<li>The same overforecasting appears: 0.9 forecasts verified 56%, and 1.0 forecasts 73%.</li>
+<li>The reprocessed sample therefore agrees with the as-issued one.</li>
+</ul>
+</li>
+<li><strong>E1, out-of-sample recalibration (post hoc, D5).</strong><ul>
+<li>The table maps each outlook level to its frequency in S9, for example 0.5 → 0.31, 0.9 → 0.56 and 1.0 → 0.73.
+Applied to the primary pairs, it lowers the outlook's Brier score from 0.131 to 0.108.</li>
+<li>The recalibrated outlook scores <strong>+0.029 (−0.126 to +0.155)</strong> against the baseline, against −0.181 raw.</li>
+<li>The S9 files were written in July-August 2019, so a forecaster could have built this table only from then on.
+The first three months of the primary sample would not have had it.</li>
+</ul>
+</li>
+<li><strong>E2, in-sample bound (post hoc, D5).</strong> The forecasts were recalibrated on the primary pairs themselves: the
+  outlook by its 11 levels, the baseline by isotonic regression. Brier scores fall to 0.106 (outlook) and 0.099
+  (baseline), a BSS of −0.073. The recalibrated outlook against the raw baseline scores +0.050. Isotonic regression
+  on a continuous forecast has more freedom than an 11-level table, which favours the baseline slightly.</li>
+</ul>
+<h3>By station (descriptive)</h3>
+<figure><a href="results/figures/fig3_by_station_primary.png"><img src="results/figures/fig3_by_station_primary.png" alt="By station"></a><figcaption>Brier skill score of the outlook against the baseline at each of the 35 stations, primary sample. Labels give
+the number of issues whose window held an Alert Level 1+ event, out of the issues scored. Station-level values
+rest on few independent seasons and are descriptive only.</figcaption></figure>
+<p>The outlook scored better than the baseline at 14 of 35 stations. The best were the Austral Islands (+0.66), the
+western Federated States of Micronesia (+0.46) and eastern New Caledonia (+0.36). The worst were the northern Cook
+Islands (−1.53), Wake Atoll (−1.32) and the Marshall Islands (−1.15). The Marquesas had no event in 380 issues; there
+the outlook's false alarms against a baseline near zero give −110, which the figure clips. Station values rest on a
+handful of independent seasons each.</p>
+<h2>What this does and does not show</h2>
+<ul>
+<li><strong>It shows</strong> that over 2019-2026 at Pacific island reef regions, the outlook as issued did not clearly beat a
+  statistical forecast built from information available at issue. The point estimate favours the simple forecast,
+  but the data cannot exclude a modest advantage for the outlook.</li>
+<li><strong>It shows</strong> that the outlook's probabilities ran high, as issued (2019-2026) and in the reprocessed 2011-2019
+  files. Its 0.5-0.9 forecasts verified at roughly 0.28-0.67 as issued. A user who reads the 90% map as "very
+  likely" gets about two chances in three.</li>
+<li><strong>It shows</strong> that the outlook and the baseline rank pairs almost equally well (AUC 0.90 and 0.91). Most of the
+  Brier gap is calibration, not information.<ul>
+<li>Reliability accounts for 0.014 of the 0.020 gap in Brier score (S4).</li>
+<li>A recalibration table built from the 2011-2019 outlooks brings the outlook level with the baseline (E1,
+exploratory).</li>
+<li>Even with both perfectly recalibrated in-sample, the baseline keeps a small edge (E2).</li>
+</ul>
+</li>
+<li><strong>It does not show</strong> that the outlook is useless. It beat climatology (+0.24), it rarely missed an event, and it
+  scored well when El Niño was under way and in the 2023-25 event. Those subsets are small and were not the
+  preregistered test.</li>
+<li><strong>It does not show</strong> anything about bleaching itself. The truth is satellite heat stress, from the same family of
+  sea-surface temperature data that starts the outlook (Skirving et al. 2020).</li>
+<li><strong>It does not show</strong> that the baseline would have done as well operationally. It is fitted on the current version
+  of the station series, which may have been revised since the outlooks were issued (G1). Any such revision favours
+  the baseline.</li>
+</ul>
+<h2>Limits</h2>
+<ul>
+<li><strong>Regional stations against 0.5-degree cells.</strong> The station alert level and P_O both use 90th-percentile
+  constructions, but over different pixels at different resolutions (5 km against about 55 km). The cell-mapping
+  variants (S10) range from −0.08 to −0.31, and none changes the reading.</li>
+<li><strong>Interval coverage.</strong> The block bootstrap under-covers in synthetic histories with this sample's length
+  (81-87%). The ×1.75 widening addresses this, and the verdict holds under both.</li>
+<li><strong>Ten-point probability steps</strong> limit the reliability analysis to 11 levels.</li>
+<li><strong>One period.</strong> 2019-2026 includes a strong La Niña run (221 of 380 issues) and the 2023-25 global event. Results
+  may not carry over to other periods.</li>
+<li><strong>Missing days.</strong> Pairs touching station gaps are left out (683 for gaps in the window, 228 for missing features).
+  The gaps are outages, not related to heat stress.</li>
+<li><strong>Baseline training.</strong> The baseline learned from 1985 onward and underforecast in a warmer period. A baseline
+  trained on recent years only might have scored better. That was not tested, and it would favour the baseline
+  further.</li>
+<li><strong>Alert Level 1 may not be the right ecological threshold everywhere.</strong> This is a question of interpretation,
+  not of scoring.</li>
+</ul>
+<h2>Deviations</h2>
+<p>All are in <code>deviations.md</code>.
+- <strong>D1, D2 (before any results).</strong> The primary files were downloaded in parallel with the pilot, on four streams,
+  because the server was slow. No code read them before the scoring code was committed.
+- <strong>D3 (before any results).</strong> The synthetic check found no block length reaching 93% coverage, so the plan's
+  fallback rule applied. A ×1.75 widening check and a "fragile" label rule were fixed.
+- <strong>D4 (before any results).</strong> The pilot found the window rule (98-126 days, not a fixed 112), which the plan
+  anticipated. The baseline's pseudo-windows follow it, and the synthetic check was rerun: block 52 (a near tie with
+  26), widening factor 1.75 unchanged.
+- <strong>D5 (after the results).</strong>
+    - No interval for subsets shorter than one block.
+    - More secondary download streams.
+    - The exploratory recalibrations E1 and E2.</p>
+<h2>How to reproduce</h2>
+<pre><code>python3 -I code/fetch.py stations; python3 -I code/fetch.py primary      # inputs (open HTTPS, no account)
+venv/bin/python -I code/synthetic_check.py; venv/bin/python -I code/synthetic_widen.py
+venv/bin/python -I code/score.py primary                                 # results/tables/primary/
+python3 -I code/fetch.py secondary; venv/bin/python -I code/score.py secondary   # S9
+venv/bin/python -I code/figures.py primary; venv/bin/python -I code/exploratory.py
+venv/bin/python -I code/hand_trace.py 20211121 fiji primary              # G3 trace
+</code></pre>
+<p>Python 3.12 with numpy, netCDF4, scipy, scikit-learn and matplotlib. Manifests with SHA-256 hashes for every
+downloaded file are in <code>data/raw/manifest_*.tsv</code> (git-ignored; the files can be downloaded again).</p>
+</main>
+<footer>Produced by an AI-agent research workflow (scouting, preregistration, pipeline, calibration, independent review) on one
+A100 machine. Data: the open public sources named in the preregistration. Every departure from the preregistration is recorded in the
+<a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/blue-pacific-crw-bleaching-outlook-vs-persistence/deviations.md">deviations log</a>.</footer>
+</div>
+</body>
+</html>
