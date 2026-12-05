@@ -170,6 +170,9 @@ def main():
     r = ROOT / "energy-movement-rooftop-solar-equity-cost-shift" / "data" / "raw"   # the EA keeps no history
     one_off("energy-movement-rooftop-solar-equity-cost-shift", [r / "snapshots", r / "census", r / "nzdep", r / "ea",
             r / "comcom", r / "manifest.tsv"], "inputs_20261205")
+    one_off("energy-movement-rooftop-solar-equity-cost-shift", [r / "sa2", r / "pvgis"], "inputs_20261206")
+    m = ROOT / "ancestral-maori-placename-orthography-propagation" / "data" / "archive"   # code/archive_prep.py
+    one_off("ancestral-maori-placename-orthography-propagation", [m], "inputs_20261206")
 
 
 if __name__ == "__main__":
