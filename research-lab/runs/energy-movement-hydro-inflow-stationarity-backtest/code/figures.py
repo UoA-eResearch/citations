@@ -113,6 +113,7 @@ axes[0].set_yticks(ypos, [names[r["lake"]] for r in lt])
 save(fig, "fig4_lake_trends",
      "Figure 4. Theil-Sen trends by lake, 1932-2025, with 95% block-bootstrap intervals (blue: interval above zero; "
      "grey: includes zero). Left: annual inflow energy, as a percentage of each lake's mean per decade. Right: the "
-     "May-September share of each lake's annual inflow. Every South Island lake's winter share rises; only Wānaka's "
-     "annual total does.")
+     "May-September share of each lake's annual inflow. Every South Island lake's winter-share trend is upward "
+     "(on H2's period difference, Manapōuri's is not distinguishable from zero; D4); only Wānaka's annual total "
+     "rises.")
 print("figures written")

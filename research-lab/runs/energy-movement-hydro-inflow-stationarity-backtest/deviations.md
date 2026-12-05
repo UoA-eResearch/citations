@@ -98,3 +98,46 @@ question the plan did not ask: does E2 help for winter windows in particular?
 - **Inference:** same bootstrap, block length 3.
 - **Status:** chosen after the primary results were seen, so it is exploratory. The report labels it and draws no
   verdict from it. No other subgroup was or will be run.
+
+## D4 — 2026-12-05 22:05 NZDT — fixes after the independent review (AFTER the results; no verdict changed)
+
+The Fable 5.2 review of draft 37b911e (2026-12-05 21:51; `review/review.md`) found no error in the data build,
+estimators or numbers, and recommended publishing with edits. Each number below was re-derived by the lab with
+`code/postreview_checks.py` (study helpers, study seed; `results/tables/postreview_checks.json`), or by rerunning the
+reviewer's simulation, copied unchanged to `code/postreview_rc3_refuted_error_rate.py`
+(`results/tables/postreview_simulations.txt`). All of it is post-result and labelled D4 in the report.
+
+1. **"Fragile" restated for the right reasons (finding 1).** The draft said ×1.38 was the factor that would correct
+   the intervals' 88.5% coverage. The under-coverage is one-sided: in D2's stored synthetic intervals the truth lay
+   above the upper bound in 3.0% of histories (both settings) and below the lower bound in 8.5%. Only the upper
+   bound decides Refuted. ×1.38 gives 97.5% coverage with no trend and 94.5% with the trend (×1.2: 96.0%, 92.5%).
+   The reviewer's simulation agrees: when the population R is +0.065, the Refuted rule fires in 2.5% of 200
+   histories, and in a no-trend world built from 10-year blocks of real years the truth is above the upper bound in
+   1.0%.
+   - Verdicts stay **Refuted** (the preregistered rule, D2's pre-result choice of unwidened intervals, and a
+     calibrated deciding bound).
+   - "Fragile" now rests on: the thin margin (upper bound +0.046 against 0.05; 2.1% of bootstrap replicates at or
+     above 0.05, H3 0.7%); three years carrying it (without 1991, 2005 and 2011, R = +0.021, H3 +0.025); and
+     untested multidecadal dependence.
+   - The ×1.38 column stays, described as a conservative, symmetric sensitivity check.
+2. **H2 as two steps (finding 2).** South Island winter share by period: 29.1, 29.2, 32.0, 32.9, 32.2, 31.7, 31.4,
+   35.3, 38.1% (1932-41 … 2012-25). 1981-2001 minus 1952-1976 = −1.0 point (−3.4 to +1.4); 1952-1976 minus 1932-1951
+   = +3.3 (+0.9 to +5.7); 2002-2025 minus 1981-2001 = +5.5 (+2.9 to +8.3). May-September energy +15.2% (4,672 to
+   5,384 GWh), October-April −1.4%. H2 stays Supported under its rule; "rose" and the trend wording are replaced, and
+   the report says the early low end cannot be separated from reconstruction.
+3. **Per-lake claim tied to its metric (finding 3).** All seven Theil-Sen winter-share trends have intervals above
+   zero; on H2's period difference Manapōuri is +1.2 (−1.9 to +4.6). Column added to the lake table; Figure 4's
+   caption (and `code/figures.py`'s caption string) updated.
+4. **Win count explained (finding 4).** 89.7% of origins had a positive slope (every origin year from 1982), putting
+   E2's 10% quantile above E0's; at 85.1% of those, the outcome landed above E2's quantile, where the higher quantile
+   wins. The seven largest E2 losses (1991, 1992, 2000, 2001, 2005, 2007, 2011) are listed.
+5. **What the backtest cannot distinguish (finding 5).** Added to "does not show": with a +1.0% per decade trend
+   (population R +0.008), an R at or below −0.041 occurs in 19.5% of the reviewer's simulated histories.
+6. **Security-of-supply wording (finding 6).** "That is the failure that matters for security of supply" replaced;
+   "if it continues" tied to the step pattern.
+7. **Gates (finding 7).** G1 omissions added to Limits (gap-filling donor correlations fitted over later decades; the
+   2025 data vintage at every origin). Wānaka described as a natural outflow, not a controlled lake. Queen et al.
+   marked as checked against the abstract. G5 re-run with the reviewer's re-labels.
+8. **D3 label (finding 8).** The S9 paragraph's closing clause now carries "(exploratory, D3)".
+
+The first-version report is kept in git (37b911e).

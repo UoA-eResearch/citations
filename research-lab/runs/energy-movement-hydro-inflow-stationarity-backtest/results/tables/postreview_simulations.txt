@@ -1,0 +1,10 @@
+# Rerun by the lab of the reviewer's simulation (code/postreview_rc3_refuted_error_rate.py), 2026-12-05 22:00 NZDT; 200 histories each
+trend1.0: population R (mean) 0.0084, pooled 0.0090, sd 0.0709; mean CI half-width 0.1206
+  coverage 0.885; truth above upper bound 0.045; truth below lower bound 0.070
+  rule: Refuted (upper<0.05) 0.195; Supported (R>=0.05 & lo>0) 0.090; R <= -0.0409: 0.195
+trend1.5: population R (mean) 0.0647, pooled 0.0670, sd 0.0823; mean CI half-width 0.1474
+  coverage 0.895; truth above upper bound 0.040; truth below lower bound 0.065
+  rule: Refuted (upper<0.05) 0.025; Supported (R>=0.05 & lo>0) 0.185; R <= -0.0409: 0.055
+block10: population R (mean) -0.0306, pooled -0.0298, sd 0.0451; mean CI half-width 0.0721
+  coverage 0.940; truth above upper bound 0.010; truth below lower bound 0.050
+  rule: Refuted (upper<0.05) 0.665; Supported (R>=0.05 & lo>0) 0.000; R <= -0.0409: 0.295
