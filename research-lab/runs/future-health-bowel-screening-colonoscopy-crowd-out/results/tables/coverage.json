@@ -57,5 +57,18 @@
    "missing: masked": 1,
    "missing: zero denominator": 72
   }
- }
+ },
+ "attgt_cells_in_primary_window_postreview_D3": {
+  "surv": {
+   "in_window": 168,
+   "identified": 165,
+   "missing": 3
+  },
+  "urg": {
+   "in_window": 168,
+   "identified": 153,
+   "missing": 15
+  }
+ },
+ "attgt_cells_note": "added after review (D3): ATT(g,t) cells with e = 0..11 in the cohorts of the primary; missing cells (masked treated-district months) are renormalised over the cohorts present by aggte(na.rm = TRUE)"
 }
