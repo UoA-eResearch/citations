@@ -95,3 +95,20 @@ Throughput on one process was about 3,200 patterns a second for A and 4,400 for 
 40 minutes. The 36 runs fit before the deadline at the planned budget, and the step budget is unchanged. The
 `vllm` container will be stopped for the main runs (AGENTS.md section 9) so that 4 runs can share the GPU. It will be
 restarted afterwards.
+
+## D3. Main runs launched (2026-12-05 16:53, before any model is scored on real data)
+
+- **Peak build (G2).** 154,387 structures were processed and 154,385 are usable. All 99 extinction groups are
+  present.
+  - 2 structures failed (mp-1247813 and mp-1247841): their site counts (36,507 and 38,665) overflow the int16 field
+    in `build_peaks.py`. These giant cells are dropped and counted, not patched.
+  - 44,625 structures had more than 512 peaks over 3-100°, so their weakest peaks were dropped (plan section 0).
+  - The median is 256 peaks.
+- **Scheduling.** The `vllm` container was stopped at 16:53 so the 36 runs can share the A100, four at a time
+  (`code/run_all.py`, in the plan's dropping order). It is to be restarted when the GPU programme ends.
+- **Concurrency change (17:00, nothing scored, no run finished).** With 4 runs at once the GPU was saturated: about
+  830 patterns a second per arm-A run, against 3,200 alone. A run would then need about 3.4 hours and hit the
+  3-hour cap before 40,000 steps. The four runs, 6 minutes old with no output written, were stopped and the scheduler
+  restarted at 2 at a time. Total throughput is about the same, and a run should take about 1.8 hours. The aborted
+  logs are kept in `logs/aborted_conc4/`. Measured at 2 at a time: 1,664 patterns a second for arm A and 2,066
+  for arm B, so a run takes about 1.4-1.7 hours and the 36 runs about 30 hours (to about 23:00 on 2026-12-06).
