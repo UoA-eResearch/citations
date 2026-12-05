@@ -214,8 +214,9 @@ Notes on the collectors:
 ## 7. State on 2026-12-05
 
 - **149 leads.** 85 have reports, with verdicts: 39 Inconclusive, 27 Refuted, 15 Supported, 2 Unsupported and 2
-  Pending (the City Rail Link test and the meta-study paper). 9 were skipped. Six drafts await review, 1 study is
-  collecting data, and the next lead is starting. 48 have not been started, 43 of them within reach.
+  Pending (the City Rail Link test and the meta-study paper). 9 were skipped. Seven drafts await review (the waitlist draft is not yet in
+  these verdict counts), 1 study is collecting data, and the next lead is starting. 46 have not been started, 41 of
+  them within reach.
 - **leads.json schema.** Every lead has:
   - `id`, `title`, `domain`, `hypothesis`, `gap`;
   - `value_score`, `cost_score` and their rationales, `est_wall_time`, `est_data_gb`;
@@ -235,9 +236,10 @@ Notes on the collectors:
   | `future-health-nz-device-recall-reliance-lag` | 12-06 22:51 | 12-07 03:51 |
   | `energy-movement-methanex-gas-circuit-breaker` | 12-07 08:51 | 12-07 13:51 |
   | `energy-movement-edb-peak-forecast-calibration` | 12-07 18:51 | 12-07 23:51 |
+  | `future-health-waitlist-validation-sweeps` | 12-08 04:51 | 12-08 09:51 |
 
   - Publish each study after its confirmation.
-  - All six must be published before the VM ends on 2026-12-09, because their data (`runs/*/data`) live only on the
+  - All seven must be published before the VM ends on 2026-12-09, because their data (`runs/*/data`) live only on the
     VM.
   - The device study adds H4 (scored after 2028-05-01) to section 6 when published.
   - The EDB study's frozen forecasts (`prospective_frozen.csv`, S8) can be scored each August from 2027 to 2031.
@@ -251,6 +253,11 @@ Notes on the collectors:
     - H2 Refuted: substation forecasts ran 6.2% high, against an 8% bar.
     - H3 Supported.
     - Exploratory: plans of 2022-2024 overshot the 2025-26 peaks by 7-10%.
+  - **Waitlist validation sweeps** (`2644d3c3`).
+    - H1 Refuted: abrupt drops in long-waiter counts were rarer in 2024-26 (rate ratio 0.31).
+    - H2 Refuted: the South Island project left no dent in district counts.
+    - H3 Inconclusive.
+    - Caution: the confirmatory detector is nearly blind in these data; the post-result 15% rule agrees.
 - **Other work on this machine** (iLand GPU fork, EDF-DNN) is in separate repositories; it doesn't belong here.
 
 ## 8. Choosing the next lead
@@ -264,9 +271,9 @@ Among leads with no `status` and `feasibility` other than `out_of_reach`:
    queue; say why.
 
 Check novelty before preregistering. Late on 2026-12-05 the top of the queue was:
-- `future-health-waitlist-validation-sweeps` (+3), started next
+- `frontier-xrd-domain-randomised-sim2real` (+2), started next under rule 3: it needs the A100 for about two
+  days, and the A100 goes with the VM on 2026-12-09
 - `blue-pacific-crw-bleaching-outlook-vs-persistence` (+2)
-- `frontier-xrd-domain-randomised-sim2real` (+2)
 - `energy-movement-rooftop-solar-equity-cost-shift` (+2)
 - `ancestral-maori-placename-orthography-propagation` (+2)
 
