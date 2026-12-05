@@ -1,0 +1,72 @@
+# Deviations from plan.md
+
+Each entry has an NZ timestamp taken from `date` and says whether it came before or after the results it touches.
+
+## D1 (2026-12-06 08:06 NZDT, before any deciding data: no DY2025 or DY2022 values read, no solar-covariate join)
+
+Building the Schedule 8 parser showed that the ComCom parquet has **no price-component detail for DY2026**. For
+DY2026 it holds only group-level totals (energy delivered, average ICPs, and total, distribution and transmission
+revenue). So a variable rate cannot be computed for DY2026. The templates also differ by year:
+- DY2018-2023 use EDB-defined component names with a billing unit after "|" (e.g. "Variable Energy|MWh", "Fixed|Days");
+- DY2025 uses the standard component labels for all 29 EDBs: "Distribution billed quantity|<component - $/unit>"
+  and "Total line charge revenue (distribution and transmission)|<component>";
+- DY2024 is mixed. Only The Lines Company used the DY2025-style labels.
+
+Changes, all before any deciding value was read:
+1. **H2's rates and N_e come from DY2025** (April 2024 - March 2025), the latest year with component detail and the
+   lead's original choice. Every plan reference to DY2026 for r_e and N_e now means DY2025. Under S6, "DY2025 rates"
+   is dropped (it is now primary). In its place, S6 reports C_e with each EDB's DY2025 rate scaled by the change in
+   residential total line-charge revenue per kWh from DY2025 to DY2026. This is an upper-side check: revenue per kWh
+   includes fixed charges, whose share rose with the phase-out.
+2. **Parser rules, by template.**
+   - DY2025-style: quantities are rows "Distribution billed quantity|<component>" exactly (no suffix such as
+     "_TLC Discount", whose rows re-list kWh already billed). Revenue is every "Total line charge revenue
+     (distribution and transmission)…|<component>" row, including suffixed discount rows, which lower the effective
+     rate. Distribution-only revenue uses "Distribution line charge revenue…|<component>". A component is variable
+     if its text contains "/kWh" and does not match export|inject|generat|credit|rebate.
+   - Old template (DY2022 for S7; DY2021 pilot): quantity and revenue rows are matched on the component name before
+     "|". A component is variable if its quantity unit is kWh or MWh (MWh × 1000), with the same exclusion words.
+     Component revenue is taken as total line-charge revenue. Distribution-only revenue scales it by the group's
+     distribution share of total revenue.
+3. **The pilot covers DY2021 (old template, all 29 EDBs) and The Lines Company's DY2024 filing** (the only
+   non-deciding year in the DY2025 template).
+   - Added check: in each EDB, the sum of component revenue over residential groups lies within 5% of those
+     groups' "Total line charge revenue in disclosure year", in at least 25 of 29 EDBs (DY2021) and in The Lines
+     Company (DY2024).
+   - The plan's other pilot checks are unchanged.
+
+## D2 (2026-12-06 08:14 NZDT, before any deciding data: the same state as D1; pilot years only)
+
+The first pilot run failed four of the pilot checks: residential groups were missing in two EDBs, several rates
+were 0 or far out of range, national residential ICPs came to 2.9 million, and The Lines Company's DY2024
+revenue did not reconcile. Each cause was found in the pilot years (DY2021, TLC DY2024) and fixed, as below. After
+the fixes every pilot check passes: residential groups in all 29 EDBs, all rates in [0.01, 0.30] $/kWh, national
+residential ICPs 1.997 million, revenue within 5% in 29 of 29 EDBs, and TLC DY2024 within 5%
+(`results/tables/pilot_checks.json`, `pilot_s8_dy2021_dy2024.csv`).
+
+1. **Network-total rows only.** Five EDBs (Aurora, OtagoNet, Powerco, Unison, Vector) also report each
+   sub-network; the parquet's `network` column marks them. Only rows with `network == "All"` are used. The latest
+   `version` per EDB and year is kept, and exact repeats (same group, description, unit and value) are dropped.
+2. **The variable rate is variable revenue over energy delivered,** not over billed kWh quantities. Some old
+   filings bill energy under several kWh components (day, night, controlled) and some re-list the same kWh under
+   discount rows, so the quantity sum is unreliable. Energy delivered (Schedule 8(i), MWh × 1000) is the
+   denominator for all years. This replaces D1 item 2's quantity rules.
+3. **Component classification by unit text** (after "|"; for the old template the last "|" field):
+   - energy if it contains kWh or MWh;
+   - excluded if the unit or the component name matches export|inject|generat|credit|rebate, or (old template, unit
+     is a bare number) the name contains "reactive";
+   - unclassified if the unit is blank, NA, "$", "$000" or mentions a discount (posted discounts and similar);
+   - fixed otherwise (days, ICPs, kVA, connections and so on).
+   - Some old filings (e.g. Counties Energy) put the price where the unit belongs ("Anytime|8.95E-2"). Then the
+     component is fixed if its name mentions supply, daily, fixed, transformer, demand, capacity, streetlight,
+     contract, connection, kVA or lamp, and energy otherwise.
+   - Unclassified revenue (mostly negative discounts) is shared between energy and fixed in proportion to their
+     revenue, so discounts lower the variable rate in proportion.
+4. **Total and distribution-only revenue rows.** DY2025-style filings use "Total line charge revenue (distribution
+   and transmission)…" rows where present; otherwise distribution plus transmission rows. Distribution-only uses the
+   "Distribution line charge revenue…" rows. Old-template filings use the component rows of Schedule 8(i)/(ii)
+   part 2, and distribution-only revenue scales total variable revenue by the groups' distribution share.
+5. **Residential groups in older years.** DY2025 labels classify with plan.md's rule. For older years (DY2022
+   secondary, DY2021 pilot) a group is residential if its price-category code (after the first " - ", without a
+   trailing parenthesis) is one of that EDB's DY2025 residential codes, or its label contains resid, domes or low
+   user. Electra's old labels are all "All - <name>"; every one is residential except industrial and lighting groups.
