@@ -1,0 +1,201 @@
+pair_id	gazetteer_name	gazetteer_type	lat	lon	osm_element	osm_name	osm_class	distance_km
+P001	Te Tai-o-Marokura	Coast Feature	-42.344831	173.7078	way/377140924	Te Tai O Marokura	(none)	7.317
+P002	Huia	Locality	-36.998234	174.566548	node/2155290730	HUIA	(none)	3.059
+P003	Capsize Point	Point	-41.084213	173.933542	node/11662385577	Capsize Point	natural=cape	0.0
+P004	Whakamarino Stream	Stream	-38.40265	178.333293	way/1485863167	Whakamarino Stream	waterway=flowline	0.414
+P005	Maungahuka	Hill	-40.914449	175.333712	relation/21494399	Maungahuka Stream	waterway=stream	0.315
+P006	Cherry Tree Bay	Bay	-40.872373	173.873373	node/5833570833	Cherry Tree Bay	natural=bay	0.373
+P007	Mangarara Stream	Stream	-37.877278	178.068224	way/1461778581	Mangarara Stream	waterway=stream	2.247
+P008	Puakato	Hill	-38.232139	178.171056	node/10706389280	Puakato	natural=peak	0.0
+P009	Hikurangi	Hill	-35.599085	174.268465	node/332339631	Hikurangi	place=town	1.491
+P010	Takipua	Hill	-38.614579	178.164251	node/7857731480	Takipua	natural=peak	0.014
+P011	Mangaaruhe River	Stream	-38.8403	177.359195	way/1303415299	Mangaaruhe River	waterway=stream	15.108
+P012	Mount Richmond Forest Park	Conservation Park	-41.461667	173.358889	relation/18256153	Mount Richmond Forest Park	boundary=protected_area	6.725
+P013	Pukekohe East	Locality	-37.195467	174.947589	node/10274576284	Pukekohe East	natural=volcano	0.67
+P014	Mangapapa Stream	Stream	-38.641532	178.024212	way/1490009044	Mangapapa Stream	waterway=stream	0.427
+P015	Maungahuka	Hill	-40.914449	175.333712	node/4406909914	Maungahuka	natural=peak	0.009
+P016	White Rocks	Rock	-41.210587	174.28752	relation/11495655	White Rocks	natural=bare_rock	16.023
+P017	Waikohu River	Stream	-38.426917	177.723839	relation/18787781	Waikohu River	waterway=river	0.138
+P018	Kiwiriki Bay	Bay	-36.202167	175.351306	node/1589737698	Kiwiriki Bay	natural=bay	0.185
+P019	Pateika	Hill	-38.557222	178.159806	node/9301989981	Pateika	natural=peak	0.005
+P020	Rapanui Stream	Stream	-37.93688	178.013349	way/1236454266	Rapanui Stream	waterway=stream	0.0
+P021	Takapuna Head	Point	-36.815641	174.807565	node/7076646743	Takapuna Head	natural=cape	0.025
+P022	Mangaaruhe River	Stream	-38.8403	177.359195	way/1303415305	Mangaaruhe River	waterway=stream	11.055
+P023	Rangitata	Hill	-38.569778	177.30775	node/10270954439	Rangitata	natural=peak	0.005
+P024	Hope	Hill	-40.868717	173.778313	node/10680017143	Hope	natural=peak	0.0
+P025	Lake Hakapoua	Lake	-46.165139	166.944333	way/216937638	Lake Hakapoua	(none)	3.325
+P026	Kiwitea	Locality	-40.107945	175.721993	node/7838931025	Kiwitea	place=hamlet	0.06
+P027	Melrose	Suburb	-41.325522	174.787559	node/10588637799	Melrose	(none)	0.726
+P028	Matahiia	Hill	-37.919168	178.205861	node/7857809679	Matahiia	natural=peak	0.002
+P029	Whatawhata	Locality	-37.796011	175.154816	node/1577708337	Whatawhata	place=village	0.222
+P030	Mount Sebastopol	Hill	-42.247667	172.876306	node/7977839486	Mount Sebastopol	natural=peak	0.0
+P031	Waikawa Point	Point	-37.680194	177.72825	node/10617548475	Waikawa Point	natural=cape	0.053
+P032	Lake Rerewhakaaitu	Lake	-38.294452	176.50127	relation/5507023	Lake Rerewhakaaitu	natural=water; water=lake	0.461
+P033	Rotokare / Barrett Lagoon	Lake	-39.091493	174.041052	way/371830835	Rotokare / Barrett Lagoon	natural=water; water=lagoon	0.072
+P034	Marokopa River	Stream	-38.259843	174.858482	relation/19720096	Marokopa River	waterway=river	0.359
+P035	Entrance Basin	Basin	-44.58059	167.800767	node/11054028969	Entrance Basin	(none)	0.0
+P036	Mount Tarewai	Hill	-44.634874	168.022119	node/4949976251	Mount Tarewai	natural=peak	0.33
+P037	Mangapapa Stream	Stream	-38.641532	178.024212	way/1460929683	Mangapapa Stream	waterway=stream	0.942
+P038	Hikurangi River	Stream	-35.668085	174.033795	way/833097702	Hikurangi River	waterway=river	0.017
+P039	Mangamauku Stream	Stream	-37.708766	178.338255	way/1458188159	Mangamauku Stream	waterway=stream	0.89
+P040	Mangawehi Stream	Stream	-38.679732	177.667693	relation/20579551	Mangawehi Stream	waterway=stream	0.045
+P041	Astrolabe Point	Point	-50.902983	165.956863	node/2113381786	Astrolabe Point	natural=cape	0.039
+P042	Kaipono	Hill	-38.306889	177.581139	node/3299789265	KAIPONO	(none)	0.01
+P043	Welds Hill	Hill	-41.84051	173.769265	node/9003057049	Welds Hill	natural=peak	0.013
+P044	Red Point	Point	-41.143029	173.495864	node/1115226650	Red Point	natural=cape	0.038
+P045	Mangaaruhe River	Stream	-38.8403	177.359195	way/1303415300	Mangaaruhe River	waterway=stream	14.632
+P046	Marokopa River	Stream	-38.259843	174.858482	way/426549570	Marokopa River	waterway=river	0.111
+P047	Papawai Stream	Stream	-41.09522	175.475231	relation/21570019	Papawai Stream	waterway=stream	0.016
+P048	Poha	Hill	-38.648889	177.671028	node/10706332441	Poha	natural=peak	0.0
+P049	Hikurangi	Hill	-35.599085	174.268465	node/10679829973	Hikurangi	natural=peak	0.0
+P050	Mangakura Stream	Stream	-36.699241	174.45873	way/1216641178	Mangakura Stream	waterway=stream	0.031
+P051	Woody Peak	Hill	-41.80027	173.544505	node/10680112206	Woody Peak	natural=peak	0.0
+P052	The Peak	Hill	-41.390899	174.958702	node/4955906814	The Peak	natural=peak	0.026
+P053	Te Waiahineroa Stream	Stream	-37.786981	178.079547	way/1461781770	Te Waiahineroa Stream	waterway=stream	0.546
+P054	Mangarara Stream	Stream	-37.877278	178.068224	relation/20010723	Mangarara Stream	waterway=stream	13.043
+P055	Wairoa	Hill	-39.044889	177.371056	node/254086398	Wairoa	place=town	4.882
+P056	Maungawaru	Hill	-38.042083	177.739861	node/4959450952	Maungawaru	natural=peak	0.009
+P057	Victoria Forest Park	Conservation Park	-42.168889	172.055833	relation/18294935	Victoria Forest Park	boundary=protected_area	8.526
+P058	Mangarara Stream	Stream	-37.877278	178.068224	way/1462119955	Mangarara Stream	waterway=stream	15.537
+P059	Tomokia Stream	Stream	-37.713269	178.46334	way/1131428421	Tomokia Stream	waterway=stream	0.019
+P060	Te Kaha	Hill	-38.98458	175.451773	node/10705994738	Te Kaha	natural=peak	0.0
+P061	Wairahi River	Stream	-36.22569	175.377705	way/144020503	Wairahi River	waterway=river	1.212
+P062	Whatawhata	Locality	-37.796011	175.154816	node/8950297494	Whatawhata	(none)	0.258
+P063	Whakamarino Stream	Stream	-38.40265	178.333293	way/1068084706	Whakamarino Stream	waterway=stream	0.538
+P064	Te Waiahineroa Stream	Stream	-37.786981	178.079547	way/1215434060	Te Waiahineroa Stream	waterway=stream	0.0
+P065	Waikawau	Locality	-36.940438	175.472175	node/1623544766	Waikawau	place=hamlet	0.27
+P066	Kawau Creek	Stream	-36.469809	174.246369	way/1290131066	Kawau Creek	waterway=stream	0.476
+P067	Wairua Stream	Stream	-38.115281	178.286532	way/1476319905	Wairua Stream	waterway=stream	0.005
+P068	Soyuz-13 Rock	Ice Feature	-79.668372	159.176984	relation/21194298	Ongaonga Stream	waterway=stream	4478.437
+P069	La Botte	Rock	-52.612736	169.134434	relation/15465928	La Botte	place=islet	0.027
+P070	Papawai Stream	Stream	-41.09522	175.475231	way/1566327640	Papawai Stream	waterway=stream	0.849
+P071	Haratahi Creek	Stream	-36.504528	174.261833	way/1216166297	Haratahi Creek	waterway=stream	1.195
+P072	Mangaaruhe River	Stream	-38.8403	177.359195	way/375189524	Mangaaruhe River	natural=water; water=river	5.843
+P073	Puketaha Creek	Stream	-41.301599	175.021589	way/724259260	Puketaha Creek	waterway=stream	0.021
+P074	Kawau Creek	Stream	-36.469809	174.246369	way/1216146558	Kawau Creek	waterway=stream	0.006
+P075	Thompson Creek	Stream	-40.760775	175.409442	way/1101451683	Thompson Creek	waterway=stream	0.0
+P076	Kapao	Estuary	-44.336479	168.003168	node/10554088354	Kapao	natural=bay	0.0
+P077	Waihola	Locality	-46.022175	170.097296	way/1052875305	Waihola	landuse=cemetery	0.668
+P078	Paopao Stream	Stream	-38.612163	177.544106	relation/20524914	Paopao Stream	waterway=stream	0.0
+P079	Wairua Stream	Stream	-38.115281	178.286532	way/1476319906	Wairua Stream	waterway=stream	0.109
+P080	Mangapiopio Stream	Stream	-38.702919	177.481593	relation/20597362	Mangapiopio Stream	waterway=stream	0.043
+P081	Mangaweka	Locality	-39.808486	175.788418	node/2025649819	Mangaweka	(none)	0.371
+P082	Angle Knob Creek	Stream	-40.830432	175.396285	way/846045253	Angle Knob Creek	waterway=stream	0.012
+P083	Waiake Stream	Stream	-43.685111	172.675547	way/601423346	Waiake Stream	waterway=stream	0.394
+P084	Castaways Bay	Bay	-50.60398	165.99219	node/2110225845	Castaways Bay	natural=bay	0.03
+P085	Te Puna	Place	-38.88699	177.902918	node/11052748023	Te Puna	place=locality	0.0
+P086	Mangaaruhe River	Stream	-38.8403	177.359195	way/1303415303	Mangaaruhe River	waterway=stream	11.667
+P087	Moubray Hill	Hill	-52.551714	169.231876	node/2128284957	Moubray Hill	natural=peak	0.08
+P088	Mangaaruhe River	Stream	-38.8403	177.359195	way/228330445	Mangaaruhe River	natural=water; water=river	11.189
+P089	Mangawehi Stream	Stream	-38.679732	177.667693	way/1503061439	Mangawehi Stream	waterway=stream	4.435
+P090	Kerikeri Inlet	Bay	-35.201219	174.012621	node/7100492457	Kerikeri Inlet	natural=bay	0.499
+P091	Papawai Stream	Stream	-41.09522	175.475231	way/1566327638	Papawai Stream	waterway=stream	0.858
+P092	Ring Creek	Stream	-41.799111	173.74175	way/551999568	Ring Creek	waterway=stream	0.019
+P093	Whatawhata	Locality	-37.796011	175.154816	node/8950297471	Whatawhata	(none)	0.869
+P094	Waikohu River	Stream	-38.426917	177.723839	way/376922395	Waikohu River	waterway=stream	9.496
+P095	Te Tai-o-Marokura	Coast Feature	-42.344831	173.7078	way/1465794201	Te Tai-o-Marokura	natural=coastline	2.036
+P096	Mangamauku Stream	Stream	-37.708766	178.338255	way/1458188161	Mangamauku Stream	waterway=stream	0.443
+P097	Hikurangi	Hill	-35.599085	174.268465	node/12234611491	Hikurangi	(none)	1.844
+P098	Wairahi River	Stream	-36.22569	175.377705	way/1214463990	Wairahi River	waterway=river	1.611
+P099	Mangapapa Stream	Stream	-38.641532	178.024212	way/1490009037	Mangapapa Stream	waterway=flowline	1.518
+P100	Motuketekete Island	Island	-36.469936	174.809885	relation/15464915	Motuketekete Island	place=island	0.179
+P101	Mangakura Stream	Stream	-36.699241	174.45873	relation/16518898	Mangakura Stream	waterway=stream	0.031
+P102	Whakamarino Stream	Stream	-38.40265	178.333293	way/1068084707	Whakamarino Stream	waterway=stream	0.008
+P103	Waitapu Stream	Stream	-40.886332	175.722123	way/1562430577	Waitapu Stream	waterway=stream	1.306
+P104	Waitapu Stream	Stream	-40.886332	175.722123	relation/21443382	Waitapu Stream	waterway=stream	0.021
+P105	Wairoa	Hill	-39.044889	177.371056	node/12244058410	Wairoa	(none)	4.344
+P106	Lake Hakapoua	Lake	-46.165139	166.944333	way/216937640	Lake Hakapoua	(none)	0.328
+P107	Waitangirua Stream	Stream	-37.64992	178.157133	relation/19854072	Waitangirua Stream	waterway=stream	0.008
+P108	North Arm	Bay	-50.77997	166.041398	node/2113386838	North Arm	natural=bay	0.335
+P109	Huiarau Stream	Stream	-38.710402	177.039788	way/1529484780	Huiarau Stream	waterway=stream	0.805
+P110	Hangaroa River	Stream	-38.694532	177.614959	way/172479080	Hangaroa River	waterway=river	0.259
+P111	River Spur	Hill	-41.252623	175.674383	node/10703825399	River Spur	natural=peak	0.0
+P112	Mangapapa Stream	Stream	-38.641532	178.024212	way/299432040	Mangapapa Stream	waterway=stream	1.13
+P113	Mangarara Stream	Stream	-37.877278	178.068224	way/1462119956	Mangarara Stream	waterway=stream	15.625
+P114	Connors Creek	Stream	-41.998	172.859	way/184471058	Connors Creek	waterway=stream	0.013
+P115	Te Puna	Locality	-37.695522	176.07277	node/8316896492	Te Puna	(none)	0.145
+P116	Mangapiopio Stream	Stream	-38.702919	177.481593	way/1504764716	Mangapiopio Stream	waterway=stream	1.026
+P117	Angle Knob Creek	Stream	-40.830432	175.396285	way/1565045935	Angle Knob Creek	waterway=stream	0.862
+P118	Maungahuka	Hill	-40.914449	175.333712	way/1565051652	Maungahuka Stream	waterway=stream	0.315
+P119	Mangatiko Stream	Stream	-37.915486	177.958415	way/1370433950	Mangatiko Stream	waterway=stream	0.446
+P120	Mangapapa Stream	Stream	-38.641532	178.024212	way/1490009041	Mangapapa Stream	waterway=stream	0.944
+P121	Whareongaonga	Hill	-38.860694	177.909444	node/10271751248	Whareongaonga Bay	natural=bay	0.773
+P122	Ruatiki Stream	Stream	-40.86136	175.835419	way/1564242168	Ruatiki Stream	waterway=stream	0.735
+P123	Kawau Creek	Stream	-36.469809	174.246369	relation/16504907	Kawau Creek	waterway=stream	0.006
+P124	George Hill	Hill	-40.954814	173.016258	node/10680003232	George Hill	natural=peak	0.0
+P125	Tokaiti Point	Point	-40.822046	174.945246	node/2102384687	Tokaiti Point	natural=cape	0.027
+P126	Guide River	Stream	-42.227824	173.139497	way/854418583	Guide River	waterway=river	0.026
+P127	Mangapapa Stream	Stream	-38.641532	178.024212	way/1490009035	Mangapapa Stream	waterway=stream	0.429
+P128	Mount Northumberland	Hill	-42.308237	172.846935	node/4931683054	Mount Northumberland	natural=peak	0.008
+P129	White Rocks	Rock	-41.210587	174.28752	relation/17299276	White Rocks	place=islet; natural=bare_rock	0.005
+P130	Paopao Stream	Stream	-38.612163	177.544106	way/1502279135	Paopao Stream	waterway=stream	0.722
+P131	Hexton	Locality	-38.613982	177.974293	node/7816581043	Hexton	place=hamlet	0.069
+P132	Kaiwharawhara Stream	Stream	-40.868621	174.901423	way/228157118	Kaiwharawhara Stream	waterway=stream	0.073
+P133	Aua / King Billy Island	Island	-43.634982	172.685691	relation/15465257	Aua / King Billy Island	place=island	0.026
+P134	Te Rimuroa Stream	Stream	-37.682485	178.399599	way/1460170513	Te Rimuroa Stream	waterway=stream	0.398
+P135	The Fingerpost	Ridge	-42.159581	173.077776	way/1289086677	The Fingerpost	natural=ridge	0.125
+P136	Huiarau Stream	Stream	-38.710402	177.039788	way/1529484779	Huiarau Stream	waterway=stream	0.229
+P137	Waihola	Locality	-46.022175	170.097296	node/206238060	Waihola	place=village	0.181
+P138	Ski Slope	Hill	-77.84058	166.66853	relation/8538162	Ōrarapa Island / The Haystack	place=islet	4591.878
+P139	Canterbury Gully	Valley	-41.758611	174.234028	way/1286568596	Canterbury Gully	natural=valley	0.01
+P140	Mangaaruhe River	Stream	-38.8403	177.359195	way/375189517	Mangaaruhe River	natural=water; water=river	5.165
+P141	Whakataki	Locality	-40.866682	176.221397	node/5549878675	Whakataki	place=locality	0.504
+P142	Huiarau Stream	Stream	-38.710402	177.039788	way/1529484775	Huiarau Stream	waterway=stream	0.617
+P143	Motutere Point	Point	-38.884638	175.95463	node/11662439106	Motutere Point	natural=cape	0.0
+P144	Micou Point	Point	-77.445502	166.430885	node/11662373312	Onapopoia	natural=cape	4063.149
+P145	Mount Jackson	Hill	-40.835218	173.821875	node/3344569165	Mount Jackson	natural=peak	0.0
+P146	Rapanui Stream	Stream	-37.93688	178.013349	way/1463266306	Rapanui Stream	waterway=stream	0.714
+P147	Skippers Saddle	Pass	-41.912526	173.761291	node/9123351498	Skippers Saddle	natural=saddle	0.005
+P148	Waihola	Locality	-46.022175	170.097296	relation/18323233	Lake Waihola	natural=water; water=lake	0.239
+P149	Tapuaeroa River	Stream	-37.862623	178.164894	relation/18141010	Tapuaeroa River	waterway=river	0.306
+P150	Mangarara Stream	Stream	-37.877278	178.068224	relation/20012473	Mangarara Stream	waterway=stream	15.537
+P151	Chalk Range	Range	-41.926299	173.876979	way/1287047299	Chalk Range	natural=ridge	0.22
+P152	Rauau Point	Point	-37.146917	174.689361	node/8442104361	Rauau Point	natural=cape	0.047
+P153	Camp Stream	Stream	-42.350667	172.958361	way/1296756241	Camp Stream	waterway=stream	1.806
+P154	Ruatoki North	Locality	-38.137244	177.005831	node/1580432229	Ruatoki North	place=hamlet	0.086
+P155	Waikohu River	Stream	-38.426917	177.723839	way/837519174	Waikohu River	waterway=river	0.086
+P156	Ruatiki Stream	Stream	-40.86136	175.835419	relation/21469195	Ruatiki Stream	waterway=stream	0.011
+P157	North Arm	Bay	-50.77997	166.041398	node/2115530832	North Arm	natural=bay	8.946
+P158	Huiarau Stream	Stream	-38.710402	177.039788	way/1063181230	Huiarau Stream	waterway=stream	0.501
+P159	Mangaaruhe River	Stream	-38.8403	177.359195	way/228330290	Mangaaruhe River	natural=water; water=river	12.112
+P160	Avon River	Stream	-41.720372	173.60076	relation/18488504	Avon River	waterway=river	0.201
+P161	Mangarara Stream	Stream	-37.877278	178.068224	relation/20007248	Mangarara Stream	waterway=stream	0.025
+P162	Camp Stream	Stream	-42.350667	172.958361	way/1296756242	Camp Stream	waterway=stream	1.772
+P163	Mangaaruhe River	Stream	-38.8403	177.359195	way/1303415302	Mangaaruhe River	waterway=stream	12.486
+P164	Thompson Creek	Stream	-40.760775	175.409442	way/1565041240	Thompson Creek	waterway=stream	0.288
+P165	Pakihikura Harbour	Bay	-37.997111	177.273529	relation/18742980	Pakihikura Harbour	natural=water; water=river	0.107
+P166	Waitutuma Stream	Stream	-41.575969	175.321037	relation/21421299	Waitutuma Stream	waterway=stream	0.016
+P167	Ferret Gully	Valley	-41.641111	173.33875	way/1286568569	Ferret Gully	natural=valley	0.041
+P168	Kaipono	Hill	-38.306889	177.581139	node/10706332423	Kaipono	natural=peak	0.0
+P169	Hangaroa River	Stream	-38.694532	177.614959	relation/20508755	Hangaroa River	waterway=river	0.105
+P170	Haratahi Creek	Stream	-36.504528	174.261833	way/1216166299	Haratahi Creek	waterway=stream	0.226
+P171	Lammerlaw Top	Hill	-45.658861	169.638583	node/10653833991	Lammerlaw Top	natural=peak	0.0
+P172	Huapai	Locality	-36.771518	174.538644	node/13511266921	Huapai	(none)	0.563
+P173	Mangakura Stream	Stream	-36.699241	174.45873	way/307864460	Mangakura Stream	natural=water	0.474
+P174	Coombe Rocks	Island	-41.350222	174.157528	relation/11495720	Coombe Rocks	natural=bare_rock	0.015
+P175	Carterton	Town	-41.024237	175.528655	node/1710923601	Carterton	(none)	2.9
+P176	Te Tai-o-Marokura	Coast Feature	-42.344831	173.7078	way/1356632442	Te Tai-o-Marokura	natural=coastline	8.547
+P177	Whatawhata	Locality	-37.796011	175.154816	node/8950297499	Whatawhata	(none)	0.804
+P178	Te Karaka Point	Point	-34.61275	172.966222	node/9207379713	Te Karaka Point	natural=cape	0.045
+P179	Waitangirua Stream	Stream	-37.64992	178.157133	way/1451774294	Waitangirua Stream	waterway=stream	0.407
+P180	Huia	Locality	-36.998234	174.566548	node/401458741	Huia	place=village	0.585
+P181	Kiwitea	Locality	-40.107945	175.721993	way/8110925	Kiwitea Stream	waterway=river	5.228
+P182	Breaker Bay	Bay	-41.331598	174.83375	node/290572092	Breaker Bay	natural=bay	0.043
+P183	Huapai	Locality	-36.771518	174.538644	node/812311586	Huapai	(none)	0.684
+P184	Mangarara Stream	Stream	-37.877278	178.068224	way/1470415737	Mangarara Stream	waterway=stream	19.76
+P185	Bald Knob Ridge	Ridge	-41.57989	172.431277	way/1289086745	Bald Knob Ridge	natural=ridge	0.088
+P186	Waitutuma Stream	Stream	-41.575969	175.321037	way/733831982	Waitutuma Stream	waterway=stream	0.016
+P187	Kawau Creek	Stream	-36.469809	174.246369	way/1290131067	Kawau Creek	waterway=stream	0.456
+P188	Mangaaruhe River	Stream	-38.8403	177.359195	way/1303415304	Mangaaruhe River	waterway=stream	11.193
+P189	Whareongaonga	Hill	-38.860694	177.909444	node/10271754915	Whareongaonga	natural=cape	0.987
+P190	Mangapiopio Stream	Stream	-38.702919	177.481593	way/1504764719	Mangapiopio Stream	waterway=stream	4.971
+P191	Mangaaruhe River	Stream	-38.8403	177.359195	way/375189488	Mangaaruhe River	natural=water; water=river	7.071
+P192	Avon River	Stream	-41.720372	173.60076	way/511937899	Avon River	waterway=stream	5.571
+P193	Sunday Bay	Bay	-40.976637	174.053417	node/9270931328	Sunday Bay	(none)	0.129
+P194	Mangapiopio Stream	Stream	-38.702919	177.481593	way/1504764715	Mangapiopio Stream	waterway=stream	1.38
+P195	Waimauku	Town	-36.769283	174.492091	node/8140523436	Waimauku	(none)	0.598
+P196	Lake Repongaere	Lake	-38.596444	177.873833	way/179271312	Lake Repongaere	natural=water; water=lake	0.241
+P197	Big Swamp Stream	Stream	-41.126179	175.545736	relation/21493245	Big Swamp Stream	waterway=stream	0.012
+P198	Mangarara Stream	Stream	-37.877278	178.068224	way/179101488	Mangarara Stream	waterway=stream	0.025
+P199	Whakataki	Locality	-40.866682	176.221397	way/1237411685	Whakataki River	waterway=river	2.756
+P200	Wairau Stream	Stream	-38.332312	176.991408	relation/19184753	Wairau Stream	waterway=stream	0.0

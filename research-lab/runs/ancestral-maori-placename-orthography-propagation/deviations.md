@@ -12,3 +12,16 @@ p.4163"). From 2014 they are Gazette notice IDs ("2019-ln1234"), like the 2025-2
 - Gazette notice 2026-ln6418 ("Notice of a Final Determination to Alter an Undersea Feature Name", 17 November 2026)
   is an undersea notice that plan.md did not list. Its one cohort name (a basin) carries no GEBCO or SCUFN code in the
   Gazetteer, so the plan's rule missed it. It is added to the excluded undersea notices, following the rule's intent.
+
+## D2 (2026-12-06 09:14 NZDT, before any G7 label exists and before any cohort match)
+
+The G7 precision gate (plan section 5) needed a rule for combining two labellers. Fixed now:
+- 200 pilot pairs, shuffled: 150 element-level matches drawn at random from the 367 pilot matches and 50 near misses
+  (same folded name, rejected for class within 5 km or for distance 5-20 km) from the 75 available (seed 20261206).
+  The labellers are not told which pairs the matcher accepted.
+- **Precision** = among sampled matches on which both labellers give a definite answer and agree, the share both
+  call `same`. Disagreements and `unsure` answers are excluded from it and reported, with Cohen's kappa on all pairs.
+  The gate is precision ≥ 0.90.
+- **Near misses** report the share both labellers call `same` (missed matches), descriptively.
+- Overture places: the 2026-11-18 schema has no `categories` column, so the places query keeps names and position
+  only. The divisions files were already fetched.
