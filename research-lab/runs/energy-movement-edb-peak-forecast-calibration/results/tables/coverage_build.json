@@ -1,0 +1,52 @@
+{
+ "9e realised max demand EDB-years": {
+  "attempted": 406,
+  "ok": 406,
+  "drop_reasons": {},
+  "how": {
+   "network All": 406
+  }
+ },
+ "H1 network pairs (h = 5, vintages 2013-2021)": {
+  "attempted": 259,
+  "ok": 256,
+  "drop_reasons": {
+   "missing or non-positive value": 3
+  }
+ },
+ "all realised network pairs (h = 0-5)": {
+  "attempted": 1985,
+  "ok": 1970,
+  "drop_reasons": {
+   "missing or non-positive value": 15
+  }
+ },
+ "12b substation field rows (first kept if duplicated)": {
+  "attempted": 45100,
+  "ok": 45100,
+  "drop_reasons": {
+   "duplicate (edb, vintage, name, field)": 0
+  }
+ },
+ "12b substations, vintages 2013-2021 -> matched in v+5": {
+  "attempted": 6539,
+  "ok": 6317,
+  "drop_reasons": {
+   "unmatched": 221,
+   "ambiguous normalised name": 0,
+   "no target vintage for EDB": 1
+  },
+  "exact": 5982,
+  "fuzzy": 335
+ },
+ "H2 substation pairs (matched)": {
+  "attempted": 6317,
+  "ok": 4321,
+  "drop_reasons": {
+   "firm capacity +5 = 0 or missing": 1832,
+   "entry error (|r| > ln 3)": 103,
+   "missing or non-positive value": 61
+  },
+  "utilisation_percent_converted": 114
+ }
+}

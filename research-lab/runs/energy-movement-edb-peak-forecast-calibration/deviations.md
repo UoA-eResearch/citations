@@ -21,3 +21,34 @@
    (counted).
 7. **Environment.** pyproj was added for converting the substation layer from NZTM to WGS84 (S5 centroids). The
    venv was built with `uv`.
+
+## D2 (2026-12-05 14:35-14:45 NZDT; code fixes)
+
+1. **Before any result.** `build_pairs.py` stopped at the 12b query with a DuckDB parse error: a column alias
+   (`name`) lacked `AS`. `AS` was added to both aliases in that query and nothing else changed. The network section
+   had loaded into memory, but nothing was printed or written before the crash.
+2. **After the results; gate code only.** `gates.py` combined pyarrow masks with `&`, which ChunkedArrays do not
+   support. They are now combined with `pyarrow.compute.and_kleene`. The hand traces themselves are unchanged.
+3. **Reporting note.** At h = 5 the target year is always the plan year plus 5, so the S3 "by target year" medians
+   repeat the "by vintage" medians shifted by five years. The report shows them once.
+4. **Boundary flag.** It flagged no pair: no EDB's delivered energy changed by more than 25% from one year to the
+   next. All three H1 drops are 12c forecasts recorded as 0 (Unison vintages 2013 and 2014, The Power Company 2019).
+
+## D3 (2026-12-05 14:40-14:48 NZDT; AFTER the confirmatory results; exploratory, no verdict changes)
+
+`code/explore_checks.py` → `results/tables/explore_checks.json`.
+
+- **E1. H2 and H3 without targets 2025-2026.** In those years the realised value is the 2024-review field "Current
+  peak load", defined as the peak "forecasted for the current year". This definition had been read before the plan,
+  but its consequence was not handled there.
+- **E2. H3 within the S6 subset (firm capacity unchanged) and the S7 subset (no new substation in the EDB window).**
+  These are where load moved to new assets is a less likely explanation.
+- **E3. Median r by forecast utilisation (+5) band, and H3 within utilisation below and at or above 100%.** The
+  constraint flag mostly means forecast load above firm capacity, so a selection effect on the forecast's own error
+  (regression to the mean) predicts a gap even with unbiased forecasts.
+- **E4. Network r at h = 1-4, vintages 2013-2021 against 2022-2025.** Prompted by the S8 medians.
+- **E5. 98.5% intervals for H1-H3.** The synthetic check found about 93% coverage. No verdict changes at 98.5%:
+  H1 upper 0.0449 < 0.0488, H2 upper 0.0754 < 0.0770, H3 lower 0.0205 > 0.
+- **E6. Firm-capacity drop split.** 1,742 zero (single-transformer, "N" security substations) and 90 missing.
+- **E7. The same target year forecast by successive vintages (2024, 2025, 2026).** Added after E4 was seen, to tell
+  a shared target-year shock from a change between plan vintages.

@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peak Forecasts on Trial</title>
+<meta name="description" content="New Zealand&#x27;s 29 electricity distributors (&quot;lines companies&quot;) publish forecasts of their networks&#x27; peak demand every year, in asset management plans that set out the network investment they intend. This study checks a decade of those forecasts against the peaks the same companies later disclosed as">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>%E2%97%8E</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root {
+  --ground: #fbfbf9; --surface: #ffffff; --ink: #141413; --ink-2: #4f4e4a; --muted: #85847e;
+  --rule: #e4e3dd; --accent: #2a78d6; --accent-ink: #1c5cab; --observed: #d95926; --tile: #f3f2ee;
+  --code-bg: #f1f0eb; --shadow: 0 1px 2px rgba(20,20,19,.05);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ground: #121312; --surface: #1a1b1a; --ink: #ecebe6; --ink-2: #bcbbb3; --muted: #8a8983;
+    --rule: #2c2d2b; --accent: #5598e7; --accent-ink: #86b6ef; --observed: #eb6834; --tile: #1f201f;
+    --code-bg: #232422; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --ground: #121312; --surface: #1a1b1a; --ink: #ecebe6; --ink-2: #bcbbb3; --muted: #8a8983;
+  --rule: #2c2d2b; --accent: #5598e7; --accent-ink: #86b6ef; --observed: #eb6834; --tile: #1f201f;
+  --code-bg: #232422; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--ground); color: var(--ink);
+  font: 17px/1.62 "IBM Plex Serif", Georgia, "Times New Roman", serif; }
+.page { max-width: 1040px; margin: 0 auto; padding: 40px 24px 96px; }
+header.masthead { max-width: 760px; margin: 0 auto 28px; }
+.eyebrow { font: 600 12px/1.4 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: .09em; text-transform: uppercase;
+  color: var(--accent-ink); margin-bottom: 10px; }
+h1 { font: 700 38px/1.15 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: -.02em; margin: 0 0 10px; text-wrap: balance; }
+.subtitle { font-style: italic; color: var(--ink-2); margin: 0 0 16px; font-size: 18px; }
+.meta { font: 13px/1.6 "IBM Plex Sans", system-ui, sans-serif; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.meta a { color: var(--accent-ink); text-decoration: none; } .meta a:hover { text-decoration: underline; }
+.tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 26px auto 34px; max-width: 880px; }
+@media (max-width: 720px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 440px) { .tiles { grid-template-columns: 1fr; } }
+.tile { background: var(--tile); border-radius: 10px; padding: 14px 16px; }
+.tile-label { font: 600 12.5px/1.3 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: .01em; color: var(--muted); }
+.tile-value { font: 600 26px/1.25 "IBM Plex Sans", system-ui, sans-serif; margin: 6px 0 4px; letter-spacing: -.01em; }
+.tile-value.text { font-size: 20px; line-height: 1.3; padding-top: 3px; }
+.tile-note { font: 12.5px/1.4 "IBM Plex Sans", system-ui, sans-serif; color: var(--ink-2); }
+main > * { max-width: 760px; margin-left: auto; margin-right: auto; }
+main h2 { font: 650 24px/1.25 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: -.01em; margin: 44px auto 10px;
+  padding-top: 18px; border-top: 1px solid var(--rule); text-wrap: balance; }
+main h3 { font: 600 18.5px/1.3 "IBM Plex Sans", system-ui, sans-serif; margin: 30px auto 6px; text-wrap: balance; }
+main p, main li { color: var(--ink); }
+main p { margin-top: 0; margin-bottom: 14px; }
+main strong { font-weight: 600; }
+main a { color: var(--accent-ink); }
+main code { font: 14px "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace; background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }
+main pre { background: var(--code-bg); padding: 14px 16px; border-radius: 8px; overflow-x: auto; }
+main pre code { background: none; padding: 0; font-size: 13.5px; }
+.table-wrap { max-width: 860px; margin: 8px auto 20px; overflow-x: auto; }
+main p, main li, main figcaption, main code { overflow-wrap: anywhere; }
+.table-wrap td code, .table-wrap th code { overflow-wrap: normal; }
+table { border-collapse: collapse; width: 100%; font: 14.5px/1.45 "IBM Plex Sans", system-ui, sans-serif; }
+th, td { text-align: left; padding: 7px 12px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font-weight: 600; font-size: 13.5px; color: var(--ink-2); border-bottom: 1.5px solid var(--rule); }
+td { font-variant-numeric: tabular-nums; }
+figure { max-width: 1000px !important; margin: 22px auto 30px; }
+figure img { display: block; max-width: 100%; width: auto; height: auto; margin: 0 auto; border-radius: 6px; background: #ffffff; box-shadow: var(--shadow); }
+figure a { display: block; }
+figcaption { max-width: 760px; margin: 10px auto 0; font: 13.5px/1.55 "IBM Plex Sans", system-ui, sans-serif; color: var(--ink-2); }
+footer { max-width: 760px; margin: 60px auto 0; padding-top: 16px; border-top: 1px solid var(--rule);
+  font: 13px/1.6 "IBM Plex Sans", system-ui, sans-serif; color: var(--muted); }
+footer a { color: var(--accent-ink); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+@media (max-width: 640px) { body { font-size: 16px; } h1 { font-size: 30px; } .tile-value { font-size: 22px; } }
+</style>
+</head>
+<body>
+<div class="page">
+<header class="masthead">
+  <div class="eyebrow">Research Lab · Deep dive · Energy Movement</div>
+  <h1>Do New Zealand&#x27;s lines companies over-forecast peak demand? Five-year network forecasts ran a median 2.6% high and substation forecasts 6.2% high, both below the bars set in advance; in an exploratory check, plans written in 2022-2024 overshot more</h1>
+  <p class="subtitle">New Zealand&#x27;s 29 electricity distributors (&quot;lines companies&quot;) publish forecasts of their networks&#x27; peak demand every year, in asset management plans that set out the network investment they intend. This study checks a decade of those forecasts against the peaks the same companies later disclosed as realised. It covers whole networks and their zone substations (about 480 usable forecast-outcome pairs per plan year), all from the Commerce Commission&#x27;s open information disclosure data. The plan was committed before any demand value was read, and the analysis code before it ran.</p>
+  <div class="meta">
+    <span>Report · 2026-12-05 · pre-review draft</span>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/energy-movement-edb-peak-forecast-calibration/plan.md">Preregistration</a>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/energy-movement-edb-peak-forecast-calibration/deviations.md">Deviations log</a>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/energy-movement-edb-peak-forecast-calibration/code">Code</a>
+    <a href="../../index.html">All research leads</a>
+  </div>
+</header>
+<section class="tiles" aria-label="Key results"></section>
+<main>
+<p><strong>Verdict: H1 Refuted.</strong></p>
+<ul>
+<li><strong>The hypothesis.</strong> In plans of 2013-2021, five-year-ahead forecasts of network peak demand exceed the realised peak
+  by a median of at least 5%, with a 95% interval excluding zero.</li>
+<li><strong>The result.</strong> The median over-forecast is <strong>2.6%</strong> (95% interval 1.0% to 4.0%; log ratio 0.0256, interval
+  0.0104 to 0.0397), across 256 forecast-outcome pairs from 29 distributors.</li>
+<li><strong>Why Refuted.</strong> The whole interval lies below the 5% bar (log 0.0488), so the rule set in advance says Refuted.
+  Forecasts did run high on average, by less than predicted: 64% of pairs over-forecast.</li>
+</ul>
+<p><strong>H2 Refuted.</strong></p>
+<ul>
+<li><strong>The hypothesis.</strong> The implied five-year zone-substation forecast (utilisation +5 × firm capacity +5) exceeds the
+  peak reported five years later by a median of at least 8%.</li>
+<li><strong>The result.</strong> The median is <strong>6.2%</strong> (4.4% to 7.5%; log 0.0600, interval 0.0429 to 0.0727) over 4,321 matched
+  pairs. 96.6% of substations were matched to the plan five years later.</li>
+<li><strong>Why Refuted.</strong> The interval's upper end lies below the 8% bar (log 0.0770). This is the narrowest call in the
+  study: a wider 98.5% interval (exploratory, D3) still ends at log 0.0754.</li>
+</ul>
+<p><strong>H3 Supported.</strong></p>
+<ul>
+<li><strong>The hypothesis.</strong> The over-forecast is at least 5 points larger at substations the distributor flagged as
+  capacity-constrained within five years.</li>
+<li><strong>The result.</strong> The median over-forecast is 10.8% at flagged substations and 5.2% at unflagged ones: a gap of
+  <strong>5.2 log points</strong> (95% interval 3.0 to 7.0).</li>
+<li><strong>Caution.</strong> The flag mostly marks substations whose own forecast exceeds their firm capacity. Some gap of this kind is
+  expected even if forecasts were merely noisy (regression to the mean); the study did not estimate how large. In
+  exploratory checks (D3) the gap is 4.7 points where firm capacity was unchanged, and 3.4 points (interval −2.0 to
+  6.9) where the distributor added no new substation (Figure 3, and <em>What this does and does not show</em>).</li>
+</ul>
+<p><strong>Exploratory: plans written in 2022-2025 overshot more</strong> (D3, after the results).</p>
+<ul>
+<li>At one to four years ahead, their median over-forecast was <strong>4.1% to 8.8%</strong>, against 0.7% to 2.1% for plans of
+  2013-2021 at the same horizons.</li>
+<li>For the same target year, the plans of 2022-2024 forecast higher than those of 2020-2021. The 2026 peak was over-forecast by 3.1% in the 2021
+  plan, but by 8.1%, 10.0% and 9.5% in the plans of 2022, 2023 and 2024.</li>
+<li>The network forecasts in every plan from 2022 to 2026, and the substation forecasts from 2022-2024, are frozen and
+  hashed, so they can be scored as each year's figures
+  arrive (S8).</li>
+</ul>
+<h2>In plain terms</h2>
+<p>New Zealand's 29 lines companies publish plans, usually every year, that forecast the highest load their networks
+will have to carry over the next few years. Those forecasts are part of the case for building new substations and lines.
+We found no published check of whether they come true.</p>
+<p>We took every plan from 2013 to 2021 and compared each forecast of the peak five years ahead with the peak the same
+company later reported. Before looking, we set two bars. Network-wide forecasts should prove at least 5% too high on
+average. Forecasts for individual substations, the local hubs that step voltage down for a town or suburb, should prove
+at least 8% too high.</p>
+<p>Forecasts did run high, but by less than that:
+- forecasts for whole networks were about 2.6% above what happened;
+- forecasts for substations were about 6.2% above what happened.</p>
+<p>Both are above zero by more than chance would explain, but below the bars, so the study counts both predictions as wrong. One effect also passed
+its bar: forecasts for substations the companies said would run out of spare capacity overshot about 5 points more than
+the rest. Part of that may be expected anyway: a forecast that happens to come out high is the one most likely to raise
+a capacity warning.</p>
+<p>One pattern we did not test for stands out. Plans written in 2022-2024 overshot the 2025 and 2026 peaks by about 7-10%. Plans written a year or two earlier had overshot
+the same peaks by 1-3%. We have locked in today's forecasts so the next five years can test this.</p>
+<p>This does not show that the companies forecast badly on purpose: the rules don't say whether a forecast should be a
+best guess or a cautious planning figure.</p>
+<h2>Data and definitions</h2>
+<p><strong>Source.</strong> The Commerce Commission's consolidated EDB information disclosure data, release of 1 September 2026
+(2,701,173 rows; sha256 in <code>results/raw_sha256.txt</code>).</p>
+<p><strong>Years.</strong> A disclosure year ends on 31 March. In a plan's forecast schedules, the "current year" is the disclosure
+year in which the plan was prepared [A3]. A forecast for "current year + h" from the plan of year v is scored against
+the value disclosed for year v + h.</p>
+<p><strong>Network level.</strong> The forecast is Schedule 12c(ii) "Maximum coincident system demand". The realised value is the
+same quantity in Schedule 9e(ii) [A1]. Both measure the network's coincident peak: GXP demand plus distributed
+generation at HV and above, in MW [A2].
+- Where a distributor reports several sub-networks, 9e's row for the whole network ("All") is used (D1.2).
+- A sanity check follows from the year alignment. At h = 0 the median over-forecast is exactly 0, and half of the
+  pairs are within 1% (median absolute log ratio 0.0099). A plan's current-year figure is usually the peak that has
+  already happened that winter.</p>
+<p><strong>Substation level.</strong> The forecast is utilisation +5 × firm capacity +5 from Schedule 12b(i) in plan year v [A6].
+The realised value is "Current Peak Load", the measured peak in the disclosure year [A5], at the same substation in
+the plan of year v + 5.
+- <strong>Target years 2025-2026.</strong> The 2024 targeted review renamed this field "Current peak load" and defined it as the
+  peak load "forecasted for the current year" [A4]. Excluding those two target years leaves H2 at 5.9% and H3 at
+  5.7 points (E1).
+- <strong>Matching.</strong> Substations were matched across plan years by normalised name within each distributor: 5,982 exact
+  and 335 fuzzy matches (token-set ratio ≥ 90, one-to-one). 221 substations were unmatched.
+- <strong>Exclusions.</strong> Pairs were dropped where firm capacity +5 was zero or missing (1,742 zero, 90 missing; these are
+  mostly single-transformer sites), where a value was missing or not positive (61), or where the forecast was more
+  than three times, or less than a third of, the outcome (103 entry errors, kept in S1).</p>
+<p><strong>Statistic.</strong> The pooled median of ln(forecast ÷ realised), reported as a percentage, e^r − 1. The 95% intervals come
+from a bootstrap that resamples whole distributors (2,000 resamples, seed 20261205).
+- <strong>Synthetic check</strong> (D1.4). With 29 clusters, the interval covered the true value in 93% of simulated worlds, so it
+  is slightly narrow.
+- <strong>Robustness of the verdicts.</strong> None changes with 98.5% intervals (E5): H1 upper end log 0.0449, H2 upper 0.0754,
+  H3 lower 0.0205.</p>
+<h2>Key results</h2>
+<p><strong>Table 1. Confirmatory results (plans of 2013-2021, five years ahead).</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>Pairs (distributors)</th>
+<th>Median over-forecast</th>
+<th>95% interval</th>
+<th>Bar</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>H1 network peak</td>
+<td>256 (29)</td>
+<td>2.6%</td>
+<td>1.0% to 4.0%</td>
+<td>≥ 5%</td>
+<td>Refuted</td>
+</tr>
+<tr>
+<td>H2 zone-substation peak</td>
+<td>4,321 (28)</td>
+<td>6.2%</td>
+<td>4.4% to 7.5%</td>
+<td>≥ 8%</td>
+<td>Refuted</td>
+</tr>
+<tr>
+<td>H3 flagged minus unflagged substations</td>
+<td>793 vs 3,521 (28)</td>
+<td>5.2 points</td>
+<td>3.0 to 7.0</td>
+<td>≥ 5 points</td>
+<td>Supported</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Magnitude beside pattern (S9).</strong>
+- <strong>Network.</strong> The typical miss in either direction is 5.2% (median absolute log ratio), and 30% of pairs miss by
+  more than 10%.
+- <strong>Substations.</strong> The typical miss is 12.2%, and 56% of pairs miss by more than 10%.</p>
+<p>So a single substation forecast is a rough guide at best. The bias in the medians is small next to the scatter around
+them.</p>
+<p><strong>Table 2. Secondary analyses (preregistered).</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>Median over-forecast</th>
+<th>95% interval</th>
+<th>Pairs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S1 H2 including entry errors</td>
+<td>5.9%</td>
+<td>4.3% to 7.1%</td>
+<td>4,424</td>
+</tr>
+<tr>
+<td>S2 network, 1 year ahead</td>
+<td>1.4%</td>
+<td>0.6% to 2.3%</td>
+<td>372</td>
+</tr>
+<tr>
+<td>S2 network, 2 years ahead</td>
+<td>2.7%</td>
+<td>1.5% to 3.8%</td>
+<td>342</td>
+</tr>
+<tr>
+<td>S2 network, 3 years ahead</td>
+<td>2.4%</td>
+<td>1.4% to 3.9%</td>
+<td>314</td>
+</tr>
+<tr>
+<td>S2 network, 4 years ahead</td>
+<td>2.0%</td>
+<td>0.7% to 3.9%</td>
+<td>285</td>
+</tr>
+<tr>
+<td>S3 H1 without target years 2020-2021</td>
+<td>2.7%</td>
+<td>1.3% to 4.6%</td>
+<td>198</td>
+</tr>
+<tr>
+<td>S5 H1 intercept after winter heating-degree-day adjustment</td>
+<td>2.9%</td>
+<td>1.5% to 5.2%</td>
+<td>238</td>
+</tr>
+<tr>
+<td>S6 H2 where firm capacity +5 equals current firm capacity</td>
+<td>5.6%</td>
+<td>4.2% to 7.1%</td>
+<td>3,502</td>
+</tr>
+<tr>
+<td>S7 H2 without distributor windows that gained a new substation</td>
+<td>5.7%</td>
+<td>3.8% to 8.1%</td>
+<td>1,047</td>
+</tr>
+</tbody>
+</table></div>
+<p>Notes on the secondaries:
+- <strong>S2 (horizon).</strong> The bias appears by two years ahead and grows little after that (Figure 1).
+- <strong>S3 (plan year).</strong> At five years ahead, the median by plan year ranges from −1.1% (2017) to 3.6% (2019); 8 of the
+  9 plan years are positive.
+- <strong>S4 (distributors).</strong>
+    - 20 distributors over-forecast on median and 9 under-forecast (sign test p = 0.06; Figure 2).
+    - The largest medians run from Counties Energy (+15.9%) to Scanpower (−14.6%). Each rests on at most nine pairs.
+- <strong>S5 (weather).</strong> Colder winters did not detectably lower the ratio: 0.6 log points per 100 heating degree days,
+  interval −1.0 to 4.7. The adjustment leaves the bias where it was.
+- <strong>S6 (capacity).</strong> The definition of utilisation +5 does not say whether its denominator is current or future firm
+  capacity [A6]. Where the two are equal, the result barely moves.</p>
+<p><strong>Exploratory checks (D3, after the results; no verdict depends on them).</strong></p>
+<ul>
+<li><strong>E3, the H3 gap and forecast utilisation (Figure 3).</strong><ul>
+<li>The over-forecast rises steadily with the forecast's own utilisation: −0.6% where the forecast was under half of
+firm capacity, 12.8% where it was over 120%.</li>
+<li>Within substations forecast at or above 100% of firm capacity, flagged and unflagged substations differ by only
+2.1 points (−3.6 to 9.2).</li>
+<li>Below 100%, they differ by 4.7 points (1.7 to 8.0).</li>
+</ul>
+</li>
+<li><strong>E2, H3 where load transfers are less likely.</strong><ul>
+<li>Where firm capacity stayed the same, the gap is 4.7 points (1.5 to 7.4).</li>
+<li>In distributor windows with no new substation, it is 3.4 points (−2.0 to 6.9), from only 191 flagged pairs.</li>
+</ul>
+</li>
+<li><strong>E4 and E7, recent plans (Figures 1 and 4).</strong></li>
+</ul>
+<p><strong>Table 3. Network over-forecast by plan era (E4).</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Years ahead</th>
+<th>Plans 2013-2021</th>
+<th>Plans 2022-2025 (pairs)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>0.7% (−0.2% to 1.4%)</td>
+<td>4.1% (2.3% to 6.1%) (115)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>2.1% (0.2% to 3.2%)</td>
+<td>7.4% (4.5% to 9.4%) (86)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>1.7% (0.0% to 3.0%)</td>
+<td>8.8% (3.8% to 11.7%) (58)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>1.5% (0.2% to 3.6%)</td>
+<td>8.1% (4.1% to 11.9%) (29)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Holding the target year fixed (E7) rules out a single cold or warm year as the explanation:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Plan year</th>
+<th>2021</th>
+<th>2022</th>
+<th>2023</th>
+<th>2024</th>
+<th>2025</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Over-forecast of the 2025 peak</td>
+<td>0.9%</td>
+<td>7.0%</td>
+<td>9.4%</td>
+<td>6.7%</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Over-forecast of the 2026 peak</td>
+<td>3.1%</td>
+<td>8.1%</td>
+<td>10.0%</td>
+<td>9.5%</td>
+<td>4.1%</td>
+</tr>
+</tbody>
+</table></div>
+<h2>What this does and does not show</h2>
+<ul>
+<li><strong>Over-forecast is not the same as error.</strong><ul>
+<li>Directors certify that the forecasts rest on "objective and reasonable assumptions" [A8].</li>
+<li>Plans must say how far uncertain large projects are built into the forecasts [A7].</li>
+<li>The determination does not say whether a forecast is an expected value or a prudent planning figure [A8].</li>
+<li>A planner who deliberately plans for a cold winter or a large new connection would produce exactly this pattern,
+so the excess may be by design.</li>
+</ul>
+</li>
+<li><strong>The H3 gap is mostly mechanical, or at least cannot be told apart from mechanics.</strong><ul>
+<li>Substations are flagged largely because their forecast exceeds firm capacity. Any forecast that came out high by
+chance is more likely to be flagged and then to fall back (Figure 3).</li>
+<li>A flagged substation is also where a distributor is most likely to shift load to a neighbour or a new site. Either
+way the realised peak falls without the forecast having been wrong about local demand.</li>
+<li>The gap narrows where those routes are less likely (E2, E3).</li>
+<li>The study cannot separate selection, intervention and deliberate inflation.</li>
+</ul>
+</li>
+<li><strong>The recent-plan overshoot is descriptive.</strong><ul>
+<li>It rests on target years 2023-2026 and on few pairs at three and four years ahead.</li>
+<li>Its cause is not identified: electrification assumptions, delayed large connections or an economic slowdown that
+plans of 2022-2024 did not foresee would all fit.</li>
+<li>The frozen forecasts (S8) let the next five years test it.</li>
+</ul>
+</li>
+<li><strong>The substation results describe substations with firm capacity.</strong> About 29% of matched pairs were single-
+  transformer sites with no firm capacity +5. They were excluded, because the implied forecast is undefined there.</li>
+<li><strong>Realised values are the distributors' own disclosures, which this study cannot audit.</strong><ul>
+<li>One value looks odd: Buller Electricity reports 7.66 MW for 2026, against 9.7-11.5 MW in every earlier year.</li>
+<li>It enters H1 once and cannot move a median of 256 pairs by more than one rank.</li>
+</ul>
+</li>
+<li><strong>Two distributors have no weather centroid,</strong> so S5 covers 27 of 29. Scanpower has no usable substation pairs.</li>
+</ul>
+<h2>Deviations (full list in <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/energy-movement-edb-peak-forecast-calibration/deviations.md">deviations.md</a>)</h2>
+<ul>
+<li><strong>D1, before any value was read.</strong><ul>
+<li>The boundary-change flag uses year-on-year jumps in delivered energy, because no total-ICP field exists. It
+flagged no pair.</li>
+<li>9e's whole-network row is used.</li>
+<li>The prospective freeze covers 12b only to 2024, because the 2025-26 fields have no utilisation +5.</li>
+<li>Records the synthetic coverage check.</li>
+</ul>
+</li>
+<li><strong>D2, code fixes.</strong><ul>
+<li>A DuckDB alias error crashed the build before any output was written.</li>
+<li>A pyarrow mask error in the gate script was fixed after the results.</li>
+</ul>
+</li>
+<li><strong>D3, after the results.</strong> The exploratory checks E1-E7 above, all labelled as such. E7 was added after E4 was
+  seen.</li>
+</ul>
+<h2>Gates</h2>
+<ul>
+<li><strong>G1, preregistration.</strong><ul>
+<li><code>plan.md</code> was committed at 643e4e2c, before any demand value was read.</li>
+<li>The code, the synthetic check and the expected ranges were committed at 57b2e323, before the code ran.</li>
+<li>Only field names, row counts, year ranges, EDB names and the constraint vocabulary had been seen.</li>
+</ul>
+</li>
+<li><strong>G2, coverage.</strong> <code>results/tables/coverage.json</code> accounts for every stage, including each drop reason.</li>
+<li><strong>G3, plausibility.</strong> <code>results/plausibility.md</code> holds:<ul>
+<li>the expected ranges, written before the run;</li>
+<li>the observed values, with two exceedances explained;</li>
+<li>six hand traces re-read from the raw parquet with a different reader, all exact;</li>
+<li>invariants.</li>
+</ul>
+</li>
+<li><strong>G4, error audit.</strong><ul>
+<li>No classifier is involved.</li>
+<li>The 335 fuzzy substation matches are listed with both names in <code>results/tables/fuzzy_matches.csv</code> for review.</li>
+</ul>
+</li>
+<li><strong>G5, overclaim check.</strong> <code>review/overclaim_check.md</code>.</li>
+<li><strong>G6, attributions.</strong> <code>results/attribution_ledger.csv</code>: 10 claims, checked against the determinations and the
+  datasets; quotes are kept in the git-ignored <code>data/attribution_quotes/</code>.</li>
+<li><strong>G7, blind labelling.</strong> Not applicable: nothing was labelled.</li>
+</ul>
+<h2>How to reproduce</h2>
+<pre><code>cd research-lab/runs/energy-movement-edb-peak-forecast-calibration
+uv venv venv &amp;&amp; VIRTUAL_ENV=$PWD/venv uv pip install -r code/requirements.txt
+# data/raw/: EDB_ID_Full.parquet (EDB_ID_Full_2026-09-01 from the Commission's &quot;information disclosed by electricity
+#   distributors&quot; page; file names change with each release) and zone_substations_2026.gpkg; check results/raw_sha256.txt
+venv/bin/python -I code/synthetic_checks.py
+venv/bin/python -I code/build_pairs.py      # pairs, coverage, fuzzy-match list, prospective freeze
+venv/bin/python -I code/weather.py          # S5 centroids and winter HDD (Open-Meteo, 27 requests)
+venv/bin/python -I code/analyse.py          # H1-H3, S1-S9 -&gt; results/tables/analysis.json
+venv/bin/python -I code/gates.py            # G2 coverage, G3 hand traces and invariants
+venv/bin/python -I code/explore_checks.py   # E1-E7 (exploratory)
+venv/bin/python -I code/figures.py &amp;&amp; python3 -I code/numbers.py
+venv/bin/python -I code/build_report_html.py
+</code></pre>
+<p><strong>Scoring the frozen forecasts.</strong> <code>results/tables/prospective_frozen.csv</code> holds 3,096 rows, sha256
+<code>dcf43ff4…e34e59c</code>; the full hash is in <code>prospective_seal.json</code>. It covers:
+- every 12c forecast from plans of 2022-2026;
+- the implied five-year substation forecasts from plans of 2022-2024.</p>
+<p>Each forecast can be scored against the 9e and 12b values disclosed for its target year, to 2031.</p>
+<h2>References</h2>
+<ul>
+<li>[A1] Commerce Commission. EDB information disclosure data, consolidated, release of 1 September 2026.
+  https://www.comcom.govt.nz/assets/file/0035/366299/EDB_ID_Full_2026-09-01.parquet</li>
+<li>[A2]-[A4], [A7], [A8] Commerce Commission. Electricity Distribution Information Disclosure Determination 2012,
+  consolidated 13 August 2026: definitions of maximum coincident system demand, current year, current peak load and
+  peak load; Attachment A clause 11.8.2; Schedule 17 director certificate.
+  https://www.comcom.govt.nz/assets/Uploads/Electricity-Distribution-Information-Disclosure-Determination-2012-consolidated-13-August-2026.pdf</li>
+<li>[A5], [A6] Commerce Commission. Electricity Distribution Information Disclosure Determination 2012, consolidated
+  9 December 2021: definitions of Current Peak Load, Installed Firm Capacity +5 years and Utilisation of Installed Firm
+  Capacity +5yrs %.
+  https://www.comcom.govt.nz/assets/pdf_file/0024/272931/Electricity-Distribution-Information-Disclosure-Determination-2012-Consolidated-version-9-December-2021.pdf</li>
+<li>[A9] Commerce Commission. EDB zone-substation geospatial layer, 2026.
+  https://www.comcom.govt.nz/assets/EDB_ID_zone_substations_geospatial_2026.09.1.gpkg</li>
+<li>[A10] Open-Meteo historical weather API (ERA5 reanalysis). https://archive-api.open-meteo.com/v1/archive</li>
+</ul>
+<figure><a href="results/figures/fig1_horizon_profile.png"><img src="results/figures/fig1_horizon_profile.png" alt="Figure 1"></a><figcaption>Figure 1. How far network peak-demand forecasts overshot, by years ahead. Each point is the median, over all
+distributors and plan years, of forecast maximum coincident system demand (Schedule 12c) divided by the demand later
+disclosed as realised (Schedule 9e), shown as a percentage over (positive) or under (negative). Bars are 95%
+intervals from a bootstrap that resamples distributors. Blue: plans of 2013-2021 (at five years ahead this is H1, 256
+pairs from 29 distributors). Orange: plans of 2022-2025, scored only where the target year has been disclosed (to
+2026); these are exploratory, cover target years 2023-2026 only, and include few pairs at three and four years ahead
+(58 and 29). Dashed line: the 5% bar H1 set. Source: Commerce Commission EDB information disclosure data.</figcaption></figure>
+<p><em>Figure 1. How far network peak-demand forecasts overshot, by years ahead. Medians over distributors and plan years,
+with 95% intervals from a bootstrap that resamples distributors. Blue: plans of 2013-2021; orange: plans of 2022-2025
+(exploratory, target years 2023-2026 only). Dashed line: the 5% bar for H1.</em></p>
+<figure><a href="results/figures/fig2_per_edb.png"><img src="results/figures/fig2_per_edb.png" alt="Figure 2"></a><figcaption>Figure 2. Each distributor&#x27;s median over-forecast of its network peak, five years ahead, across its plans of 2013-2021
+(up to 9 per distributor). Orange bars: forecasts above what happened; blue: below. 20 distributors
+over-forecast on median and 9 under-forecast (two-sided sign test p = 0.06).
+Dotted line: the pooled median of all 256 pairs. Each distributor has only a handful of pairs, so single values are
+noisy. Source: Commerce Commission EDB information disclosure data (Schedules 12c and 9e).</figcaption></figure>
+<p><em>Figure 2. Each distributor's median over-forecast of its network peak five years ahead, plans of 2013-2021. 20
+over-forecast and 9 under-forecast (sign test p = 0.06).</em></p>
+<figure><a href="results/figures/fig3_util5_band.png"><img src="results/figures/fig3_util5_band.png" alt="Figure 3"></a><figcaption>Figure 3. Zone-substation forecasts overshot more where the forecast itself was higher. Bars: median over-forecast of
+the implied five-year peak (utilisation +5 × firm capacity +5, plans of 2013-2021) against the peak reported five years
+later, grouped by the forecast utilisation. Under each bar: the number of substation pairs and the share the distributor
+flagged as capacity-constrained within five years. The constraint flag sits mostly in the two right-hand bands, which is
+why the H3 gap between flagged and unflagged substations is expected even if every forecast were equally noisy
+(regression to the mean). Exploratory (D3). Source: Commerce Commission EDB information disclosure data (Schedule 12b).</figcaption></figure>
+<p><em>Figure 3. Substation over-forecast by forecast utilisation +5, with the share of substations flagged as constrained
+under each bar. Exploratory (D3).</em></p>
+<figure><a href="results/figures/fig4_same_target.png"><img src="results/figures/fig4_same_target.png" alt="Figure 4"></a><figcaption>Figure 4. The same year&#x27;s peak, as forecast by successive plans. Each line follows one target year (disclosure years
+2024, 2025 and 2026); each point is the median over-forecast across about 29 distributors made by the plan of the year
+on the horizontal axis (one to five years earlier). Plans written in 2022-2024 overshot the 2025 and 2026 peaks by
+about 7-10%, while plans written in 2020-2021 overshot the same peaks by 1-3%: the later plans raised their forecasts
+and the higher forecasts did not materialise by 2026. Exploratory (D3); three target years only. Source: Commerce
+Commission EDB information disclosure data (Schedules 12c and 9e).</figcaption></figure>
+<p><em>Figure 4. The same year's peak, as forecast by successive plans. Exploratory (D3).</em></p>
+</main>
+<footer>Produced by an AI-agent research workflow (scouting, preregistration, pipeline, calibration, independent review) on one
+A100 machine. Data: the open public sources named in the preregistration. Every departure from the preregistration is recorded in the
+<a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/energy-movement-edb-peak-forecast-calibration/deviations.md">deviations log</a>.</footer>
+</div>
+</body>
+</html>

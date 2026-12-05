@@ -1,0 +1,78 @@
+{
+ "9e realised max demand EDB-years": {
+  "attempted": 406,
+  "ok": 406,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ },
+ "H1 network pairs (h = 5, vintages 2013-2021)": {
+  "attempted": 259,
+  "ok": 256,
+  "fallback": 0,
+  "dropped": 3,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "missing or non-positive value": 3
+  }
+ },
+ "all realised network pairs (h = 0-5)": {
+  "attempted": 1985,
+  "ok": 1970,
+  "fallback": 0,
+  "dropped": 15,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "missing or non-positive value": 15
+  }
+ },
+ "12b substation field rows (first kept if duplicated)": {
+  "attempted": 45100,
+  "ok": 45100,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ },
+ "12b substations, vintages 2013-2021 -> matched in v+5": {
+  "attempted": 6539,
+  "ok": 6317,
+  "fallback": 0,
+  "dropped": 222,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "unmatched": 221,
+   "no target vintage for EDB": 1
+  }
+ },
+ "H2 substation pairs (matched)": {
+  "attempted": 6317,
+  "ok": 4321,
+  "fallback": 0,
+  "dropped": 1996,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "firm capacity +5 = 0 or missing": 1832,
+   "entry error (|r| > ln 3)": 103,
+   "missing or non-positive value": 61
+  }
+ },
+ "S5 EDBs with a weather centroid": {
+  "attempted": 29,
+  "ok": 27,
+  "fallback": 0,
+  "dropped": 2,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "EDB name not in the 2026 geospatial layer": 2
+  }
+ }
+}

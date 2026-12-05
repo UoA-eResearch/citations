@@ -92,7 +92,7 @@ cov["all realised network pairs (h = 0-5)"] = dict(
     drop_reasons={k: int(v) for k, v in allh.loc[allh["status"] != "ok", "status"].value_counts().items()})
 
 # ---------------- substation level ------------------------------------------------------------------------------------
-sb = con.execute("""SELECT edb, CAST(disc_yr AS INT) v, sub_category name, description, value, text_input FROM d
+sb = con.execute("""SELECT edb, CAST(disc_yr AS INT) AS v, sub_category AS name, description, value, text_input FROM d
   WHERE schedule ILIKE 'SCHEDULE 12b%' AND section ILIKE '12b(i)%' AND category = 'Existing Zone Substation'
     AND description IN ('Utilisation of Installed Firm Capacity +5 years %', 'Installed Firm Capacity +5 years (MVA)',
       'Installed Firm Capacity (MVA)', 'Installed Firm Capacity Constraint +5 years (cause)', 'Current Peak Load (MVA)',
