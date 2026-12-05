@@ -214,8 +214,8 @@ Notes on the collectors:
 ## 7. State on 2026-12-05
 
 - **149 leads.** 85 have reports, with verdicts: 39 Inconclusive, 27 Refuted, 15 Supported, 2 Unsupported and 2
-  Pending (the City Rail Link test and the meta-study paper). 9 were skipped. Three drafts await review, 1 study is
-  in progress and 1 is collecting data. 50 have not been started, 45 of them within reach.
+  Pending (the City Rail Link test and the meta-study paper). 9 were skipped. Six drafts await review, 1 study is
+  collecting data, and the next lead is starting. 48 have not been started, 43 of them within reach.
 - **leads.json schema.** Every lead has:
   - `id`, `title`, `domain`, `hypothesis`, `gap`;
   - `value_score`, `cost_score` and their rationales, `est_wall_time`, `est_data_gb`;
@@ -225,20 +225,32 @@ Notes on the collectors:
   Optional fields: `status`, `report_url`, `headline`, `verdict_tag`, `verdict_note`, `local_relevance`,
   `needs_engagement`, `time_sensitive`, `critic_note`, `scout_*`. A lead with no `status` has not been started.
   Skipped leads carry a `skipped · …` status.
-- **Review queue (REVIEW_QUEUE.md), one Fable run per 5 h:**
-  - `future-health-bowel-screening-colonoscopy-crowd-out`: review not before 2026-12-05 16:51, confirmation about
-    02:51 on 12-06, then publish.
-  - `energy-movement-hydro-inflow-stationarity-backtest`: review not before 21:51 on 12-05, confirmation about 07:51
-    on 12-06.
-  - `trust-plos-reviewer-verdicts-predict-amendments`: review not before 12:51 on 12-06, confirmation about 17:51.
-  - All three must be published before the VM ends on 2026-12-09. Their data (`runs/*/data`) live only on the VM.
+- **Review queue (REVIEW_QUEUE.md), one Fable run per 5 h.** Planned slots, NZ time:
+
+  | Study | Review | Confirmation |
+  |---|---|---|
+  | `future-health-bowel-screening-colonoscopy-crowd-out` | 12-05 16:51 | 12-06 02:51 |
+  | `energy-movement-hydro-inflow-stationarity-backtest` | 12-05 21:51 | 12-06 07:51 |
+  | `trust-plos-reviewer-verdicts-predict-amendments` | 12-06 12:51 | 12-06 17:51 |
+  | `future-health-nz-device-recall-reliance-lag` | 12-06 22:51 | 12-07 03:51 |
+  | `energy-movement-methanex-gas-circuit-breaker` | 12-07 08:51 | 12-07 13:51 |
+  | `energy-movement-edb-peak-forecast-calibration` | 12-07 18:51 | 12-07 23:51 |
+
+  - Publish each study after its confirmation.
+  - All six must be published before the VM ends on 2026-12-09, because their data (`runs/*/data`) live only on the
+    VM.
+  - The device study adds H4 (scored after 2028-05-01) to section 6 when published.
+  - The EDB study's frozen forecasts (`prospective_frozen.csv`, S8) can be scored each August from 2027 to 2031.
 - **Published 2026-12-05: the PyPSA specification curve** (H1 Refuted: 2 of 5 conclusions hold across 30 weather ×
   cost cells). The solved networks were never archived and will go with the VM; the report records how to rebuild
   them.
-- **In progress: `future-health-nz-device-recall-reliance-lag`.** How long after Australia's TGA or the US FDA does
-  Medsafe list the same device recall? Raw collection only so far (Medsafe detail pages, TGA monthly exports via
-  Playwright, openFDA, Health Canada). Nothing linked, no lag computed; `plan.md` comes before any linkage. The raw
-  data are git-ignored and VM-only: if the VM is gone, re-run the collectors in `code/`.
+- **Drafted 2026-12-05 and queued:**
+  - **Methanex gas circuit-breaker.** H1 Refuted: 6.6 PJ released in Jul-Oct 2024, against a 7 PJ bar.
+  - **EDB peak-forecast calibration.**
+    - H1 Refuted: network forecasts ran 2.6% high, against a 5% bar.
+    - H2 Refuted: substation forecasts ran 6.2% high, against an 8% bar.
+    - H3 Supported.
+    - Exploratory: plans of 2022-2024 overshot the 2025-26 peaks by 7-10%.
 - **Other work on this machine** (iLand GPU fork, EDF-DNN) is in separate repositories; it doesn't belong here.
 
 ## 8. Choosing the next lead
@@ -251,12 +263,12 @@ Among leads with no `status` and `feasibility` other than `out_of_reach`:
 3. Exception: a lead with a deadline (`time_sensitive`) or one that needs hardware about to disappear can jump the
    queue; say why.
 
-Check novelty before preregistering. On 2026-12-05 the top of the queue was:
-- `energy-movement-methanex-gas-circuit-breaker` (+3)
-- `energy-movement-edb-peak-forecast-calibration` (+3)
-- `future-health-waitlist-validation-sweeps` (+3)
+Check novelty before preregistering. Late on 2026-12-05 the top of the queue was:
+- `future-health-waitlist-validation-sweeps` (+3), started next
 - `blue-pacific-crw-bleaching-outlook-vs-persistence` (+2)
 - `frontier-xrd-domain-randomised-sim2real` (+2)
+- `energy-movement-rooftop-solar-equity-cost-shift` (+2)
+- `ancestral-maori-placename-orthography-propagation` (+2)
 
 Cost scores were calibrated to the VM in section 9. Re-score them if the hardware changes.
 
