@@ -1,0 +1,53 @@
+{
+ "panel_rows": 34125,
+ "weeks": 975,
+ "event_rate": 0.14332600732600734,
+ "train_rows": 26355,
+ "histories": 400,
+ "years_per_history": 7,
+ "bootstrap_reps": 999,
+ "pairs": {
+  "A1_baseline_vs_climatology": {
+   "population_bss": 0.22511061991696457,
+   "by_block": {
+    "13": {
+     "coverage": 0.89,
+     "truth_above_upper": 0.06,
+     "truth_below_lower": 0.05
+    },
+    "26": {
+     "coverage": 0.885,
+     "truth_above_upper": 0.0625,
+     "truth_below_lower": 0.0525
+    },
+    "52": {
+     "coverage": 0.875,
+     "truth_above_upper": 0.07,
+     "truth_below_lower": 0.055
+    }
+   }
+  },
+  "A0_climatology_plus_noise_vs_climatology": {
+   "population_bss": -0.0036991895355154014,
+   "by_block": {
+    "13": {
+     "coverage": 0.7475,
+     "truth_above_upper": 0.15,
+     "truth_below_lower": 0.1025
+    },
+    "26": {
+     "coverage": 0.8125,
+     "truth_above_upper": 0.1275,
+     "truth_below_lower": 0.06
+    },
+    "52": {
+     "coverage": 0.7975,
+     "truth_above_upper": 0.15,
+     "truth_below_lower": 0.0525
+    }
+   }
+  }
+ },
+ "chosen_block": 26,
+ "rule_applied": "no block reached 93% in both pairs; highest minimum coverage"
+}
