@@ -183,8 +183,14 @@ def main(mode="retrospective"):
         rows.append(rec)
     keys = list(rows[0].keys() | set().union(*[x.keys() for x in rows]))
     order = [k for k in rows[0]] + [k for k in keys if k not in rows[0]]
-    with open(TAB / "name_states.csv", "w", newline="", encoding="utf-8") as fh:
+    # mapper user names and changeset ids identify individuals: kept in data/ (git-ignored), never in results/ (D5)
+    with open(RUN / "data" / "name_states_full.csv", "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=order)
+        w.writeheader()
+        w.writerows(rows)
+    pub = [k for k in order if k not in ("exact_users", "exact_changesets")]
+    with open(TAB / "name_states.csv", "w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=pub, extrasaction="ignore")
         w.writeheader()
         w.writerows(rows)
 

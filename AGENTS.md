@@ -351,6 +351,9 @@ Cost scores were calibrated to the VM in section 9. Re-score them if the hardwar
 - **Every waiter needs a timeout,** and every long run needs a completion monitor. Finished results sat idle for 13 h
   twice because no monitor was set.
 - Background only the single `nohup` command, never a whole `cd && … &` chain.
+- **Stop a multiprocessing job by its workers first.** Killing only a `Pool` parent leaves its workers running as
+  orphans (parent 1) that keep burning CPU; on 2026-12-06 eight ran unnoticed for an hour. List them with
+  `ps --ppid PID` before killing the parent, or kill the process group.
 
 **Shell**
 - `grep` may be a shell function (ugrep) with different syntax: use `grep -E` or `/usr/bin/grep`.

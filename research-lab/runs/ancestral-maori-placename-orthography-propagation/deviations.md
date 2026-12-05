@@ -52,3 +52,10 @@ had no identifier match beyond 50 km after D3, so its matches are unchanged. The
 (first version kept as `data/cohort_matches_v1.csv`). The blind cohort audit sample (150 matches, seed 20261207) was
 redrawn from the corrected file before any labeller saw it. The history pull, already running on the first file,
 fetches two extra elements that the analysis ignores.
+
+## D5 (2026-12-06 09:28 NZDT, before the deciding run)
+
+`name_states.csv` would have carried the OSM user names and changeset ids of the edits that made a name exact. They
+identify individual mappers, and the lab keeps no individual-level personal data in the repository. They now go to
+`data/name_states_full.csv` (git-ignored, used only to compute S6's counts); the committed table omits both
+columns. S6 reports counts only (names, changesets, distinct mappers, the largest single changeset's share).
