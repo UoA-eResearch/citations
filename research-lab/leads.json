@@ -9947,7 +9947,7 @@
    "plain_summary": "New Zealand does not approve medical devices before they are sold, so it relies on overseas regulators to spot problems. This study links every New Zealand device recall since 2012 to Australian, US and Canadian recall records. It measures how often New Zealand follows overseas warnings and how long it takes, then tests that for a year going forward.",
    "critic_note": "Searched for any NZ-vs-TGA/FDA device recall timing analysis. Found only Medsafe's recall code and database pages (ORD public since 1 Jul 2012, weekly updates with a two-day lag, Medsafe agrees the notice text); no linkage study, so the gap holds. Timely given the Medical Products Bill's reliance design. Risks: TGA DRAC needs a playwright scrape behind a disclaimer; trans-Tasman sponsors probably file on the same day, so the informative contrast is FDA and Health Canada vs Australasia; and Pharmac brand-level listing gives only an upper bound on coverage gaps. Related to future-health-nz-medicine-access-lag (regulatory timing) but a different object (devices, recalls), so not a duplicate. Value 6 and cost 3 confirmed.",
    "scout_round": 3,
-   "status": "deep dive · in progress (raw collection and scoping, 2026-12-05)"
+   "status": "deep dive · pre-review draft, awaiting independent review"
   },
   {
    "id": "future-health-bowel-screening-colonoscopy-crowd-out",

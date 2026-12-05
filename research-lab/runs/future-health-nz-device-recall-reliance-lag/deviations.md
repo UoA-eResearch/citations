@@ -96,3 +96,26 @@ All of these were made on pilot NZ actions (2012-07-01 to 2015-12-31) and are fr
   rule-only is the check.
 - **Labeller independence.** Both labellers are the same model with the same brief, so their agreement overstates
   independent confirmation.
+
+## D4 — exploratory checks added after the results (2026-12-05 13:55 NZDT; AFTER the H1-H3 results; none changes a verdict)
+
+1. **Link precision by date gap** (`results/tables/g7_precision_by_gap.json`).
+   - In the 160 G7-sampled links, links whose own NZ and overseas dates are more than 90 days apart were correct 18
+     times in 35 (51%). Links within 90 days were correct 115 times in 125 (92%).
+   - LLM links where NZ came first were correct 14 times in 30.
+   - The H1 share over 90 days (17.1%) therefore includes many false links. Rule links alone (S6) give 8.2%, and the
+     ±180-day block gives 8.1%.
+   - This was not planned. It is reported as exploratory, and the preregistered H1 statistics are unchanged.
+2. **Hand traces** (`code/hand_trace.py`): three seeded linked actions were re-derived from the raw HTML, Excel and
+   JSON without the parser. All three lags match. In one trace, a second link (a sister software product) looks
+   like a sibling recall, but it does not set the earliest date.
+3. **A rough precision-adjusted H2 share** (exploratory, post-result).
+   - 1,974 linked NZ actions have at least one rule link, and 617 have only LLM links.
+   - Weighting them by the G7 precision of their stratum (0.9625 and 0.70) gives about 2,332 actions (77.9%) with a
+     true link. This assumes per-action precision equals per-pair precision, which understates actions with
+     several LLM links.
+   - Rule links alone give 65.9%. H2's preregistered rule counts every link as true, so H2 "Supported" leans on
+     the LLM links. The report says so.
+4. **Descriptive shares against TGA alone**, computed while checking a report sentence (G5). Of 2,393 TGA-linked
+   actions, 15.0% start on the same day, 33.1% within ±1 day, 40.6% within ±2 days and 65.0% within ±7 days. A draft
+   sentence saying "usually within a day or two" was rewritten to "two in three within a week".

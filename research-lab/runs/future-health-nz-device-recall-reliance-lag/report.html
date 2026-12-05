@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When New Zealand Hears About Device Recalls</title>
+<meta name="description" content="New Zealand requires no pre-market approval for medical devices, so its public record of device safety problems is Medsafe&#x27;s online recalls database. This study linked every Medsafe device recall action from 2016 to 2025 (2,994) to recall records of Australia&#x27;s Therapeutic Goods Administration">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>%E2%97%8E</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root {
+  --ground: #fbfbf9; --surface: #ffffff; --ink: #141413; --ink-2: #4f4e4a; --muted: #85847e;
+  --rule: #e4e3dd; --accent: #2a78d6; --accent-ink: #1c5cab; --observed: #d95926; --tile: #f3f2ee;
+  --code-bg: #f1f0eb; --shadow: 0 1px 2px rgba(20,20,19,.05);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ground: #121312; --surface: #1a1b1a; --ink: #ecebe6; --ink-2: #bcbbb3; --muted: #8a8983;
+    --rule: #2c2d2b; --accent: #5598e7; --accent-ink: #86b6ef; --observed: #eb6834; --tile: #1f201f;
+    --code-bg: #232422; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --ground: #121312; --surface: #1a1b1a; --ink: #ecebe6; --ink-2: #bcbbb3; --muted: #8a8983;
+  --rule: #2c2d2b; --accent: #5598e7; --accent-ink: #86b6ef; --observed: #eb6834; --tile: #1f201f;
+  --code-bg: #232422; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--ground); color: var(--ink);
+  font: 17px/1.62 "IBM Plex Serif", Georgia, "Times New Roman", serif; }
+.page { max-width: 1040px; margin: 0 auto; padding: 40px 24px 96px; }
+header.masthead { max-width: 760px; margin: 0 auto 28px; }
+.eyebrow { font: 600 12px/1.4 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: .09em; text-transform: uppercase;
+  color: var(--accent-ink); margin-bottom: 10px; }
+h1 { font: 700 38px/1.15 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: -.02em; margin: 0 0 10px; text-wrap: balance; }
+.subtitle { font-style: italic; color: var(--ink-2); margin: 0 0 16px; font-size: 18px; }
+.meta { font: 13px/1.6 "IBM Plex Sans", system-ui, sans-serif; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.meta a { color: var(--accent-ink); text-decoration: none; } .meta a:hover { text-decoration: underline; }
+.tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 26px auto 34px; max-width: 880px; }
+@media (max-width: 720px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 440px) { .tiles { grid-template-columns: 1fr; } }
+.tile { background: var(--tile); border-radius: 10px; padding: 14px 16px; }
+.tile-label { font: 600 12.5px/1.3 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: .01em; color: var(--muted); }
+.tile-value { font: 600 26px/1.25 "IBM Plex Sans", system-ui, sans-serif; margin: 6px 0 4px; letter-spacing: -.01em; }
+.tile-value.text { font-size: 20px; line-height: 1.3; padding-top: 3px; }
+.tile-note { font: 12.5px/1.4 "IBM Plex Sans", system-ui, sans-serif; color: var(--ink-2); }
+main > * { max-width: 760px; margin-left: auto; margin-right: auto; }
+main h2 { font: 650 24px/1.25 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: -.01em; margin: 44px auto 10px;
+  padding-top: 18px; border-top: 1px solid var(--rule); text-wrap: balance; }
+main h3 { font: 600 18.5px/1.3 "IBM Plex Sans", system-ui, sans-serif; margin: 30px auto 6px; text-wrap: balance; }
+main p, main li { color: var(--ink); }
+main p { margin-top: 0; margin-bottom: 14px; }
+main strong { font-weight: 600; }
+main a { color: var(--accent-ink); }
+main code { font: 14px "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace; background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }
+main pre { background: var(--code-bg); padding: 14px 16px; border-radius: 8px; overflow-x: auto; }
+main pre code { background: none; padding: 0; font-size: 13.5px; }
+.table-wrap { max-width: 860px; margin: 8px auto 20px; overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font: 14.5px/1.45 "IBM Plex Sans", system-ui, sans-serif; }
+th, td { text-align: left; padding: 7px 12px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font-weight: 600; font-size: 13.5px; color: var(--ink-2); border-bottom: 1.5px solid var(--rule); }
+td { font-variant-numeric: tabular-nums; }
+figure { max-width: 1000px !important; margin: 22px auto 30px; }
+figure img { display: block; max-width: 100%; width: auto; height: auto; margin: 0 auto; border-radius: 6px; background: #ffffff; box-shadow: var(--shadow); }
+figure a { display: block; }
+figcaption { max-width: 760px; margin: 10px auto 0; font: 13.5px/1.55 "IBM Plex Sans", system-ui, sans-serif; color: var(--ink-2); }
+footer { max-width: 760px; margin: 60px auto 0; padding-top: 16px; border-top: 1px solid var(--rule);
+  font: 13px/1.6 "IBM Plex Sans", system-ui, sans-serif; color: var(--muted); }
+footer a { color: var(--accent-ink); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+@media (max-width: 640px) { body { font-size: 16px; } h1 { font-size: 30px; } .tile-value { font-size: 22px; } }
+</style>
+</head>
+<body>
+<div class="page">
+<header class="masthead">
+  <div class="eyebrow">Research Lab · Deep dive · Future Health</div>
+  <h1>How long after Australia or the United States does New Zealand list the same medical-device recall? A median of 7 days, and a median of 0 days behind Australia</h1>
+  <p class="subtitle">New Zealand requires no pre-market approval for medical devices, so its public record of device safety problems is Medsafe&#x27;s online recalls database. This study linked every Medsafe device recall action from 2016 to 2025 (2,994) to recall records of Australia&#x27;s Therapeutic Goods Administration (TGA) and the US Food and Drug Administration (FDA). It measured how many days after the first overseas action each New Zealand action started. The plan was committed before any New Zealand record was compared with an overseas one. The matcher was tuned on 2012-2015 records and frozen, with the analysis code, before any 2016-2025 pair was generated. The matcher&#x27;s accuracy was checked by blind labellers before any lag was computed.</p>
+  <div class="meta">
+    <span>Report · 2026-12-05 · pre-review draft</span>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/future-health-nz-device-recall-reliance-lag/plan.md">Preregistration</a>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/future-health-nz-device-recall-reliance-lag/deviations.md">Deviations log</a>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/future-health-nz-device-recall-reliance-lag/code">Code</a>
+    <a href="../../index.html">All research leads</a>
+  </div>
+</header>
+<section class="tiles" aria-label="Key results"><div class="tile"><div class="tile-label">Median lag (H1)</div><div class="tile-value">7 days</div><div class="tile-note">95% CI 6 to 11; H1 Refuted</div></div><div class="tile"><div class="tile-label">Linked to TGA or FDA (H2)</div><div class="tile-value">86.5%</div><div class="tile-note">of 2,994 NZ actions; H2 Supported</div></div><div class="tile"><div class="tile-label">Against TGA alone</div><div class="tile-value">0 days</div><div class="tile-note">median; against FDA alone 11 days</div></div><div class="tile"><div class="tile-label">Matcher precision</div><div class="tile-value">0.84</div><div class="tile-note">95% CI 0.78 to 0.89 (G7)</div></div></section>
+<main>
+<p><strong>Verdict: H1 Refuted.</strong></p>
+<ul>
+<li>The hypothesis was that New Zealand's lag has a median of at least 14 days and that at least 15% of lags exceed 90
+  days.</li>
+<li>The median lag is <strong>7 days (95% CI 6 to 11)</strong>, across 2,591 linked actions. The CI lies wholly below 14, which
+  refutes H1 under its preregistered rule.</li>
+<li>17.1% of lags exceed 90 days (14.2% to 19.6%). That share is probably inflated by false links (an exploratory check, see below). With outright
+  rule links alone it is 8.2%.</li>
+</ul>
+<p><strong>H2 Supported.</strong> 86.5% of New Zealand actions (82.6% to 89.4%) link to a TGA or FDA action within a year. This
+counts every link as correct. A rough, exploratory correction for the matcher's errors gives about 78%, still above
+the 70% threshold.</p>
+<p><strong>H3 Refuted.</strong> Diagnostic-test (IVD) and software recalls do not lag 7 or more days longer than implant recalls,
+as hypothesised: the difference in medians is 1 day (−3.5 to 5).</p>
+<p><strong>H4 Pending.</strong> A prospective test of high-risk overseas recalls of brands on Pharmac's hospital device schedule,
+from February 2027 to January 2028, scored after 1 May 2028.</p>
+<h2>In plain terms</h2>
+<p>When a medical device used in New Zealand has a fault, the supplier usually recalls it in several countries. New
+Zealand does not approve devices before they are sold; suppliers only notify a database. One worry is therefore
+that New Zealand might hear about problems late, after Australia or the United States has already acted.</p>
+<p>We matched almost 3,000 New Zealand device recalls from 2016 to 2025 with Australian and American recall records,
+using the firm's name, the product and the description of the fault. Most New Zealand recalls (about 87%) had a
+matching overseas recall. For each match we counted the days between the first overseas recall and the New Zealand
+one.</p>
+<p>The typical gap was a week. Against Australia alone it was zero days: two in three matched Australian and New
+Zealand recalls started within a week of each other, and New Zealand went first about a third of the time. Against the United States
+the typical gap was 11 days. Recalls of laboratory tests and software were not noticeably slower than recalls of implants (about a day apart).</p>
+<p>So New Zealand does not, typically, hear about device recalls weeks late. Two cautions remain. First, a minority of
+recalls do start months after the overseas one, but some of these long gaps come from the matching step wrongly
+pairing two different recalls by the same company. Second, about a third of the American recalls whose distribution
+lists name New Zealand had no matching New Zealand recall within six months. That may mean the affected batches never
+reached New Zealand, or that the matching missed them. It is a question for Medsafe's own records, not a finding of
+missed recalls.</p>
+<h2>Key results</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Measure</th>
+<th>Linked NZ actions</th>
+<th>Median lag (days, 95% CI)</th>
+<th>Over 90 days (95% CI)</th>
+<th>NZ first</th>
+<th>Same day</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>H1: earliest of TGA and FDA</strong></td>
+<td>2,591</td>
+<td><strong>7 (6 to 11)</strong></td>
+<td>17.1% (14.2 to 19.6)</td>
+<td>17.2%</td>
+<td>7.1%</td>
+</tr>
+<tr>
+<td>S1: against TGA alone</td>
+<td>2,393</td>
+<td>0 (0 to 1)</td>
+<td>12.2% (9.7 to 14.4)</td>
+<td>35.1%</td>
+<td>15.0%</td>
+</tr>
+<tr>
+<td>S1: against FDA alone</td>
+<td>1,765</td>
+<td>11 (8 to 15)</td>
+<td>17.3% (14.5 to 19.7)</td>
+<td>14.8%</td>
+<td>3.4%</td>
+</tr>
+<tr>
+<td>S6: outright rule links only</td>
+<td>1,974</td>
+<td>3 (2 to 4)</td>
+<td>8.2% (6.5 to 9.5)</td>
+<td>24.6%</td>
+<td>11.7%</td>
+</tr>
+<tr>
+<td>S6: ±180-day block</td>
+<td>2,541</td>
+<td>6 (5 to 7)</td>
+<td>8.1% (6.7 to 9.3)</td>
+<td>18.8%</td>
+<td>8.1%</td>
+</tr>
+<tr>
+<td>S6: trans-Tasman sponsor (same firm core in NZ and Australia)</td>
+<td>2,077</td>
+<td>7 (5 to 10)</td>
+<td>17.3% (14.0 to 19.9)</td>
+<td>18.2%</td>
+<td>8.1%</td>
+</tr>
+<tr>
+<td>S6: other sponsors</td>
+<td>514</td>
+<td>12 (8 to 15)</td>
+<td>16.1% (11.6 to 20.4)</td>
+<td>13.0%</td>
+<td>3.3%</td>
+</tr>
+<tr>
+<td>S7: pilot window, 2012-2015</td>
+<td>1,053</td>
+<td>12 (9 to 17)</td>
+<td>14.7% (12.0 to 17.2)</td>
+<td>11.6%</td>
+<td>6.0%</td>
+</tr>
+</tbody>
+</table></div>
+<p>The lag is the Medsafe "Date Commenced" minus the earliest start among the linked overseas actions. A negative lag
+means New Zealand started first. CIs come from a cluster bootstrap over New Zealand firms (2,000 resamples). Lags
+are limited to ±365 days by the matching window. The interquartile range of H1's lags is 1 to 36 days.</p>
+<figure><a href="results/figures/fig1_lag_distribution.png"><img src="results/figures/fig1_lag_distribution.png" alt="Distribution of lags"></a><figcaption>Figure 1. Lag between each linked Medsafe device recall action (2016-2025, n = 2591) and the earliest linked TGA or FDA action for the same problem, in 14-day bins. Solid line: median; dashed line: 90 days; dotted line: same day. Lags are limited to +-365 days by the matching window.</figcaption></figure>
+<p><strong>H2.</strong> 2,591 of 2,994 primary actions (86.5%, 95% CI 82.6% to 89.4%) have at least one link. Dividing by the
+matcher's estimated recall gives 92.3% (exploratory). Rule links alone cover 1,974 actions (65.9%). A rough
+correction for false links, weighting rule-linked and LLM-only actions by their validated precision, gives about
+78% (exploratory, D4).</p>
+<p><strong>H3.</strong> 958 actions were classed as IVD or software-related and 249 as implants. Their median lags are 8 and 7 days;
+the difference is 1 day (95% CI −3.5 to 5).</p>
+<p><strong>S3: by year.</strong> The median lag was 13 days in 2016 and between 5 and 9 days in every year from 2017 to 2025.</p>
+<figure><a href="results/figures/fig2_by_year.png"><img src="results/figures/fig2_by_year.png" alt="Median lag by year"></a><figcaption>Figure 2. Median lag (points) and interquartile range (bars) by the year the Medsafe action started, linked actions only. Counts per year: 2016 288, 2017 273, 2018 232, 2019 268, 2020 261, 2021 243, 2022 225, 2023 241, 2024 291, 2025 269.</figcaption></figure>
+<p><strong>S4: FDA recalls whose distribution list names New Zealand (2016-2024).</strong></p>
+<ul>
+<li>959 such FDA events. 638 (66.5%, Wilson 95% CI 63.5% to 69.4%) have a linked Medsafe action within 180 days.</li>
+<li>Cumulative share with a Medsafe action: 16% by the FDA start date, 44% within 14 days, 56% within 30 days and 69%
+  within a year (Kaplan-Meier).</li>
+<li>The remaining third is not evidence of missed recalls. The FDA's distribution list covers all of an event's
+  products, and the affected lots may not have reached New Zealand. Medsafe's Recall Code also allows an issue to
+  be handled as a "non-recall action", which may not appear in this database. And the matcher misses some true
+  links.</li>
+</ul>
+<figure><a href="results/figures/fig3_fda_nz_km.png"><img src="results/figures/fig3_fda_nz_km.png" alt="FDA events naming NZ with a Medsafe action"></a><figcaption>Figure 3. FDA device recall events of 2016-2024 whose distribution list names New Zealand (n = 959): cumulative share with a linked Medsafe action, by days after the FDA start (Kaplan-Meier, censored at 365 days; a Medsafe action before the FDA start counts at day 0).</figcaption></figure>
+<p><strong>S5: Pharmac-listed brands (2016 to mid-2025).</strong></p>
+<ul>
+<li>423 Class I TGA or FDA recalls matched a brand on Pharmac's hospital medical devices schedule.</li>
+<li>208 of them (49.2%, 44.4% to 53.9%) had no linked Medsafe action within 180 days.</li>
+<li>This is an upper bound on any coverage gap. Listing is by brand, not lot, and brand-name matching is loose.</li>
+</ul>
+<h2>How good was the matching? (G7)</h2>
+<ul>
+<li><strong>Labelling.</strong> Two blind labellers labelled 400 candidate pairs, stratified into five bands of 80. They saw no
+  score, decision or date, and each had their own shuffled order and sides. They agreed on 397 (kappa 0.98), and a
+  blind third pass settled the other 3.</li>
+<li><strong>Precision.</strong> Validated precision of links is <strong>0.838 (95% CI 0.783 to 0.889)</strong>. This passes the preregistered
+  gate of 0.80 on its point estimate, but the CI reaches below 0.80.</li>
+<li><strong>Recall.</strong> Within blocked pairs, recall is 0.938 (0.855 to 1.000). True matches that blocking never proposed
+  are not counted.</li>
+<li><strong>Where the errors are.</strong> Outright rule links (strong product and fault-text similarity) were correct 96% of the
+  time. Links that a local language model judged SAME in both orders were correct 70% of the time.</li>
+<li><strong>Error audit.</strong> I read 20 sampled false links and both misses. 13 false links were sibling recalls: the same
+  firm and the same kind of fault in another product line or software version. 7 were repeat recalls: a different
+  fault in the same device. The misses were pairs the language model rejected despite shared catalogue numbers.</li>
+<li><strong>Precision depends on the date gap</strong> (exploratory, D4). Sampled links whose two dates were more than 90 days
+  apart were correct only 18 times in 35, against 115 of 125 within 90 days.</li>
+<li><strong>What that means.</strong><ul>
+<li>For an action that also has a true link, a false link can only make the earliest overseas date earlier and the
+lag longer.</li>
+<li>For an action whose only links are false (most likely among the 617 linked only by the language model), the lag
+is arbitrary within ±365 days, in either direction.</li>
+<li>Rule links alone, 96% correct, give a median of 3 days and 8.2% over 90 days. These are actions with strongly
+matching notices, so that is a different subset, not a corrected estimate.</li>
+<li>Even so, nothing here suggests the 7-day median is understated. The 90-day tail is overstated (D4).</li>
+</ul>
+</li>
+</ul>
+<h2>What this does and does not show</h2>
+<p><strong>It shows:</strong></p>
+<ul>
+<li>When a device recall reaches New Zealand's public database and a matching Australian or US recall exists, the
+  New Zealand action typically starts within about a week of the first overseas one.</li>
+<li>Against Australia alone, the typical gap is zero. New Zealand starts first in about a third of linked pairs, on
+  the same day in 15%, and within a week either way in 65% (descriptive, D4).</li>
+<li>This fits trans-Tasman sponsors issuing one notice for both countries. Medsafe's Recall Code asks sponsors to
+  inform Medsafe "as soon as possible" when a recall occurs overseas.</li>
+<li>The typical lag has not grown over 2016-2025.</li>
+</ul>
+<p><strong>It does not show:</strong></p>
+<ul>
+<li><strong>Whether every overseas recall that should have reached New Zealand did.</strong> S4 and S5 are upper bounds on a gap,
+  not counts of missed recalls. Lot-level distribution data would settle it, and they are not public.</li>
+<li><strong>How long New Zealand patients were exposed.</strong> "Date Commenced" is when the recall action started, not when
+  every device was retrieved or corrected.</li>
+<li><strong>Like-for-like start dates.</strong> Regulators define them differently. FDA's date is when the firm first began
+  notifying the public or its consignees. Some lag may be administrative rather than a delay in protecting
+  patients.</li>
+<li><strong>Anything about recalls with no overseas counterpart.</strong> These are the 13.5% of New Zealand actions not linked.</li>
+<li><strong>Health Canada.</strong> The scouted lead named it, but its open file has no recall start date, so it was left out
+  before any linkage.</li>
+</ul>
+<h2>Deviations (full list in <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/future-health-nz-device-recall-reliance-lag/deviations.md">deviations.md</a>)</h2>
+<ul>
+<li><strong>D1, before primary data (matcher tuned on 2012-2015 only).</strong><ul>
+<li>The outright rule's identifier arm was disabled, because the same model numbers carry several recalls.</li>
+<li>The language-model band gained an identifier arm, and a 33-entry firm alias table was added.</li>
+<li>The TGA extractor's log wrongly reported 86 months as failed. A second concurrent session caused this, and all
+173 monthly files were validated by their content.</li>
+</ul>
+</li>
+<li><strong>D2, before labels or lags.</strong> Each labeller ran as two fresh agents of 200 items, to fit context.</li>
+<li><strong>D3, before lags.</strong> The G7 results and error audit were logged, with the prediction that false links bias lags
+  upward.</li>
+<li><strong>D4, after the results (exploratory).</strong> Link precision by date gap, the hand traces and the rough
+  precision-adjusted H2 share. None changes a verdict.</li>
+</ul>
+<h2>Gates</h2>
+<ul>
+<li><strong>G1 (leakage).</strong> Dates entered only the ±365-day block. The matcher, language model and labellers saw no dates,
+  IDs or file names. Tuning used pilot New Zealand actions only.</li>
+<li><strong>G2 (coverage).</strong> All 4,515 Medsafe pages, 36,053 parse units, 173 TGA months and 20,504 language-model pair
+  judgements (each asked in both orders) succeeded (<code>results/tables/coverage.json</code>).</li>
+<li><strong>G3 (plausibility).</strong> Every observed quantity was inside its pre-written range except precision (0.838 against
+  0.85 to 0.98), which was explained by the error audit. Three hand traces from raw files reproduced the pipeline's
+  lags exactly, and all invariants held (<code>results/plausibility.md</code>).</li>
+<li><strong>G4 and G7.</strong> As above.</li>
+<li><strong>G5 and G6.</strong> Overclaim check and attribution ledger (<code>results/attribution_ledger.csv</code>).</li>
+</ul>
+<h2>How to reproduce</h2>
+<pre><code>cd research-lab/runs/future-health-nz-device-recall-reliance-lag
+python3 -m venv venv &amp;&amp; venv/bin/pip install -r code/requirements.txt
+mkdir -p data/raw &amp;&amp; sh code/download_bulk.sh data/raw   # openFDA recall + enforcement, Pharmac schedule
+venv/bin/python -I code/crawl_mord.py          # Medsafe detail pages (1 request a second, about 1.5 hours)
+env -u DISPLAY PY_WITH_PLAYWRIGHT -I code/extract_tga.py   # TGA monthly Excel exports; needs Playwright + Chromium; run ONE session only
+venv/bin/python -I code/parse_sources.py
+venv/bin/python -I code/pilot_pairs.py         # refits the TF-IDF model (run_matcher.py stops if its hash differs from the frozen one)
+venv/bin/python -I code/run_matcher.py primary &amp;&amp; venv/bin/python -I code/run_matcher.py pilot
+venv/bin/python -I code/make_g7_sample.py      # then label data/g7 items with two blind labellers (code/labeller_brief.md)
+python3 -I code/g7_merge.py gather A &amp;&amp; python3 -I code/g7_merge.py gather B &amp;&amp; python3 -I code/g7_merge.py agree
+python3 -I code/g7_merge.py final &amp;&amp; venv/bin/python -I code/g7_metrics.py
+venv/bin/python -I code/analyse.py &amp;&amp; venv/bin/python -I code/figures.py &amp;&amp; python3 -I code/tiles.py
+venv/bin/python -I code/hand_trace.py &amp;&amp; python3 -I code/coverage_all.py
+</code></pre>
+<ul>
+<li><strong>The language model.</strong> The adjudication uses a local vLLM server (<code>nemotron_3_nano_omni</code>, temperature 0), so
+  results may differ slightly with another model.</li>
+<li><strong>What changes on a later run.</strong> Medsafe, TGA and openFDA are live sources, so later downloads include newer
+  records. Re-running on the same windows should reproduce the counts closely, but not exactly, because records can
+  be revised.</li>
+<li><strong>What was not kept.</strong> Raw downloads, notice texts and the fitted TF-IDF model (a pickle) are git-ignored and were
+  not archived. A refit with the pinned library versions on the same pilot inputs should give the same model;
+  <code>run_matcher.py</code> refuses to run if the hash differs.</li>
+<li><strong>What is committed.</strong> IDs, dates and scores derived from them are in <code>results/tables/</code>.</li>
+</ul>
+<h2>References</h2>
+<ul>
+<li>Medsafe. <em>New Zealand Medicines and Medical Devices Recall Code</em>, September 2015 (sections 2.1 and 6.3.2).
+  https://medsafe.govt.nz/Safety/RecallCode.pdf</li>
+<li>Medsafe. <em>Explanation of the WAND database</em>. https://www.medsafe.govt.nz/regulatory/DevicesNew/3-2Explanation.asp</li>
+<li>openFDA. <em>Device recall API fields</em> (<code>event_date_initiated</code>). https://open.fda.gov/fields/devicerecall.yaml</li>
+<li>Perry LT, Bhasale AL, Fabbri A, et al. Comparative analysis of medicines safety advisories released by Australia,
+  Canada, the United States, and the United Kingdom. <em>JAMA Internal Medicine</em> 2019;179(7):982-984.
+  doi:10.1001/jamainternmed.2019.0294. This is the closest prior work, on cross-regulator concordance for
+  medicines, not devices.</li>
+<li>Independent review: <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/future-health-nz-device-recall-reliance-lag/review/review.md">review/review.md</a> and <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/future-health-nz-device-recall-reliance-lag/review/confirmation.md">review/confirmation.md</a>.</li>
+</ul>
+</main>
+<footer>Produced by an AI-agent research workflow (scouting, preregistration, pipeline, calibration, independent review) on one
+A100 machine. Data: the open public sources named in the preregistration. Every departure from the preregistration is recorded in the
+<a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/future-health-nz-device-recall-reliance-lag/deviations.md">deviations log</a>.</footer>
+</div>
+</body>
+</html>

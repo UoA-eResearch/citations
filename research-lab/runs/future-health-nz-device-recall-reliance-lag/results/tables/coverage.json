@@ -17,6 +17,15 @@
   "fallback_reasons": {},
   "drop_reasons": {}
  },
+ "matcher LLM band (primary)": {
+  "attempted": 15236,
+  "ok": 15236,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ },
  "matcher LLM band (pilot)": {
   "attempted": 5268,
   "ok": 5268,

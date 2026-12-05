@@ -191,7 +191,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-
 <body>
 <div class="page">
 <header class="masthead">
-  <div class="eyebrow">Research Lab · Deep dive · Metascience</div>
+  <div class="eyebrow">Research Lab · Deep dive · Future Health</div>
   <h1>__TITLE__</h1>
   <p class="subtitle">__SUBTITLE__</p>
   <div class="meta">

@@ -1,0 +1,74 @@
+[
+ {
+  "nz_id": "29561",
+  "nz_date_raw": "2022-06-17",
+  "linked": [
+   {
+    "src": "tga",
+    "os": "RC-2022-RN-00814-1",
+    "kind": "rule",
+    "start_raw": "2022-06-16"
+   },
+   {
+    "src": "fda",
+    "os": "90530",
+    "kind": "rule",
+    "start_raw": "2022-06-17"
+   }
+  ],
+  "earliest_raw": "2022-06-16",
+  "lag_raw": 1,
+  "lag_pipeline": 1,
+  "nz_date_pipeline": "2022-06-17",
+  "earliest_pipeline": "2022-06-16",
+  "match": true
+ },
+ {
+  "nz_id": "27477",
+  "nz_date_raw": "2021-03-22",
+  "linked": [
+   {
+    "src": "tga",
+    "os": "RC-2021-RN-00788-1",
+    "kind": "rule",
+    "start_raw": "2021-03-24"
+   },
+   {
+    "src": "fda",
+    "os": "87619",
+    "kind": "llm",
+    "start_raw": "2021-03-23"
+   }
+  ],
+  "earliest_raw": "2021-03-23",
+  "lag_raw": -1,
+  "lag_pipeline": -1,
+  "nz_date_pipeline": "2021-03-22",
+  "earliest_pipeline": "2021-03-23",
+  "match": true
+ },
+ {
+  "nz_id": "20555",
+  "nz_date_raw": "2016-08-23",
+  "linked": [
+   {
+    "src": "tga",
+    "os": "RC-2016-RN-01087-1",
+    "kind": "llm",
+    "start_raw": "2016-08-18"
+   },
+   {
+    "src": "tga",
+    "os": "RC-2016-RN-01088-1",
+    "kind": "llm",
+    "start_raw": "2016-08-23"
+   }
+  ],
+  "earliest_raw": "2016-08-18",
+  "lag_raw": 5,
+  "lag_pipeline": 5,
+  "nz_date_pipeline": "2016-08-23",
+  "earliest_pipeline": "2016-08-18",
+  "match": true
+ }
+]

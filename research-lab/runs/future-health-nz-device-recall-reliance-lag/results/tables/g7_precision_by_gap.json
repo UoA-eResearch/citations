@@ -1,0 +1,805 @@
+{
+ "note": "EXPLORATORY, post-result (D4): G7-labelled sampled links by the pair's own date gap",
+ "rows": [
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 8,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": -6,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 12,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": -25,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 87,
+   "same": false
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 63,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 1,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 30,
+   "same": false
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 42,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 342,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": -6,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": -288,
+   "same": false
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 6,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 26,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": -302,
+   "same": false
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 340,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 7,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 1,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 5,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 15,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 1,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": -1,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 36,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 8,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 12,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 8,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": -3,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 0,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 36,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": -46,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": -10,
+   "same": false
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 0,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": -51,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": -121,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 18,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 50,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": -163,
+   "same": false
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 6,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 140,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": -87,
+   "same": false
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 0,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 69,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 15,
+   "same": false
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 15,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 7,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 13,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": -3,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 4,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 6,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 7,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": -1,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 1,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 1,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 36,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": -10,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": -3,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 16,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 1,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 343,
+   "same": false
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 3,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 18,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": -357,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": -9,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 3,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": -133,
+   "same": false
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 2,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 104,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 80,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 1,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": -1,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 25,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 333,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": -166,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": -342,
+   "same": false
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 0,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 197,
+   "same": false
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 1,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": -246,
+   "same": false
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 26,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 20,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": -143,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 0,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": -90,
+   "same": false
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 243,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 0,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 269,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 36,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 35,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": -195,
+   "same": false
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 31,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": -8,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 33,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 1,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": -4,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": -14,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": -126,
+   "same": false
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 3,
+   "same": false
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 13,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 96,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": -28,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 15,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": -4,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": -1,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": -1,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": -308,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 10,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 126,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": -10,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": -2,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": -19,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": -5,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 10,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 13,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 5,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 15,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 0,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": -116,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 4,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 0,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 231,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": -2,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 0,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 9,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": -1,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 8,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 1,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 0,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 0,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 119,
+   "same": false
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 1,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 15,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 20,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": -5,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 276,
+   "same": false
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 1,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 1,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": -4,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 4,
+   "same": false
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": -227,
+   "same": false
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": -1,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 2,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": -1,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 92,
+   "same": false
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 195,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 1,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 24,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": -302,
+   "same": false
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": -7,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": -2,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": -7,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": -24,
+   "same": false
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": -41,
+   "same": false
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 6,
+   "same": true
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 1,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": -1,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": -247,
+   "same": false
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": 6,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 10,
+   "same": true
+  },
+  {
+   "stratum": "s2_llm_link",
+   "gap_days": 112,
+   "same": false
+  },
+  {
+   "stratum": "s1_rule_link",
+   "gap_days": -129,
+   "same": true
+  }
+ ]
+}
