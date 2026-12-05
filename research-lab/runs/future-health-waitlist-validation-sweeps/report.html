@@ -1,0 +1,658 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sweeps or Seen?</title>
+<meta name="description" content="Health NZ reports the share of people waiting for a first specialist assessment (FSA) who have waited under four months. Between June 2024 and June 2026 that share rose from 61.5% to 66.1%. Health NZ has also said it ran &quot;waitlist validation&quot;: contacting long-waiting patients and removing those who">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>%E2%97%8E</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root {
+  --ground: #fbfbf9; --surface: #ffffff; --ink: #141413; --ink-2: #4f4e4a; --muted: #85847e;
+  --rule: #e4e3dd; --accent: #2a78d6; --accent-ink: #1c5cab; --observed: #d95926; --tile: #f3f2ee;
+  --code-bg: #f1f0eb; --shadow: 0 1px 2px rgba(20,20,19,.05);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ground: #121312; --surface: #1a1b1a; --ink: #ecebe6; --ink-2: #bcbbb3; --muted: #8a8983;
+    --rule: #2c2d2b; --accent: #5598e7; --accent-ink: #86b6ef; --observed: #eb6834; --tile: #1f201f;
+    --code-bg: #232422; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --ground: #121312; --surface: #1a1b1a; --ink: #ecebe6; --ink-2: #bcbbb3; --muted: #8a8983;
+  --rule: #2c2d2b; --accent: #5598e7; --accent-ink: #86b6ef; --observed: #eb6834; --tile: #1f201f;
+  --code-bg: #232422; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--ground); color: var(--ink);
+  font: 17px/1.62 "IBM Plex Serif", Georgia, "Times New Roman", serif; }
+.page { max-width: 1040px; margin: 0 auto; padding: 40px 24px 96px; }
+header.masthead { max-width: 760px; margin: 0 auto 28px; }
+.eyebrow { font: 600 12px/1.4 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: .09em; text-transform: uppercase;
+  color: var(--accent-ink); margin-bottom: 10px; }
+h1 { font: 700 38px/1.15 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: -.02em; margin: 0 0 10px; text-wrap: balance; }
+.subtitle { font-style: italic; color: var(--ink-2); margin: 0 0 16px; font-size: 18px; }
+.meta { font: 13px/1.6 "IBM Plex Sans", system-ui, sans-serif; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.meta a { color: var(--accent-ink); text-decoration: none; } .meta a:hover { text-decoration: underline; }
+.tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 26px auto 34px; max-width: 880px; }
+@media (max-width: 720px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 440px) { .tiles { grid-template-columns: 1fr; } }
+.tile { background: var(--tile); border-radius: 10px; padding: 14px 16px; }
+.tile-label { font: 600 12.5px/1.3 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: .01em; color: var(--muted); }
+.tile-value { font: 600 26px/1.25 "IBM Plex Sans", system-ui, sans-serif; margin: 6px 0 4px; letter-spacing: -.01em; }
+.tile-value.text { font-size: 20px; line-height: 1.3; padding-top: 3px; }
+.tile-note { font: 12.5px/1.4 "IBM Plex Sans", system-ui, sans-serif; color: var(--ink-2); }
+main > * { max-width: 760px; margin-left: auto; margin-right: auto; }
+main h2 { font: 650 24px/1.25 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: -.01em; margin: 44px auto 10px;
+  padding-top: 18px; border-top: 1px solid var(--rule); text-wrap: balance; }
+main h3 { font: 600 18.5px/1.3 "IBM Plex Sans", system-ui, sans-serif; margin: 30px auto 6px; text-wrap: balance; }
+main p, main li { color: var(--ink); }
+main p { margin-top: 0; margin-bottom: 14px; }
+main strong { font-weight: 600; }
+main a { color: var(--accent-ink); }
+main code { font: 14px "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace; background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }
+main pre { background: var(--code-bg); padding: 14px 16px; border-radius: 8px; overflow-x: auto; }
+main pre code { background: none; padding: 0; font-size: 13.5px; }
+.table-wrap { max-width: 860px; margin: 8px auto 20px; overflow-x: auto; }
+main p, main li, main figcaption, main code { overflow-wrap: anywhere; }
+.table-wrap td code, .table-wrap th code { overflow-wrap: normal; }
+table { border-collapse: collapse; width: 100%; font: 14.5px/1.45 "IBM Plex Sans", system-ui, sans-serif; }
+th, td { text-align: left; padding: 7px 12px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font-weight: 600; font-size: 13.5px; color: var(--ink-2); border-bottom: 1.5px solid var(--rule); }
+td { font-variant-numeric: tabular-nums; }
+figure { max-width: 1000px !important; margin: 22px auto 30px; }
+figure img { display: block; max-width: 100%; width: auto; height: auto; margin: 0 auto; border-radius: 6px; background: #ffffff; box-shadow: var(--shadow); }
+figure a { display: block; }
+figcaption { max-width: 760px; margin: 10px auto 0; font: 13.5px/1.55 "IBM Plex Sans", system-ui, sans-serif; color: var(--ink-2); }
+footer { max-width: 760px; margin: 60px auto 0; padding-top: 16px; border-top: 1px solid var(--rule);
+  font: 13px/1.6 "IBM Plex Sans", system-ui, sans-serif; color: var(--muted); }
+footer a { color: var(--accent-ink); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+@media (max-width: 640px) { body { font-size: 16px; } h1 { font-size: 30px; } .tile-value { font-size: 22px; } }
+</style>
+</head>
+<body>
+<div class="page">
+<header class="masthead">
+  <div class="eyebrow">Research Lab · Deep dive · Energy Movement</div>
+  <h1>Did waitlist clean-ups drive New Zealand&#x27;s specialist-appointment target? Sudden falls in long-wait counts were no more common in 2024-26 than before, and the South Island validation months left district counts rising</h1>
+  <p class="subtitle">Health NZ reports the share of people waiting for a first specialist assessment (FSA) who have waited under four months. Between June 2024 and June 2026 that share rose from 61.5% to 66.1%. Health NZ has also said it ran &quot;waitlist validation&quot;: contacting long-waiting patients and removing those who no longer need the appointment. This study asks whether the improvement came in the abrupt, one-month drops that such clean-ups would leave in the monthly counts. It uses Health NZ&#x27;s open waitlist extract: 20 districts × 37 specialties, January 2015 to June 2026. The plan was committed before any count was tabulated, and the analysis code and a synthetic check before the code ran on the real data.</p>
+  <div class="meta">
+    <span>Report · 2026-12-05 · pre-review draft</span>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/future-health-waitlist-validation-sweeps/plan.md">Preregistration</a>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/future-health-waitlist-validation-sweeps/deviations.md">Deviations log</a>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/future-health-waitlist-validation-sweeps/code">Code</a>
+    <a href="../../index.html">All research leads</a>
+  </div>
+</header>
+<section class="tiles" aria-label="Key results"></section>
+<main>
+<p><strong>Verdict: H1 Refuted</strong> (both parts).</p>
+<ul>
+<li><strong>The hypothesis.</strong><ul>
+<li><strong>H1a.</strong> At least 25% of the June 2024 to June 2026 fall in FSA long-waiters (people waiting four months or more)
+came in abrupt-drop months for a district × specialty.</li>
+<li><strong>H1b.</strong> Such months were at least four times as common per cell-month as before.</li>
+</ul>
+</li>
+<li><strong>The result.</strong><ul>
+<li><strong>Rates.</strong> The confirmatory detector flagged <strong>1.0%</strong> of eligible window cell-months (50 of 4,978), against
+<strong>3.2%</strong> of baseline cell-months judged out of sample (186 of 5,781).</li>
+<li><strong>H1b.</strong> The rate ratio is <strong>0.31</strong> (95% interval 0.19 to 0.49).</li>
+<li><strong>H1a.</strong> Abrupt drops were rarer in the window than before, so after netting out the drops expected anyway
+(deviation D1), the share of the fall attributable to excess abrupt drops is <strong>0.00</strong> (interval 0.00 to 0.00).
+The un-netted share is 0.30 (0.15 to 2.94).</li>
+</ul>
+</li>
+<li><strong>Why Refuted.</strong> Both interval upper bounds lie below their bars (0.25 and 4), which is the rule set in advance.</li>
+<li><strong>Caution.</strong> After the results, a check (D3) found that the confirmatory detector <strong>is nearly blind in these data.</strong><ul>
+<li><strong>Recall.</strong> In simulations on the real series, it caught only 1.5% to 7.8% of one-month removals of 20-60% of a
+cell's long-waiters.</li>
+<li><strong>Why.</strong> Long-waiter counts swing so much from month to month that each cell's 1st-percentile threshold is
+extreme: the median cell needs a fall of 78% beyond its local trend.</li>
+<li><strong>A simpler rule agrees.</strong> "More than 15% below the local trend", with no percentile, catches 72-99% of the
+same removals. Under it, <strong>20.3%</strong> of window cell-months were flagged, against <strong>24.1%</strong> in 2022-2023: a ratio
+of 0.84 (0.74 to 0.95).</li>
+<li><strong>So:</strong> apart from the plan's original detector, no detector we tried shows abrupt drops becoming more common
+during the target period. That detector shows a ratio of 1.33 (1.04 to 1.69; S9), but in synthetic tests it
+flags ordinary noise whenever counts fall, as they did through much of the window.</li>
+</ul>
+</li>
+</ul>
+<p><strong>H2 Refuted</strong> (positive control).</p>
+<ul>
+<li><strong>The hypothesis.</strong> Health NZ announced its South Island waitlist validation project on 27 November 2025. Its
+  four named districts (Canterbury, Nelson Marlborough, South Canterbury, West Coast) show abrupt drops in their
+  district FSA long-waiter totals in December 2025 or January 2026, and Southern, which was not named, does not.</li>
+<li><strong>The result.</strong> None of the four was flagged.</li>
+<li><strong>Why the result holds despite the detector.</strong> The district detector has the same insensitivity: its thresholds
+  ask for falls of 83-98% beyond trend. But the counts themselves did not fall. In those two months no named
+  district's total fell more than 2.4 log points (2.3%) below its local trend. All four were higher in January
+  than in November: Canterbury's rose from 9,721 to 10,599. Figure 4 shows all five districts.</li>
+</ul>
+<p><strong>H3 Inconclusive</strong> (conversion test).</p>
+<ul>
+<li><strong>The hypothesis.</strong> No more than half of the abrupt FSA drop volume is followed, within three months, by a rise
+  in the matching elective short-waiter count of at least 10% of the drop. Such a rise is what assessed patients
+  joining the surgery list would leave.</li>
+<li><strong>The result.</strong> Only 19 flagged drops could be tested. The weighted converted share is <strong>0.43</strong> (0.21 to 1.00).</li>
+<li><strong>Why Inconclusive.</strong> The interval straddles both bars. For scale: the same rule applied to ordinary, unflagged
+  falls gives 0.67.</li>
+</ul>
+<p><strong>Exploratory: the improvement came in the first half of each year, spread across many cells</strong> (descriptive; D3).</p>
+<ul>
+<li><strong>The pattern.</strong> In 2025 and 2026 the national long-waiter count jumped in January, peaked in January or February,
+  and then fell every month to June: by 11,409 (13%) from January to June 2025, and by 13,741 (17%) in 2026. The
+  January-to-June change was between −2% and +1% in each of 2022, 2023 and 2024.</li>
+<li><strong>Little of it was flagged.</strong> Flagged cell-level drops add up to 827 people in the 2025 fall (11,591 from the
+  February peak) and 629 in the 2026 fall (13,741 from the January peak) (S6).</li>
+<li><strong>Scale.</strong> Over the whole window the count fell from 74,846 in June 2024 to 66,639 in June 2026. F, the fall summed
+  over cells present in both months, is 8,192.</li>
+<li><strong>What this cannot tell.</strong> A fall spread over months and cells fits more appointments delivered, steady
+  validation, or both; abrupt-drop detection cannot separate them.</li>
+</ul>
+<h2>In plain terms</h2>
+<p>New Zealand's health target for specialist appointments counts the share of people on the waiting list for a first
+specialist assessment who have waited less than four months. It rose from 61.5% in June 2024 to 66.1% in June 2026.
+A waiting list can shrink because people are seen, or because people who no longer need the appointment are taken
+off after a check, which Health NZ calls "validation". Health NZ has said it ran such checks, including a South Island
+drive in June 2025 and a South Island project from late November 2025. Validation is normal list upkeep. The question
+here is only how much of the improvement it explains.</p>
+<p>We looked at monthly counts of people waiting four months or more, for each district and specialty, from 2015 to
+2026. If clean-ups had driven the improvement, sudden one-month drops in these counts should have become much more
+common after mid-2024. They should also have shown up in the four South Island districts named in the November 2025
+project.</p>
+<p>Neither happened. Sudden drops were no more common in 2024-26 than in earlier years. One rule did show more, but
+simulations showed it mistakes ordinary ups and downs for drops whenever a list is shrinking. In the four named
+districts the counts were higher in January 2026 than in November 2025.</p>
+<p>The detection rule we set in advance turned out to be too strict to catch most realistic clean-ups. We therefore also
+checked with a simpler rule, after seeing the results, and it agrees.</p>
+<p>What this cannot rule out is checking spread over many months, which would not cause sudden drops. The national count
+did fall month after month from a summer peak to June in 2025 and 2026, which the three years before did not show.
+That fall could come from more appointments, steady validation, or both.</p>
+<h2>Data and definitions</h2>
+<ul>
+<li><strong>Source.</strong> Health NZ's waitlist detailed data extract, Q4 2025/26 vintage (ledger A1).<ul>
+<li>The FSA Waitlist sheet gives, for each month-end, district and specialty, the number waiting under 120 days (U)
+and the total waiting (T), January 2015 to June 2026. Counts of 1-4 are shown as "&lt;5".</li>
+<li>The file analysed is byte-identical to the one on Health NZ's page today (sha256 checked).</li>
+<li>Four earlier vintages are used only for the vintage audit (S5).</li>
+</ul>
+</li>
+<li><strong>Long-waiter count.</strong> L = T − U, people waiting 120 days (about four months) or more. Rows with "&lt;5" are left out
+  of the detection (1,417 of 61,903 FSA rows, 2.3%). National and district totals count "&lt;5" as 2 (sensitivities at 1
+  and 4, S1).</li>
+<li><strong>Cells.</strong> 475 district × specialty combinations appear in the data. 446 are eligible, with at least 36 baseline
+  months of the detection statistic.</li>
+<li><strong>Baseline.</strong> February 2015 to December 2023, leaving out March 2020 to December 2021 (COVID).</li>
+<li><strong>Window.</strong> July 2024 to June 2026.</li>
+<li><strong>Confirmatory detector (D1).</strong> For each cell and month, r(t) = ln((L(t)+1)/(L(t−1)+1)), and e(t) = r(t) minus the
+  median of r over the six months either side (at least six defined). A month is flagged when all three hold:<ul>
+<li>the count was at least 20 the month before;</li>
+<li>e(t) &lt; ln 0.85, i.e. a fall of more than 15% beyond the local trend;</li>
+<li>e(t) is below the cell's 1st percentile of baseline e.</li>
+</ul>
+</li>
+</ul>
+<p>Of the 11,400 window cell-months (475 × 24), 4,978 were flaggable.
+- <strong>Why D1 replaced the plan's detector.</strong> The plan's detector compared raw falls with a 99th percentile set while
+  the count was growing. Before any real count was tabulated, a synthetic check (40 simulated worlds with known
+  sweeps) showed that this flags ordinary noise whenever counts are falling.
+    - <strong>The plan's detector:</strong> a 1.9% false-flag rate in clean window cells against 0.3% out of sample; the share
+    overstated by 16 points; bootstrap coverage of the true share 0%.
+    - <strong>The trend-adjusted detector, with the netted share:</strong> false-flag rates of 1.5% and 1.3%, bias −1.4 points,
+    coverage 95%.
+    - <strong>The plan's detector is still reported,</strong> as S9.
+- <strong>Netted share (D1).</strong> A_net = A × max(0, 1 − r_base / r_win), where A is the flagged drop volume divided by the
+  national fall F, and r_base and r_win are the out-of-sample baseline flag rate and the window flag rate.
+- <strong>Uncertainty.</strong> Every interval is a 95% percentile interval from 2,000 bootstrap resamples of the 20 districts,
+  with seed 20261205. Districts are resampled because validation drives run district-wide.</p>
+<h2>Key results</h2>
+<h3>Confirmatory</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>Statistic</th>
+<th>95% interval</th>
+<th>Bar (Supported / Refuted)</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>H1a, netted share of the fall</td>
+<td><strong>0.00</strong></td>
+<td>0.00 to 0.00</td>
+<td>≥ 0.25 with lower ≥ 0.15 / upper &lt; 0.25</td>
+<td>Refuted</td>
+</tr>
+<tr>
+<td>H1a, un-netted share (reported)</td>
+<td>0.30</td>
+<td>0.15 to 2.94 (1,847 valid resamples)</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>H1b, rate ratio (window ÷ baseline)</td>
+<td><strong>0.31</strong></td>
+<td>0.19 to 0.49</td>
+<td>≥ 4 with lower &gt; 1 / upper &lt; 4</td>
+<td>Refuted</td>
+</tr>
+<tr>
+<td>H1 overall</td>
+<td></td>
+<td></td>
+<td>both Supported / either Refuted</td>
+<td><strong>Refuted</strong></td>
+</tr>
+<tr>
+<td>H2, named districts flagged, Dec 2025 or Jan 2026</td>
+<td><strong>0 of 4</strong> (Southern not flagged)</td>
+<td>—</td>
+<td>≥ 3 and Southern not / ≤ 1</td>
+<td><strong>Refuted</strong></td>
+</tr>
+<tr>
+<td>H3, weighted converted share</td>
+<td><strong>0.43</strong> (19 drops)</td>
+<td>0.21 to 1.00</td>
+<td>≤ 0.50 with upper &lt; 0.75 / lower &gt; 0.50</td>
+<td><strong>Inconclusive</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Coverage of H3.</strong> Of the 50 flagged drops:
+- 13 are in specialties with no elective counterpart;
+- 10 fall too late for a three-month follow-up;
+- 8 have no matching elective series;
+- 19 could be tested.</p>
+<p><strong>H2, district totals: change beyond the local trend.</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>District</th>
+<th>Dec 2025</th>
+<th>Jan 2026</th>
+<th>Fall the detector required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Canterbury</td>
+<td>+1.1%</td>
+<td>+5.2%</td>
+<td>93%</td>
+</tr>
+<tr>
+<td>Nelson Marlborough</td>
+<td>+1.2%</td>
+<td>+2.2%</td>
+<td>83%</td>
+</tr>
+<tr>
+<td>South Canterbury</td>
+<td>+26.4%</td>
+<td>+20.7%</td>
+<td>96%</td>
+</tr>
+<tr>
+<td>West Coast</td>
+<td>−2.4%</td>
+<td>+7.3%</td>
+<td>98%</td>
+</tr>
+<tr>
+<td>Southern (control)</td>
+<td>+3.0%</td>
+<td>+11.3%</td>
+<td>94%</td>
+</tr>
+</tbody>
+</table></div>
+<p>The changes are e × 100 (log points). Positive means the count rose relative to its local trend.</p>
+<h3>How often cells fell abruptly (Figure 2)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Period</th>
+<th>Confirmatory detector</th>
+<th>15% rule alone (exploratory)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2015</td>
+<td>26.8%</td>
+<td>73%</td>
+</tr>
+<tr>
+<td>2016</td>
+<td>25.3%</td>
+<td>70%</td>
+</tr>
+<tr>
+<td>2017</td>
+<td>20.3%</td>
+<td>63%</td>
+</tr>
+<tr>
+<td>2018</td>
+<td>10.8%</td>
+<td>46%</td>
+</tr>
+<tr>
+<td>2019</td>
+<td>3.9%</td>
+<td>36%</td>
+</tr>
+<tr>
+<td>2022</td>
+<td>1.4%</td>
+<td>26%</td>
+</tr>
+<tr>
+<td>2023</td>
+<td>0.9%</td>
+<td>22%</td>
+</tr>
+<tr>
+<td>Jul 2024-Jun 2025</td>
+<td>1.1%</td>
+<td>21%</td>
+</tr>
+<tr>
+<td>Jul 2025-Jun 2026</td>
+<td>0.9%</td>
+<td>20%</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>How to read this.</strong>
+- <strong>Baseline years use out-of-sample thresholds</strong> (each year judged against the other baseline years).
+- <strong>The early years' high rates come from small, volatile counts.</strong> The national long-waiter count was 563 in June
+  2017 (Figure 1).
+- <strong>Against 2022-2023 alone,</strong> the confirmatory detector's ratio is 0.92: a baseline rate of 1.1% against 1.0% in the
+  window.</p>
+<h3>Secondary analyses (preregistered, as amended by D1)</h3>
+<ul>
+<li><strong>S1, detector grid.</strong> The netted share is 0.00 in all ten variants:<ul>
+<li>relative bars of 10%, 15% or 20%, crossed with the 95th or 99th percentile;</li>
+<li>"&lt;5" counted as 1 or 4;</li>
+<li>a minimum count of 10 or 50.</li>
+</ul>
+</li>
+</ul>
+<p>The rate ratio stays between 0.31 and 0.48.
+- <strong>S2, excess beyond trend.</strong> Counting only each flagged drop's excess over the local trend, the share is 0.35
+  un-netted and 0.00 netted.
+- <strong>S3, the June 2025 drive.</strong> No district total was flagged in May-July 2025, South or North.
+- <strong>S4, elective long-waiters.</strong> 7 flags. Window rate 0.2% against 0.9% at baseline: a ratio of 0.22 (0.03 to 0.53),
+  with a netted share of 0.00.
+- <strong>S5, vintages.</strong>
+    - Of the volume flagged in the Q4 2025/26 file, the share also flagged in the earlier vintages covering those months
+    is 63% (the file ending March 2025), 74% (Q1 2025/26), 91% (Q2) and 99% (Q3).
+    - The two earliest vintages differ from the latest by up to 3,128 long-waiters nationally, in February 2025.
+- <strong>S6, timing.</strong> The largest monthly flagged volumes were June 2025 (360), January 2025 (285) and June 2026 (249).
+- <strong>S7, adjusted four-month share.</strong> Adding the cumulative flagged volume back to the list moves June 2026 from 66.1%
+  to 65.3%, and June 2025 from 61.4% to 60.9%.
+    - This is an upper bound on the distortion from flagged drops, because some of the people removed would have been
+    seen.
+    - It covers only abrupt drops the detector catches.
+- <strong>S8, seasonal pattern at baseline.</strong> Out-of-sample flag rates by calendar month, 2016-2019 as planned (D4): June
+  had the fewest (2.8%, 3 of 108), and March (12.9%), January (12.5%) and May (12.2%) the most. Pooling all baseline
+  years gives the same ordering at lower levels (June 1.1%, March 5.9%). So June, the month the target is reported,
+  carried no seasonal excess of abrupt drops before the window.
+- <strong>S9, the plan's original detector.</strong>
+    - <strong>Rates.</strong> Window flag rate 11.1% against 8.3%: a ratio of 1.33 (1.04 to 1.69).
+    - <strong>Shares.</strong> Un-netted share 4.39; netted share 1.09 (0.22 to 7.96).
+    - <strong>Why this is not evidence of sweeps.</strong> In synthetic worlds this detector flags noise whenever counts fall (D1),
+    and the national count did fall through much of the window. A share above 1 means the flagged gross falls
+    exceed the net fall, so it cannot be read as a share of the improvement.</p>
+<h3>Exploratory checks after the results (D3)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Rate ratio (95% interval)</th>
+<th>Netted share</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>V1: thresholds from months with a count of at least 20</td>
+<td>0.27 (0.10 to 0.45)</td>
+<td>0.00</td>
+<td>Only 126 cells eligible; median cell needs an 88% fall</td>
+</tr>
+<tr>
+<td>V2: baseline 2022-2023 only</td>
+<td>0.44 (0.28 to 0.64)</td>
+<td>0.00</td>
+<td>Leave-one-year-out thresholds come from a single year (12 months) against 24 for the window, so the two rates are less comparable</td>
+</tr>
+<tr>
+<td>V3: 15% rule alone, baseline 2022-2023</td>
+<td>0.84 (0.74 to 0.95)</td>
+<td>0.00</td>
+<td>1,009 window flags; un-netted share 5.18, because flagged gross falls far exceed the net fall</td>
+</tr>
+<tr>
+<td>District totals, 15% rule</td>
+<td>5.8% of window district-months against 12.0% in 2022-2023</td>
+<td>—</td>
+<td>28 of 480 against 57 of 475</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Injection recall in real cells</strong> (Figure 3; 400 random window cell-months):</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Removal</th>
+<th>Confirmatory detector</th>
+<th>15% rule alone</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>20%</td>
+<td>1.5%</td>
+<td>72%</td>
+</tr>
+<tr>
+<td>30%</td>
+<td>1.8%</td>
+<td>87%</td>
+</tr>
+<tr>
+<td>40%</td>
+<td>2.2%</td>
+<td>93%</td>
+</tr>
+<tr>
+<td>60%</td>
+<td>7.8%</td>
+<td>99%</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>One district-month stands out descriptively.</strong>
+- <strong>What happened.</strong> South Canterbury's FSA long-waiter total fell from 309 in May 2026 to 66 in June 2026. Every
+  large specialty fell, for example Ear, Nose &amp; Throat from 106 to 17, Gynaecology from 43 to 4, and Respiratory from
+  30 to 0.
+- <strong>Where it sits.</strong> This is outside H2's test months, and the confirmatory district detector did not flag it.
+- <strong>What counts cannot tell.</strong> Whether it reflects validation, extra clinics, a data change, or something else. It
+  is reported as an observation, not an attribution.</p>
+<h2>Figures</h2>
+<figure><a href="results/figures/fig1_national.png"><img src="results/figures/fig1_national.png" alt="Figure 1"></a><figcaption>Figure 1. People waiting four months (120 days) or more for a first specialist assessment, national total by month,
+January 2015 to June 2026. This is the long-waiter count L = total waiting − waiting under 120 days, summed over 20
+districts and 37 specialties, from the Health NZ waitlist extract (Q4 2025/26 vintage); &quot;&lt;5&quot; cells count as 2. The
+shaded band is the analysis window. Grey marks the COVID months left out of the baseline. The count was close to
+zero until about 2018 (563 in June 2017). It rose to 74,846 by June 2024 and was 66,639 in June 2026. Within each
+year it peaks in January and falls toward June, the month the health target is reported. The two labels mark the
+June 2025 validation drive (South Island districts) and the South Island validation project announced on 27
+November 2025.</figcaption></figure>
+<p><em>Figure 1.</em> National count of people waiting four months or more for a first specialist assessment, 2015-2026.
+Caption: <code>results/figures/fig1_national.txt</code>.</p>
+<figure><a href="results/figures/fig2_rates.png"><img src="results/figures/fig2_rates.png" alt="Figure 2"></a><figcaption>Figure 2. How often a district × specialty long-waiter count fell abruptly, by period: the share of eligible
+cell-months flagged (stock of at least 20 the month before). Blue bars: baseline years (2020-2021 left out). Orange
+bars: the two years of the analysis window (24/25 = July 2024 to June 2025; 25/26 = July 2025 to June 2026).
+(a) The confirmatory detector (D1): a fall of more than 15% beyond the cell&#x27;s local trend AND beyond the cell&#x27;s 1st
+percentile of baseline months. Baseline years use thresholds from the other baseline years (leave-one-year-out).
+The early years&#x27; high rates reflect tiny, volatile stocks.
+(b) The 15% rule alone, with no percentile (exploratory, D3): about one cell-month in four or five falls this much in
+any recent year. The window&#x27;s rate (20%) is lower than 2022-2023&#x27;s (24%).</figcaption></figure>
+<p><em>Figure 2.</em> Share of cell-months flagged, by period, under the confirmatory detector (a) and the 15% rule alone (b).
+Caption: <code>results/figures/fig2_rates.txt</code>.</p>
+<figure><a href="results/figures/fig3_injection.png"><img src="results/figures/fig3_injection.png" alt="Figure 3"></a><figcaption>Figure 3. How often each detector would catch a simulated validation sweep in the real data (exploratory, D3). For
+400 randomly chosen eligible window cell-months (seeded), the cell&#x27;s long-waiter count was cut by 20, 30, 40 or 60%
+from that month onward, the local-trend change e was recomputed, and the month was checked against each rule. The
+confirmatory detector caught 1.5-7.8%: real counts already swing so much that each cell&#x27;s 1st-percentile threshold is
+extreme (the median cell needs a fall of 78% beyond trend). The 15% rule alone caught 72-99%.</figcaption></figure>
+<p><em>Figure 3.</em> Simulated removals caught by each detector in the real series. Caption:
+<code>results/figures/fig3_injection.txt</code>.</p>
+<figure><a href="results/figures/fig4_south_island.png"><img src="results/figures/fig4_south_island.png" alt="Figure 4"></a><figcaption>Figure 4. Long-waiter counts for a first specialist assessment in the five South Island districts, July 2025 to June
+2026 (district totals over specialties; &quot;&lt;5&quot; counts as 2; each panel has its own scale, starting at zero). The
+shaded months, December 2025 and January 2026, are H2&#x27;s test months: the South Island validation project was
+announced on 27 November 2025 for Canterbury, Nelson Marlborough, South Canterbury and West Coast, and was expected
+to take about a month. Southern was not named and is the control. In none of the four named districts did the count
+fall in those months beyond its local trend; Canterbury&#x27;s rose from 9,721 (November) to 10,599 (January). South
+Canterbury&#x27;s count fell from 309 to 66 in June 2026, outside H2&#x27;s test months (see the report&#x27;s exploratory section).</figcaption></figure>
+<p><em>Figure 4.</em> The five South Island districts' long-waiter totals, July 2025 to June 2026, with H2's test months
+shaded. Caption: <code>results/figures/fig4_south_island.txt</code>.</p>
+<h2>What this does and does not show</h2>
+<p><strong>It shows:</strong>
+- <strong>No rise in sudden drops.</strong> The confirmatory detector and the simpler 15% rule agree: sudden one-month falls in
+  long-waiter counts did not become more common in 2024-26 than in 2022-2023; under both they were somewhat less
+  common. Only the plan's original detector shows a rise (S9), and synthetic tests show it flags noise when counts
+  fall.
+- <strong>No visible dent from the South Island project.</strong> It left no visible fall in the named districts' FSA long-waiter
+  totals in December 2025 or January 2026.
+- <strong>A fall spread over months and cells.</strong> The national improvement came as falls from a January or February peak to
+  June, in 2025 and in 2026, mostly not as flagged cell-level drops; 2022-2024 showed no such January-to-June fall.</p>
+<p><strong>It does not show:</strong>
+- <strong>That validation removed few people.</strong> Validation spread over many months, or removals made as part of routine
+  booking, would not produce sudden drops. This study bounds only the abrupt component.
+- <strong>Why patients left the list.</strong> The extract has no removal reasons and no counts of appointments delivered, so the
+  lead's planned throughput check was dropped (plan.md section 2).
+- <strong>Anything about individual districts' conduct.</strong> Validation is legitimate list upkeep. Health NZ names it among its
+  2024/25 levers, alongside booking long-waiters and extra weekend clinics (ledger A5).
+- <strong>Whether conversion to surgery happened.</strong> H3 tested only 19 drops, and ordinary falls are often followed by
+  elective rises too.</p>
+<p><strong>Limits stated in advance, and found later.</strong>
+- <strong>The confirmatory detector has almost no power in these data.</strong> This was found after the results; the synthetic
+  worlds used to design it had no near-zero early years.
+    - <strong>Why the verdicts still stand.</strong> H2's verdict rests on the counts not falling at all. H1b's verdict is backed
+    by the post-result 15% rule, whose ratio is 0.84 (0.74 to 0.95).
+    - <strong>What remains uncertain.</strong> H1a's netted share depends on the netting, which turns any non-excess of abrupt drops
+    into zero. The un-netted share under the 15% rule (5.18) shows that ordinary month-to-month churn dwarfs the net
+    change, which is why the netting matters.
+- <strong>Revisions.</strong> The data are revised between vintages (S5). Flags in the latest vintage survived 63-99% of the time
+  in earlier ones.
+- <strong>The mapping.</strong> The FSA-to-elective specialty mapping (plan.md section 3) is a judgement. 14 FSA specialties have
+  no elective counterpart.</p>
+<h2>Deviations (full list in <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/future-health-waitlist-validation-sweeps/deviations.md">deviations.md</a>)</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>When</th>
+<th>What</th>
+<th>Before or after results</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D1</td>
+<td>2026-12-05, before any count</td>
+<td>Trend-adjusted detector replaces the raw one; H1a uses the netted share; S2 uses the local trend; S9 added (the plan's detector); "&lt;5" elective rows count as 2 in S4</td>
+<td>Before</td>
+</tr>
+<tr>
+<td>D2</td>
+<td>15:25</td>
+<td>The file labelled "Q4 2024/25" ends in March 2025 and is relabelled; output otherwise identical</td>
+<td>After (label only)</td>
+</tr>
+<tr>
+<td>D3</td>
+<td>15:15-15:36</td>
+<td>Exploratory checks: V1-V3, injection recall, district 15% rule, South Canterbury's specialties, seasonal pattern</td>
+<td>After; no verdict changes</td>
+</tr>
+<tr>
+<td>D4</td>
+<td>15:38</td>
+<td>S8 restricted to 2016-2019 as planned; first version kept</td>
+<td>After; implementation fix</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Gates</h2>
+<ul>
+<li><strong>G1 (leakage).</strong> The plan's audit lists what had been seen: only structure, plus elective aggregates from an earlier
+  study. D1 was decided on synthetic data before any count was tabulated (commit <code>d7dc48c7</code>).</li>
+<li><strong>G2 (coverage).</strong> <code>results/tables/coverage.json</code>: every stage reconciles. 1,417 masked rows; 29 ineligible cells;
+  6,422 unflaggable window cell-months; 31 of the 50 flagged drops untestable for H3, with reasons.</li>
+<li><strong>G3 (plausibility).</strong> <code>results/plausibility.md</code>.<ul>
+<li><strong>Expected ranges.</strong> Written before the run; four observed values fell outside them, each explained.</li>
+<li><strong>Hand traces.</strong> Three, recomputed from the raw workbook with a different reader; all match exactly.</li>
+<li><strong>Thresholds.</strong> The cells' 1st-percentile thresholds have a median of e = −1.50 (a 78% fall beyond trend;
+<code>results/tables/threshold_summary.json</code>). For at least a tenth of cells the threshold is 0, because their
+baseline counts were mostly zero; in those cells only the 15% rule binds.</li>
+<li><strong>National check.</strong> The four-month share agrees with Health NZ's published results: 61.47% against 61.5% (June
+2024) and 66.12% against 66.1% (June 2026). June 2025 is 61.4% against 62.0%, a gap that reflects revisions in
+the later vintage.</li>
+</ul>
+</li>
+<li><strong>G4 (error audit).</strong> The synthetic check (<code>results/tables/synthetic_checks.json</code>) audits the detector and the
+  bootstrap against known answers. The injection test audits recall in the real series.</li>
+<li><strong>G5 (overclaiming).</strong> <code>review/overclaim_check.md</code>.</li>
+<li><strong>G6 (attribution).</strong> <code>results/attribution_ledger.csv</code>, 6 claims. The Q4 extract was re-downloaded and its hash
+  matched.</li>
+<li><strong>G7.</strong> Not applicable: no labelled sample.</li>
+</ul>
+<h2>How to reproduce</h2>
+<pre><code>cd research-lab/runs/future-health-waitlist-validation-sweeps
+uv venv venv &amp;&amp; uv pip install --python venv/bin/python -r code/requirements.txt
+# data/raw/: the five extracts (results/raw_sha256.txt); Q1-Q4 2025/26 from Health NZ's
+# &quot;Health targets performance resources 2025/26&quot; page, the March 2025 file from the
+# auckland-nz-equity-adjustor-waitlist-did archive (git lfs)
+venv/bin/python -I code/synthetic_checks.py   # D1's synthetic check
+venv/bin/python -I code/analyse.py            # H1-H3, S1-S9
+venv/bin/python -I code/gates.py              # G2 coverage, G3 hand traces and invariants
+venv/bin/python -I code/explore_checks.py     # D3 exploratory checks
+venv/bin/python -I code/figures.py
+venv/bin/python -I code/report_numbers.py
+venv/bin/python -I code/build_report_html.py
+</code></pre>
+<h2>References</h2>
+<ul>
+<li>Health NZ. Waitlist detailed data extract, Q4 2025/26 and earlier vintages.
+  https://www.healthnz.govt.nz/publications/health-targets-performance-resources-2025-26 (A1, A2)</li>
+<li>Health NZ (11 June 2025). Outpatient waitlist validation: Health Specialties text messages.
+  https://www.healthnz.govt.nz/news-and-updates/outpatient-waitlist-validation-health-specialties-text-messages (A3)</li>
+<li>Health NZ (27 November 2025). Health NZ South Island waitlist validation project. Archived 16 December 2025:
+  https://web.archive.org/web/20251216022926/https://www.tewhatuora.govt.nz/news-and-updates/health-nz-south-island-waitlist-validation-project
+  (A4)</li>
+<li>Health NZ (31 July 2025). Aide-Memoire HNZ00091204: Reducing the FSA waitlist by modernising specialist advice and
+  care. https://static.info.content.health.nz/docs/publications/HNZ00091204-31-07-2025-Aide-Memoire-Reducing-the-FSA-Waitlist.pdf
+  (A5)</li>
+<li>Health NZ. Health targets: results to Q4 2025/26.
+  https://static.info.content.health.nz/docs/publications/health-targets-5-and-10-years-of-results-q4-25-26.pdf (A6)</li>
+</ul>
+</main>
+<footer>Produced by an AI-agent research workflow (scouting, preregistration, pipeline, calibration, independent review) on one
+A100 machine. Data: the open public sources named in the preregistration. Every departure from the preregistration is recorded in the
+<a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/future-health-waitlist-validation-sweeps/deviations.md">deviations log</a>.</footer>
+</div>
+</body>
+</html>

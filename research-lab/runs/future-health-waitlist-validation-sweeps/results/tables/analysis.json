@@ -1,0 +1,555 @@
+{
+ "H1": {
+  "A": 0.302490234375,
+  "A_net": 0.0,
+  "RR": 0.3121800438056481,
+  "F": 8192.0,
+  "flagged_volume": 2478.0,
+  "flags_window": 50,
+  "flaggable_window": 4978,
+  "flags_base": 186,
+  "flaggable_base": 5781,
+  "rate_window": 0.010044194455604661,
+  "rate_base": 0.03217436429683446,
+  "A_net_ci": [
+   0.0,
+   0.0
+  ],
+  "A_net_boot_valid": 1847,
+  "A_ci": [
+   0.14614670064361562,
+   2.9422902153490305
+  ],
+  "A_boot_valid": 1847,
+  "RR_ci": [
+   0.18638643030477367,
+   0.48922158750103195
+  ],
+  "RR_boot_valid": 2000,
+  "cells": 475,
+  "cells_eligible": 446,
+  "H1a_verdict": "Refuted",
+  "H1b_verdict": "Refuted",
+  "H1_verdict": "Refuted"
+ },
+ "H2": {
+  "districts": {
+   "Canterbury": {
+    "flag_dec25_jan26": false,
+    "e": {
+     "2025-12": 0.011273394290224,
+     "2026-01": 0.05159932766140315
+    },
+    "thr": -2.6391230082664694,
+    "flaggable": true
+   },
+   "Nelson Marlborough": {
+    "flag_dec25_jan26": false,
+    "e": {
+     "2025-12": 0.01232167001160765,
+     "2026-01": 0.021610170453427793
+    },
+    "thr": -1.7599355282263627,
+    "flaggable": true
+   },
+   "South Canterbury": {
+    "flag_dec25_jan26": false,
+    "e": {
+     "2025-12": 0.2642579522821792,
+     "2026-01": 0.20712097457535156
+    },
+    "thr": -3.142303754236157,
+    "flaggable": true
+   },
+   "West Coast": {
+    "flag_dec25_jan26": false,
+    "e": {
+     "2025-12": -0.023660516645248902,
+     "2026-01": 0.07321960570533655
+    },
+    "thr": -4.046130079193043,
+    "flaggable": true
+   },
+   "Southern": {
+    "flag_dec25_jan26": false,
+    "e": {
+     "2025-12": 0.03033709630786613,
+     "2026-01": 0.11335027681239067
+    },
+    "thr": -2.8294281174969407,
+    "flaggable": true
+   }
+  },
+  "n_named_flagged": 0,
+  "southern_flagged": false,
+  "verdict": "Refuted",
+  "all_district_flags_window": {
+   "Auckland": [],
+   "Bay of Plenty": [],
+   "Canterbury": [],
+   "Capital and Coast": [],
+   "Counties Manukau": [],
+   "Hawke's Bay": [],
+   "Hutt Valley": [],
+   "Lakes": [],
+   "MidCentral": [],
+   "Nelson Marlborough": [],
+   "Northland": [],
+   "South Canterbury": [],
+   "Southern": [],
+   "Tairawhiti": [],
+   "Taranaki": [],
+   "Waikato": [],
+   "Wairarapa": [],
+   "Waitemata": [],
+   "West Coast": [],
+   "Whanganui": []
+  }
+ },
+ "H3": {
+  "n_tested": 19,
+  "volume_tested": 977.0,
+  "W": 0.4329580348004094,
+  "ci": [
+   0.206984007654456,
+   1.0
+  ],
+  "boot_valid": 2000,
+  "share_converted_unweighted": 0.6842105263157895,
+  "verdict": "Inconclusive",
+  "placebo_unflagged_falls": {
+   "n": 1189,
+   "W": 0.6699421731570221
+  }
+ },
+ "S1": {
+  "rel0.1_p95": {
+   "A": 0.890869140625,
+   "A_net": 0.0,
+   "RR": 0.47643477454646593,
+   "F": 8192.0,
+   "flagged_volume": 7298.0,
+   "flags_window": 160,
+   "flaggable_window": 4978,
+   "flags_base": 390,
+   "flaggable_base": 5781,
+   "rate_window": 0.03214142225793491,
+   "rate_base": 0.06746237675142709
+  },
+  "rel0.1_p99": {
+   "A": 0.302490234375,
+   "A_net": 0.0,
+   "RR": 0.3105106318066874,
+   "F": 8192.0,
+   "flagged_volume": 2478.0,
+   "flags_window": 50,
+   "flaggable_window": 4978,
+   "flags_base": 187,
+   "flaggable_base": 5781,
+   "rate_window": 0.010044194455604661,
+   "rate_base": 0.03234734475004324
+  },
+  "rel0.15_p95": {
+   "A": 0.8846435546875,
+   "A_net": 0.0,
+   "RR": 0.4651240652670198,
+   "F": 8192.0,
+   "flagged_volume": 7247.0,
+   "flags_window": 155,
+   "flaggable_window": 4978,
+   "flags_base": 387,
+   "flaggable_base": 5781,
+   "rate_window": 0.031137002812374446,
+   "rate_base": 0.06694343539180073
+  },
+  "rel0.15_p99": {
+   "A": 0.302490234375,
+   "A_net": 0.0,
+   "RR": 0.3121800438056481,
+   "F": 8192.0,
+   "flagged_volume": 2478.0,
+   "flags_window": 50,
+   "flaggable_window": 4978,
+   "flags_base": 186,
+   "flaggable_base": 5781,
+   "rate_window": 0.010044194455604661,
+   "rate_base": 0.03217436429683446
+  },
+  "rel0.2_p95": {
+   "A": 0.8699951171875,
+   "A_net": 0.0,
+   "RR": 0.45655713636040796,
+   "F": 8192.0,
+   "flagged_volume": 7127.0,
+   "flags_window": 149,
+   "flaggable_window": 4978,
+   "flags_base": 379,
+   "flaggable_base": 5781,
+   "rate_window": 0.029931699477701888,
+   "rate_base": 0.06555959176613042
+  },
+  "rel0.2_p99": {
+   "A": 0.2989501953125,
+   "A_net": 0.0,
+   "RR": 0.3075901534318569,
+   "F": 8192.0,
+   "flagged_volume": 2449.0,
+   "flags_window": 49,
+   "flaggable_window": 4978,
+   "flags_base": 185,
+   "flaggable_base": 5781,
+   "rate_window": 0.009843310566492567,
+   "rate_base": 0.03200138384362567
+  },
+  "impute1": {
+   "A": 0.3026010501892783,
+   "A_net": 0.0,
+   "RR": 0.3121800438056481,
+   "F": 8189.0,
+   "flagged_volume": 2478.0,
+   "flags_window": 50,
+   "flaggable_window": 4978,
+   "flags_base": 186,
+   "flaggable_base": 5781,
+   "rate_window": 0.010044194455604661,
+   "rate_base": 0.03217436429683446
+  },
+  "impute4": {
+   "A": 0.30226884606001464,
+   "A_net": 0.0,
+   "RR": 0.3121800438056481,
+   "F": 8198.0,
+   "flagged_volume": 2478.0,
+   "flags_window": 50,
+   "flaggable_window": 4978,
+   "flags_base": 186,
+   "flaggable_base": 5781,
+   "rate_window": 0.010044194455604661,
+   "rate_base": 0.03217436429683446
+  },
+  "min_stock10": {
+   "A": 0.344970703125,
+   "A_net": 0.0,
+   "RR": 0.32069371066631763,
+   "F": 8192.0,
+   "flagged_volume": 2826.0,
+   "flags_window": 83,
+   "flaggable_window": 5771,
+   "flags_base": 329,
+   "flaggable_base": 7336,
+   "rate_window": 0.01438225610812684,
+   "rate_base": 0.04484732824427481
+  },
+  "min_stock50": {
+   "A": 0.2120361328125,
+   "A_net": 0.0,
+   "RR": 0.32234427609427607,
+   "F": 8192.0,
+   "flagged_volume": 1737.0,
+   "flags_window": 19,
+   "flaggable_window": 3960,
+   "flags_base": 60,
+   "flaggable_base": 4031,
+   "rate_window": 0.004797979797979798,
+   "rate_base": 0.014884644008930786
+  }
+ },
+ "S2": {
+  "excess_volume": 2827.129641327462,
+  "share_excess": 0.3451085987948562,
+  "share_excess_net": 0.0
+ },
+ "S3": {
+  "flags_may_jul_2025": {
+   "Auckland": [],
+   "Bay of Plenty": [],
+   "Canterbury": [],
+   "Capital and Coast": [],
+   "Counties Manukau": [],
+   "Hawke's Bay": [],
+   "Hutt Valley": [],
+   "Lakes": [],
+   "MidCentral": [],
+   "Nelson Marlborough": [],
+   "Northland": [],
+   "South Canterbury": [],
+   "Southern": [],
+   "Tairawhiti": [],
+   "Taranaki": [],
+   "Waikato": [],
+   "Wairarapa": [],
+   "Waitemata": [],
+   "West Coast": [],
+   "Whanganui": []
+  },
+  "south_flagged": 0,
+  "north_flagged": 0,
+  "n_north": 15
+ },
+ "S4": {
+  "A": 0.030519729281062443,
+  "A_net": 0.0,
+  "RR": 0.22338852749852162,
+  "F": 7831.0,
+  "flagged_volume": 239.0,
+  "flags_window": 7,
+  "flaggable_window": 3382,
+  "flags_base": 42,
+  "flaggable_base": 4533,
+  "rate_window": 0.0020697811945594325,
+  "rate_base": 0.009265387160820648,
+  "A_net_ci": [
+   0.0,
+   0.0
+  ],
+  "A_net_boot_valid": 2000,
+  "A_ci": [
+   0.0031391057011448125,
+   0.08300610763299324
+  ],
+  "A_boot_valid": 2000,
+  "RR_ci": [
+   0.03473169192619326,
+   0.5265204222358811
+  ],
+  "RR_boot_valid": 2000,
+  "cells": 238,
+  "cells_eligible": 206
+ },
+ "S6": {
+  "2024-07": 22.0,
+  "2024-08": 162.0,
+  "2024-09": 26.0,
+  "2024-10": 120.0,
+  "2024-11": 41.0,
+  "2024-12": 0.0,
+  "2025-01": 285.0,
+  "2025-02": 0.0,
+  "2025-03": 233.0,
+  "2025-04": 87.0,
+  "2025-05": 147.0,
+  "2025-06": 360.0,
+  "2025-07": 17.0,
+  "2025-08": 148.0,
+  "2025-09": 105.0,
+  "2025-10": 0.0,
+  "2025-11": 43.0,
+  "2025-12": 53.0,
+  "2026-01": 0.0,
+  "2026-02": 48.0,
+  "2026-03": 95.0,
+  "2026-04": 170.0,
+  "2026-05": 67.0,
+  "2026-06": 249.0
+ },
+ "S7": {
+  "official_jun2024": 0.6147459555171224,
+  "official_jun2026": 0.6611668158151643,
+  "adjusted_jun2026": 0.6529399949786593,
+  "official_jun2025": 0.6140319081178768,
+  "adjusted_jun2025": 0.6093525179856115
+ },
+ "S8": {
+  "1": {
+   "flags": 12,
+   "flaggable": 413,
+   "rate": 0.029055690072639227
+  },
+  "2": {
+   "flags": 17,
+   "flaggable": 506,
+   "rate": 0.03359683794466403
+  },
+  "3": {
+   "flags": 30,
+   "flaggable": 508,
+   "rate": 0.05905511811023622
+  },
+  "4": {
+   "flags": 13,
+   "flaggable": 496,
+   "rate": 0.02620967741935484
+  },
+  "5": {
+   "flags": 29,
+   "flaggable": 505,
+   "rate": 0.05742574257425743
+  },
+  "6": {
+   "flags": 5,
+   "flaggable": 453,
+   "rate": 0.011037527593818985
+  },
+  "7": {
+   "flags": 10,
+   "flaggable": 457,
+   "rate": 0.02188183807439825
+  },
+  "8": {
+   "flags": 21,
+   "flaggable": 493,
+   "rate": 0.04259634888438134
+  },
+  "9": {
+   "flags": 12,
+   "flaggable": 464,
+   "rate": 0.02586206896551724
+  },
+  "10": {
+   "flags": 11,
+   "flaggable": 487,
+   "rate": 0.022587268993839837
+  },
+  "11": {
+   "flags": 14,
+   "flaggable": 502,
+   "rate": 0.027888446215139442
+  },
+  "12": {
+   "flags": 12,
+   "flaggable": 497,
+   "rate": 0.02414486921529175
+  }
+ },
+ "S8_2016_2019": {
+  "1": {
+   "flags": 12,
+   "flaggable": 96,
+   "rate": 0.125
+  },
+  "2": {
+   "flags": 13,
+   "flaggable": 143,
+   "rate": 0.09090909090909091
+  },
+  "3": {
+   "flags": 18,
+   "flaggable": 139,
+   "rate": 0.12949640287769784
+  },
+  "4": {
+   "flags": 10,
+   "flaggable": 130,
+   "rate": 0.07692307692307693
+  },
+  "5": {
+   "flags": 15,
+   "flaggable": 123,
+   "rate": 0.12195121951219512
+  },
+  "6": {
+   "flags": 3,
+   "flaggable": 108,
+   "rate": 0.027777777777777776
+  },
+  "7": {
+   "flags": 7,
+   "flaggable": 116,
+   "rate": 0.0603448275862069
+  },
+  "8": {
+   "flags": 14,
+   "flaggable": 127,
+   "rate": 0.11023622047244094
+  },
+  "9": {
+   "flags": 7,
+   "flaggable": 117,
+   "rate": 0.05982905982905983
+  },
+  "10": {
+   "flags": 9,
+   "flaggable": 133,
+   "rate": 0.06766917293233082
+  },
+  "11": {
+   "flags": 10,
+   "flaggable": 143,
+   "rate": 0.06993006993006994
+  },
+  "12": {
+   "flags": 11,
+   "flaggable": 143,
+   "rate": 0.07692307692307693
+  }
+ },
+ "S9": {
+  "A": 4.3863525390625,
+  "A_net": 1.0891248808138112,
+  "RR": 1.3303153417657234,
+  "F": 8192.0,
+  "flagged_volume": 35933.0,
+  "flags_window": 551,
+  "flaggable_window": 4978,
+  "flags_base": 481,
+  "flaggable_base": 5781,
+  "rate_window": 0.11068702290076336,
+  "rate_base": 0.08320359799342675,
+  "A_net_ci": [
+   0.21918738066647875,
+   7.958107793677642
+  ],
+  "A_net_boot_valid": 1847,
+  "A_ci": [
+   1.836841637291457,
+   47.341879641251616
+  ],
+  "A_boot_valid": 1847,
+  "RR_ci": [
+   1.040009708974462,
+   1.6926499557018213
+  ],
+  "RR_boot_valid": 2000
+ },
+ "S5": {
+  "Q3 2024/25 (to Mar 2025)": {
+   "first": "2015-06",
+   "last": "2025-03",
+   "months": 118,
+   "max_abs_revision": 3128.0,
+   "month_of_max": "2025-02",
+   "mean_abs_revision_pct": 0.041599962647338326,
+   "window_months_covered": 9,
+   "q4_flag_volume_in_covered": 889.0,
+   "share_q4_flag_volume_also_flagged": 0.6344206974128234
+  },
+  "Q1 2025/26": {
+   "first": "2015-06",
+   "last": "2025-09",
+   "months": 124,
+   "max_abs_revision": 3128.0,
+   "month_of_max": "2025-02",
+   "mean_abs_revision_pct": 0.13618019749855156,
+   "window_months_covered": 15,
+   "q4_flag_volume_in_covered": 1753.0,
+   "share_q4_flag_volume_also_flagged": 0.7358813462635482
+  },
+  "Q2 2025/26": {
+   "first": "2015-07",
+   "last": "2025-12",
+   "months": 126,
+   "max_abs_revision": 0.0,
+   "month_of_max": "2015-07",
+   "mean_abs_revision_pct": 0.0,
+   "window_months_covered": 18,
+   "q4_flag_volume_in_covered": 1849.0,
+   "share_q4_flag_volume_also_flagged": 0.908058409951325
+  },
+  "Q3 2025/26": {
+   "first": "2015-01",
+   "last": "2026-03",
+   "months": 135,
+   "max_abs_revision": 0.0,
+   "month_of_max": "2015-01",
+   "mean_abs_revision_pct": 0.0,
+   "window_months_covered": 21,
+   "q4_flag_volume_in_covered": 1992.0,
+   "share_q4_flag_volume_also_flagged": 0.9879518072289156
+  },
+  "Q4 2025/26": {
+   "first": "2015-01",
+   "last": "2026-06",
+   "months": 138
+  }
+ }
+}

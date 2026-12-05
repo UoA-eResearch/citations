@@ -1,0 +1,5 @@
+Figure 3. How often each detector would catch a simulated validation sweep in the real data (exploratory, D3). For
+400 randomly chosen eligible window cell-months (seeded), the cell's long-waiter count was cut by 20, 30, 40 or 60%
+from that month onward, the local-trend change e was recomputed, and the month was checked against each rule. The
+confirmatory detector caught 1.5-7.8%: real counts already swing so much that each cell's 1st-percentile threshold is
+extreme (the median cell needs a fall of 78% beyond trend). The 15% rule alone caught 72-99%.

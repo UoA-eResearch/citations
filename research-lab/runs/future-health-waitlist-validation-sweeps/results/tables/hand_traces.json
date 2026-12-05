@@ -1,0 +1,107 @@
+{
+ "hand_traces": [
+  {
+   "L_prev": 25,
+   "L": 11,
+   "r": -0.7731898882334817,
+   "local_median": 0.18804651489791702,
+   "e": -0.9612364031313987,
+   "n_neighbours": 12,
+   "raw_prev": [
+    142,
+    167
+   ],
+   "raw_t": [
+    141,
+    152
+   ],
+   "cell": [
+    "Auckland",
+    "Haematology"
+   ],
+   "month": "2025-05",
+   "flagged": true,
+   "pipeline_D": 14.0,
+   "hand_D": 14,
+   "e_below_ln085": true
+  },
+  {
+   "L_prev": 222,
+   "L": 66,
+   "r": -1.2024791520691527,
+   "local_median": -0.21719335074748036,
+   "e": -0.9852858013216723,
+   "n_neighbours": 12,
+   "raw_prev": [
+    643,
+    865
+   ],
+   "raw_t": [
+    518,
+    584
+   ],
+   "cell": [
+    "Waitemata",
+    "Gastroenterology"
+   ],
+   "month": "2025-06",
+   "flagged": true,
+   "pipeline_D": 156.0,
+   "hand_D": 156,
+   "e_below_ln085": true
+  },
+  {
+   "L_prev": 226,
+   "L": 142,
+   "r": -0.46210538722149536,
+   "local_median": -0.12068699428782766,
+   "e": -0.3414183929336677,
+   "n_neighbours": 12,
+   "raw_prev": [
+    1104,
+    1330
+   ],
+   "raw_t": [
+    1284,
+    1426
+   ],
+   "cell": [
+    "Counties Manukau",
+    "Plastics"
+   ],
+   "month": "2024-07",
+   "flagged": false,
+   "pipeline_D": 84.0,
+   "hand_D": 84
+  }
+ ],
+ "invariants": {
+  "window_D_sums_to_jun24_jun26_change_in_complete_cells": true,
+  "complete_cells": 426,
+  "L_nonnegative_where_unmasked": true,
+  "negative_L_rows": 0,
+  "national_share_u120": {
+   "2024-06": 61.47,
+   "2025-06": 61.4,
+   "2026-06": 66.12
+  },
+  "published_share_u120": {
+   "2024-06": 61.5,
+   "2025-06": 62.0,
+   "2026-06": 66.1
+  },
+  "national_total_waiting": {
+   "2025-06": 193117.0,
+   "2026-06": 196672.0
+  },
+  "published_total_waiting": {
+   "2025-06": 192537,
+   "2026-06": 196677
+  },
+  "hand_traces_match": [
+   true,
+   true,
+   true
+  ]
+ }
+}

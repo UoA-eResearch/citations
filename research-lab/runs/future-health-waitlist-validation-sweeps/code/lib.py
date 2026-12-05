@@ -8,7 +8,7 @@ import pandas as pd
 RUN = Path(__file__).resolve().parents[1]
 RAW, DATA, TAB = RUN / "data" / "raw", RUN / "data", RUN / "results" / "tables"
 Q4 = RAW / "waitlist-detail-extract-q4-2025-26.xlsx"
-VINTAGES = {"Q4 2024/25": RAW / "Waitlist-detail-extract.xlsx", "Q1 2025/26": RAW / "Waitlist-detail-extract-Q1-2025-26.xlsx",
+VINTAGES = {"Q3 2024/25 (to Mar 2025)": RAW / "Waitlist-detail-extract.xlsx", "Q1 2025/26": RAW / "Waitlist-detail-extract-Q1-2025-26.xlsx",
             "Q2 2025/26": RAW / "waitlist-detail-extract-q2-25-26.xlsx", "Q3 2025/26": RAW / "waitlist-detail-extract-q3-2025-26.xlsx",
             "Q4 2025/26": Q4}
 SEED, B = 20261205, 2000

@@ -1,0 +1,57 @@
+{
+ "FSA rows (Q4 2025/26)": {
+  "attempted": 61903,
+  "ok": 60486,
+  "fallback": 0,
+  "dropped": 1417,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "'<5' in U or T (masked)": 1417
+  }
+ },
+ "FSA cells eligible (>= 36 baseline months of e)": {
+  "attempted": 475,
+  "ok": 446,
+  "fallback": 0,
+  "dropped": 29,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "fewer than 36 baseline months": 29
+  }
+ },
+ "FSA window cell-months flaggable": {
+  "attempted": 11400,
+  "ok": 4978,
+  "fallback": 0,
+  "dropped": 6422,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "not flaggable (masked, stock < 20, ineligible cell or no local trend)": 6422
+  }
+ },
+ "H3 flagged FSA drops tested for conversion": {
+  "attempted": 50,
+  "ok": 19,
+  "fallback": 0,
+  "dropped": 31,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "t+3 after Jun 2026": 10,
+   "unmapped FSA specialty": 13,
+   "no elective series": 8
+  }
+ },
+ "S5 vintages parsed": {
+  "attempted": 5,
+  "ok": 5,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ }
+}

@@ -234,6 +234,10 @@ res["S7"] = dict(official_jun2024=float(nat.loc["2024-06", "share_u120"]), offic
 fbm = fb.sum(axis=0); okbm = okb.sum(axis=0)
 bym = pd.DataFrame({"f": fbm, "ok": okbm}).groupby(lambda m: m.month).sum()
 res["S8"] = {int(k): dict(flags=int(r.f), flaggable=int(r.ok), rate=float(r.f / r.ok) if r.ok else None) for k, r in bym.iterrows()}
+# D4: plan.md S8 specifies 2016-2019; the all-baseline-years version above is kept
+c1619 = [m for m in fb.columns if 2016 <= m.year <= 2019]
+bym2 = pd.DataFrame({"f": fb[c1619].sum(axis=0), "ok": okb[c1619].sum(axis=0)}).groupby(lambda m: m.month).sum()
+res["S8_2016_2019"] = {int(k): dict(flags=int(r.f), flaggable=int(r.ok), rate=float(r.f / r.ok) if r.ok else None) for k, r in bym2.iterrows()}
 # S9 lead's raw detector
 f9, ok9, D9, fb9, okb9, _ = detect(Lw, raw=True)
 res["S9"] = summarise(per_district(f9, ok9, D9, fb9, okb9, Lwi))

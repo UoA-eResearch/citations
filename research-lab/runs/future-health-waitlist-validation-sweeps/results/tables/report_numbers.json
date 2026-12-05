@@ -1,0 +1,635 @@
+{
+ "national": {
+  "L_jun2024": 74846,
+  "L_jun2025": 74537,
+  "L_jun2026": 66639,
+  "L_jan2025": 85946,
+  "L_feb2025": 86128,
+  "L_jan2026": 80380,
+  "L_jun2017": 563,
+  "U_jun2024": 119431,
+  "U_jun2026": 130033,
+  "T_jun2024": 194277,
+  "T_jun2026": 196672,
+  "F": 8192,
+  "F_pct": 10.9
+ },
+ "H1": {
+  "cells": 475,
+  "eligible": 446,
+  "flags": 50,
+  "flaggable": 4978,
+  "rate_window": 1.0,
+  "rate_base": 3.2,
+  "flags_base": 186,
+  "flaggable_base": 5781,
+  "RR": 0.31,
+  "RR_ci": [
+   0.19,
+   0.49
+  ],
+  "A": 0.3,
+  "A_ci": [
+   0.15,
+   2.94
+  ],
+  "A_boot_valid": 1847,
+  "A_net": 0.0,
+  "A_net_ci": [
+   0.0,
+   0.0
+  ],
+  "flagged_volume": 2478,
+  "verdicts": [
+   "Refuted",
+   "Refuted",
+   "Refuted"
+  ]
+ },
+ "H2": {
+  "verdict": "Refuted",
+  "n_named": 0,
+  "e": {
+   "Canterbury": {
+    "2025-12": 1.1,
+    "2026-01": 5.2
+   },
+   "Nelson Marlborough": {
+    "2025-12": 1.2,
+    "2026-01": 2.2
+   },
+   "South Canterbury": {
+    "2025-12": 26.4,
+    "2026-01": 20.7
+   },
+   "West Coast": {
+    "2025-12": -2.4,
+    "2026-01": 7.3
+   },
+   "Southern": {
+    "2025-12": 3.0,
+    "2026-01": 11.3
+   }
+  },
+  "thr_pct_drop": {
+   "Canterbury": 93.0,
+   "Nelson Marlborough": 83.0,
+   "South Canterbury": 96.0,
+   "West Coast": 98.0,
+   "Southern": 94.0
+  }
+ },
+ "H3": {
+  "n": 19,
+  "W": 0.43,
+  "ci": [
+   0.21,
+   1.0
+  ],
+  "verdict": "Inconclusive",
+  "placebo_W": 0.67,
+  "placebo_n": 1189
+ },
+ "synthetic": {
+  "raw (lead)": {
+   "recall": 99.0,
+   "base": 0.3,
+   "clean": 1.9,
+   "A_bias": 0.16,
+   "A_net_bias": 0.131,
+   "cover_net": 0.0,
+   "A_true": 0.09
+  },
+  "trend-adjusted (D1)": {
+   "recall": 96.0,
+   "base": 1.3,
+   "clean": 1.5,
+   "A_bias": 0.12,
+   "A_net_bias": -0.014,
+   "cover_net": 95.0,
+   "A_true": 0.09
+  }
+ },
+ "rates_by_period": {
+  "2015": {
+   "main": 26.8,
+   "rule15": 73.0
+  },
+  "2016": {
+   "main": 25.3,
+   "rule15": 70.0
+  },
+  "2017": {
+   "main": 20.3,
+   "rule15": 63.0
+  },
+  "2018": {
+   "main": 10.8,
+   "rule15": 46.0
+  },
+  "2019": {
+   "main": 3.9,
+   "rule15": 36.0
+  },
+  "2022": {
+   "main": 1.4,
+   "rule15": 26.0
+  },
+  "2023": {
+   "main": 0.9,
+   "rule15": 22.0
+  },
+  "24/25": {
+   "main": 1.1,
+   "rule15": 21.0
+  },
+  "25/26": {
+   "main": 0.9,
+   "rule15": 20.0
+  }
+ },
+ "V3": {
+  "rate_window": 20.3,
+  "rate_base": 24.1,
+  "RR": 0.84,
+  "RR_ci": [
+   0.74,
+   0.95
+  ],
+  "A": 5.18,
+  "A_net": 0.0,
+  "A_net_ci": [
+   0.0,
+   0.0
+  ],
+  "flags": 1009
+ },
+ "main_vs_modern": {
+  "rate_base": 1.1,
+  "RR": 0.92
+ },
+ "V1": {
+  "cells_eligible": 126,
+  "thr_median_pct_drop": 87.94,
+  "A": 0.27,
+  "A_net": 0.0,
+  "RR": 0.27,
+  "RR_ci": [
+   0.09841993983002714,
+   0.44844958505424654
+  ],
+  "H3_W": 0.59,
+  "H3_n": 21
+ },
+ "V2": {
+  "cells_eligible": 407,
+  "thr_median_pct_drop": 59.09,
+  "A": 1.7,
+  "A_net": 0.0,
+  "RR": 0.44,
+  "RR_ci": [
+   0.2837115454677943,
+   0.6427212077842528
+  ],
+  "H3_W": 0.51,
+  "H3_n": 101
+ },
+ "injection": {
+  "remove_20pct": {
+   "main": 1.5,
+   "rule15": 72.0
+  },
+  "remove_30pct": {
+   "main": 1.8,
+   "rule15": 87.0
+  },
+  "remove_40pct": {
+   "main": 2.2,
+   "rule15": 93.0
+  },
+  "remove_60pct": {
+   "main": 7.8,
+   "rule15": 99.0
+  }
+ },
+ "district_rule15": {
+  "window_flags": {
+   "Auckland": {
+    "2024-10": {
+     "e": -0.3102,
+     "L_prev": 8868.0,
+     "L": 6471.0
+    }
+   },
+   "Hawke's Bay": {
+    "2025-02": {
+     "e": -0.6482,
+     "L_prev": 6412.0,
+     "L": 3393.0
+    }
+   },
+   "Lakes": {
+    "2024-07": {
+     "e": -0.2407,
+     "L_prev": 300.0,
+     "L": 238.0
+    },
+    "2024-08": {
+     "e": -0.5818,
+     "L_prev": 238.0,
+     "L": 144.0
+    },
+    "2024-09": {
+     "e": -0.6693,
+     "L_prev": 144.0,
+     "L": 74.0
+    },
+    "2024-11": {
+     "e": -0.5851,
+     "L_prev": 164.0,
+     "L": 85.0
+    },
+    "2025-01": {
+     "e": -0.2322,
+     "L_prev": 184.0,
+     "L": 112.0
+    },
+    "2025-03": {
+     "e": -0.3816,
+     "L_prev": 171.0,
+     "L": 106.0
+    },
+    "2025-06": {
+     "e": -0.3689,
+     "L_prev": 205.0,
+     "L": 153.0
+    },
+    "2025-07": {
+     "e": -0.7082,
+     "L_prev": 153.0,
+     "L": 81.0
+    },
+    "2025-11": {
+     "e": -0.2437,
+     "L_prev": 228.0,
+     "L": 184.0
+    },
+    "2026-02": {
+     "e": -0.6066,
+     "L_prev": 528.0,
+     "L": 394.0
+    },
+    "2026-03": {
+     "e": -0.2865,
+     "L_prev": 394.0,
+     "L": 446.0
+    },
+    "2026-04": {
+     "e": -1.1913,
+     "L_prev": 446.0,
+     "L": 185.0
+    }
+   },
+   "MidCentral": {
+    "2026-05": {
+     "e": -0.3334,
+     "L_prev": 1637.0,
+     "L": 1202.0
+    }
+   },
+   "South Canterbury": {
+    "2024-07": {
+     "e": -0.3995,
+     "L_prev": 160.0,
+     "L": 119.0
+    },
+    "2026-05": {
+     "e": -0.2832,
+     "L_prev": 384.0,
+     "L": 309.0
+    },
+    "2026-06": {
+     "e": -1.6457,
+     "L_prev": 309.0,
+     "L": 66.0
+    }
+   },
+   "Tairawhiti": {
+    "2025-05": {
+     "e": -0.2122,
+     "L_prev": 1082.0,
+     "L": 849.0
+    },
+    "2026-06": {
+     "e": -0.2756,
+     "L_prev": 656.0,
+     "L": 505.0
+    }
+   },
+   "Wairarapa": {
+    "2026-03": {
+     "e": -0.2658,
+     "L_prev": 658.0,
+     "L": 484.0
+    }
+   },
+   "West Coast": {
+    "2025-04": {
+     "e": -0.2225,
+     "L_prev": 354.0,
+     "L": 290.0
+    },
+    "2026-05": {
+     "e": -0.195,
+     "L_prev": 490.0,
+     "L": 403.0
+    }
+   },
+   "Whanganui": {
+    "2025-02": {
+     "e": -0.2092,
+     "L_prev": 1640.0,
+     "L": 1390.0
+    },
+    "2025-04": {
+     "e": -0.2848,
+     "L_prev": 1356.0,
+     "L": 1049.0
+    },
+    "2025-05": {
+     "e": -0.1648,
+     "L_prev": 1049.0,
+     "L": 885.0
+    },
+    "2025-06": {
+     "e": -0.163,
+     "L_prev": 885.0,
+     "L": 748.0
+    },
+    "2025-11": {
+     "e": -0.2261,
+     "L_prev": 822.0,
+     "L": 652.0
+    }
+   }
+  },
+  "rate_window": 5.8,
+  "rate_2022_2023": 12.0,
+  "flags_window": 28,
+  "flaggable_window": 480,
+  "flags_2022_2023": 57,
+  "flaggable_2022_2023": 475,
+  "june_flags_by_year": {
+   "2016": [
+    "Lakes",
+    "Southern"
+   ],
+   "2017": [
+    "Hawke's Bay",
+    "Southern",
+    "Taranaki"
+   ],
+   "2018": [
+    "Auckland",
+    "Canterbury",
+    "Lakes",
+    "MidCentral",
+    "Waikato"
+   ],
+   "2019": [
+    "Capital and Coast",
+    "Hutt Valley",
+    "Lakes",
+    "MidCentral",
+    "Taranaki",
+    "Wairarapa",
+    "West Coast"
+   ],
+   "2022": [
+    "MidCentral",
+    "South Canterbury",
+    "Wairarapa",
+    "Whanganui"
+   ],
+   "2023": [
+    "MidCentral",
+    "Tairawhiti",
+    "Wairarapa"
+   ],
+   "2024": [],
+   "2025": [
+    "Lakes",
+    "Whanganui"
+   ],
+   "2026": [
+    "South Canterbury",
+    "Tairawhiti"
+   ]
+  }
+ },
+ "S1": {
+  "rel0.1_p95": {
+   "A": 0.89,
+   "RR": 0.48,
+   "A_net": 0.0,
+   "flags": 160
+  },
+  "rel0.1_p99": {
+   "A": 0.3,
+   "RR": 0.31,
+   "A_net": 0.0,
+   "flags": 50
+  },
+  "rel0.15_p95": {
+   "A": 0.88,
+   "RR": 0.47,
+   "A_net": 0.0,
+   "flags": 155
+  },
+  "rel0.15_p99": {
+   "A": 0.3,
+   "RR": 0.31,
+   "A_net": 0.0,
+   "flags": 50
+  },
+  "rel0.2_p95": {
+   "A": 0.87,
+   "RR": 0.46,
+   "A_net": 0.0,
+   "flags": 149
+  },
+  "rel0.2_p99": {
+   "A": 0.3,
+   "RR": 0.31,
+   "A_net": 0.0,
+   "flags": 49
+  },
+  "impute1": {
+   "A": 0.3,
+   "RR": 0.31,
+   "A_net": 0.0,
+   "flags": 50
+  },
+  "impute4": {
+   "A": 0.3,
+   "RR": 0.31,
+   "A_net": 0.0,
+   "flags": 50
+  },
+  "min_stock10": {
+   "A": 0.34,
+   "RR": 0.32,
+   "A_net": 0.0,
+   "flags": 83
+  },
+  "min_stock50": {
+   "A": 0.21,
+   "RR": 0.32,
+   "A_net": 0.0,
+   "flags": 19
+  }
+ },
+ "S2": {
+  "share_excess": 0.35,
+  "share_excess_net": 0.0
+ },
+ "S4": {
+  "A": 0.03,
+  "A_net": 0.0,
+  "RR": 0.22,
+  "RR_ci": [
+   0.03,
+   0.53
+  ],
+  "flags": 7,
+  "rate_window": 0.2,
+  "rate_base": 0.9
+ },
+ "S5": {
+  "Q3 2024/25 (to Mar 2025)": {
+   "share": 63.0,
+   "max_rev": 3128,
+   "months": 9
+  },
+  "Q1 2025/26": {
+   "share": 74.0,
+   "max_rev": 3128,
+   "months": 15
+  },
+  "Q2 2025/26": {
+   "share": 91.0,
+   "max_rev": 0,
+   "months": 18
+  },
+  "Q3 2025/26": {
+   "share": 99.0,
+   "max_rev": 0,
+   "months": 21
+  }
+ },
+ "S7": {
+  "official_jun2024": 61.5,
+  "official_jun2026": 66.1,
+  "adjusted_jun2026": 65.3,
+  "official_jun2025": 61.4,
+  "adjusted_jun2025": 60.9
+ },
+ "S9": {
+  "A": 4.39,
+  "RR": 1.33,
+  "RR_ci": [
+   1.04,
+   1.69
+  ],
+  "A_net": 1.09,
+  "A_net_ci": [
+   0.22,
+   7.96
+  ],
+  "rate_window": 11.1,
+  "rate_base": 8.3,
+  "flags": 551
+ },
+ "seasonal": {
+  "2019": {
+   "dec_prev": 7436,
+   "jan": 10201,
+   "jun": 12083,
+   "dec_to_jan": 2765,
+   "jan_to_jun": 1882,
+   "jan_to_jun_pct": 18.0
+  },
+  "2020": {
+   "dec_prev": 12893,
+   "jan": 14720,
+   "jun": 25393,
+   "dec_to_jan": 1827,
+   "jan_to_jun": 10673,
+   "jan_to_jun_pct": 73.0
+  },
+  "2021": {
+   "dec_prev": 15611,
+   "jan": 19957,
+   "jun": 17435,
+   "dec_to_jan": 4346,
+   "jan_to_jun": -2522,
+   "jan_to_jun_pct": -13.0
+  },
+  "2022": {
+   "dec_prev": 32916,
+   "jan": 35779,
+   "jun": 35073,
+   "dec_to_jan": 2863,
+   "jan_to_jun": -706,
+   "jan_to_jun_pct": -2.0
+  },
+  "2023": {
+   "dec_prev": 43859,
+   "jan": 51506,
+   "jun": 51294,
+   "dec_to_jan": 7647,
+   "jan_to_jun": -212,
+   "jan_to_jun_pct": -0.0
+  },
+  "2024": {
+   "dec_prev": 68180,
+   "jan": 74451,
+   "jun": 74846,
+   "dec_to_jan": 6271,
+   "jan_to_jun": 395,
+   "jan_to_jun_pct": 1.0
+  },
+  "2025": {
+   "dec_prev": 77740,
+   "jan": 85946,
+   "jun": 74537,
+   "dec_to_jan": 8206,
+   "jan_to_jun": -11409,
+   "jan_to_jun_pct": -13.0
+  },
+  "2026": {
+   "dec_prev": 74878,
+   "jan": 80380,
+   "jun": 66639,
+   "dec_to_jan": 5502,
+   "jan_to_jun": -13741,
+   "jan_to_jun_pct": -17.0
+  }
+ },
+ "flagged_feb_jun": {
+  "2025": 827,
+  "2026": 629
+ },
+ "peak_to_jun": {
+  "2025": {
+   "peak_month": "2025-02",
+   "peak": 86128,
+   "fall": 11591
+  },
+  "2026": {
+   "peak_month": "2026-01",
+   "peak": 80380,
+   "fall": 13741
+  }
+ }
+}
