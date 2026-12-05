@@ -61,7 +61,7 @@ Check at least:
    - Refit the primary NB2 yourself, without importing model.py.
    - Is the D4 harmonisation (5% overlap, connected components, population-weighted NZDep score) sound? Could the
      unit definition or the deprivation assignment of merged units bias the RR?
-   - The bootstrap's own coverage of a true RR of 2.0 under the midpoint was about 0.76, with every miss below 2.0.
+   - The bootstrap's own coverage of a true RR of 2.0 under the midpoint was 0.77 (100 replicates), with every miss below 2.0.
      Does that, or the −6% suppression bias, threaten "Supported"?
 2. **H2 inputs.**
    - Recompute r_e for at least three EDBs from the parquet (one with discount rows, Electra, and one D5b Tasman EDB),

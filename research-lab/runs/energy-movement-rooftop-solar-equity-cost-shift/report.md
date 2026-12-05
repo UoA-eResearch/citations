@@ -99,7 +99,7 @@ Q5), TA fixed effects and urban-rural class, with log households as the offset.
 - The synthetic check also found that the midpoint treatment biases the RR toward 1: by −6.2% at a true RR of 2.0.
   That is under the plan's 10% flag, so it is reported, not corrected.
 - The bootstrap's own coverage was checked on 100 synthetic datasets with a true RR of 2.0 (midpoint treatment).
-  It covered 2.0 in 74 of the first 97 (0.76). All 23 misses fell below 2.0, because of the suppression bias.
+  It covered 2.0 in 77 of 100 (0.77). All 23 misses fell below 2.0, because of the suppression bias.
   So the interval is too low, not too wide: a true RR of 2.0 can look Refuted, but a false Supported is unlikely.
 - Secondary models (S2-S4, S10) keep TA-clustered Wald intervals. Those intervals undercover: 0.875-0.905 with true
   counts in the synthetic check.

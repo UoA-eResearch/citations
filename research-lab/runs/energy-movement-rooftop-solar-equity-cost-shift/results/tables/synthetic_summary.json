@@ -163,5 +163,10 @@
   "switch_to_bootstrap": true,
   "rel_bias_rr2_mid": -0.06928907344010715,
   "bias_flag": false
+ },
+ "bootstrap_rr2_mid": {
+  "reps": 100,
+  "coverage": 0.77,
+  "mean_n_ok": 998.94
  }
 }
