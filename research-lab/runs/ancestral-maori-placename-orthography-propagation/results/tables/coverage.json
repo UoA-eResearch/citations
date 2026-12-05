@@ -1,0 +1,13 @@
+{
+ "cohorts": {
+  "attempted": 1006,
+  "ok": 995,
+  "fallback": 0,
+  "dropped": 11,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "undersea feature": 11
+  }
+ }
+}
