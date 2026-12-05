@@ -1,0 +1,26 @@
+{
+ "raw (lead)": {
+  "worlds": 40,
+  "recall_median": 0.9856063699469171,
+  "recall_min": 0.9509803921568627,
+  "loo_baseline_flag_rate_median": 0.0029455447035927965,
+  "window_flag_rate_clean_cells_median": 0.019121896557303997,
+  "bootstrap_coverage_of_true_share": 0.0,
+  "A_minus_true_median": 0.15984251777483663,
+  "A_true_median": 0.09252833910800246,
+  "A_net_minus_true_median": 0.13051716647152922,
+  "bootstrap_coverage_net": 0.0
+ },
+ "trend-adjusted (D1)": {
+  "worlds": 40,
+  "recall_median": 0.9585213840532989,
+  "recall_min": 0.8977272727272727,
+  "loo_baseline_flag_rate_median": 0.013085741472688754,
+  "window_flag_rate_clean_cells_median": 0.014772985991732154,
+  "bootstrap_coverage_of_true_share": 0.0,
+  "A_minus_true_median": 0.1233891315605384,
+  "A_true_median": 0.09252833910800246,
+  "A_net_minus_true_median": -0.014352359143778082,
+  "bootstrap_coverage_net": 0.95
+ }
+}
