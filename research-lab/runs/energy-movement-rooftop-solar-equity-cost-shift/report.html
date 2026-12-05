@@ -1,0 +1,687 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rooftop Solar Equity Check</title>
+<meta name="description" content="Lead `energy-movement-rooftop-solar-equity-cost-shift` · Energy Movement · preregistered 2026-12-06 (`plan.md`) · draft of 2026-12-06, awaiting independent review.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>%E2%97%8E</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root {
+  --ground: #fbfbf9; --surface: #ffffff; --ink: #141413; --ink-2: #4f4e4a; --muted: #85847e;
+  --rule: #e4e3dd; --accent: #2a78d6; --accent-ink: #1c5cab; --observed: #d95926; --tile: #f3f2ee;
+  --code-bg: #f1f0eb; --shadow: 0 1px 2px rgba(20,20,19,.05);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ground: #121312; --surface: #1a1b1a; --ink: #ecebe6; --ink-2: #bcbbb3; --muted: #8a8983;
+    --rule: #2c2d2b; --accent: #5598e7; --accent-ink: #86b6ef; --observed: #eb6834; --tile: #1f201f;
+    --code-bg: #232422; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --ground: #121312; --surface: #1a1b1a; --ink: #ecebe6; --ink-2: #bcbbb3; --muted: #8a8983;
+  --rule: #2c2d2b; --accent: #5598e7; --accent-ink: #86b6ef; --observed: #eb6834; --tile: #1f201f;
+  --code-bg: #232422; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--ground); color: var(--ink);
+  font: 17px/1.62 "IBM Plex Serif", Georgia, "Times New Roman", serif; }
+.page { max-width: 1040px; margin: 0 auto; padding: 40px 24px 96px; }
+header.masthead { max-width: 760px; margin: 0 auto 28px; }
+.eyebrow { font: 600 12px/1.4 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: .09em; text-transform: uppercase;
+  color: var(--accent-ink); margin-bottom: 10px; }
+h1 { font: 700 38px/1.15 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: -.02em; margin: 0 0 10px; text-wrap: balance; }
+.subtitle { font-style: italic; color: var(--ink-2); margin: 0 0 16px; font-size: 18px; }
+.meta { font: 13px/1.6 "IBM Plex Sans", system-ui, sans-serif; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.meta a { color: var(--accent-ink); text-decoration: none; } .meta a:hover { text-decoration: underline; }
+.tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 26px auto 34px; max-width: 880px; }
+@media (max-width: 720px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 440px) { .tiles { grid-template-columns: 1fr; } }
+.tile { background: var(--tile); border-radius: 10px; padding: 14px 16px; }
+.tile-label { font: 600 12.5px/1.3 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: .01em; color: var(--muted); }
+.tile-value { font: 600 26px/1.25 "IBM Plex Sans", system-ui, sans-serif; margin: 6px 0 4px; letter-spacing: -.01em; }
+.tile-value.text { font-size: 20px; line-height: 1.3; padding-top: 3px; }
+.tile-note { font: 12.5px/1.4 "IBM Plex Sans", system-ui, sans-serif; color: var(--ink-2); }
+main > * { max-width: 760px; margin-left: auto; margin-right: auto; }
+main h2 { font: 650 24px/1.25 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: -.01em; margin: 44px auto 10px;
+  padding-top: 18px; border-top: 1px solid var(--rule); text-wrap: balance; }
+main h3 { font: 600 18.5px/1.3 "IBM Plex Sans", system-ui, sans-serif; margin: 30px auto 6px; text-wrap: balance; }
+main p, main li { color: var(--ink); }
+main p { margin-top: 0; margin-bottom: 14px; }
+main strong { font-weight: 600; }
+main a { color: var(--accent-ink); }
+main code { font: 14px "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace; background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }
+main pre { background: var(--code-bg); padding: 14px 16px; border-radius: 8px; overflow-x: auto; }
+main pre code { background: none; padding: 0; font-size: 13.5px; }
+.table-wrap { max-width: 860px; margin: 8px auto 20px; overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font: 14.5px/1.45 "IBM Plex Sans", system-ui, sans-serif; }
+th, td { text-align: left; padding: 7px 12px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font-weight: 600; font-size: 13.5px; color: var(--ink-2); border-bottom: 1.5px solid var(--rule); }
+td { font-variant-numeric: tabular-nums; }
+figure { max-width: 1000px !important; margin: 22px auto 30px; }
+figure img { display: block; max-width: 100%; width: auto; height: auto; margin: 0 auto; border-radius: 6px; background: #ffffff; box-shadow: var(--shadow); }
+figure a { display: block; }
+figcaption { max-width: 760px; margin: 10px auto 0; font: 13.5px/1.55 "IBM Plex Sans", system-ui, sans-serif; color: var(--ink-2); }
+footer { max-width: 760px; margin: 60px auto 0; padding-top: 16px; border-top: 1px solid var(--rule);
+  font: 13px/1.6 "IBM Plex Sans", system-ui, sans-serif; color: var(--muted); }
+footer a { color: var(--accent-ink); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+@media (max-width: 640px) { body { font-size: 16px; } h1 { font-size: 30px; } .tile-value { font-size: 22px; } }
+</style>
+</head>
+<body>
+<div class="page">
+<header class="masthead">
+  <div class="eyebrow">Research Lab · Deep dive · Metascience</div>
+  <h1>Who has rooftop solar in New Zealand, and who pays for it?</h1>
+  <p class="subtitle">Lead `energy-movement-rooftop-solar-equity-cost-shift` · Energy Movement · preregistered 2026-12-06 (`plan.md`) · draft of 2026-12-06, awaiting independent review.</p>
+  <div class="meta">
+    <span>Report · 2026-12-06 · pre-review draft</span>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/energy-movement-rooftop-solar-equity-cost-shift/plan.md">Preregistration</a>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/energy-movement-rooftop-solar-equity-cost-shift/deviations.md">Deviations log</a>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/energy-movement-rooftop-solar-equity-cost-shift/code">Code</a>
+    <a href="../../index.html">All research leads</a>
+  </div>
+</header>
+<section class="tiles" aria-label="Key results"></section>
+<main>
+<h2>Verdict</h2>
+<ul>
+<li><strong>H1 Supported, not fragile.</strong> Residential rooftop solar per household is 2.41 times as common in the least
+  deprived fifth of neighbourhoods (NZDep2023 quintile 1) as in the most deprived fifth (quintile 5). The 95% CI is
+  2.08 to 3.02 (TA cluster bootstrap). That allows for district and for how urban or rural an area is. Every
+  treatment of suppressed street counts gives Supported: lower 2.88, calibrated 2.53, upper 2.19.</li>
+<li><strong>H2 Refuted, not fragile.</strong> The rule needed the network revenue avoided by residential solar to be under $10 a
+  year per non-solar residential connection in at least 25 of the 29 distribution businesses (EDBs).<ul>
+<li>Only <strong>12 of 29</strong> are under $10 at the central self-consumption share of 0.40, and 19 at 0.25.</li>
+<li>The median across EDBs is $11.84 a year at 0.40. The EDBs run from $1.81 (Electricity Invercargill) to $60.03
+(Westpower).</li>
+<li>Nationally, the transfer is $19.8 million a year: $10.10 per non-solar residential connection.</li>
+<li>Splitting or not splitting the shared Tasman region does not change the verdict. Neither does any of the
+preregistered sensitivities (S6): none reaches 25 EDBs at s = 0.40.</li>
+</ul>
+</li>
+<li><strong>Who bears it, by area</strong> (S8, descriptive). The transfer runs from more deprived to less deprived areas. If the
+  avoided revenue is re-spread evenly over residential connections:<ul>
+<li>households in quintile 5 pay a net $1.60 a year;</li>
+<li>households in quintile 1 gain a net $9.62 a year.</li>
+</ul>
+</li>
+</ul>
+<h2>In plain terms</h2>
+<p>Rooftop solar lowers a household's power bill partly by cutting what it pays for the local poles and wires. In most
+networks, most of those charges are levied per unit of electricity used. The network company still collects the
+total revenue the regulator allows it. So what solar homes stop paying is, in effect, recovered from everyone else
+through slightly higher charges.</p>
+<p>We asked two questions. First, who has solar? We counted the Electricity Authority's records of home solar
+installations in almost every neighbourhood of New Zealand and compared more and less deprived areas, using the
+standard deprivation index (NZDep2023). We allowed for district and for how rural an area is. Homes in the least
+deprived fifth of neighbourhoods are about 2.4 times as likely to have solar as homes in the most deprived fifth.
+Every way of handling the streets where counts are hidden for privacy gave the same answer. Much of the gap goes
+with home ownership and detached houses: once they are allowed for, it shrinks from 2.4 to about 1.3.</p>
+<p>Second, how big is the shift onto households without solar? We used each network's published charges, the solar
+capacity on its network, and how much sunshine a typical panel turns into power there. Assuming a household uses
+40% of its own solar output, the shift is about $10 a year per non-solar household nationally. It is under $10 in only 12 of 29 networks, so our prediction that it would be small almost
+everywhere was wrong. In a few networks it is $20 to $60 a year.</p>
+<p>The amounts are modest. Spread evenly, they run from more deprived areas to less deprived ones. This is a revenue
+transfer, not a full cost-benefit account. Solar may also save networks money, and that is not counted here.</p>
+<h2>Abstract</h2>
+<p>New Zealand's Electricity Authority publishes residential solar installations by street. We joined the snapshot of
+4 December 2026 to NZDep2023 deprivation, 2023 Census households and tenure for 1,880 harmonised SA2 neighbourhood
+units (1.78 million households).
+- <strong>H1.</strong> A negative binomial model with territorial-authority (TA) fixed effects, urban-rural class and a
+  log-households offset gives RR(Q1/Q5) = 2.41 (TA cluster bootstrap 95% CI 2.08 to 3.02). The preregistered
+  rule's verdict is Supported, and it holds under all four treatments of suppressed street counts.
+- <strong>H2.</strong> Network revenue avoided by self-consumed solar is AR = s × r × K × Y. It is computed from DY2025
+  residential variable line charges (Commerce Commission information disclosures), the EA's residential solar
+  capacity by network region, and PVGIS-ERA5 yields. Spread over non-solar residential connections, it is under $10
+  a year in 12 of 29 EDBs at s = 0.40 and 19 at s = 0.25, so the verdict is Refuted.
+- <strong>Secondaries.</strong>
+    - Adding home ownership and separate-house share lowers RR(Q1/Q5) to 1.34. A tenure-only model fits better than
+    an NZDep-only model (AIC lower by 722).
+    - Under DY2022 rates, before the low-fixed-charge phase-out, the national avoided revenue would have been 11%
+    higher in nominal terms.</p>
+<h2>Data and method</h2>
+<p>The plan (<code>plan.md</code>) was committed before any solar count was joined to deprivation, tenure or households, and
+before any network's charges were read. Six deviations are recorded in <code>deviations.md</code> and summarised under
+Deviations below. D1-D5 came before any H1 or H2 statistic was computed. D6 is a labelled post-result check.</p>
+<p><strong>Solar.</strong> The Electricity Authority's <code>SolarInstallationsByStreet</code> and <code>SolarInstallationsByRegion</code> files (EMI
+datasets, CC BY 4.0), snapshot fetched 5 December 2026 (files last modified by the EA on 4 December).
+- Residential rows (<code>MarketSegment == "Res"</code>) of the street file, summed to <strong>harmonised SA2 units</strong> (D4).
+    - The street file uses 2018 Statistical Area 2 (SA2) codes for 2,077 of its 2,081 codes.
+    - A unit is a connected group of 2018 and 2023 SA2s whose boundaries overlap by at least 5% of either one's area.
+    - Of the 1,980 units, 1,739 are a single unchanged 2023 SA2.
+- A street with three or fewer installations reads "3 or less". It is counted as 2 (primary), 1 (lower), 3 (upper)
+  or a calibrated value (m = 1.63). The calibrated value makes the street total match the national residential total
+  in the region file (89,366).
+- For H2, the region file's exact residential totals for 39 network reporting regions, mapped to the 29 EDBs.</p>
+<p><strong>Neighbourhoods.</strong> Harmonised units with an NZDep2023 decile (University of Otago, via the Internet Archive) and at
+least one household: 1,880 units, 1.78 million households and 67 TAs.
+- A unit of several SA2s takes the population-weighted mean of its members' NZDep2023 scores, placed in the decile
+  whose lowest 2023 score it reaches.
+- Households in occupied private dwellings, home ownership and dwelling type come from Stats NZ's open 2023 Census
+  SA2 tables.
+- Each unit takes the TA holding most of its usually resident population, and the urban-rural class (IUR2023)
+  covering most of its land.</p>
+<p><strong>H1 model.</strong> Negative binomial (NB2) regression of the unit's residential solar count on NZDep quintile (reference
+Q5), TA fixed effects and urban-rural class, with log households as the offset.
+- <strong>Confidence intervals: TA cluster bootstrap</strong> (999 replicates, percentile).
+    - The plan's synthetic check found that TA-clustered Wald intervals covered a true RR of 2.0 only 65.5% of the
+    time under the midpoint treatment. That is below the plan's 93% threshold, so its rule switched H1 to the
+    bootstrap (D3).
+    - The three other suppression treatments use the same bootstrap with the same resampled TAs, so the fragile label
+    compares like with like.
+- The synthetic check also found that the midpoint treatment biases the RR toward 1: by −6.2% at a true RR of 2.0.
+  That is under the plan's 10% flag, so it is reported, not corrected.
+- The bootstrap's own coverage was checked on 100 synthetic datasets with a true RR of 2.0 (midpoint treatment).
+  It covered 2.0 in 74 of the first 97 (0.76). All 23 misses fell below 2.0, because of the suppression bias.
+  So the interval is too low, not too wide: a true RR of 2.0 can look Refuted, but a false Supported is unlikely.
+- Secondary models (S2-S4, S10) keep TA-clustered Wald intervals. Those intervals undercover: 0.875-0.905 with true
+  counts in the synthetic check.</p>
+<p><strong>H2 quantities, per EDB e.</strong>
+- K_e, S_e: residential solar kW and connections (EA region file).
+    - The EA's Tasman region holds both Nelson Electricity and Network Tasman. Its totals are split by residential
+    connections (Nelson Electricity 0.20; D5b).
+    - H2 is also computed with that region unsplit, and would be called fragile if the verdict changed.
+- Y_e: PVGIS-ERA5 annual yield of a north-facing 25° system with 14% losses, at each SA2's representative point,
+  averaged over the EDB's SA2s weighted by households.
+- r_e: the residential variable line-charge rate, distribution plus transmission, from the Commerce Commission's
+  information disclosures (Schedule 8) for DY2025 (April 2024 to March 2025).
+    - DY2026 has no price-component detail, so D1 moved the primary rate year to DY2025, the lead's original choice.
+    - The energy share of line-charge revenue (energy over energy plus fixed) is read from the plain distribution and
+    transmission component rows, with discount rows left out (D5a).
+    - That share times the residential groups' total line-charge revenue, divided by energy delivered, gives r_e.
+    - The share is 0.62 at the median EDB (0.32 to 1.00), and above half in 20 of 29.
+- N_e: average residential connections (ICPs), DY2025.
+- AR_e = s × r_e × K_e × Y_e is the avoided revenue, and C_e = AR_e / (N_e − S_e) spreads it over non-solar
+  residential connections. s, the share of solar output used on site, is 0.40 (central), 0.25 and 0.60.</p>
+<h2>Results</h2>
+<h3>H1: solar by deprivation</h3>
+<p><strong>Table 1.</strong> RR(Q1/Q5) by treatment of suppressed street counts (TA cluster bootstrap, 999 replicates).</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Treatment</th>
+<th>RR(Q1/Q5)</th>
+<th>95% CI</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Midpoint (primary)</td>
+<td>2.41</td>
+<td>2.08 to 3.02</td>
+<td>Supported</td>
+</tr>
+<tr>
+<td>Lower (1 per suppressed street)</td>
+<td>2.88</td>
+<td>2.44 to 3.79</td>
+<td>Supported</td>
+</tr>
+<tr>
+<td>Calibrated (1.63)</td>
+<td>2.53</td>
+<td>2.18 to 3.22</td>
+<td>Supported</td>
+</tr>
+<tr>
+<td>Upper (3 per suppressed street)</td>
+<td>2.19</td>
+<td>1.92 to 2.70</td>
+<td>Supported</td>
+</tr>
+<tr>
+<td>S10: Poisson QMLE, midpoint (TA-clustered Wald)</td>
+<td>2.39</td>
+<td>1.88 to 3.04</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>The other quintiles against Q5, midpoint: Q2 1.75, Q3 1.36, Q4 1.17. NB2 overdispersion alpha = 0.141. TA-clustered
+Wald interval for the primary: 1.94 to 2.98.</p>
+<p><strong>Table 2.</strong> Raw residential solar per 100 households by quintile (midpoint; no adjustment).</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>NZDep2023 quintile</th>
+<th>Units</th>
+<th>Households</th>
+<th>Solar (midpoint)</th>
+<th>Per 100 households</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 (least deprived)</td>
+<td>329</td>
+<td>313,740</td>
+<td>26,917</td>
+<td>8.58</td>
+</tr>
+<tr>
+<td>2</td>
+<td>379</td>
+<td>399,201</td>
+<td>25,926</td>
+<td>6.49</td>
+</tr>
+<tr>
+<td>3</td>
+<td>385</td>
+<td>356,304</td>
+<td>19,319</td>
+<td>5.42</td>
+</tr>
+<tr>
+<td>4</td>
+<td>406</td>
+<td>391,821</td>
+<td>16,623</td>
+<td>4.24</td>
+</tr>
+<tr>
+<td>5 (most deprived)</td>
+<td>381</td>
+<td>319,149</td>
+<td>11,282</td>
+<td>3.54</td>
+</tr>
+</tbody>
+</table></div>
+<p>The raw ratio, 8.58 / 3.54 = 2.43, is close to the adjusted 2.41.</p>
+<p><strong>Figure 1</strong> (<code>results/figures/f1_deprivation_gradient.png</code>) shows raw solar per 100 households by decile (left) and
+adjusted rate ratios against decile 10 (right). The gradient is smooth across all ten deciles. Against decile 10
+(S3; TA-clustered Wald): decile 1 2.87 (2.15 to 3.83), decile 2 2.28, decile 3 1.96, decile 5 1.53, decile 7 1.25,
+decile 9 1.10.</p>
+<p><strong>S2, per person</strong> (the lead's original exposure, log usually resident population): RR(Q1/Q5) 2.63 (2.29 to 3.01,
+TA-clustered Wald).</p>
+<p><strong>S4, tenure and housing.</strong> These are descriptive, not causal. NZDep itself includes a not-owned item, so the two
+overlap by construction.
+- Adding the owned share and the separate-house share (each per 10 percentage points) to H1's model lowers
+  RR(Q1/Q5) from 2.41 to 1.34 (1.08 to 1.66), on the same 1,879 units.
+- Each extra 10 points of owner-occupation goes with 16% more solar (RR 1.157, 1.120 to 1.195). Each extra 10 points
+  of separate houses goes with 13% more (1.128, 1.054 to 1.207).
+- AIC: NZDep only 15,908; tenure and housing only 15,186; both 15,112. A tenure-only model fits far better than an
+  NZDep-only one.
+- At this scale, this agrees with RNZ's 2026 suburb-level finding that ownership matters more than income.</p>
+<p><strong>S5, system size.</strong> Mean residential kW per installation falls with deprivation: 6.52 kW in Q1, 6.16, 5.98, 5.49, and
+5.00 kW in Q5.</p>
+<h3>H2: the avoided network revenue</h3>
+<p><strong>Table 3.</strong> Number of EDBs (of 29) with C_e under $10 a year.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Self-consumption share s</th>
+<th>0.25</th>
+<th>0.40</th>
+<th>0.60</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Primary</strong></td>
+<td>19</td>
+<td><strong>12</strong></td>
+<td>7</td>
+</tr>
+<tr>
+<td>Median C_e across EDBs</td>
+<td>$7.40</td>
+<td>$11.84</td>
+<td>$17.76</td>
+</tr>
+<tr>
+<td>National C (Σ AR / Σ non-solar residential ICPs)</td>
+<td>$6.31</td>
+<td>$10.10</td>
+<td>$15.15</td>
+</tr>
+<tr>
+<td>National AR</td>
+<td>$12.4 million</td>
+<td>$19.8 million</td>
+<td>$29.7 million</td>
+</tr>
+<tr>
+<td>D5b: Tasman region unsplit, Nelson Electricity not under $10</td>
+<td>18</td>
+<td>11</td>
+<td>7</td>
+</tr>
+<tr>
+<td>D5b: Tasman region unsplit, Nelson Electricity under $10</td>
+<td>19</td>
+<td>12</td>
+<td>8</td>
+</tr>
+</tbody>
+</table></div>
+<p>The rule needs at least 25 at s = 0.40 and 0.60 for Supported; fewer than 25 at s = 0.40 and 0.25 gives Refuted.</p>
+<p><strong>Figure 2</strong> (<code>results/figures/f2_cost_shift_by_edb.png</code>) shows C_e for every EDB, with s = 0.40 as the dot and the
+0.25-0.60 band as the bar.
+- High values come from high uptake (Top Energy 8.9% of residential connections, Centralines 7.3%), high variable
+  rates (Network Waitaki $0.141/kWh, Westpower $0.116, Aurora $0.112), or both.
+- The lowest come from low uptake and low rates (Electricity Invercargill 1.3%, Vector 2.7% at $0.035/kWh).</p>
+<p><strong>Table 4.</strong> C_e at s = 0.40 by EDB, with its inputs (from <code>results/tables/s11_edb_table.csv</code>).</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>EDB</th>
+<th>Solar share of residential ICPs</th>
+<th>r_e ($/kWh)</th>
+<th>C_e ($ a year)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Westpower</td>
+<td>2.6%</td>
+<td>0.116</td>
+<td>60.03</td>
+</tr>
+<tr>
+<td>Centralines</td>
+<td>7.3%</td>
+<td>0.109</td>
+<td>33.77</td>
+</tr>
+<tr>
+<td>Top Energy</td>
+<td>8.9%</td>
+<td>0.088</td>
+<td>26.91</td>
+</tr>
+<tr>
+<td>Aurora Energy</td>
+<td>6.2%</td>
+<td>0.112</td>
+<td>23.60</td>
+</tr>
+<tr>
+<td>Waipa Networks</td>
+<td>7.1%</td>
+<td>0.080</td>
+<td>22.83</td>
+</tr>
+<tr>
+<td>Electra</td>
+<td>5.4%</td>
+<td>0.094</td>
+<td>18.06</td>
+</tr>
+<tr>
+<td>Counties Energy</td>
+<td>5.8%</td>
+<td>0.085</td>
+<td>17.12</td>
+</tr>
+<tr>
+<td>Network Waitaki</td>
+<td>3.1%</td>
+<td>0.141</td>
+<td>16.87</td>
+</tr>
+<tr>
+<td>OtagoNet</td>
+<td>4.7%</td>
+<td>0.112</td>
+<td>16.76</td>
+</tr>
+<tr>
+<td>MainPower NZ</td>
+<td>9.1%</td>
+<td>0.048</td>
+<td>16.57</td>
+</tr>
+<tr>
+<td>Powerco</td>
+<td>4.4%</td>
+<td>0.083</td>
+<td>13.82</td>
+</tr>
+<tr>
+<td>Marlborough Lines</td>
+<td>7.6%</td>
+<td>0.050</td>
+<td>13.55</td>
+</tr>
+<tr>
+<td>Nelson Electricity</td>
+<td>9.1%</td>
+<td>0.034</td>
+<td>12.13</td>
+</tr>
+<tr>
+<td>Orion NZ</td>
+<td>5.0%</td>
+<td>0.066</td>
+<td>11.97</td>
+</tr>
+<tr>
+<td>EA Networks</td>
+<td>5.7%</td>
+<td>0.054</td>
+<td>11.84</td>
+</tr>
+<tr>
+<td>Northpower</td>
+<td>6.6%</td>
+<td>0.050</td>
+<td>11.59</td>
+</tr>
+<tr>
+<td>Unison Networks</td>
+<td>5.6%</td>
+<td>0.057</td>
+<td>11.38</td>
+</tr>
+<tr>
+<td>Network Tasman</td>
+<td>9.1%</td>
+<td>0.026</td>
+<td>9.13</td>
+</tr>
+<tr>
+<td>The Lines Company</td>
+<td>2.8%</td>
+<td>0.100</td>
+<td>8.96</td>
+</tr>
+<tr>
+<td>Horizon Networks</td>
+<td>4.2%</td>
+<td>0.059</td>
+<td>8.12</td>
+</tr>
+<tr>
+<td>WEL Networks</td>
+<td>4.3%</td>
+<td>0.051</td>
+<td>7.95</td>
+</tr>
+<tr>
+<td>Firstlight Network</td>
+<td>3.4%</td>
+<td>0.075</td>
+<td>7.15</td>
+</tr>
+<tr>
+<td>The Power Company</td>
+<td>3.0%</td>
+<td>0.068</td>
+<td>6.37</td>
+</tr>
+<tr>
+<td>Buller Electricity</td>
+<td>1.7%</td>
+<td>0.119</td>
+<td>5.79</td>
+</tr>
+<tr>
+<td>Scanpower</td>
+<td>2.0%</td>
+<td>0.097</td>
+<td>5.43</td>
+</tr>
+<tr>
+<td>Alpine Energy</td>
+<td>4.0%</td>
+<td>0.038</td>
+<td>4.93</td>
+</tr>
+<tr>
+<td>Wellington Electricity</td>
+<td>2.9%</td>
+<td>0.044</td>
+<td>4.35</td>
+</tr>
+<tr>
+<td>Vector Lines</td>
+<td>2.7%</td>
+<td>0.035</td>
+<td>3.08</td>
+</tr>
+<tr>
+<td>Electricity Invercargill</td>
+<td>1.3%</td>
+<td>0.056</td>
+<td>1.81</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Westpower (D6, post-result check, not preregistered).</strong> The EA region file gives Westpower's residential segment
+40.5 kW per installation, against 6.1 kW nationally, so some large systems are probably labelled residential.
+- The confirmatory number keeps the file as published.
+- At 6.1 kW per installation, Westpower's C_e would be $5.66, $9.05 and $13.57 at s = 0.25, 0.40 and 0.60.
+- The H2 counts would then be 20 and 13. The verdict does not change.</p>
+<p><strong>S6, preregistered sensitivities.</strong> Number of EDBs under $10 at s = 0.25 / 0.40 / 0.60:
+- DY2026 rates, scaled (DY2025 rate × the change in residential revenue per kWh to DY2026): 18 / 9 / 6.
+- Distribution-only rates (no transmission): 21 / 15 / 7.
+- Yield × 0.85 (east- or west-facing or flatter roofs): 24 / 14 / 8.
+- Strict residential classifier: 16 / 11 / 6.</p>
+<p>None reaches 25 at s = 0.40.</p>
+<p><strong>S7, the low-fixed-charge phase-out.</strong> The phase-out began on 1 April 2022. Here the same solar stock is priced at
+two years' rates, with s = 0.40, in nominal dollars:
+- national AR under DY2022 rates: $22.0 million a year;
+- under DY2025 rates: $19.8 million (ratio 0.90).</p>
+<p>Networks moved revenue from per-kWh to fixed charges, so solar now avoids less of it, despite the general rise in line
+charges.</p>
+<p><strong>S8, incidence by area</strong> (s = 0.40, avoided revenue re-spread evenly over residential connections). Net transfer per
+household a year (paid minus saved):</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>NZDep2023 quintile</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Net per household</td>
+<td>−$9.62</td>
+<td>−$4.87</td>
+<td>−$2.35</td>
+<td>−$0.40</td>
+<td>+$1.60</td>
+</tr>
+</tbody>
+</table></div>
+<p>Negative means the area's households save more through their own solar than they pay towards others'. This is
+descriptive:
+- households and ICPs differ;
+- solar counts by SA2 are suppressed;
+- the even re-spread is an assumption about how networks recover revenue.</p>
+<p><strong>S9, against Concept Consulting (2017).</strong> Avoided line-charge revenue per solar installation is $139, $222 and $333 a
+year at s = 0.25, 0.40 and 0.60. Concept reported that solar cut a household's bill by about $450 a year while saving
+networks about $200, leaving about $250 to be recovered from others. The quantities differ:
+- Concept's figure covers the whole bill and nets off a network saving.
+- Ours counts line charges only and nets nothing off.</p>
+<p>Our $222 is the line-charge part of the bill saving, before any network saving.</p>
+<h2>What this shows, and what it does not</h2>
+<p><strong>It shows:</strong>
+- Rooftop solar in New Zealand is concentrated in less deprived neighbourhoods, by about 2.4 to 1 between the
+  extreme fifths. This holds within districts and urban-rural classes, and under every treatment of suppressed
+  counts.
+- The gradient is smooth across the deprivation deciles.
+- Home ownership and detached housing account for much of it.
+- Under DY2025 tariffs, the network revenue avoided by self-consumed solar is about $10 a year per non-solar
+  residential connection nationally. It is over $10 in most networks and $20-60 in five.
+- Spread evenly, the transfer runs from more deprived areas to less deprived ones.</p>
+<p><strong>It does not show:</strong>
+- <strong>That solar households cause a net cost to others.</strong> H2 measures a revenue transfer.
+    - Solar can lower network costs (peak demand, losses, deferred upgrades), and that is not counted.
+    - Exports, the 2A peak-export rebate and battery behaviour are not modelled.
+    - Avoided revenue overstates the true cost shift wherever solar defers investment.
+- <strong>The self-consumption share.</strong> It is assumed (0.40, band 0.25-0.60), not observed. H2's rule spans the band for
+  that reason.
+- <strong>Household-level patterns.</strong> Everything is by area. A deprived area can contain owners with solar, and a wealthy
+  one renters without. No individual-level data are used or implied.
+- <strong>Causes.</strong> NZDep, tenure and housing type overlap. S4 is descriptive.
+- <strong>Exact counts.</strong> About 29,000 streets read "3 or less". The synthetic check found that the midpoint treatment pulls
+  the RR toward 1 (by about 6% at a true RR of 2.0). The true gradient may therefore be somewhat steeper than 2.41;
+  the lower treatment gives 2.88.
+- <strong>The future.</strong> Network pricing is changing in 2026-27, so these are DY2025 rates.</p>
+<p><strong>Coverage (G2).</strong>
+- Of 2,395 SA2 records, 2,269 have covariates. 126 are dropped: 125 have no NZDep decile and 1 has no households.
+- 36 of 35,973 residential street rows carry an SA2 code in neither the 2018 nor the 2023 boundaries.
+- 32 SA2s overlap no EDB polygon. 39 SA2s take an EDB by the TA rule (Nelson City or Tararua).
+- Two EDBs (Nelson Electricity and Network Tasman) take a split of the Tasman region.
+- Only 12 of 100,079 midpoint installations fall outside the analysis set.</p>
+<p><strong>Plausibility (G3)</strong> is in <code>results/plausibility.md</code>: expected ranges written before the run, three hand traces from
+raw files (all matched), and invariants.
+- All but two quantities fell in their expected ranges.
+- The analysis-set count fell outside because harmonised units replaced SA2s (D4).
+- Westpower's C_e fell outside, as described above.</p>
+<h2>Deviations</h2>
+<p>From <code>deviations.md</code>. Times are NZDT.
+- <strong>D1 (08:06, before any deciding data).</strong> DY2026 has no price-component detail, so H2's rates and N_e come from
+  DY2025. S6 reports scaled DY2026 rates instead.
+- <strong>D2 (08:14, pilot years only).</strong> Fixes to the Schedule 8 parser:
+    - sub-network rows;
+    - exact duplicate rows;
+    - the DY2025 label template;
+    - total and distribution-only revenue rows;
+    - residential groups in older years.
+- <strong>D3 (08:25, before the deciding run).</strong> The synthetic check moved H1's interval to the TA cluster bootstrap, by the
+  plan's rule. The S1 treatments use the same bootstrap.
+- <strong>D4 (09:13, after the deciding build, before any statistic).</strong> The EA street file uses 2018 SA2 codes, so counts
+  and covariates are joined on harmonised 2018/2023 units.
+- <strong>D5 (09:26, before any H2 statistic).</strong>
+    - D5a: the energy share is read from the plain component rows and applied to group totals. DY2025 mixes dollar and
+    thousand-dollar units, and treats discounts inconsistently.
+    - D5b: the shared Tasman region is split by residential connections, and the unsplit version is a fragility check.
+- <strong>D6 (11:35, after the results).</strong> The Westpower post-result check above. No rule was changed.
+- <strong>Presentation only.</strong> Figure 1's caption said "2023 SA2s"; it now says harmonised SA2 units, matching D4.</p>
+<h2>How to reproduce</h2>
+<pre><code>cd research-lab/runs/energy-movement-rooftop-solar-equity-cost-shift
+python3 -m venv venv &amp;&amp; venv/bin/pip install -r code/requirements.txt
+python3 -I code/fetch.py all               # EA snapshots, census layers, NZDep, ComCom, SA2 boundaries
+venv/bin/python -I code/pvgis.py          # PVGIS-ERA5 yields (one request per SA2)
+venv/bin/python -I code/build.py          # units, covariates, solar counts, EDB table
+venv/bin/python -I code/synthetic_check.py wald &amp;&amp; venv/bin/python -I code/synthetic_check.py bootstrap
+venv/bin/python -I code/analyse.py        # H1, H2, S1-S11, figures, results/summary.json
+venv/bin/python code/build_report_html.py # report.html
+</code></pre>
+<ul>
+<li>The EA solar files change monthly. The study's snapshot is identified by SHA-256 in <code>plan.md</code>, and from
+  2026-12-08 the <code>EA solar installations snapshot</code> workflow keeps monthly copies as release assets.</li>
+<li>The SA2 layers and PVGIS yields used here are in this run's LFS archive (<code>archive/inputs_20261206</code>).</li>
+</ul>
+</main>
+<footer>Produced by an AI-agent research workflow (scouting, preregistration, pipeline, calibration, independent review) on one
+A100 machine. Data: the open public sources named in the preregistration. Every departure from the preregistration is recorded in the
+<a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/energy-movement-rooftop-solar-equity-cost-shift/deviations.md">deviations log</a>.</footer>
+</div>
+</body>
+</html>

@@ -9025,7 +9025,7 @@
    "scout_value_score": 5,
    "critic_note": "Domain is correct (access, affordability and distribution pricing). Searched for NZ solar adoption by deprivation and a post-LFC cost-shift figure. Found MBIE's LFC mid-point review, the 2A rebate consultation, an RNZ report on the 2026 solar-subsidy review and Rewiring Aotearoa submissions, but no SA2 deprivation gradient or updated cost-shift figure, so the gap holds. H1 is near-certain to be Supported, as the scout admits. H2 is arithmetic on an assumed self-consumption share, so it gives a revenue-transfer magnitude with a wide band, not a test. Overlaps energy-nz-embedded-solar-edb-demand, whose measured GWh-per-MW should replace the PVGIS yield assumption. The suppression of counts of 3 or fewer per street biases the deprived and rural tail. Value lowered from 5 to 4. Cost 2 confirmed; the monthly snapshot job is worth starting regardless.",
    "scout_round": 3,
-   "status": "deep dive · in progress (preregistered 2026-12-06)"
+   "status": "drafted 2026-12-06 · awaiting review (H1 Supported, H2 Refuted)"
   },
   {
    "id": "blue-pacific-icu-outlook-proper-score-verification",

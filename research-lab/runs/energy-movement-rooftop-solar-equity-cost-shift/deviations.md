@@ -163,3 +163,11 @@ Electricity 9,210 of 45,638, a share of 0.20). G2 records both as fallbacks.
 - **H2 robustness for this choice, fixed now:** the H2 verdict is also computed with Network Tasman unsplit (all of
   the region) and Nelson Electricity counted first as under $10 and then as not. If the verdict changes, H2 is
   labelled **fragile** in the report.
+
+## D6 (2026-12-06 11:35 NZDT, after the results). A post-result check of one input, no change to any rule
+
+G3 flagged Westpower's C_e ($60.03 at s = 0.40), which is above the range expected before the run. The EA region file
+gives Westpower's residential segment 40.5 kW per installation, against 6.1 kW nationally. Large systems are
+probably labelled residential. The confirmatory analysis keeps K_e as published, as the plan specifies. The report adds one
+labelled post-result line: at 6.1 kW per installation, Westpower's C_e would be $5.66 / $9.05 / $13.57 (s = 0.25 /
+0.40 / 0.60). The H2 counts would become 20 and 13 instead of 19 and 12, and the verdict (Refuted) is unchanged.

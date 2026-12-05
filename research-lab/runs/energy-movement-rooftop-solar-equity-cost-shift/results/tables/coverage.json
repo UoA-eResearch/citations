@@ -1,0 +1,79 @@
+{
+ "sa2_covariates": {
+  "attempted": 2395,
+  "ok": 2269,
+  "fallback": 0,
+  "dropped": 126,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "no NZDep2023 decile": 125,
+   "no households": 1
+  }
+ },
+ "sa2_to_edb_and_yield": {
+  "attempted": 2395,
+  "ok": 2324,
+  "fallback": 39,
+  "dropped": 32,
+  "unresolved": 0,
+  "fallback_reasons": {
+   "TA rule (Nelson City or Tararua)": 39
+  },
+  "drop_reasons": {
+   "no EDB polygon overlap": 32
+  }
+ },
+ "street_rows_res": {
+  "attempted": 35973,
+  "ok": 35937,
+  "fallback": 0,
+  "dropped": 36,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "SA2 code in neither the 2018 nor the 2023 boundaries": 36
+  }
+ },
+ "network_regions": {
+  "attempted": 39,
+  "ok": 39,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ },
+ "edb_rates": {
+  "attempted": 29,
+  "ok": 27,
+  "fallback": 2,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {
+   "Tasman region split by residential ICPs": 2
+  },
+  "drop_reasons": {}
+ },
+ "harmonised_units": {
+  "attempted": 1980,
+  "ok": 1880,
+  "fallback": 0,
+  "dropped": 100,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "no NZDep2023 decile": 99,
+   "no households": 1
+  }
+ },
+ "h1_models": {
+  "attempted": 4,
+  "ok": 4,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ }
+}

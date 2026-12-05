@@ -1,0 +1,19 @@
+{
+ "nz_res_total": 89366.0,
+ "street_known_total_all": 41485.0,
+ "street_suppressed_rows_all": 29349,
+ "lower_sum_all": 70834.0,
+ "upper_sum_all": 129532.0,
+ "nz_total_within_bounds": true,
+ "calibrated_m": 1.631435483321408,
+ "calibrated_used": true,
+ "known_total_kept": 41439.0,
+ "suppressed_rows_kept": 29320,
+ "harmonised_units": 1980,
+ "network_regions": {
+  "sum_regions_icps": 89298.0,
+  "nz_icps": 89366.0,
+  "sum_regions_kw": 547340.9,
+  "nz_kw": 547733.6
+ }
+}

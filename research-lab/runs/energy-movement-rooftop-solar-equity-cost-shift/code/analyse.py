@@ -234,7 +234,7 @@ def figures(a, h1t, dec, tab, e):
     fig.tight_layout()
     fig.savefig(FIG / "f1_deprivation_gradient.png", dpi=150)
     plt.close(fig)
-    caption("f1_deprivation_gradient", """Residential rooftop solar by area deprivation, 2023 SA2s (EA snapshot of
+    caption("f1_deprivation_gradient", """Residential rooftop solar by area deprivation, harmonised SA2 units (EA files of
 2026-12-04, midpoint treatment of suppressed street counts). Left: raw installations per 100 households by NZDep2023
 decile. Right: adjusted rate ratio against decile 10 (most deprived) from the NB2 model with territorial-authority
 fixed effects and urban-rural class, 95% TA-clustered Wald intervals. Dashed line: H1's 2.0 threshold.""")

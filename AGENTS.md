@@ -217,9 +217,9 @@ Notes on the collectors:
 ## 7. State on 2026-12-06
 
 - **149 leads.** 87 have reports, with verdicts: 40 Inconclusive, 28 Refuted, 15 Supported, 2 Unsupported and 2
-  Pending (the City Rail Link test and the meta-study paper). 9 were skipped. Six drafts await review (not yet in
+  Pending (the City Rail Link test and the meta-study paper). 9 were skipped. Eight drafts await review (not yet in
   these counts), 1 study is collecting data, and 2 are running (`frontier-xrd-domain-randomised-sim2real` and
-  `energy-movement-rooftop-solar-equity-cost-shift`). 44 have not been started, 39 of them within reach.
+  `trust-availability-reviewer-only-links`). 43 have not been started, 38 of them within reach.
 - **leads.json schema.** Every lead has:
   - `id`, `title`, `domain`, `hypothesis`, `gap`;
   - `value_score`, `cost_score` and their rationales, `est_wall_time`, `est_data_gb`;
@@ -243,6 +243,7 @@ Notes on the collectors:
   | `frontier-xrd-domain-randomised-sim2real` | 12-08 14:51 | 12-08 19:51 |
   | `blue-pacific-crw-bleaching-outlook-vs-persistence` | after XRD (inputs re-downloadable; can wait for a new machine) | |
   | `ancestral-maori-placename-orthography-propagation` | after CRW (inputs in LFS; new machine) | |
+  | `energy-movement-rooftop-solar-equity-cost-shift` | after place-name (inputs in LFS; new machine) | |
 
   - Publish each study after its confirmation.
   - All must be published before the VM ends on 2026-12-09, because their data (`runs/*/data`) live only on the
@@ -256,6 +257,15 @@ Notes on the collectors:
 - **Published 2026-12-05: the PyPSA specification curve** (H1 Refuted: 2 of 5 conclusions hold across 30 weather ×
   cost cells). The solved networks were never archived and will go with the VM; the report records how to rebuild
   them.
+- **Drafted 2026-12-06 and queued: rooftop solar equity and cost shift.**
+  - H1 Supported, not fragile: least-deprived areas have 2.41 times the solar per household of the most deprived
+    (2.08 to 3.02).
+  - H2 Refuted: the avoided network revenue is under $10 a year per non-solar connection in 12 of 29 EDBs, against
+    a 25 bar. Nationally it is $10.10.
+  - D6 is a post-result check of Westpower's 40.5 kW per "residential" installation; the verdict is unchanged.
+- **Started 2026-12-06: reviewer-only links census** (`trust-availability-reviewer-only-links`). Plan 6057e49f;
+  full text from PMC's open-access S3 bucket (D4). Checks run to 2026-12-08 09:00 at most. H3 re-checks the frozen
+  OSF at-risk set after 2027-03-01 (add to section 6 on publication).
 - **Drafted 2026-12-06 and queued: Māori place-name propagation** (H1 Refuted: 60.3% of names exact in OSM at day
   180, 54.9 to 65.5%; one changeset made 151 of 172 adoptions; streams 10 of 133). H2 is prospective: after
   2027-05-16, take a fresh Geofabrik extract and run `match.py` then `analyse.py prospective` (add to section 6 on
@@ -290,7 +300,8 @@ Check novelty before preregistering. On 2026-12-06 the top of the queue was:
 - `frontier-xrd-domain-randomised-sim2real` (+2), started 2026-12-05 under rule 3: it needs the A100 for about two
   days, and the A100 goes with the VM on 2026-12-09
 - `blue-pacific-crw-bleaching-outlook-vs-persistence` (+2), drafted 2026-12-06
-- `energy-movement-rooftop-solar-equity-cost-shift` (+2), started 2026-12-06
+- `energy-movement-rooftop-solar-equity-cost-shift` (+2), drafted 2026-12-06
+- `trust-availability-reviewer-only-links`, started 2026-12-06
 - `ancestral-maori-placename-orthography-propagation` (+2), drafted 2026-12-06
 
 Cost scores were calibrated to the VM in section 9. Re-score them if the hardware changes.
