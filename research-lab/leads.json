@@ -9584,7 +9584,8 @@
    "plain_summary": "New Zealand is officially restoring hundreds of Maori place names a year, including the macrons that mark long vowels. This study measures whether those official spellings reach the free map databases that apps, search engines and AI tools rely on, and how long that takes.",
    "scout_value_score": 5,
    "critic_note": "Searched for studies of macron adoption in OSM, Wikidata or GeoNames. Found only OSM NZ wiki conventions, the 2021 talk-nz dispute, a 2024 DWG statement that macrons have wide community support, and LINZ/Te Taura Whiri orthographic advice; no measurement, so novelty holds. The pilot has already done much of the descriptive work (GeoNames 98.9% unmacronised, Wikidata 68% exact). OSM-NZ mappers may well sync from LINZ quickly, so the primary test could be rejected trivially. The prospective arm adds 6 months of calendar time for a modest question. Value 4 confirmed as solid but narrow; cost 2 confirmed. Keep the scout's commitment that the lab makes no OSM or Wikidata edits.",
-   "scout_round": 3
+   "scout_round": 3,
+   "status": "drafted 2026-12-06 · awaiting review (H1 Refuted; H2 pending after 2027-05-16)"
   },
   {
    "id": "ancestral-plos-inclusivity-indigenous-reporting",

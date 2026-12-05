@@ -242,6 +242,7 @@ Notes on the collectors:
   | `future-health-waitlist-validation-sweeps` | 12-08 04:51 | 12-08 09:51 |
   | `frontier-xrd-domain-randomised-sim2real` | 12-08 14:51 | 12-08 19:51 |
   | `blue-pacific-crw-bleaching-outlook-vs-persistence` | after XRD (inputs re-downloadable; can wait for a new machine) | |
+  | `ancestral-maori-placename-orthography-propagation` | after CRW (inputs in LFS; new machine) | |
 
   - Publish each study after its confirmation.
   - All must be published before the VM ends on 2026-12-09, because their data (`runs/*/data`) live only on the
@@ -255,6 +256,10 @@ Notes on the collectors:
 - **Published 2026-12-05: the PyPSA specification curve** (H1 Refuted: 2 of 5 conclusions hold across 30 weather ×
   cost cells). The solved networks were never archived and will go with the VM; the report records how to rebuild
   them.
+- **Drafted 2026-12-06 and queued: Māori place-name propagation** (H1 Refuted: 60.3% of names exact in OSM at day
+  180, 54.9 to 65.5%; one changeset made 151 of 172 adoptions; streams 10 of 133). H2 is prospective: after
+  2027-05-16, take a fresh Geofabrik extract and run `match.py` then `analyse.py prospective` (add to section 6 on
+  publication).
 - **Drafted 2026-12-06 and queued: CRW coral heat-stress outlook against persistence** (H1 Inconclusive: Brier
   skill −0.18, −0.64 to +0.17; the outlook overforecasts). H2 is prospective (section 6).
 - **Drafted 2026-12-05 and queued:**
@@ -286,7 +291,7 @@ Check novelty before preregistering. On 2026-12-06 the top of the queue was:
   days, and the A100 goes with the VM on 2026-12-09
 - `blue-pacific-crw-bleaching-outlook-vs-persistence` (+2), drafted 2026-12-06
 - `energy-movement-rooftop-solar-equity-cost-shift` (+2), started 2026-12-06
-- `ancestral-maori-placename-orthography-propagation` (+2), next
+- `ancestral-maori-placename-orthography-propagation` (+2), drafted 2026-12-06
 
 Cost scores were calibrated to the VM in section 9. Re-score them if the hardware changes.
 
