@@ -1,0 +1,47 @@
+{
+ "beta0.8_gsd5.0": {
+  "true": 0.8,
+  "mean_est": 0.795342823392503,
+  "bias": -0.004657176607497093,
+  "sd_est": 0.09220590002230124,
+  "ci_coverage": 0.9,
+  "median_ci_width": 0.41266865403050346,
+  "reps": 200,
+  "example_release_pj": 3.98
+ },
+ "beta0.8_gsd12.0": {
+  "true": 0.8,
+  "mean_est": 0.7872043043151271,
+  "bias": -0.012795695684872932,
+  "sd_est": 0.22644826050936379,
+  "ci_coverage": 0.915,
+  "median_ci_width": 0.9309092044660341,
+  "reps": 200,
+  "example_release_pj": 3.913
+ },
+ "beta0.4_gsd5.0": {
+  "true": 0.4,
+  "mean_est": 0.4077000338304934,
+  "bias": 0.007700033830493391,
+  "sd_est": 0.09078529485011426,
+  "ci_coverage": 0.925,
+  "median_ci_width": 0.41734347404522754,
+  "reps": 200,
+  "example_release_pj": 4.1
+ },
+ "beta0.4_gsd12.0": {
+  "true": 0.4,
+  "mean_est": 0.4027352886599307,
+  "bias": 0.002735288659930668,
+  "sd_est": 0.22307151911914935,
+  "ci_coverage": 0.905,
+  "median_ci_width": 0.9201437635038849,
+  "reps": 200,
+  "example_release_pj": 4.036
+ },
+ "release_check": {
+  "expected_pj": 4.0,
+  "got_pj": 4.0,
+  "days": 80
+ }
+}
