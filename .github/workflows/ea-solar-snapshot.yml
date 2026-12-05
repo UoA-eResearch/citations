@@ -1,0 +1,36 @@
+# Monthly snapshot of the Electricity Authority's solar-installations files for
+# research-lab/runs/energy-movement-rooftop-solar-equity-cost-shift. The EA refreshes these files monthly and keeps
+# no history, so each month's copy is uploaded as a release asset (release ea-solar-snapshots-YYYY), starting a
+# small-area panel of residential solar uptake. No secret needed. The NSLR workflow keeps this schedule enabled.
+name: EA solar installations snapshot
+on:
+  schedule:
+    - cron: "15 21 8 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github
+          lfs: false
+      - name: Download, check and upload
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          B=https://emidatasets.blob.core.windows.net/publicdata/Datasets/Retail/SolarInstallations
+          STAMP=$(date -u +%Y%m%dT%H%MZ); TAG="ea-solar-snapshots-$(date -u +%Y)"
+          for f in SolarInstallationsByStreet SolarInstallationsByRegion; do
+            curl -sSf -A "research-lab (open-data study)" -o "${f}_${STAMP}.csv" "$B/$f.csv"
+            head -1 "${f}_${STAMP}.csv" | grep -q "MarketSegment" || { echo "unexpected header in $f"; exit 1; }
+            gzip -9 "${f}_${STAMP}.csv"
+          done
+          sha256sum ./*_"${STAMP}".csv.gz | tee "SHA256SUMS_${STAMP}.txt"
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "EA solar installations snapshots $TAG" --notes "Monthly copies of the Electricity Authority's SolarInstallationsByStreet and SolarInstallationsByRegion files (EMI datasets, CC BY 4.0), by .github/workflows/ea-solar-snapshot.yml for research-lab/runs/energy-movement-rooftop-solar-equity-cost-shift." --latest=false
+          gh release upload "$TAG" ./*_"${STAMP}".csv.gz "SHA256SUMS_${STAMP}.txt" --clobber
+          echo "uploaded ${STAMP} to ${TAG}"

@@ -18,7 +18,7 @@ what mattered.
 | `bph/` | Blue Pacific research landscape (Blue Pacific Horizons Signature Research Area) | Code only. The data are licensed Scopus/SciVal plus an internal University list: rebuilt locally, never committed |
 | `impact/` | Researcher-impact explorer | Git-ignored on `main` and private. It lives on the local branch `impact-explorer`; pushing it needs the owner's OK |
 | `research-lab/` | The autonomous research lab | Sections 3 onward |
-| `.github/workflows/` | Two data collectors for the lab | Section 6 |
+| `.github/workflows/` | Three data collectors for the lab | Section 6 |
 
 The lab explorer, the "Golden Quadrant", is at https://uoa-eresearch.github.io/citations/research-lab/. A copy is
 mirrored as a claude.ai artifact at https://claude.ai/artifact/FL86H7RkNAMkd4CbKserUx.
@@ -204,11 +204,12 @@ The VM's cron collectors stop on 2026-12-08. From then on, everything runs on Gi
 | `auckland-nz-crl-structural-uplift-prereg` | Plan frozen 2026-10-03 | Train/bus ratio for 16 Feb – 25 Mar 2027 decides it (Supported at ≥ 0.2661, Contradicted below 0.2534); test about April 2027 |
 | `future-health-bowel-screening-colonoscopy-crowd-out`, H4 | Rules in `plan.md` (H4); needs a fresh snapshot of Health NZ's diagnostic wait-time dashboard | Age-56 extension (8 districts from late Sep 2026): D56 over Oct 2026 – Mar 2027 against Apr – Sep 2026, other 12 districts as controls. Score once the dashboard publishes March 2027 (expected mid to late 2027). Supported if D56 ≤ −3.0 and p < 0.05; Refuted if D56 ≥ 0 |
 | `blue-pacific-crw-bleaching-outlook-vs-persistence`, H2 | Rules in `plan.md` (H2); outlooks fetched with `code/fetch.py prospective` (SHA-256 recorded at fetch), station truth from CRW's Regional Virtual Stations | Outlooks with IC 2026-12-06 to 2027-02-28, frozen as issued. Score with `code/score.py prospective` once the station data cover the last window (about July 2027). Same Supported/Refuted rule as H1 |
+| `energy-movement-rooftop-solar-equity-cost-shift` (collection only) | EA solar-installations files (street and region), monthly; the **`EA solar installations snapshot`** workflow uploads release assets `ea-solar-snapshots-YYYY` from 2026-12-08 (first VM snapshot 20261205T1841Z is in the run's data/ and its hashes in plan.md) | No date: a panel for a later uptake-trend study. The NSLR workflow keeps the schedule enabled |
 | `trust-retraction-risk-frozen-forecast`, H3 | `age`-encrypted forecast in LFS (`archive/*.age`); hashes in `forecast_seal.json` | Unseal on **2028-12-31**. Only the owner holds the private key; never publish the forecast before then |
 
 Notes on the collectors:
 - GitHub disables scheduled workflows in a public repository after 60 days without activity. The NSLR workflow
-  re-enables both, but check they are still running.
+  re-enables all three, but check they are still running.
 - `research-lab/tools/lfs_archive.py` builds verified zstd bundles into `runs/<id>/archive/`, using the LFS rules in
   `.gitattributes`. `lfs_archive_nightly.sh` commits only archive paths. `--final` is scheduled for 2026-12-08 18:10,
   at the switch-over.
@@ -317,7 +318,7 @@ Cost scores were calibrated to the VM in section 9. Re-score them if the hardwar
 1. Clone, then `git lfs pull` (only if you need the archives).
 2. Check that the key variables are set (section 2) and that `~/.config/<service>/` files appeared after session
    start; ask the owner for any that are missing.
-3. Check that the two collector workflows are enabled.
+3. Check that the three collector workflows are enabled.
 4. Re-calibrate cost scores to the new hardware.
 5. Recreate a study's environment from its `code/requirements.txt` or the setup notes in its folder.
 

@@ -29,6 +29,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          for w in nslr-snapshot.yml at-gtfsrt-collector.yml; do
+          for w in nslr-snapshot.yml at-gtfsrt-collector.yml ea-solar-snapshot.yml; do
             gh api -X PUT "repos/${{ github.repository }}/actions/workflows/$w/enable" && echo "enabled $w" || echo "could not re-enable $w"
           done

@@ -9006,7 +9006,9 @@
     "The EA's 2A rationale is that peak-time exports lower network costs for everyone; avoided-revenue framing overstates the true cost shift where solar or batteries defer investment, and H2 measures a revenue transfer, not net welfare",
     "Self-consumption shares are not observable in open data, so H2 rests on an assumed central value with a sensitivity band",
     "Suppression of counts of 3 or fewer per street depresses observed adoption most in rural and low-penetration SA2s, which tend to be deprived; bounds analysis is needed",
-    "Without key-free census SA2 tables (the Stats NZ Aotearoa Data Explorer API needs a subscription key), tenure and income cannot be separated beyond NZDep's composite"
+    "Without key-free census SA2 tables (the Stats NZ Aotearoa Data Explorer API needs a subscription key), tenure and income cannot be separated beyond NZDep's composite",
+    "RNZ (K. Newton, 9 Aug 2026, republished by the ODT) analysed Electricity Authority solar data by suburb and reported that home ownership, rather than household income, was the stronger driver of uptake; journalism without a published method, deprivation index or cost-shift estimate, but the closest prior art for H1 (tested directly by S4)",
+    "MBIE briefing REQ-0031054 (25 Jun 2026) models the effects of high rooftop-solar and battery uptake on the market and bills; its findings could not be read (the site refused a scripted download), so possible prior art for H2 is unread"
    ],
    "method": "Aggregate residential solar ICPs and kW to SA2 with lower, midpoint and upper bounds for suppressed street counts, and check the totals against the regional file. Get population from the NZDep2023 SA1 file. Map SA2s to networks by area-weighted overlay with the ComCom service-area polygons. H1: negative-binomial regression of solar ICPs with a log-population offset, NZDep decile, network fixed effects and urban-rural class; report rate ratios under all three bound treatments. H2: PVGIS-ERA5 yield per SA2 centroid x mean kW x self-consumption share gives avoided import kWh; multiply by each network's 2025 residential variable line charge (Schedule 8 revenue / billed kWh by TOU band) to get avoided revenue, then divide by non-solar residential ICPs. Incidence: re-spread the avoided revenue uniformly across residential ICPs and compute the net transfer by NZDep quintile; compare with the Concept 2017 figure.",
    "plan": [
@@ -9023,7 +9025,7 @@
    "scout_value_score": 5,
    "critic_note": "Domain is correct (access, affordability and distribution pricing). Searched for NZ solar adoption by deprivation and a post-LFC cost-shift figure. Found MBIE's LFC mid-point review, the 2A rebate consultation, an RNZ report on the 2026 solar-subsidy review and Rewiring Aotearoa submissions, but no SA2 deprivation gradient or updated cost-shift figure, so the gap holds. H1 is near-certain to be Supported, as the scout admits. H2 is arithmetic on an assumed self-consumption share, so it gives a revenue-transfer magnitude with a wide band, not a test. Overlaps energy-nz-embedded-solar-edb-demand, whose measured GWh-per-MW should replace the PVGIS yield assumption. The suppression of counts of 3 or fewer per street biases the deprived and rural tail. Value lowered from 5 to 4. Cost 2 confirmed; the monthly snapshot job is worth starting regardless.",
    "scout_round": 3,
-   "status": "deep dive · in progress (scoping 2026-12-06)"
+   "status": "deep dive · in progress (preregistered 2026-12-06)"
   },
   {
    "id": "blue-pacific-icu-outlook-proper-score-verification",
