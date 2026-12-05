@@ -115,7 +115,7 @@ reviewer's simulation, copied unchanged to `code/postreview_rc3_refuted_error_ra
    histories, and in a no-trend world built from 10-year blocks of real years the truth is above the upper bound in
    1.0%.
    - Verdicts stay **Refuted** (the preregistered rule, D2's pre-result choice of unwidened intervals, and a
-     calibrated deciding bound).
+     deciding bound close to calibrated on synthetic histories; wording per D5).
    - "Fragile" now rests on: the thin margin (upper bound +0.046 against 0.05; 2.1% of bootstrap replicates at or
      above 0.05, H3 0.7%); three years carrying it (without 1991, 2005 and 2011, R = +0.021, H3 +0.025); and
      untested multidecadal dependence.
@@ -141,3 +141,11 @@ reviewer's simulation, copied unchanged to `code/postreview_rc3_refuted_error_ra
 8. **D3 label (finding 8).** The S9 paragraph's closing clause now carries "(exploratory, D3)".
 
 The first-version report is kept in git (37b911e).
+
+## D5 (2026-12-06 07:53 NZDT, after the results; confirmation pass)
+
+The confirmation pass (review/confirmation.md) found all eight findings fixed and recommended publication. It
+raised one optional point, N1: "the bound that decides Refuted is calibrated" was slightly strong. Across the five
+synthetic worlds the truth lay above the upper bound in 1.0% to 4.5% of histories against a nominal 2.5%, each
+with about 1 to 1.5 points of Monte Carlo error. Accepted. The verdict bullet, the Deviations summary and the D4
+line now say "close to calibrated on synthetic histories". No number or verdict changed.

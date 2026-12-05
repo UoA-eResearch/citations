@@ -107,7 +107,7 @@ lies wholly below +5%, so H1 is Refuted.</li>
 swings in the real record.</li>
 </ul>
 </li>
-<li><strong>The bound that decides Refuted is calibrated.</strong> On synthetic histories the intervals covered the true value 88.5%
+<li><strong>The bound that decides Refuted is close to calibrated on synthetic histories.</strong> On synthetic histories the intervals covered the true value 88.5%
   of the time, not 95% (D2), but most misses are on the lower side: the truth lay above the upper bound in
   3% of histories, against a nominal 2.5% (D4). In the reviewer's simulations, when the true improvement was +6.5%,
   the rule said Refuted in 2.5% of histories.<ul>
@@ -544,9 +544,13 @@ measured outflow throughout. The per-decade slopes below summarise this stepped 
   sensitivity was added.
 - <strong>D3 (after the results).</strong> One exploratory check on winter windows. No verdict rests on it.
 - <strong>D4 (after the results, prompted by the independent review).</strong> No verdict changed. "Fragile" restated for the
-  right reasons (the deciding upper bound is calibrated; the margin is thin and three years carry the result); H2
-  described as two steps with a period table; the per-lake claim tied to its metric; the win count explained; the
-  limits of what the backtest can distinguish, two security-of-supply sentences and two G1 omissions added.</p>
+  right reasons (the deciding upper bound is close to calibrated on synthetic histories; the margin is thin and
+  three years carry the result); H2 described as two steps with a period table; the per-lake claim tied to its
+  metric; the win count explained; the limits of what the backtest can distinguish, two security-of-supply
+  sentences and two G1 omissions added.
+- <strong>D5 (after the results, confirmation pass).</strong> Wording only: "calibrated" softened to "close to calibrated on
+  synthetic histories" (the truth lay above the upper bound in 1.0% to 4.5% of synthetic histories against a nominal
+  2.5%).</p>
 <h2>How to reproduce</h2>
 <pre><code>cd research-lab/runs/energy-movement-hydro-inflow-stationarity-backtest
 uv venv venv &amp;&amp; uv pip install --python venv/bin/python -r code/requirements.txt

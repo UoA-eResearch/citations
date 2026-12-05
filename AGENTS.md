@@ -203,6 +203,7 @@ The VM's cron collectors stop on 2026-12-08. From then on, everything runs on Gi
 | `auckland-nz-equity-adjustor-waitlist-did` | Inputs archived in LFS | Hold-out (Jul–Dec 2026 data), due Dec 2026 – Mar 2027 |
 | `auckland-nz-crl-structural-uplift-prereg` | Plan frozen 2026-10-03 | Train/bus ratio for 16 Feb – 25 Mar 2027 decides it (Supported at ≥ 0.2661, Contradicted below 0.2534); test about April 2027 |
 | `future-health-bowel-screening-colonoscopy-crowd-out`, H4 | Rules in `plan.md` (H4); needs a fresh snapshot of Health NZ's diagnostic wait-time dashboard | Age-56 extension (8 districts from late Sep 2026): D56 over Oct 2026 – Mar 2027 against Apr – Sep 2026, other 12 districts as controls. Score once the dashboard publishes March 2027 (expected mid to late 2027). Supported if D56 ≤ −3.0 and p < 0.05; Refuted if D56 ≥ 0 |
+| `blue-pacific-crw-bleaching-outlook-vs-persistence`, H2 | Rules in `plan.md` (H2); outlooks fetched with `code/fetch.py prospective` (SHA-256 recorded at fetch), station truth from CRW's Regional Virtual Stations | Outlooks with IC 2026-12-06 to 2027-02-28, frozen as issued. Score with `code/score.py prospective` once the station data cover the last window (about July 2027). Same Supported/Refuted rule as H1 |
 | `trust-retraction-risk-frozen-forecast`, H3 | `age`-encrypted forecast in LFS (`archive/*.age`); hashes in `forecast_seal.json` | Unseal on **2028-12-31**. Only the owner holds the private key; never publish the forecast before then |
 
 Notes on the collectors:
@@ -214,10 +215,10 @@ Notes on the collectors:
 
 ## 7. State on 2026-12-06
 
-- **149 leads.** 86 have reports, with verdicts: 40 Inconclusive, 27 Refuted, 15 Supported, 2 Unsupported and 2
+- **149 leads.** 87 have reports, with verdicts: 40 Inconclusive, 28 Refuted, 15 Supported, 2 Unsupported and 2
   Pending (the City Rail Link test and the meta-study paper). 9 were skipped. Six drafts await review (not yet in
-  these counts), 1 study is collecting data, and 1 is running (`frontier-xrd-domain-randomised-sim2real`). 46 have
-  not been started, 41 of them within reach.
+  these counts), 1 study is collecting data, and 2 are running (`frontier-xrd-domain-randomised-sim2real` and
+  `energy-movement-rooftop-solar-equity-cost-shift`). 44 have not been started, 39 of them within reach.
 - **leads.json schema.** Every lead has:
   - `id`, `title`, `domain`, `hypothesis`, `gap`;
   - `value_score`, `cost_score` and their rationales, `est_wall_time`, `est_data_gb`;
@@ -232,23 +233,29 @@ Notes on the collectors:
   | Study | Review | Confirmation |
   |---|---|---|
   | `future-health-bowel-screening-colonoscopy-crowd-out` | 12-05 16:51 (done) | 12-06 02:51 (done; published 12-06) |
-  | `energy-movement-hydro-inflow-stationarity-backtest` | 12-05 21:51 | 12-06 07:51 |
+  | `energy-movement-hydro-inflow-stationarity-backtest` | 12-05 21:51 (done) | 12-06 07:51 (done; published 12-06) |
   | `trust-plos-reviewer-verdicts-predict-amendments` | 12-06 12:51 | 12-06 17:51 |
   | `future-health-nz-device-recall-reliance-lag` | 12-06 22:51 | 12-07 03:51 |
   | `energy-movement-methanex-gas-circuit-breaker` | 12-07 08:51 | 12-07 13:51 |
   | `energy-movement-edb-peak-forecast-calibration` | 12-07 18:51 | 12-07 23:51 |
   | `future-health-waitlist-validation-sweeps` | 12-08 04:51 | 12-08 09:51 |
+  | `frontier-xrd-domain-randomised-sim2real` | 12-08 14:51 | 12-08 19:51 |
+  | `blue-pacific-crw-bleaching-outlook-vs-persistence` | after XRD (inputs re-downloadable; can wait for a new machine) | |
 
   - Publish each study after its confirmation.
   - All must be published before the VM ends on 2026-12-09, because their data (`runs/*/data`) live only on the
     VM.
   - The device study adds H4 (scored after 2028-05-01) to section 6 when published.
   - The EDB study's frozen forecasts (`prospective_frozen.csv`, S8) can be scored each August from 2027 to 2031.
+- **Published 2026-12-06: hydro inflow stationarity backtest** (H1 Refuted, fragile: −4.1%, −15.1 to +4.6, against
+  a 5% bar; H3 Refuted, fragile; H2 Supported: winter's share of South Island inflow +3.4 points).
 - **Published 2026-12-06: bowel screening and colonoscopy crowd-out** (H1 Inconclusive: −2.1 points, −12.1 to
   +8.0; H2, H3 Inconclusive; H4 Pending, in section 6).
 - **Published 2026-12-05: the PyPSA specification curve** (H1 Refuted: 2 of 5 conclusions hold across 30 weather ×
   cost cells). The solved networks were never archived and will go with the VM; the report records how to rebuild
   them.
+- **Drafted 2026-12-06 and queued: CRW coral heat-stress outlook against persistence** (H1 Inconclusive: Brier
+  skill −0.18, −0.64 to +0.17; the outlook overforecasts). H2 is prospective (section 6).
 - **Drafted 2026-12-05 and queued:**
   - **Methanex gas circuit-breaker.** H1 Refuted: 6.6 PJ released in Jul-Oct 2024, against a 7 PJ bar.
   - **EDB peak-forecast calibration.**
@@ -273,12 +280,12 @@ Among leads with no `status` and `feasibility` other than `out_of_reach`:
 3. Exception: a lead with a deadline (`time_sensitive`) or one that needs hardware about to disappear can jump the
    queue; say why.
 
-Check novelty before preregistering. Late on 2026-12-05 the top of the queue was:
-- `frontier-xrd-domain-randomised-sim2real` (+2), started next under rule 3: it needs the A100 for about two
+Check novelty before preregistering. On 2026-12-06 the top of the queue was:
+- `frontier-xrd-domain-randomised-sim2real` (+2), started 2026-12-05 under rule 3: it needs the A100 for about two
   days, and the A100 goes with the VM on 2026-12-09
-- `blue-pacific-crw-bleaching-outlook-vs-persistence` (+2)
-- `energy-movement-rooftop-solar-equity-cost-shift` (+2)
-- `ancestral-maori-placename-orthography-propagation` (+2)
+- `blue-pacific-crw-bleaching-outlook-vs-persistence` (+2), drafted 2026-12-06
+- `energy-movement-rooftop-solar-equity-cost-shift` (+2), started 2026-12-06
+- `ancestral-maori-placename-orthography-propagation` (+2), next
 
 Cost scores were calibrated to the VM in section 9. Re-score them if the hardware changes.
 

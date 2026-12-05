@@ -20,7 +20,7 @@ of South Island inflow has grown. The plan was committed before any inflow data 
   - **Three years carry it.** Without origin years 1991, 2005 and 2011, R would be +2.1% (H3: +2.5%).
   - **Untested dependence.** The synthetic histories, built from whole real years, cannot reproduce multidecadal
     swings in the real record.
-- **The bound that decides Refuted is calibrated.** On synthetic histories the intervals covered the true value 88.5%
+- **The bound that decides Refuted is close to calibrated on synthetic histories.** On synthetic histories the intervals covered the true value 88.5%
   of the time, not 95% (D2), but most misses are on the lower side: the truth lay above the upper bound in
   3% of histories, against a nominal 2.5% (D4). In the reviewer's simulations, when the true improvement was +6.5%,
   the rule said Refuted in 2.5% of histories.
@@ -290,9 +290,13 @@ All are in `deviations.md`, with NZ timestamps.
   sensitivity was added.
 - **D3 (after the results).** One exploratory check on winter windows. No verdict rests on it.
 - **D4 (after the results, prompted by the independent review).** No verdict changed. "Fragile" restated for the
-  right reasons (the deciding upper bound is calibrated; the margin is thin and three years carry the result); H2
-  described as two steps with a period table; the per-lake claim tied to its metric; the win count explained; the
-  limits of what the backtest can distinguish, two security-of-supply sentences and two G1 omissions added.
+  right reasons (the deciding upper bound is close to calibrated on synthetic histories; the margin is thin and
+  three years carry the result); H2 described as two steps with a period table; the per-lake claim tied to its
+  metric; the win count explained; the limits of what the backtest can distinguish, two security-of-supply
+  sentences and two G1 omissions added.
+- **D5 (after the results, confirmation pass).** Wording only: "calibrated" softened to "close to calibrated on
+  synthetic histories" (the truth lay above the upper bound in 1.0% to 4.5% of synthetic histories against a nominal
+  2.5%).
 
 ## How to reproduce
 
