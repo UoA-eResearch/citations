@@ -57,3 +57,18 @@ All of these were made on pilot NZ actions (2012-07-01 to 2015-12-31) and are fr
       disagreement).
 12. **Synthetic checks** (`code/synthetic_checks.py`): the G7 weighting recovers known precision and recall; the
     cluster bootstrap's coverage is 0.95 (median) and 0.94 (share over 90 days) on clustered synthetic lags.
+
+## D2 — how the G7 labellers were run (2026-12-05 13:46 NZDT; after the primary matcher run, before any G7 label or lag)
+
+- **Primary run.** 2,994 NZ actions, 221,836 candidate pairs, 2,967 outright links. The band held 15,236 pairs
+  (none capped), and the LLM linked 2,697 of them. That gives 5,664 links, and 2,591 NZ actions have at least one.
+  The order-swap probe disagreed on 1,466 band pairs (9.6%). This linkage count was seen before G7, as plan section 4
+  allows. No lag has been computed.
+- **G7 sample.** 400 pairs, 80 per stratum. Strata populations: rule 2,967; LLM link 2,697; band not linked 12,539;
+  below the band with P ≥ 30 103,298; other blocked 100,335.
+- **Labeller set-up.**
+  - 400 items, about 590,000 characters, are too long for one agent's context. Each labeller therefore ran as two
+    fresh agents of 200 items. Both agents had the same brief and that labeller's own shuffled order and sides.
+  - The plan's wording ("fresh subagents, same brief") allows this. A and B never shared an agent.
+  - The items were copied to a workspace outside the study folder, so labellers had no path to scores, decisions or
+    the key.

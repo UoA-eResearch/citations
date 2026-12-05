@@ -1,0 +1,22 @@
+{
+ "s1_rule_link": {
+  "population": 2967,
+  "sampled": 80
+ },
+ "s2_llm_link": {
+  "population": 2697,
+  "sampled": 80
+ },
+ "s3_band_not_linked": {
+  "population": 12539,
+  "sampled": 80
+ },
+ "s4_below_band_P30": {
+  "population": 103298,
+  "sampled": 80
+ },
+ "s5_other_blocked": {
+  "population": 100335,
+  "sampled": 80
+ }
+}

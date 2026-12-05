@@ -209,7 +209,8 @@ def main():
         km.append((t, 1 - s_val))
     res["S4_fda_distribution_names_nz"] = dict(n_events=len(s4), with_nz_action_within_180=within,
                                                share=within / len(s4) if s4 else None, ci=wilson(within, len(s4)),
-                                               km_cumulative=[(t, round(v, 4)) for t, v in km if t in (0, 7, 14, 30, 60, 90, 180, 365) or t == km[-1][0]] if km else [])
+                                               km_cumulative=[(t, round(v, 4)) for t, v in km if t in (0, 7, 14, 30, 60, 90, 180, 365) or t == km[-1][0]] if km else [],
+                                               km_cumulative_full=[(t, round(v, 4)) for t, v in km])
     # S5 Pharmac coverage (Class I, 2016-01-01..2025-06-30)
     import pandas as pd
     ph = pd.read_excel(M.DATA / "raw" / "pharmac_devices_2026-12.xlsx", header=1, dtype=str, keep_default_na=False)

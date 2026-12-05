@@ -1,0 +1,38 @@
+{
+ "MORD device detail pages": {
+  "attempted": 4515,
+  "ok": 4515,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ },
+ "parse raw collections": {
+  "attempted": 36053,
+  "ok": 36053,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ },
+ "matcher LLM band (pilot)": {
+  "attempted": 5268,
+  "ok": 5268,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ },
+ "TGA monthly exports (Medical Device), Jul 2012 - Nov 2026, validated by content": {
+  "attempted": 173,
+  "ok": 173,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ }
+}

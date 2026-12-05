@@ -1,0 +1,56 @@
+{
+ "window": "primary",
+ "nz_actions": 2994,
+ "candidate_pairs": 221836,
+ "nz_with_candidates": 2923,
+ "decisions": {
+  "no_link": 203633,
+  "rule_link": 2967,
+  "band": 15236
+ },
+ "band_sent_to_llm": 15236,
+ "band_capped": 0,
+ "llm_answers": {
+  "DIFFERENT/DIFFERENT": 11073,
+  "SAME/SAME": 2697,
+  "SAME/DIFFERENT": 675,
+  "DIFFERENT/SAME": 791
+ },
+ "link_kinds": {
+  "no_link": 203633,
+  "rule": 2967,
+  "band": 12539,
+  "llm": 2697
+ },
+ "links": 5664,
+ "nz_actions_linked": 2591,
+ "config": {
+  "frozen": "2026-12-05, from pilot NZ actions 2012-07-01..2015-12-31 only (D1)",
+  "window_days": 365,
+  "p1": 101,
+  "p1_note": "identifier arm of the outright rule disabled: big devices carry several recalls on the same model numbers (pilot dev pairs)",
+  "p2": 50,
+  "t1": 0.4,
+  "rule_note": "link outright if P >= p2 and T >= t1 (pilot: LLM said SAME in both orders for 97.9% of 1,291 such pairs)",
+  "p0": 70,
+  "t0": 0.1,
+  "i0": 1,
+  "band_note": "send to the LLM if P >= p0 or T >= t0 or I >= i0 (the band itself is the evidence floor)",
+  "llm_evidence_floor": {
+   "P": 70,
+   "T": 0.1,
+   "I": 1
+  },
+  "llm_call_cap": 40000,
+  "tfidf_sha256": "451632c32390048ed220b07224e73ca9d4cb8048394251e3322bb105b2cb7d04",
+  "aliases_sha256": "753534fcd4cd2629ee764695ecce4a8cd176c8ed565345c9f72a0aefa08dacba",
+  "prompt_sha256": "8310f51afc3d9ded1be74c6e72caea72bc33540eb7981c02611e836448772e92",
+  "llm": {
+   "model": "nemotron_3_nano_omni",
+   "temperature": 0,
+   "max_tokens": 4,
+   "thinking": false,
+   "order_swap": true
+  }
+ }
+}
