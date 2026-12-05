@@ -9162,7 +9162,8 @@
    "plain_summary": "NOAA issues a weekly forecast of where coral reefs are likely to face bleaching-level heat in the next four months, and Pacific reef managers use it. This study checks whether those forecasts were better than a simple rule ('reefs already hot stay hot, plus the El Nino state'), especially during the record 2023-25 bleaching. It then freezes this summer's forecasts to score them fairly next year.",
    "scout_value_score": 6,
    "critic_note": "Searched for 2023-26 skill verification of the CRW Four-Month Outlook. Found only Liu et al. 2018 (qualitative 2011-15) and an ESSIC note on internal Heidke skill maps, which means CRW has unpublished internal skill scores. No Brier or persistence-baseline verification, so novelty holds, though the operators could say part of it is done. Main design weakness: the truth (CoralTemp virtual-station DHW) is the same satellite family that initialises the outlook, so this verifies internal consistency, not bleaching. Base rates of Alert Level 1 or higher outside ENSO years are low, so CIs will be wide. The prospective arm is cheap. Value lowered from 6 to 5; cost 3 is fine (about 6 GB, CPU).",
-   "scout_round": 3
+   "scout_round": 3,
+   "status": "deep dive · in progress (preregistered 2026-12-06)"
   },
   {
    "id": "blue-pacific-connectivity-disruption-ledger",
