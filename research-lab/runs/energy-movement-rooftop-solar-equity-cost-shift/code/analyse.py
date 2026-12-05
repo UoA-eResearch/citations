@@ -1,4 +1,4 @@
-"""Deciding run for the rooftop-solar study: H1, H2 and S1-S11 (plan.md sections 1-2, D1, D2).
+"""Deciding run for the rooftop-solar study: H1, H2 and S1-S11 (plan.md sections 1-2, D1-D5).
 
   venv/bin/python -I code/analyse.py          -> results/tables/*.csv, results/summary.json, results/figures/*
 
@@ -175,6 +175,17 @@ def main():
                      max_C={str(s): float(tab[f"C_{s}"].max()) for s in SHARES},
                      national_AR={str(s): float(tab[f"AR_{s}"].sum()) for s in SHARES},
                      national_C={str(s): float(tab[f"AR_{s}"].sum() / (e.N - e.S).sum()) for s in SHARES})
+    # D5b robustness: Network Tasman keeps the whole Tasman region; Nelson Electricity counted both ways
+    if "region_split" in e and e.region_split.any() and "S_unsplit" in e:
+        f = e[e.edb != "Nelson Electricity"].copy()
+        m = f.edb == "Network Tasman"
+        f.loc[m, "S"], f.loc[m, "K"] = f.loc[m, "S_unsplit"], f.loc[m, "K_unsplit"]
+        base_counts = {s: int(((s * f.r * f.K * f.Y) / (f.N - f.S) < BAR).sum()) for s in SHARES}
+        alt = {"Nelson not under": {s: base_counts[s] for s in SHARES},
+               "Nelson under": {s: base_counts[s] + 1 for s in SHARES}}
+        alt_v = {k: h2_verdict(v) for k, v in alt.items()}
+        out["H2"]["D5b_unsplit"] = dict(counts={k: {str(s): v[s] for s in SHARES} for k, v in alt.items()}, verdicts=alt_v,
+                                        fragile=any(v != out["H2"]["verdict"] for v in alt_v.values()))
     sens = {}
     variants = {"DY2026 scaled rates": dict(rate=e.r_2026_scaled), "distribution-only rates": dict(rate=e.r_dist),
                 "yield x 0.85": dict(rate=e.r, y=e.Y * 0.85),

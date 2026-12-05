@@ -20,5 +20,16 @@
   "drop_reasons": {
    "no OSM element matched": 88
   }
+ },
+ "osm_match": {
+  "attempted": 995,
+  "ok": 930,
+  "fallback": 0,
+  "dropped": 65,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "no OSM element matched": 65
+  }
  }
 }

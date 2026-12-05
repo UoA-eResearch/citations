@@ -42,3 +42,13 @@ element matches with no identifier match beyond 50 km; the first version is kept
 **Missed matches.** The near-miss rate is reported as a known limit (the matcher's recall). It is not tuned: widening
 the class or distance rules after seeing labels would fit the rules to the pilot. S-analyses that depend on recall
 say so.
+
+## D4 (2026-12-06 09:27 NZDT, after the cohort match, before any fidelity was computed and before the cohort audit labels)
+
+The cohort match left two identifier matches (both via Wikidata) 104 km and 367 km from the Gazetteer point, a
+locality and a bay: the same failure D3 removed for `ref:linz:place_id`. Rule 1 now rejects any identifier match
+more than **50 km** from the Gazetteer point (recorded in the rejected file as "identifier beyond 50 km"). The pilot
+had no identifier match beyond 50 km after D3, so its matches are unchanged. The cohort keeps 1,795 element matches
+(first version kept as `data/cohort_matches_v1.csv`). The blind cohort audit sample (150 matches, seed 20261207) was
+redrawn from the corrected file before any labeller saw it. The history pull, already running on the first file,
+fetches two extra elements that the analysis ignores.

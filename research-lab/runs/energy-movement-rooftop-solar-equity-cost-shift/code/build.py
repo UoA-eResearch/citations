@@ -194,6 +194,28 @@ def edb_year(df, edb, yr, strict=False):
         dist_rows = None
     var, comp_all, unc = split(tot_rows)
     vard = split(dist_rows)[0] if dist_rows is not None else (var * dist_tot / tot if tot else np.nan)
+    out["share_rule"] = "D2"
+    if new:
+        # D5: in DY2025 the combined "(distribution and transmission)" rows are in $ for some EDBs and $000 for others,
+        # and "[Discounts]" rows are netted into the group total by some EDBs and memo items for others. The energy
+        # share comes from the plain distribution and transmission component rows (prefix exactly as below; every
+        # discount or other variant prefix is left out, i.e. shared pro rata) and is applied to the group totals.
+        pre = comp_rows.description.str.split("|", n=1).str[0]
+        dt = comp_rows[pre.isin(["Distribution line charge revenue", "Transmission line charge revenue"])]
+        dd = comp_rows[pre == "Distribution line charge revenue"]
+
+        def shares(rows):
+            k = pd.Series([kind(x, new) for x in rows.description], index=rows.index, dtype=object)
+            e, f = rows.value[k == "energy"].sum(), rows.value[k == "fixed"].sum()
+            return (e / (e + f) if (e + f) > 0 else np.nan), float(rows.value[k != "excluded"].sum())
+        sh, raw = shares(dt)
+        shd, _ = shares(dd)
+        if sh == sh:
+            var = sh * tot
+            vard = shd * dist_tot if shd == shd else np.nan
+            comp_all = raw * 1000
+            out["share_rule"] = "D5"
+            out["energy_share"] = float(sh)
     out.update(var_rev_total=float(var), var_rev_dist=float(vard), comp_rev_all=comp_all, unclassified_rev=unc)
     out["r_total"] = var / out["energy_kwh"] if out["energy_kwh"] > 0 else np.nan
     out["r_dist"] = vard / out["energy_kwh"] if out["energy_kwh"] > 0 else np.nan
@@ -501,7 +523,7 @@ def edb_tables(t):
     tt = t.dropna(subset=["edb", "e_y", "households"])
     y = tt.groupby("edb").apply(lambda g: np.average(g.e_y, weights=g.households), include_groups=False)
     df = load_s8([2022, 2025, 2026])
-    ce = Coverage("edb_rates", COV, allowed=("energy-delivered fallback",))
+    ce = Coverage("edb_rates", COV, allowed=("energy-delivered fallback", "Tasman region split by residential ICPs"))
     rows = []
     for e in sorted(df.edb.unique()):
         ce.attempt(e)
@@ -518,12 +540,26 @@ def edb_tables(t):
         rows.append(dict(base, N=r25["n_icp"], r=r25["r_total"], r_dist=r25["r_dist"], r_strict=r25s["r_total"],
                          N_strict=r25s["n_icp"], r_2022=r22["r_total"], N_2022=r22["n_icp"], r_2026_scaled=r25["r_total"] * rate26,
                          template_2025=r25["template"], template_2022=r22["template"], n_groups=r25["n_groups"],
-                         comp_to_group_revenue_2025=r25["comp_to_group_revenue"], groups_2025=r25["groups"],
-                         fallback=fb))
-        if any(pd.isna(rows[-1][k]) for k in ("S", "K", "Y", "N", "r")):
+                         comp_to_group_revenue_2025=r25["comp_to_group_revenue"], share_rule_2025=r25["share_rule"],
+                         groups_2025=r25["groups"], fallback=fb, region_split=False))
+    # D5: the EA's "Tasman (Network Tasman)" region holds all of Nelson and Tasman (its residential count equals the
+    # two councils' sum); "Nelson (Nelson Electricity)" has no residential row. Split S and K by residential ICPs.
+    by = {r["edb"]: r for r in rows}
+    ne, nt = by.get("Nelson Electricity"), by.get("Network Tasman")
+    if ne and nt and pd.isna(ne["S"]) and not pd.isna(nt["S"]) and ne["N"] > 0 and nt["N"] > 0:
+        w = ne["N"] / (ne["N"] + nt["N"])
+        nt["S_unsplit"], nt["K_unsplit"] = nt["S"], nt["K"]
+        ne["S"], ne["K"] = nt["S"] * w, nt["K"] * w
+        nt["S"], nt["K"] = nt["S"] * (1 - w), nt["K"] * (1 - w)
+        ne["region_split"] = nt["region_split"] = True
+    for r in rows:
+        e = r["edb"]
+        if any(pd.isna(r[k]) for k in ("S", "K", "Y", "N", "r")):
             ce.drop(e, "missing S, K, Y, N or r")
-        elif fb:
+        elif r["fallback"]:
             ce.fallback(e, "energy-delivered fallback")
+        elif r["region_split"]:
+            ce.fallback(e, "Tasman region split by residential ICPs")
         else:
             ce.ok(e)
     ce.save()

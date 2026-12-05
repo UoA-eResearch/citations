@@ -131,3 +131,35 @@ ArcGIS organisation, and the 2023 layer already held). A street row maps to the 
   the units if the rule again selects the bootstrap. Its partial log is kept (`logs/synthetic_boot_sa2023_stopped.log`).
 - The build is re-run with the units; the first build's outputs are overwritten except `coverage.json` stages, which
   record the new counts.
+
+## D5 (2026-12-06 09:26 NZDT, after the second deciding build, before any H2 statistic: no r_e, C_e or count was printed or opened)
+
+The build's G2 reconciliation of DY2025 component revenue against each EDB's residential group totals passed in
+only 13 of 29 EDBs, and two EDBs had no usable inputs. The plan barred DY2025 from the pilot, so DY2025's layout was
+first seen here. Diagnostics printed group totals, component sums by description prefix, and ratios, never a rate.
+
+**D5a. Energy share from the plain component rows, applied to the group totals.** DY2025's combined
+"Total line charge revenue (distribution and transmission)|…" rows are in dollars for some EDBs (Marlborough Lines:
+1000 × the group total) and in $000 for others, and are almost absent for The Lines Company (TLC), whose component
+rows are all in dollars. "[Discounts]" rows are netted into the group total by some EDBs (positive amounts: Counties,
+Network Waitaki, Scanpower, WEL; components less discounts equal the total in each) and are memo items for others
+(Northpower, MainPower). D2's classifier shared them pro rata *as added revenue*, which inflated the totals.
+- New rule, for every EDB-year in the new template: the energy share = energy ÷ (energy + fixed) component revenue
+  over the rows whose label prefix is exactly "Distribution line charge revenue" or "Transmission line charge
+  revenue" (D2's classifier; unclassified and excluded rows left out). Every discount or other variant prefix is left
+  out, so discounts fall pro rata on energy and fixed charges, as D2 intended.
+- Variable revenue = energy share × the residential groups' "Total line charge revenue in disclosure year";
+  r_e = that ÷ energy delivered. r_dist uses distribution rows and "Total distribution line charge revenue".
+- The share is free of the $ / $000 scale. After D5, plain components equal the group totals within 0.3% in 24
+  EDBs, are 1000 × (dollars) in TLC (0.9% off), and in the four discount-netting EDBs differ by exactly their discounts.
+- D2's rule stays for the old template (DY2022, S7). The first edb.csv is kept as `data/edb_v1_before_D5.csv`
+  (git-ignored, deciding data).
+
+**D5b. Nelson Electricity and Network Tasman.** The EA's "Nelson (Nelson Electricity)" network region has no
+residential row (business and all rows "3 or less"), and its "Tasman (Network Tasman)" region holds all of Nelson and
+Tasman: 4,150 residential installations against 2,319 + 1,828 = 4,147 for the two councils (kW 26,198 against 26,153).
+S and K of the Tasman region are split between the two EDBs in proportion to their residential ICPs N_e (Nelson
+Electricity 9,210 of 45,638, a share of 0.20). G2 records both as fallbacks.
+- **H2 robustness for this choice, fixed now:** the H2 verdict is also computed with Network Tasman unsplit (all of
+  the region) and Nelson Electricity counted first as under $10 and then as not. If the verdict changes, H2 is
+  labelled **fragile** in the report.

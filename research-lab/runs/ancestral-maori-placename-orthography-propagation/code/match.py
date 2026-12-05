@@ -23,6 +23,7 @@ from coverage import Coverage  # noqa: E402
 
 NAME_KEYS = ("name", "name:mi", "official_name", "alt_name", "old_name")
 MAX_KM = 5.0
+MAX_ID_KM = 50.0   # D4
 GROUPS = [  # (group, Gazetteer feat_type words, OSM test)
     ("water-flow", ("stream", "river", "creek", "canal", "drain", "waterfall", "rapid"),
      lambda t: "waterway" in t or (t.get("natural") == "water" and t.get("water") in ("river", "stream"))),
@@ -115,6 +116,10 @@ def run(names, out_csv, stage):
         for k, route in hits.items():
             e = els[k]
             d = min((km(lat, lon, p[0], p[1]) for p in e["pts"]), default=float("nan"))
+            if route != "name+place" and d == d and d > MAX_ID_KM:   # D4: an identifier that far is a tagging error
+                rejected.append(dict(name_id=r["name_id"], osm_type=e["type"], osm_id=e["id"], distance_km=round(d, 3),
+                                     reason="identifier beyond 50 km", osm_name=e["tags"].get("name", "")))
+                continue
             claims.setdefault(k, []).append((d if d == d else 1e9, r["name_id"], route))
     owner = {k: min(v)[1] for k, v in claims.items()}   # rule 3: an element claimed twice goes to the nearest name
     rows = []
