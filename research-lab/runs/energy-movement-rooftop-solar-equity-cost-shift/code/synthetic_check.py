@@ -3,7 +3,7 @@
   venv/bin/python -I code/synthetic_check.py wald        -> results/tables/synthetic_wald.csv, synthetic_summary.json
   venv/bin/python -I code/synthetic_check.py bootstrap   -> only if Wald coverage at RR = 2.0 (midpoint) < 0.93
 
-Uses only results/tables/sa2_covariates.csv (no solar counts).
+Uses only results/tables/sa2_covariates_units.csv (harmonised units, D4; no solar counts).
 """
 import json
 import os
@@ -27,7 +27,7 @@ REPS = 200
 TOTAL = 89_000
 ALPHA = 0.5
 
-A = M.analysis_set(pd.read_csv(TAB / "sa2_covariates.csv", dtype={"sa2": str}))
+A = M.analysis_set(pd.read_csv(TAB / "sa2_covariates_units.csv", dtype={"sa2": str}))  # D4: harmonised units
 HH = A.households.to_numpy(float)
 Q = A.quintile.to_numpy(int)
 TA_CODES, TA_IDX = np.unique(A.ta.to_numpy(), return_inverse=True)

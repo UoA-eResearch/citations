@@ -255,7 +255,8 @@ def largest_overlap(left, right, key_l, key_r):
 def sa2_covariates(cov_geo):
     dep = read_xlsx(RAW / "nzdep" / "NZDep2023_WgtAvSA2.xlsx")
     dep = pd.DataFrame({"sa2": dep["SA22023_code"].astype(int).astype(str),
-                        "decile": pd.to_numeric(dep["SA2_average_NZDep2023"], errors="coerce")})
+                        "decile": pd.to_numeric(dep["SA2_average_NZDep2023"], errors="coerce"),
+                        "dep_score": pd.to_numeric(dep["SA2_average_NZDep2023_score"], errors="coerce")})
     sa1 = read_xlsx(RAW / "nzdep" / "NZDep2023_SA1_withHigherGeo.xlsx")
     sa1 = pd.DataFrame({"sa2": sa1["SA22023_code"].astype(int).astype(str),
                         "pop": pd.to_numeric(sa1["URPopnSA1_2023"], errors="coerce").fillna(0),
@@ -329,7 +330,8 @@ def sa2_covariates(cov_geo):
     return t
 
 
-def solar_sa2(valid_sa2):
+def solar_sa2(unit_of):
+    """Residential street rows summed to harmonised units (D4). unit_of maps a 2018 or 2023 SA2 code to a unit."""
     reg = list(csv.DictReader(open(REGION, encoding="utf-8-sig")))
     nz_res = float(next(r["ICPs"] for r in reg if r["RegionType"] == "NZ" and r["MarketSegment"] == "Res"))
     rows = list(csv.DictReader(open(STREET, encoding="utf-8-sig")))
@@ -343,9 +345,10 @@ def solar_sa2(valid_sa2):
         if not code:
             cov.drop(k, "no SA2 code")
             continue
-        if code not in valid_sa2:
-            cov.drop(k, "SA2 code not in 2023 boundaries")
+        if code not in unit_of:
+            cov.drop(k, "SA2 code in neither the 2018 nor the 2023 boundaries")
             continue
+        code = unit_of[code]
         v = r["ICPs"].strip()
         try:
             kw = float(r["GenerationCapacityKilowattsAvg"])
@@ -387,6 +390,92 @@ def solar_sa2(valid_sa2):
         s = s.drop(columns="calib")
     s.reset_index().rename(columns={"index": "sa2"}).to_csv(TAB / "solar_sa2.csv", index=False)
     return summary
+
+
+# ----------------------------------------------------------------------------------------------- D4 units
+def harmonise(t):
+    """Harmonised SA2 units (D4): connected components of 2018 and 2023 SA2s whose polygons overlap by at least 5%
+    of either polygon's area. Returns (unit table with the covariate columns, code -> unit map)."""
+    g23 = geo("sa2/sa2_2023").set_crs(2193, allow_override=True)
+    g23["code"] = "23:" + g23["SA22023_V1_00"].astype(str)
+    g18 = geo("sa2/sa2_2018").set_crs(2193, allow_override=True)
+    g18["code"] = "18:" + g18["SA22018_V1_00"].astype(str)
+    for g in (g23, g18):
+        g["geometry"] = g.geometry.make_valid()
+        g["area"] = g.area
+    inter = gpd.overlay(g23[["code", "area", "geometry"]], g18[["code", "area", "geometry"]], how="intersection",
+                        keep_geom_type=True)
+    inter["a"] = inter.area
+    edges = inter[(inter.a >= 0.05 * inter.area_1) | (inter.a >= 0.05 * inter.area_2)][["code_1", "code_2"]]
+    parent = {c: c for c in list(g23.code) + list(g18.code)}
+
+    def find(x):
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+    for a_, b_ in edges.itertuples(index=False):
+        ra, rb = find(a_), find(b_)
+        if ra != rb:
+            parent[max(ra, rb)] = min(ra, rb)
+    comp = {}
+    for c in parent:
+        comp.setdefault(find(c), []).append(c)
+    unit_of, members = {}, {}
+    for root, cs in comp.items():
+        m23 = sorted(c[3:] for c in cs if c.startswith("23:"))
+        uid = "U" + (m23[0] if m23 else sorted(c[3:] for c in cs)[0])
+        members[uid] = m23
+        for c in cs:
+            unit_of[c[3:]] = uid
+    # unit covariates from the 2023 members
+    cuts = t.dropna(subset=["decile", "dep_score"]).groupby("decile").dep_score.min().sort_index()
+    rows = []
+    for uid, m23 in members.items():
+        sub = t.loc[[c for c in m23 if c in t.index]]
+        if sub.empty:
+            continue
+        r = dict(sa2=uid, n_members=len(sub), members=";".join(sub.index), name=" + ".join(sub.name.astype(str))[:200])
+        for c in ("pop", "households", "owned", "tenure_stated", "private_dw", "separate_house"):
+            r[c] = sub[c].sum(min_count=1)
+        d = sub.dropna(subset=["dep_score"])
+        if len(sub) == 1:
+            r["decile"], r["dep_score"] = sub.decile.iloc[0], sub.dep_score.iloc[0]
+        elif len(d):
+            w = d["pop"].fillna(0) + 1e-9
+            r["dep_score"] = float(np.average(d.dep_score, weights=w))
+            r["decile"] = float(cuts[cuts <= r["dep_score"]].index.max()) if (cuts <= r["dep_score"]).any() else 1.0
+        else:
+            r["decile"], r["dep_score"] = np.nan, np.nan
+        tw = sub.assign(w=sub["pop"].fillna(0) + 1e-9).groupby("ta").w.sum()
+        r["ta"] = tw.idxmax() if len(tw) else np.nan
+        hh = sub.households.fillna(0)
+        r["ur_class"] = sub.ur_class.loc[hh.idxmax()] if hh.notna().any() else np.nan
+        r["edb"] = sub.edb.loc[hh.idxmax()] if hh.notna().any() else np.nan
+        e = sub.dropna(subset=["e_y"])
+        r["e_y"] = float(np.average(e.e_y, weights=e.households.fillna(0) + 1e-9)) if len(e) else np.nan
+        rows.append(r)
+    u = pd.DataFrame(rows).set_index("sa2")
+    u["quintile"] = np.ceil(u.decile / 2)
+    u["owned_share"] = u.owned / u.tenure_stated
+    u["sep_house_share"] = u.separate_house / u.private_dw
+    cov = Coverage("harmonised_units", COV)
+    for uid, r in u.iterrows():
+        cov.attempt(uid)
+        if pd.isna(r.decile):
+            cov.drop(uid, "no NZDep2023 decile")
+        elif not (r.households >= 1):
+            cov.drop(uid, "no households")
+        elif pd.isna(r.ta) or pd.isna(r.ur_class):
+            cov.drop(uid, "no TA or urban-rural class")
+        else:
+            cov.ok(uid)
+    cov.save()
+    u.reset_index().to_csv(TAB / "sa2_covariates_units.csv", index=False)
+    pd.DataFrame(sorted(unit_of.items()), columns=["code", "unit"]).to_csv(TAB / "sa2_unit_concordance.csv", index=False)
+    print(f"harmonised units: {len(u)} (from {len(g23)} SA2 2023 and {len(g18)} SA2 2018); "
+          f"multi-member units {int((u.n_members > 1).sum())}", flush=True)
+    return u, unit_of
 
 
 # ----------------------------------------------------------------------------------------------- EDB side
@@ -445,7 +534,9 @@ def edb_tables(t):
 def full():
     TAB.mkdir(parents=True, exist_ok=True)
     t = sa2_covariates(None)
-    summ = solar_sa2(set(t.index))
+    u, unit_of = harmonise(t)
+    summ = solar_sa2(unit_of)
+    summ["harmonised_units"] = int(len(u))
     summ["network_regions"] = edb_tables(t)
     (TAB / "build_summary.json").write_text(json.dumps(summ, indent=1, default=float))
     print(json.dumps(summ, indent=1, default=float))
@@ -455,7 +546,8 @@ def covariates():
     """SA2 covariates only (no solar counts): input for the synthetic check."""
     TAB.mkdir(parents=True, exist_ok=True)
     t = sa2_covariates(None)
-    print(t.describe(include="all").T.to_string())
+    u, _ = harmonise(t)
+    print(u.describe(include="all").T.to_string())
 
 
 if __name__ == "__main__":

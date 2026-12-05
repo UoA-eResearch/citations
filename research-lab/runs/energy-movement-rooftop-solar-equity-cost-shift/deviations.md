@@ -101,3 +101,33 @@ residential ICPs 1.997 million, revenue within 5% in 29 of 29 EDBs, and TLC DY20
 **Operational, no effect on results:** a second PVGIS fetcher runs from the other end of the SA2 list
 (`pvgis.py --reverse`), and a final plain run of `pvgis.py` writes the complete `yields.csv` from the saved files.
 The synthetic check uses 8 workers (Wald) and 12 (bootstrap), because the VM is shared.
+
+## D4 (2026-12-06 09:13 NZDT, after the deciding build ran, before any H1 or H2 statistic was computed or looked at)
+
+**What happened.** The first `build.py full` (started 2026-12-06 09:04 NZDT) dropped 12,131 of
+35,973 residential street rows (26,146 of 41,485 known installations kept) as "SA2 code not in 2023 boundaries". The
+EA street file uses **2018** SA2 codes: 2,077 of its 2,081 codes are 2018 codes, and 554 of them were split or renumbered
+in 2023. plan.md assumed 2023 codes. The build's printed output was coverage counts and national reconciliations
+only; `edb.csv` and `solar_sa2.csv` were written but not opened, and no model was fitted.
+
+**Change.** H1's units become **harmonised SA2 units**: connected components of 2018 and 2023 SA2s whose polygons
+overlap by at least 5% of either polygon's area (Stats NZ `Statistical_Area_2_2018`, fetched now from the same open
+ArcGIS organisation, and the 2023 layer already held). A street row maps to the unit of its code, whether 2018 or
+2023.
+- 1,980 units; 1,739 are a single 2023 SA2 (unchanged areas), 241 join two to ten. The H1 analysis set is 1,880
+  units with 1.78 million households and 67 TAs (it was 2,269 SA2s).
+- Unit covariates come from the 2023 members: sums of households, population, tenure and dwelling counts; the TA
+  holding most of the population; the urban-rural class and EDB of the member with most households; household-
+  weighted PVGIS yield.
+- NZDep for a multi-member unit: the population-weighted mean of the members' NZDep2023 SA2 scores, placed in the
+  decile whose lowest 2023 SA2 score it reaches. A single-member unit keeps its own decile.
+- H2 is unaffected (it uses the EA region file and 2023 SA2 yields). S8 uses the units.
+
+**Consequences, decided now.**
+- The synthetic check (plan section 3) is re-run on the harmonised units, because its rules decide H1's CI method
+  and its bias statements must describe the units actually analysed. The first run, on 2023 SA2s, is kept as
+  `synthetic_summary_sa2023.json` and `synthetic_wald_sa2023.csv`.
+- The bootstrap coverage check that was running on 2023 SA2s (13 of 100 replicates done) was stopped and is re-run on
+  the units if the rule again selects the bootstrap. Its partial log is kept (`logs/synthetic_boot_sa2023_stopped.log`).
+- The build is re-run with the units; the first build's outputs are overwritten except `coverage.json` stages, which
+  record the new counts.

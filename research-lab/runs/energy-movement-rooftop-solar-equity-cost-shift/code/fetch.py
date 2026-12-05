@@ -1,6 +1,6 @@
 """Download the inputs for the rooftop-solar equity and cost-shift study and write a SHA-256 manifest.
 
-  python3 -I code/fetch.py [all|census|pvgis]      -> data/raw/..., data/raw/manifest.tsv
+  python3 -I code/fetch.py [all|census|sa2_2018|pvgis]      -> data/raw/..., data/raw/manifest.tsv
 
 The EA solar-by-street file is refreshed monthly with no history, so it is saved as a dated snapshot
 (data/raw/snapshots/<name>_<UTC stamp>.csv); the analysis uses the snapshot named in plan.md.
@@ -34,6 +34,7 @@ FILES = {
 LAYERS = {
     "sa2/sa2_2023": ("Statistical_Area_2_2023", "*", True),
     "sa2/ur2023": ("UR2023", "*", True),
+    "sa2/sa2_2018": ("Statistical_Area_2_2018", "*", True),   # D4: the EA street file uses 2018 SA2 codes
     "census/tenure_sa2": ("2023_Census_home_ownership_by_SA2_MAPBUILD",
                           "SA22023_V1_00,VAR_1_17,VAR_1_18,VAR_1_19,VAR_1_20,VAR_1_21", False),
     "census/households_sa2": ("2023_Census_totals_by_topic_for_households_by_SA2", "SA22023_V1_00,VAR_4_3", False),
@@ -96,8 +97,10 @@ def main():
                 get(url, p)
                 time.sleep(3)
             rows.append((rel, p.stat().st_size, sha(p), url, stamp))
-    if what in ("all", "census"):
+    if what in ("all", "census", "sa2_2018"):
         for stem, (service, fields, geom) in LAYERS.items():
+            if what == "sa2_2018" and stem != "sa2/sa2_2018":
+                continue
             for p in arcgis(service, fields, geom, stem):
                 rows.append((str(p.relative_to(RAW)), p.stat().st_size, sha(p), f"{ARC}/{service}", stamp))
     for p in sorted((RAW / "snapshots").glob("*.csv")):

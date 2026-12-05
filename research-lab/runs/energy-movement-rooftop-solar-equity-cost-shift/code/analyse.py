@@ -2,7 +2,7 @@
 
   venv/bin/python -I code/analyse.py          -> results/tables/*.csv, results/summary.json, results/figures/*
 
-Run once, after build.py full and the synthetic check. Reads sa2_covariates.csv, solar_sa2.csv, edb.csv.
+Run once, after build.py full and the synthetic check. Reads sa2_covariates_units.csv (D4), solar_sa2.csv, edb.csv.
 """
 import json
 import os
@@ -60,7 +60,7 @@ def caption(name, text):
 def main():
     FIG.mkdir(parents=True, exist_ok=True)
     out = {}
-    cov = pd.read_csv(TAB / "sa2_covariates.csv", dtype={"sa2": str})
+    cov = pd.read_csv(TAB / "sa2_covariates_units.csv", dtype={"sa2": str})  # D4: harmonised 2018/2023 SA2 units
     sol = pd.read_csv(TAB / "solar_sa2.csv", dtype={"sa2": str})
     synth = json.loads((TAB / "synthetic_summary.json").read_text())
     use_boot = synth["rule"]["switch_to_bootstrap"]
