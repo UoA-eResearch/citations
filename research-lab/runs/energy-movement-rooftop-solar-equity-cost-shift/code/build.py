@@ -286,8 +286,12 @@ def sa2_covariates(cov_geo):
     pol["geometry"] = pol.geometry.make_valid()
     pol = pol[pol.geometry.geom_type.isin(["Polygon", "MultiPolygon", "GeometryCollection"])]
     edb_of = largest_overlap(sa2g, pol, "sa2", "edb")
-    pts = pd.read_csv(RAW / "pvgis" / "yields.csv", dtype={"sa2": str}, keep_default_na=False)
-    pts["e_y"] = pd.to_numeric(pts["e_y"], errors="coerce")
+    yf = RAW / "pvgis" / "yields.csv"
+    if yf.exists():
+        pts = pd.read_csv(yf, dtype={"sa2": str}, keep_default_na=False)
+        pts["e_y"] = pd.to_numeric(pts["e_y"], errors="coerce")
+    else:  # covariates mode before the PVGIS fetch ends (the synthetic check needs no yields)
+        pts = pd.DataFrame({"sa2": pd.Series(dtype=str), "e_y": [], "lat": [], "lon": []})
     t = pd.DataFrame({"sa2": sa2g.sa2, "name": sa2g["SA22023_V1_00_NAME_ASCII"]}).set_index("sa2")
     t = t.join(dep.set_index("sa2")).join(pop.rename("pop")).join(ta.rename("ta")).join(cen)
     t["ur_class"] = ur_of
@@ -447,5 +451,12 @@ def full():
     print(json.dumps(summ, indent=1, default=float))
 
 
+def covariates():
+    """SA2 covariates only (no solar counts): input for the synthetic check."""
+    TAB.mkdir(parents=True, exist_ok=True)
+    t = sa2_covariates(None)
+    print(t.describe(include="all").T.to_string())
+
+
 if __name__ == "__main__":
-    {"pilot": pilot, "full": full}[sys.argv[1]]()
+    {"pilot": pilot, "full": full, "covariates": covariates}[sys.argv[1]]()
