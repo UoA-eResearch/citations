@@ -1,0 +1,22 @@
+{
+ "n": 150,
+ "agreed_definite": 150,
+ "both_same": 150,
+ "precision": 1.0,
+ "wilson_95": [
+  0.9750297552478354,
+  0.9999999999999999
+ ],
+ "by_route": {
+  "name+place": 79,
+  "ref:linz:place_id": 59,
+  "wikidata": 12
+ },
+ "A": {
+  "same": 150
+ },
+ "B": {
+  "same": 150
+ },
+ "note": "kappa undefined: both labellers gave one label to every pair"
+}

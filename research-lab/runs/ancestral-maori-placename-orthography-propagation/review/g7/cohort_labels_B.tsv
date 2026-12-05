@@ -1,0 +1,151 @@
+pair_id	label	reason
+C001	same	same stream name; stream-waterway; 27 m
+C002	same	same bay name; bay-bay; 114 m
+C003	same	same stream name; stream-waterway; 1.0 km fits a stream segment
+C004	same	same stream name; stream-waterway; 1.9 km fits a stream segment
+C005	same	same stream name; stream-waterway; 15 m
+C006	same	same river name; stream-river; 7 m
+C007	same	specific name agrees (Te Karae), generic Stream vs Creek; waterway=stream; 26 m
+C008	same	same stream name; stream-waterway; 1.1 km fits a stream segment
+C009	same	same stream name; stream-waterway; 12 m
+C010	same	same locality name; locality-place; 37 m
+C011	same	same hill name; hill-peak; 1 m
+C012	same	same lake name; lake-water/lake; 38 m
+C013	same	same stream name; stream-waterway relation; 13 m
+C014	same	same stream name; stream-waterway; 72 m
+C015	same	same pa name; historic site-archaeological site; 3 m
+C016	same	same hill name; hill-peak; 2 m
+C017	same	same point name; point-cape; 19 m
+C018	same	same pa name; historic site-archaeological site; 3 m
+C019	same	same hill name; hill-peak; 0 m
+C020	same	same stream name; stream-waterway; 73 m
+C021	same	same spring name; spring-spring; 19 m
+C022	same	same stream name; stream-waterway; 10 m
+C023	same	same river name; stream-waterway; 0.8 km fits
+C024	same	same stream name; stream-flowline; 102 m
+C025	same	same headland name; point-cape; 124 m
+C026	same	same river name; stream-river; 56 m
+C027	same	same stream name; stream-flowline; 110 m
+C028	same	same stream name; stream-waterway; 1.0 km fits a stream segment
+C029	same	same stream name; stream-waterway; 7 m
+C030	same	same pa name; historic site-archaeological site; 2 m
+C031	same	same stream name; stream-waterway relation; 24 m
+C032	same	same locality name; locality-place; 0 m
+C033	same	same stream name; stream-waterway; 0.5 km
+C034	same	Gazetteer point lies on the Retaruke River (OSM name:mi Reretaruke); this way is a segment of it 11 km off; names differ beyond spelling marks (Te Awa o Rere Taruke vs Retaruke River)
+C035	same	same stream name; stream-waterway; 0.6 km
+C036	same	same stream name; stream-waterway; 15 m
+C037	same	same stream name; stream-waterway relation; 32 m
+C038	same	same stream name; stream-waterway relation; 46 m
+C039	same	same pa name; historic site-archaeological site; 3 m
+C040	same	same stream name; stream-waterway; 0.7 km segment
+C041	same	same stream name; stream-flowline; 2.5 km fits a stream segment
+C042	same	same stream name; stream-waterway; 0.7 km
+C043	same	same river name; stream-river relation; 0 m
+C044	same	same stream name; stream-waterway; 1.8 km fits a stream segment
+C045	same	same stream name; stream-waterway; 0.4 km
+C046	same	same stream name; stream-waterway; 0 m
+C047	same	same stream name; stream-waterway; 2.8 km fits a stream segment
+C048	same	same stream name; stream-waterway; 1.0 km
+C049	same	same stream name; stream-waterway; 0 m
+C050	same	same stream name; stream-waterway; 23 m
+C051	same	same lagoon name; lake-water; 98 m
+C052	same	same stream name; stream-waterway; 0 m
+C053	same	same lagoon name; lake-water/lagoon; 144 m
+C054	same	same hill name; hill-peak; 6 m
+C055	same	same pa name; historic site-archaeological site; 4 m
+C056	same	same pa name; historic site-archaeological site; 4 m
+C057	same	same pa name; site-archaeological site; 4 m
+C058	same	same hill name; hill-peak; 15 m
+C059	same	same stream name; stream-waterway; 7 m
+C060	same	same stream name; stream-waterway; 0.9 km
+C061	same	same stream name; stream-waterway relation; 0 m
+C062	same	same stream name; stream-waterway; 0.3 km
+C063	same	same hill name; hill-peak; 9 m
+C064	same	same stream name; stream-waterway; 0.3 km
+C065	same	same stream name; stream-flowline; 1.6 km fits a stream segment
+C066	same	same stream name; stream-waterway; 0.4 km
+C067	same	same pa name; historic site-archaeological site; 3 m
+C068	same	same stream name; stream-waterway; 56 m
+C069	same	same stream name; stream-waterway relation; 119 m
+C070	same	same stream name; stream-waterway; 4 m
+C071	same	same stream name; stream-waterway relation; 0 m
+C072	same	same stream name; stream-waterway; 1.7 km fits a stream segment
+C073	same	same stream name; stream-waterway; 56 m
+C074	same	same hill name; hill-peak; 0 m
+C075	same	same stream name; stream-waterway; 33 m
+C076	same	same stream name; stream-waterway; 2.0 km fits a stream segment
+C077	same	same bay name; bay-bay relation; 58 m
+C078	same	same stream name; stream-waterway; 1.2 km segment
+C079	same	same name; historic site-historic shoal; 136 m
+C080	same	same stream name; stream-waterway relation; 0 m
+C081	same	same hill name; hill-peak; 23 m
+C082	same	same locality name; locality-place; 83 m
+C083	same	same stream name; stream-flowline; 3.4 km plausible for a stream segment
+C084	same	Gazetteer point lies on the Retaruke River (OSM name:mi Reretaruke); this way is a segment of it 11 km off; names differ beyond spelling marks (Te Awa o Rere Taruke vs Retaruke River)
+C085	same	same stream name; stream-waterway; 113 m
+C086	same	same locality name; locality-place; 24 m
+C087	same	same river name; stream-waterway; 2.7 km fits a stream segment
+C088	same	same stream name; stream-waterway; 2.4 km segment
+C089	same	same stream name; stream-waterway; 9 m
+C090	same	same stream name; stream-waterway relation; 12 m
+C091	same	same stream name; stream-flowline; 2.2 km fits a stream segment
+C092	same	same bay name; bay-bay; 155 m
+C093	same	same stream name; stream-waterway; 14 m
+C094	same	same stream name; stream-waterway relation; 120 m
+C095	same	same stream name; stream-waterway; 0.3 km
+C096	same	same stream name; stream-waterway; 0.7 km segment
+C097	same	same stream name; stream-waterway; 0.7 km segment
+C098	same	same stream name; flowline 4.6 km off is the upstream end of the same-named stream chain that passes the point
+C099	same	same stream name; stream-waterway; 11 m
+C100	same	same stream name; stream-waterway relation; 35 m
+C101	same	same locality name; locality-place; 63 m
+C102	same	same river name; stream-river; 81 m
+C103	same	same stream name; stream-waterway; 0 m
+C104	same	OSM dual name includes Otukopiri (Koriniti Pa); locality-hamlet; 0.6 km
+C105	same	same stream name; stream-waterway relation; 18 m
+C106	same	same point name; point-cape; 63 m
+C107	same	same stream name; stream-waterway; 4.6 km plausible for a stream segment
+C108	same	same stream name; stream-waterway relation; 120 m
+C109	same	same stream name; stream-waterway; 2.5 km segment
+C110	same	same stream name; stream-waterway; 2.3 km fits a stream segment
+C111	same	same stream name; stream-river; 16 m
+C112	same	same hill name; hill-peak; 1 m
+C113	same	same river name; stream-river relation; 14 m
+C114	same	same stream name; stream-waterway; 0 m
+C115	same	same stream name; stream-waterway; 15 m
+C116	same	same river name; stream-river; 85 m
+C117	same	same stream name; stream-waterway; 61 m
+C118	same	same stream name; stream-waterway; 0.3 km
+C119	same	same hill name; hill-peak; 5 m
+C120	same	same pa name; historic site-archaeological site; 3 m
+C121	same	same stream name; stream-waterway; 44 m
+C122	same	same stream name; stream-waterway; 1.7 km fits a stream segment
+C123	same	same stream name; stream-flowline; 1.3 km
+C124	same	same locality name; locality-place; 0.3 km
+C125	same	same stream name; stream-waterway; 18 m
+C126	same	same stream name; stream-waterway; 0 m
+C127	same	same name; locality-Maori land boundary of the pa; 33 m
+C128	same	same stream name; stream-waterway; 0.8 km
+C129	same	same stream name; stream-waterway; 0.3 km
+C130	same	same hill name; hill-peak; 7 m
+C131	same	same stream name; stream-waterway relation; 0 m
+C132	same	same stream name; stream-waterway relation; 23 m
+C133	same	same stream name; stream-waterway; 2.9 km fits a stream segment
+C134	same	same hill name; hill-peak; 49 m
+C135	same	same stream name; stream-waterway; 18 m
+C136	same	same stream name; stream-waterway; 2.0 km fits a stream segment
+C137	same	same name; locality-hamlet; 179 m
+C138	same	same stream name; stream-waterway; 12 m
+C139	same	same stream name; stream-waterway; 1.6 km fits a stream segment
+C140	same	same stream name; stream-waterway; 1.9 km fits a stream segment
+C141	same	same stream name; stream-waterway; 0.8 km
+C142	same	same stream name; stream-waterway; 8 m
+C143	same	same stream name; stream-waterway; 2 m
+C144	same	same hill name; hill-peak; 1 m
+C145	same	same stream name; stream-river; 13 m
+C146	same	same stream name; stream-waterway; 2 m
+C147	same	same stream name; stream-waterway; 0.4 km
+C148	same	same stream name; stream-waterway; 2.6 km fits a stream segment
+C149	same	same stream name; stream-waterway relation; 30 m
+C150	same	same locality name; locality-hamlet; 105 m
