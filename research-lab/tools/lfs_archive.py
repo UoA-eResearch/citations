@@ -167,6 +167,9 @@ def main():
     one_off("auckland-nz-crl-structural-uplift-prereg", [ROOT / "auckland-nz-crl-structural-uplift-prereg" / "data"], "data")
     one_off("auckland-nz-immunisation-cascade-forecast", [ROOT / "auckland-nz-immunisation-cascade-forecast" / "data"], "data")
     one_off("auckland-nz-equity-adjustor-waitlist-did", [ROOT / "auckland-nz-equity-adjustor-waitlist-did" / "data"], "data")
+    r = ROOT / "energy-movement-rooftop-solar-equity-cost-shift" / "data" / "raw"   # the EA keeps no history
+    one_off("energy-movement-rooftop-solar-equity-cost-shift", [r / "snapshots", r / "census", r / "nzdep", r / "ea",
+            r / "comcom", r / "manifest.tsv"], "inputs_20261205")
 
 
 if __name__ == "__main__":
