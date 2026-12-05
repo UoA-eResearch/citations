@@ -1,0 +1,201 @@
+pair_id	label	reason
+P001	different	OSM way is a shop building (checked OSM: building=yes, shop=yes) on Killarney St, not the coast feature
+P002	different	OSM node is a LINZ survey beacon named HUIA (checked OSM: man_made=survey_point), 3 km from the locality
+P003	same	exact name, point vs cape, 0 km
+P004	same	exact name, stream vs waterway flowline, 0.4 km
+P005	different	hill vs stream; OSM name adds "Stream"
+P006	same	exact name, bay vs bay, 0.4 km
+P007	same	exact name, stream; way is a member of the nearby Mangarara Stream relation (checked OSM), 2.2 km along the stream
+P008	same	exact name, hill vs peak, 0 km
+P009	different	hill vs town (place=town); the peak is mapped separately
+P010	same	exact name, hill vs peak, 14 m
+P011	same	exact name, long river; segment 15 km along the same river is plausible
+P012	same	exact name, conservation park vs protected area; large park, boundary distance fits
+P013	different	locality vs volcano (natural=volcano)
+P014	same	exact name, stream vs stream, 0.4 km
+P015	same	exact name, hill vs peak, 9 m
+P016	different	rock is a point feature; 16 km is too far (another White Rocks)
+P017	same	exact name, river vs river, 0.1 km
+P018	same	exact name, bay vs bay, 0.2 km
+P019	same	exact name, hill vs peak, 5 m
+P020	same	exact name, stream vs stream, 0 km
+P021	same	exact name, point vs cape, 25 m
+P022	same	exact name, long river; 11 km along the river plausible
+P023	same	exact name, hill vs peak, 5 m
+P024	same	exact name, hill vs peak, 0 km
+P025	same	way is an outer member of the Lake Hakapoua water multipolygon (checked OSM); elongated lake
+P026	same	exact name, locality vs hamlet, 60 m
+P027	different	node carries no place tag, so not the suburb itself; some other object named Melrose
+P028	same	exact name, hill vs peak, 2 m
+P029	same	exact name, locality vs village, 0.2 km
+P030	same	exact name, hill vs peak, 0 km
+P031	same	exact name, point vs cape, 53 m
+P032	same	exact name, lake vs lake, 0.5 km
+P033	same	exact name, lake vs lagoon water, 72 m
+P034	same	exact name, river vs river, 0.4 km
+P035	same	exact name at the exact Gazetteer coordinate (0 km); label node for the basin
+P036	same	exact name, hill vs peak, 0.3 km
+P037	same	exact name, stream vs stream, 0.9 km
+P038	same	exact name, river vs river, 17 m
+P039	same	exact name, stream vs stream, 0.9 km
+P040	same	exact name, stream vs stream, 45 m
+P041	same	exact name, point vs cape, 39 m
+P042	different	OSM node is a LINZ trig beacon KAIPONO (checked OSM: man_made=survey_point), not the hill; peak mapped separately
+P043	same	exact name, hill vs peak, 13 m
+P044	same	exact name, point vs cape, 38 m
+P045	same	exact name, long river; 14.6 km along the river plausible
+P046	same	exact name, river vs river, 0.1 km
+P047	same	exact name, stream vs stream, 16 m
+P048	same	exact name, hill vs peak, 0 km
+P049	same	exact name, hill vs peak, 0 km
+P050	same	exact name, stream vs stream, 31 m
+P051	same	exact name, hill vs peak, 0 km
+P052	same	exact name, hill vs peak, 26 m
+P053	same	exact name, stream vs stream, 0.5 km
+P054	different	a different Mangarara Stream: separate waterway relation with its own Wikidata item (checked OSM), 13 km away
+P055	different	hill vs town (place=town), 4.9 km
+P056	same	exact name, hill vs peak, 9 m
+P057	same	exact name, conservation park vs protected area; very large park, distance fits
+P058	different	15.5 km, too far for a stream; belongs to another same-named Mangarara Stream
+P059	same	exact name, stream vs stream, 19 m
+P060	same	exact name, hill vs peak, 0 km
+P061	same	exact name, river vs river, 1.2 km
+P062	different	OSM node is a town-entry road sign (checked OSM: traffic_sign=city_limit), not the locality
+P063	same	exact name, stream vs stream, 0.5 km
+P064	same	exact name, stream vs stream, 0 km
+P065	same	exact name, locality vs hamlet, 0.3 km
+P066	same	exact name, stream vs creek, 0.5 km
+P067	same	exact name, stream vs stream, 5 m
+P068	different	names differ entirely, ice rock vs stream, 4478 km
+P069	same	exact name, rock vs islet, 27 m
+P070	same	exact name, stream vs stream, 0.8 km
+P071	same	exact name, creek vs stream, 1.2 km along the creek
+P072	same	exact name, river vs river water area, 5.8 km along a long river
+P073	same	exact name, creek vs stream, 21 m
+P074	same	exact name, creek vs stream, 6 m
+P075	same	exact name, creek vs stream, 0 km
+P076	same	exact name, estuary vs bay, 0 km
+P077	different	locality vs cemetery (landuse=cemetery)
+P078	same	exact name, stream vs stream, 0 km
+P079	same	exact name, stream vs stream, 0.1 km
+P080	same	exact name, stream vs stream, 43 m
+P081	different	node carries no place tag, so not the locality itself (likely a sign or station named Mangaweka)
+P082	same	exact name, creek vs stream, 12 m
+P083	same	exact name, stream vs stream, 0.4 km
+P084	same	exact name, bay vs bay, 30 m
+P085	same	exact name, place vs locality, 0 km
+P086	same	exact name, long river; 11.7 km along the river plausible
+P087	same	exact name, hill vs peak, 80 m
+P088	same	exact name, river vs river water area; 11.2 km along a long river
+P089	same	exact name, stream; 4.4 km upstream segment plausible
+P090	same	exact name, inlet (bay) vs bay, 0.5 km
+P091	same	exact name, stream vs stream, 0.9 km
+P092	same	exact name, creek vs stream, 19 m
+P093	different	same series of unclassed Whatawhata nodes as the checked town-entry sign; not the locality
+P094	same	exact name, long river; 9.5 km headwater segment plausible
+P095	same	exact name, coast feature vs coastline, 2 km along the coast
+P096	same	exact name, stream vs stream, 0.4 km
+P097	different	hill is a point feature; 1.8 km too far, node unclassed (the peak is mapped at 0 km)
+P098	same	exact name, river vs river, 1.6 km
+P099	same	exact name, stream vs flowline, 1.5 km
+P100	same	exact name, island vs island, 0.2 km
+P101	same	exact name, stream vs stream, 31 m
+P102	same	exact name, stream vs stream, 8 m
+P103	same	exact name, stream vs stream, 1.3 km
+P104	same	exact name, stream vs stream, 21 m
+P105	different	hill is a point feature; 4.3 km too far, node unclassed
+P106	same	way is a member of the Lake Hakapoua water multipolygon (checked OSM), 0.3 km
+P107	same	exact name, stream vs stream, 8 m
+P108	same	exact name, bay vs bay, 0.3 km
+P109	same	exact name, stream vs stream, 0.8 km
+P110	same	exact name, river vs river, 0.3 km
+P111	same	exact name, hill vs peak, 0 km
+P112	same	exact name, stream vs stream, 1.1 km
+P113	different	15.6 km, too far for a stream; belongs to another same-named Mangarara Stream
+P114	same	exact name, creek vs stream, 13 m
+P115	different	node carries no place tag, so not the locality itself; some other object named Te Puna
+P116	same	exact name, stream vs stream, 1 km
+P117	same	exact name, creek vs stream, 0.9 km
+P118	different	hill vs stream; OSM name adds "Stream"
+P119	same	exact name, stream vs stream, 0.4 km
+P120	same	exact name, stream vs stream, 0.9 km
+P121	different	hill vs bay; OSM name adds "Bay"
+P122	same	exact name, stream vs stream, 0.7 km
+P123	same	exact name, creek vs stream, 6 m
+P124	same	exact name, hill vs peak, 0 km
+P125	same	exact name, point vs cape, 27 m
+P126	same	exact name, river vs river, 26 m
+P127	same	exact name, stream vs stream, 0.4 km
+P128	same	exact name, hill vs peak, 8 m
+P129	same	exact name, rock vs islet/bare rock, 5 m
+P130	same	exact name, stream vs stream, 0.7 km
+P131	same	exact name, locality vs hamlet, 69 m
+P132	same	exact name, stream vs stream, 73 m
+P133	same	exact name, island vs island, 26 m
+P134	same	exact name, stream vs stream, 0.4 km
+P135	same	exact name, ridge vs ridge, 0.1 km
+P136	same	exact name, stream vs stream, 0.2 km
+P137	same	exact name, locality vs village, 0.2 km
+P138	different	names differ entirely, 4592 km
+P139	same	exact name, valley vs valley, 10 m
+P140	same	exact name, river vs river water area, 5.2 km along a long river
+P141	same	exact name, locality vs locality, 0.5 km
+P142	same	exact name, stream vs stream, 0.6 km
+P143	same	exact name, point vs cape, 0 km
+P144	different	names differ entirely, 4063 km
+P145	same	exact name, hill vs peak, 0 km
+P146	same	exact name, stream vs stream, 0.7 km
+P147	same	exact name, pass vs saddle, 5 m
+P148	different	locality vs lake; OSM name adds "Lake"
+P149	same	exact name, river vs river, 0.3 km
+P150	different	a different Mangarara Stream: separate waterway relation with its own Wikidata item (checked OSM), 15.5 km away
+P151	same	exact name, range vs ridge, 0.2 km
+P152	same	exact name, point vs cape, 47 m
+P153	same	exact name, stream vs stream, 1.8 km
+P154	same	exact name, locality vs hamlet, 86 m
+P155	same	exact name, river vs river, 86 m
+P156	same	exact name, stream vs stream, 11 m
+P157	different	bay node 8.9 km away, too far; another North Arm (the near one is 0.3 km)
+P158	same	exact name, stream vs stream, 0.5 km
+P159	same	exact name, river vs river water area; 12.1 km along a long river
+P160	same	exact name, river vs river, 0.2 km
+P161	same	exact name, stream vs stream, 25 m
+P162	same	exact name, stream vs stream, 1.8 km
+P163	same	exact name, long river; 12.5 km along the river plausible
+P164	same	exact name, creek vs stream, 0.3 km
+P165	same	exact name, harbour vs estuary water area, 0.1 km
+P166	same	exact name, stream vs stream, 16 m
+P167	same	exact name, gully vs valley, 41 m
+P168	same	exact name, hill vs peak, 0 km
+P169	same	exact name, river vs river, 0.1 km
+P170	same	exact name, creek vs stream, 0.2 km
+P171	same	exact name, hill vs peak, 0 km
+P172	different	node carries no place tag, so not the locality itself (likely a road sign like the checked analogues)
+P173	same	exact name, stream vs water area, 0.5 km
+P174	same	exact name, rocky island vs bare rock, 15 m
+P175	different	OSM node is a town-entry road sign (checked OSM: traffic_sign=city_limit), not the town
+P176	same	exact name, coast feature vs coastline; 8.5 km along an extended coast
+P177	different	same series of unclassed Whatawhata nodes as the checked town-entry sign; not the locality
+P178	same	exact name, point vs cape, 45 m
+P179	same	exact name, stream vs stream, 0.4 km
+P180	same	exact name, locality vs village, 0.6 km
+P181	different	locality vs river; OSM name adds "Stream"
+P182	same	exact name, bay vs bay, 43 m
+P183	different	node carries no place tag, so not the locality itself (likely a sign or station named Huapai)
+P184	different	19.8 km; way belongs to another same-named Mangarara Stream relation with its own Wikidata item (checked OSM)
+P185	same	exact name, ridge vs ridge, 88 m
+P186	same	exact name, stream vs stream, 16 m
+P187	same	exact name, creek vs stream, 0.5 km
+P188	same	exact name, long river; 11.2 km along the river plausible
+P189	different	hill vs cape, about 1 km apart; a point feature should be close
+P190	same	exact name, stream; 5 km segment in the same series of ways as the nearer ones
+P191	same	exact name, river vs river water area, 7.1 km along a long river
+P192	same	exact name, river; 5.6 km upstream reach tagged stream
+P193	unsure	node has no class tag, 0.1 km inside the bay; could be a bay label or another object named after it
+P194	same	exact name, stream vs stream, 1.4 km
+P195	different	node carries no place tag, so not the town itself (likely a road sign like the checked analogues)
+P196	same	exact name, lake vs lake, 0.2 km
+P197	same	exact name, stream vs stream, 12 m
+P198	same	exact name, stream vs stream, 25 m
+P199	different	locality vs river; OSM name adds "River"
+P200	same	exact name, stream vs stream, 0 km

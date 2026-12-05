@@ -19,8 +19,10 @@ def main():
     for name, path, cols in [
         ("divisions", "theme=divisions/type=division_area", "id, names.primary AS name, names.common AS common, subtype, class"),
         ("divisions_points", "theme=divisions/type=division", "id, names.primary AS name, names.common AS common, subtype"),
-        ("places", "theme=places/type=place", "id, names.primary AS name, names.common AS common, categories.primary AS category"),
+        ("places", "theme=places/type=place", "id, names.primary AS name, names.common AS common"),  # D2: no categories
     ]:
+        if (OUT / (name + ".parquet")).exists():
+            continue
         q = (f"COPY (SELECT {cols}, (bbox.xmin + bbox.xmax) / 2 AS lon, (bbox.ymin + bbox.ymax) / 2 AS lat "
              f"FROM read_parquet('s3://overturemaps-us-west-2/release/{REL}/{path}/*', hive_partitioning=1) "
              f"WHERE {BOX}) TO '{OUT / (name + '.parquet')}' (FORMAT parquet)")

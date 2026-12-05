@@ -25,3 +25,20 @@ The G7 precision gate (plan section 5) needed a rule for combining two labellers
 - **Near misses** report the share both labellers call `same` (missed matches), descriptively.
 - Overture places: the 2026-11-18 schema has no `categories` column, so the places query keeps names and position
   only. The divisions files were already fetched.
+
+## D3 (2026-12-06 09:20 NZDT, after the G7 pilot labels, before any cohort match)
+
+**G7 pilot result** (`results/tables/g7_pilot.json`): both labellers labelled all 200 pairs. Of the 150 sampled matches,
+both called 147 `same` and 3 `different`, with no disagreements: **precision 0.98, gate (≥ 0.90) passed**. Of the 50
+near misses, both called 16 `same` (33% of 49 agreed; one `unsure`), so the matcher misses some true matches.
+Cohen's kappa on all 200 pairs is 0.98.
+
+**Fix to rule 1, from the pilot (non-cohort names) only.** All three false matches were identifier matches more than
+4,000 km away. OSM's `ref:linz:place_id` carries the Gazetteer **name_id**: in the pilot, 176 identifier hits on
+`name_id` were all close, and all 15 hits on `feat_id` were more than 50 km away (other features whose name_id equals
+this feature's feat_id). Rule 1 now matches `ref:linz:place_id` against name_id only. The re-run pilot keeps 352
+element matches with no identifier match beyond 50 km; the first version is kept as `data/pilot_matches_v1.csv`.
+
+**Missed matches.** The near-miss rate is reported as a known limit (the matcher's recall). It is not tuned: widening
+the class or distance rules after seeing labels would fit the rules to the pilot. S-analyses that depend on recall
+say so.

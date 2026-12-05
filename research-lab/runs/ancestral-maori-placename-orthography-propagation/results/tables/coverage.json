@@ -9,5 +9,16 @@
   "drop_reasons": {
    "undersea feature": 11
   }
+ },
+ "osm_match_pilot": {
+  "attempted": 300,
+  "ok": 212,
+  "fallback": 0,
+  "dropped": 88,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "no OSM element matched": 88
+  }
  }
 }

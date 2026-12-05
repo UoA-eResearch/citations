@@ -1,0 +1,201 @@
+pair_id	label	reason
+P001	different	OSM way is a shop building (building=yes, shop=yes) named after the coast, not the coast feature
+P002	different	OSM node is a LINZ survey beacon (man_made=survey_point) 3 km away, not the locality
+P003	same	name match; point and cape co-located
+P004	same	name match; stream and waterway flowline, 0.4 km
+P005	different	hill vs a stream named Maungahuka Stream; names and kinds differ
+P006	same	name match; bay and bay, 0.4 km
+P007	same	name match; segment belongs to the stream relation at the point; 2.2 km fine for a stream
+P008	same	name match; hill and peak co-located
+P009	different	hill vs town (place=town)
+P010	same	name match; hill and peak, 14 m
+P011	same	name match; long river, 15 km plausible along its course
+P012	same	name match; conservation park and protected area; large area
+P013	different	locality vs volcano (natural=volcano); different kinds
+P014	same	name match; stream and stream, 0.4 km
+P015	same	name match; hill and peak, 9 m
+P016	different	rock vs bare rock 16 km away; too far for a point feature
+P017	same	name match; river and river, 0.1 km
+P018	same	name match; bay and bay, 0.2 km
+P019	same	name match; hill and peak, 5 m
+P020	same	name match; stream and stream, 0 km
+P021	same	name match; point and cape, 25 m
+P022	same	name match; long river, 11 km plausible along its course
+P023	same	name match; hill and peak, 5 m
+P024	same	name match; hill and peak co-located
+P025	same	name match; untagged lake outline way (name, ele only); 3.3 km fits a lake several km long
+P026	same	name match; locality and hamlet, 60 m
+P027	different	OSM node is a survey point (man_made=survey_point) named Melrose, not the suburb
+P028	same	name match; hill and peak, 2 m
+P029	same	name match; locality and village, 0.2 km
+P030	same	name match; hill and peak co-located
+P031	same	name match; point and cape, 53 m
+P032	same	name match; lake and lake, 0.5 km
+P033	same	name match; lake/lagoon and lagoon, 72 m
+P034	same	name match; river and river, 0.4 km
+P035	same	name match; seamark sea area basin at identical coordinate with LINZ place ref
+P036	same	name match; hill and peak, 0.3 km
+P037	same	name match; stream and stream, 0.9 km
+P038	same	name match; river and river, 17 m
+P039	same	name match; stream and stream, 0.9 km
+P040	same	name match; stream and stream, 45 m
+P041	same	name match; point and cape, 39 m
+P042	different	OSM node is a LINZ trig beacon (man_made=survey_point) on the summit, not the hill itself
+P043	same	name match; hill and peak, 13 m
+P044	same	name match; point and cape, 38 m
+P045	same	name match; long river, 14.6 km plausible along its course
+P046	same	name match; river and river, 0.1 km
+P047	same	name match; stream and stream, 16 m
+P048	same	name match; hill and peak co-located
+P049	same	name match; hill and peak co-located
+P050	same	name match; stream and stream, 31 m
+P051	same	name match; hill and peak co-located
+P052	same	name match; hill and peak, 26 m
+P053	same	name match; stream and stream, 0.5 km
+P054	different	separate waterway relation (different Wikidata item) 13 km away; another Mangarara Stream
+P055	different	hill vs town (place=town), 4.9 km
+P056	same	name match; hill and peak, 9 m
+P057	same	name match; forest park and protected area; very large area
+P058	different	member of a separate Mangarara Stream relation (different Wikidata item), 15.5 km away
+P059	same	name match; stream and stream, 19 m
+P060	same	name match; hill and peak co-located
+P061	same	name match; river and river, 1.2 km
+P062	different	OSM node is a city_limit traffic sign, not the locality
+P063	same	name match; stream and stream, 0.5 km
+P064	same	name match; stream and stream, 0 km
+P065	same	name match; locality and hamlet, 0.3 km
+P066	same	name match; creek and stream, 0.5 km
+P067	same	name match; stream and stream, 5 m
+P068	different	different names (Soyuz-13 Rock vs Ongaonga Stream), 4478 km apart
+P069	same	name match; rock and islet, 27 m
+P070	same	name match; stream and stream, 0.8 km
+P071	same	name match; creek and stream, 1.2 km
+P072	same	name match; river area polygon, 5.8 km along a long river
+P073	same	name match; creek and stream, 21 m
+P074	same	name match; creek and stream, 6 m
+P075	same	name match; creek and stream, 0 km
+P076	same	name match; estuary and bay (coastal water body) co-located
+P077	different	locality vs cemetery (landuse=cemetery)
+P078	same	name match; stream and stream, 0 km
+P079	same	name match; stream and stream, 0.1 km
+P080	same	name match; stream and stream, 43 m
+P081	different	OSM node is a city_limit traffic sign, not the locality
+P082	same	name match; creek and stream, 12 m
+P083	same	name match; stream and stream, 0.4 km
+P084	same	name match; bay and bay, 30 m
+P085	same	name match; place and place=locality co-located
+P086	same	name match; long river, 11.7 km plausible along its course
+P087	same	name match; hill and peak, 80 m
+P088	same	name match; river area polygon, 11.2 km along a long river
+P089	same	name match; stream and stream, 4.4 km plausible for a stream
+P090	same	name match; inlet and bay, 0.5 km
+P091	same	name match; stream and stream, 0.9 km
+P092	same	name match; creek and stream, 19 m
+P093	different	OSM node is a city_limit traffic sign, not the locality
+P094	same	name match; river and waterway, 9.5 km plausible along a long river
+P095	same	name match; coast feature and coastline way, 2 km
+P096	same	name match; stream and stream, 0.4 km
+P097	different	OSM node is a railway yard 1.8 km away, not the hill
+P098	same	name match; river and river, 1.6 km
+P099	same	name match; stream and waterway flowline, 1.5 km
+P100	same	name match; island and island, 0.2 km
+P101	same	name match; stream and stream relation, 31 m
+P102	same	name match; stream and stream, 8 m
+P103	same	name match; stream and stream, 1.3 km
+P104	same	name match; stream and stream, 21 m
+P105	different	OSM node is a railway yard 4.3 km away, not the hill
+P106	same	name match; untagged lake outline way (name, ele only), 0.3 km
+P107	same	name match; stream and stream, 8 m
+P108	same	name match; bay and bay, 0.3 km
+P109	same	name match; stream and stream, 0.8 km
+P110	same	name match; river and river, 0.3 km
+P111	same	name match; hill and peak co-located
+P112	same	name match; stream and stream, 1.1 km
+P113	different	member of a separate Mangarara Stream relation (different Wikidata item), 15.6 km away
+P114	same	name match; creek and stream, 13 m
+P115	different	OSM node is a bus stop named Te Puna, not the locality
+P116	same	name match; stream and stream, 1 km
+P117	same	name match; creek and stream, 0.9 km
+P118	different	hill vs a stream named Maungahuka Stream; names and kinds differ
+P119	same	name match; stream and stream, 0.4 km
+P120	same	name match; stream and stream, 0.9 km
+P121	different	hill vs bay named Whareongaonga Bay; names and kinds differ
+P122	same	name match; stream and stream, 0.7 km
+P123	same	name match; creek and stream relation, 6 m
+P124	same	name match; hill and peak co-located
+P125	same	name match; point and cape, 27 m
+P126	same	name match; river and river, 26 m
+P127	same	name match; stream and stream, 0.4 km
+P128	same	name match; hill and peak, 8 m
+P129	same	name match; rock and islet/bare rock, 5 m
+P130	same	name match; stream and stream, 0.7 km
+P131	same	name match; locality and hamlet, 69 m
+P132	same	name match; stream and stream, 73 m
+P133	same	name match; island and island, 26 m
+P134	same	name match; stream and stream, 0.4 km
+P135	same	name match; ridge and ridge, 0.1 km
+P136	same	name match; stream and stream, 0.2 km
+P137	same	name match; locality and village, 0.2 km
+P138	different	different names (Ski Slope vs Orarapa Island / The Haystack), 4592 km apart
+P139	same	name match; gully and valley, 10 m
+P140	same	name match; river area polygon, 5.2 km along a long river
+P141	same	name match; locality and place=locality, 0.5 km
+P142	same	name match; stream and stream, 0.6 km
+P143	same	name match; point and cape co-located
+P144	different	different names (Micou Point vs Onapopoia), 4063 km apart
+P145	same	name match; hill and peak co-located
+P146	same	name match; stream and stream, 0.7 km
+P147	same	name match; pass and saddle, 5 m
+P148	different	locality vs lake (Lake Waihola); names and kinds differ
+P149	same	name match; river and river, 0.3 km
+P150	different	separate Mangarara Stream relation (different Wikidata item), 15.5 km away
+P151	same	name match; range and ridge, 0.2 km
+P152	same	name match; point and cape, 47 m
+P153	same	name match; stream and stream, 1.8 km
+P154	same	name match; locality and hamlet, 86 m
+P155	same	name match; river and river, 86 m
+P156	same	name match; stream and stream, 11 m
+P157	different	another bay node named North Arm 8.9 km away; too far, a different arm
+P158	same	name match; stream and stream, 0.5 km
+P159	same	name match; river area polygon, 12.1 km along a long river
+P160	same	name match; river and river, 0.2 km
+P161	same	name match; stream relation at the point, 25 m
+P162	same	name match; stream and stream, 1.8 km
+P163	same	name match; long river, 12.5 km plausible along its course
+P164	same	name match; creek and stream, 0.3 km
+P165	same	name match; harbour mapped as water area, 0.1 km
+P166	same	name match; stream and stream, 16 m
+P167	same	name match; gully and valley, 41 m
+P168	same	name match; hill and peak co-located
+P169	same	name match; river and river, 0.1 km
+P170	same	name match; creek and stream, 0.2 km
+P171	same	name match; hill and peak co-located
+P172	different	OSM node is a city_limit traffic sign, not the locality
+P173	same	name match; stream and water area polygon, 0.5 km
+P174	same	name match; rocks/island and bare rock, 15 m
+P175	different	OSM node is a city_limit traffic sign 2.9 km away, not the town
+P176	same	name match; coast feature and coastline way, 8.5 km along a long coast
+P177	different	OSM node is a city_limit traffic sign, not the locality
+P178	same	name match; point and cape, 45 m
+P179	same	name match; stream and stream, 0.4 km
+P180	same	name match; locality and village, 0.6 km
+P181	different	locality vs river named Kiwitea Stream; names and kinds differ
+P182	same	name match; bay and bay, 43 m
+P183	different	OSM node is a disused railway stop, not the locality
+P184	different	not part of the stream relation at the point; 19.8 km, another Mangarara Stream
+P185	same	name match; ridge and ridge, 88 m
+P186	same	name match; stream and stream, 16 m
+P187	same	name match; creek and stream, 0.5 km
+P188	same	name match; long river, 11.2 km plausible along its course
+P189	different	hill vs cape, about 1 km apart; incompatible kinds for a point feature
+P190	same	name match; stream and stream, 5 km plausible for a stream
+P191	same	name match; river area polygon, 7.1 km along a long river
+P192	same	name match; river and waterway, 5.6 km along the river
+P193	different	OSM node is a tide gauge (monitoring station) named Sunday Bay, not the bay
+P194	same	name match; stream and stream, 1.4 km
+P195	different	OSM node is a disused railway station, not the town
+P196	same	name match; lake and lake, 0.2 km
+P197	same	name match; stream and stream, 12 m
+P198	same	name match; stream way in the relation at the point, 25 m
+P199	different	locality vs river named Whakataki River; names and kinds differ
+P200	same	name match; stream and stream, 0 km

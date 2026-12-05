@@ -2,7 +2,6 @@ name_id,osm_type,osm_id,route,distance_km,osm_name,osm_class
 10127,relation,18256153,ref:linz:place_id,6.725,Mount Richmond Forest Park,boundary=protected_area
 10178,relation,18294935,ref:linz:place_id,8.526,Victoria Forest Park,boundary=protected_area
 14298,node,11047867350,ref:linz:place_id,0.0,Albatross Canyon,
-14423,node,9285335474,ref:linz:place_id,267.386,Stratheona Huts,place=locality
 14423,node,11054028969,ref:linz:place_id,0.0,Entrance Basin,
 14822,node,11054039335,ref:linz:place_id,0.0,Stillwater Basin,natural=bay
 15207,node,1956375283,ref:linz:place_id,0.069,Ahuriri Point,natural=cape
@@ -299,20 +298,6 @@ name_id,osm_type,osm_id,route,distance_km,osm_name,osm_class
 48862,way,1560960537,name+place,0.723,Woolshed Creek,waterway=stream
 48862,way,1560960538,name+place,0.712,Woolshed Creek,waterway=stream
 48872,way,1137789624,ref:linz:place_id,0.062,Worlds End,natural=strait
-49052,node,5938555605,ref:linz:place_id,4367.939,Opurakau,natural=peak
-49110,relation,8538162,ref:linz:place_id,4591.878,Ōrarapa Island / The Haystack,place=islet
-49210,node,3752302513,ref:linz:place_id,4597.478,Omata,place=hamlet
-49255,node,4941416130,ref:linz:place_id,3735.867,Ōmoeroa Hill,natural=peak
-49291,node,11662373312,ref:linz:place_id,4063.149,Onapopoia,natural=cape
-49292,node,2186755330,ref:linz:place_id,4018.817,Ōnario Point,natural=cape
-49314,node,11662373323,ref:linz:place_id,4146.246,Onehunga,natural=cape
-49341,node,1123061465,ref:linz:place_id,4403.836,Onepoto Caves,natural=cave_entrance
-49352,node,308633671,ref:linz:place_id,4863.929,Oneroa,place=suburb
-49361,node,8128309116,ref:linz:place_id,4887.314,Onetaipū Point,natural=cape
-49363,relation,13287479,ref:linz:place_id,4013.212,Onetangi Bay,natural=bay
-49376,relation,22578502,ref:linz:place_id,4125.648,Ongaha Stream,waterway=stream
-49381,relation,21194298,ref:linz:place_id,4478.437,Ongaonga Stream,waterway=stream
-49435,way,370688754,ref:linz:place_id,4473.439,Opal Lake,natural=water;water=lake
 49450,relation,15465919,ref:linz:place_id,0.09,Ocean Island,place=island
 49456,node,2117530560,ref:linz:place_id,0.042,Beacon Point,natural=cape
 49470,node,2118746202,ref:linz:place_id,0.01,Musgrave Inlet,natural=bay

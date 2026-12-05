@@ -94,7 +94,7 @@ def run(names, out_csv, stage):
         lat, lon = float(r["lat"]), float(r["lon"])
         grp, test = group_of(r["feat_type"])
         hits = {}
-        for k in by_ref.get(r["name_id"], []) + by_ref.get(r["feat_id"], []):
+        for k in by_ref.get(r["name_id"], []):   # D3: the OSM tag carries the Gazetteer name_id, never feat_id
             hits[k] = "ref:linz:place_id"
         for q in qid_of.get(r["name_id"], ()):
             for k in by_qid.get(q, []):

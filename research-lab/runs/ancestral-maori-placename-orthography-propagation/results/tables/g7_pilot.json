@@ -1,0 +1,36 @@
+{
+ "match": {
+  "n": 150,
+  "agreed_definite": 150,
+  "both_same": 147,
+  "share_same": 0.98,
+  "disagree": 0,
+  "A": {
+   "same": 147,
+   "different": 3
+  },
+  "B": {
+   "same": 147,
+   "different": 3
+  }
+ },
+ "nonmatch": {
+  "n": 50,
+  "agreed_definite": 49,
+  "both_same": 16,
+  "share_same": 0.32653061224489793,
+  "disagree": 1,
+  "A": {
+   "different": 34,
+   "same": 16
+  },
+  "B": {
+   "different": 33,
+   "same": 16,
+   "unsure": 1
+  }
+ },
+ "kappa": 0.9834697082403504,
+ "observed_agreement": 0.995,
+ "precision_gate_passed": true
+}
