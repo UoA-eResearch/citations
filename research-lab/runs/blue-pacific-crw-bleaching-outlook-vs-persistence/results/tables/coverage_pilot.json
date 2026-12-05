@@ -1,0 +1,29 @@
+{
+ "stations": {
+  "attempted": 37,
+  "ok": 37,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ },
+ "issues": {
+  "attempted": 26,
+  "ok": 26,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ },
+ "pairs": {
+  "attempted": 962,
+  "ok": 962,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ }
+}

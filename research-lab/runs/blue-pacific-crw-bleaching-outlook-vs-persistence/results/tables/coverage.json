@@ -1,0 +1,35 @@
+{
+ "stations": {
+  "attempted": 37,
+  "ok": 37,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ },
+ "issues": {
+  "attempted": 396,
+  "ok": 380,
+  "fallback": 0,
+  "dropped": 16,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "date_issued more than 14 days after IC": 1,
+   "window ends after station-data cutoff": 15
+  }
+ },
+ "pairs": {
+  "attempted": 14060,
+  "ok": 13149,
+  "fallback": 0,
+  "dropped": 911,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "missing station day in window": 683,
+   "baseline feature missing at issue": 228
+  }
+ }
+}

@@ -88,3 +88,25 @@ BSS in at least 95% of histories in both pairs.
 **What the pilot showed.** In the reprocessed 2011 issues the outlook scored far below the baseline (BSS −2.06 on 26
 issues, event rate 0.034). This was seen before the primary run. It is secondary-sample (S9) material and changes
 nothing in the primary analysis.
+
+## D5 — After the primary results (2026-12-06 05:30 NZDT; every item here comes after the primary results)
+
+1. **No interval for subsets shorter than one block.** The El Niño-at-issue subset (S6) holds 49 issues, fewer than
+   one 52-issue block. Each bootstrap replicate then holds every issue, so the "interval" collapses to the point
+   estimate. The report gives the point estimate only for any subset with fewer issues than one block. S7 (131
+   issues, about two and a half blocks) keeps its interval, flagged as resting on very few blocks.
+2. **More streams for the secondary download.** Three more streams (2016, 2017, 2018-19) joined the single
+   secondary stream once the primary download had finished. This is operational only.
+3. **Exploratory recalibration (post hoc, labelled as such).** The primary run shows the outlook overforecasting at
+   every level from 0.2 up, and the baseline underforecasting, with similar ROC AUC (0.90 and 0.91). Two analyses,
+   chosen after seeing this, ask how much of the Brier gap is calibration:
+   - **E1, out of sample.** Each of the outlook's 11 probability levels is mapped to its observed frequency in the
+     reprocessed secondary sample (IC 2011 to 2019-04-21), smoothed as (k + 0.5) / (n + 1). The mapping is applied
+     to the primary pairs and scored against the baseline with the same block bootstrap. The secondary files were
+     written in July-August 2019, so a forecaster could have built this table only from then on. That is labelled.
+   - **E2, an in-sample "oracle" bound.** Each forecast is recalibrated on the primary pairs themselves: binned
+     for the outlook, isotonic regression for the baseline. The BSS of the recalibrated outlook against the
+     recalibrated baseline compares the two on discrimination alone. It is a bound, not a forecast that anyone could
+     have issued; it is reported as a point estimate.
+
+   Neither changes H1, which stays decided by the preregistered comparison.

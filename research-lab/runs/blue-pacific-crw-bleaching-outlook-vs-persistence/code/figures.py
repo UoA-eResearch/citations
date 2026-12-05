@@ -81,21 +81,29 @@ probability bins (marker area proportional to the number of pairs); the dashed l
     rows.append(("Outlook vs climatology (S1)", S["S1_outlook_vs_climatology"]))
     rows.append(("Baseline vs climatology (S1)", S["S1_baseline_vs_climatology"]))
     fig, ax = plt.subplots(figsize=(6.4, 0.32 * len(rows) + 0.9))
+    labels = []
     for i, (lab, r) in enumerate(rows):
         y = len(rows) - 1 - i
         col = INK if i == 0 else C_O
-        ax.plot([r["lo"], r["hi"]], [y, y], color=col, lw=1.6)
-        ax.scatter([r["bss"]], [y], color=col, s=22, zorder=3)
+        if r.get("n_issues", S["block"]) < S["block"]:      # fewer issues than one block: no interval (D5)
+            lab = f"{lab}, point only"
+            ax.scatter([r["bss"]], [y], color="white", edgecolor=col, s=26, zorder=3, lw=1.4)
+        else:
+            ax.plot([r["lo"], r["hi"]], [y, y], color=col, lw=1.6)
+            ax.scatter([r["bss"]], [y], color=col, s=22, zorder=3)
+        labels.append(lab)
     ax.axvline(0, color=MUTED, lw=0.8)
     ax.axvline(0.05, color=C_B, lw=0.8, ls="--")
     ax.set_yticks(range(len(rows)))
-    ax.set_yticklabels([lab for lab, _ in rows][::-1], fontsize=8)
+    ax.set_yticklabels(labels[::-1], fontsize=8)
     ax.set_xlabel("Brier skill score (95% interval)", fontsize=9, color=INK)
     style(ax)
     save(fig, out, f"fig2_bss_forest_{sample}", f"""
 Brier skill score of the CRW Four-Month Outlook against the persistence-plus-ENSO baseline (unless the label says
-otherwise), with 95% block-bootstrap intervals (blocks of {S['block']} weekly issues). The dashed line marks the
-H1 bar of +0.05; positive values mean the outlook scored better. {sample} sample.""")
+otherwise), with 95% block-bootstrap intervals (blocks of {S['block']} weekly issues). In the synthetic check such
+intervals covered the truth 81-87% of the time, not 95% (D4). The dashed line marks the H1 bar of +0.05; positive
+values mean the outlook scored better. A hollow point has no interval: the subset holds fewer issues than one block
+(D5). {sample} sample.""")
 
     # fig3: per-station BSS
     st = [(s, v) for s, v in S["by_station"].items() if v and v["bss"] is not None]

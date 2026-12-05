@@ -1,0 +1,13 @@
+{
+ "block": 52,
+ "reps": 9999,
+ "n_pairs": 12389,
+ "E2_oracle": {
+  "bs_outlook_raw": 0.13139317136169185,
+  "bs_baseline_raw": 0.11123997579133191,
+  "bs_outlook_recal": 0.10568143951225104,
+  "bs_baseline_recal": 0.09850852734111792,
+  "bss_recal_outlook_vs_recal_baseline": -0.0728151396101433,
+  "bss_recal_outlook_vs_raw_baseline": 0.049968873505580214
+ }
+}

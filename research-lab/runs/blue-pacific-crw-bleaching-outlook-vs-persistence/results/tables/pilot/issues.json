@@ -1,0 +1,522 @@
+[
+ {
+  "ic": "20110703",
+  "date_issued": "20190702T140248Z",
+  "lag_days": 2921,
+  "start": "2011-07-11",
+  "stop": "2011-10-31",
+  "start_minus_ic": 8,
+  "length": 112,
+  "monotonicity_violations": 0,
+  "source": "This Outlook product was based on the sea surface-layer temperature predicted by",
+  "product_version": "5.0",
+  "week02": [
+   "20110711",
+   "20110718"
+  ],
+  "week17": [
+   "20111024",
+   "20111031"
+  ]
+ },
+ {
+  "ic": "20110710",
+  "date_issued": "20190703T181835Z",
+  "lag_days": 2915,
+  "start": "2011-07-18",
+  "stop": "2011-10-31",
+  "start_minus_ic": 8,
+  "length": 105,
+  "monotonicity_violations": 0,
+  "source": "This Outlook product was based on the sea surface-layer temperature predicted by",
+  "product_version": "5.0",
+  "week02": [
+   "20110718",
+   "20110725"
+  ],
+  "week17": [
+   "20111031",
+   "20111107"
+  ]
+ },
+ {
+  "ic": "20110717",
+  "date_issued": "20190714T174424Z",
+  "lag_days": 2919,
+  "start": "2011-07-25",
+  "stop": "2011-10-31",
+  "start_minus_ic": 8,
+  "length": 98,
+  "monotonicity_violations": 0,
+  "source": "This Outlook product was based on the sea surface-layer temperature predicted by",
+  "product_version": "5.0",
+  "week02": [
+   "20110725",
+   "20110801"
+  ],
+  "week17": [
+   "20111107",
+   "20111114"
+  ]
+ },
+ {
+  "ic": "20110724",
+  "date_issued": "20190715T180928Z",
+  "lag_days": 2913,
+  "start": "2011-08-01",
+  "stop": "2011-11-28",
+  "start_minus_ic": 8,
+  "length": 119,
+  "monotonicity_violations": 0,
+  "source": "This Outlook product was based on the sea surface-layer temperature predicted by",
+  "product_version": "5.0",
+  "week02": [
+   "20110801",
+   "20110808"
+  ],
+  "week17": [
+   "20111114",
+   "20111121"
+  ]
+ },
+ {
+  "ic": "20110731",
+  "date_issued": "20190715T181055Z",
+  "lag_days": 2906,
+  "start": "2011-08-08",
+  "stop": "2011-11-28",
+  "start_minus_ic": 8,
+  "length": 112,
+  "monotonicity_violations": 0,
+  "source": "This Outlook product was based on the sea surface-layer temperature predicted by",
+  "product_version": "5.0",
+  "week02": [
+   "20110808",
+   "20110815"
+  ],
+  "week17": [
+   "20111121",
+   "20111128"
+  ]
+ },
+ {
+  "ic": "20110807",
+  "date_issued": "20190715T181159Z",
+  "lag_days": 2899,
+  "start": "2011-08-15",
+  "stop": "2011-11-28",
+  "start_minus_ic": 8,
+  "length": 105,
+  "monotonicity_violations": 0,
+  "source": "This Outlook product was based on the sea surface-layer temperature predicted by",
+  "product_version": "5.0",
+  "week02": [
+   "20110815",
+   "20110822"
+  ],
+  "week17": [
+   "20111128",
+   "20111205"
+  ]
+ },
+ {
+  "ic": "20110814",
+  "date_issued": "20190715T181330Z",
+  "lag_days": 2892,
+  "start": "2011-08-22",
+  "stop": "2011-11-28",
+  "start_minus_ic": 8,
+  "length": 98,
+  "monotonicity_violations": 0,
+  "source": "This Outlook product was based on the sea surface-layer temperature predicted by",
+  "product_version": "5.0",
+  "week02": [
+   "20110822",
+   "20110829"
+  ],
+  "week17": [
+   "20111205",
+   "20111212"
+  ]
+ },
+ {
+  "ic": "20110821",
+  "date_issued": "20190716T201737Z",
+  "lag_days": 2886,
+  "start": "2011-08-29",
+  "stop": "2011-12-26",
+  "start_minus_ic": 8,
+  "length": 119,
+  "monotonicity_violations": 0,
+  "source": "This Outlook product was based on the sea surface-layer temperature predicted by",
+  "product_version": "5.0",
+  "week02": [
+   "20110829",
+   "20110905"
+  ],
+  "week17": [
+   "20111212",
+   "20111219"
+  ]
+ },
+ {
+  "ic": "20110828",
+  "date_issued": "20190716T201902Z",
+  "lag_days": 2879,
+  "start": "2011-09-05",
+  "stop": "2011-12-26",
+  "start_minus_ic": 8,
+  "length": 112,
+  "monotonicity_violations": 0,
+  "source": "This Outlook product was based on the sea surface-layer temperature predicted by",
+  "product_version": "5.0",
+  "week02": [
+   "20110905",
+   "20110912"
+  ],
+  "week17": [
+   "20111219",
+   "20111226"
+  ]
+ },
+ {
+  "ic": "20110904",
+  "date_issued": "20190716T202007Z",
+  "lag_days": 2872,
+  "start": "2011-09-12",
+  "stop": "2011-12-26",
+  "start_minus_ic": 8,
+  "length": 105,
+  "monotonicity_violations": 0,
+  "source": "This Outlook product was based on the sea surface-layer temperature predicted by",
+  "product_version": "5.0",
+  "week02": [
+   "20110912",
+   "20110919"
+  ],
+  "week17": [
+   "20111226",
+   "20120102"
+  ]
+ },
+ {
+  "ic": "20110911",
+  "date_issued": "20190716T202201Z",
+  "lag_days": 2865,
+  "start": "2011-09-19",
+  "stop": "2011-12-26",
+  "start_minus_ic": 8,
+  "length": 98,
+  "monotonicity_violations": 0,
+  "source": "This Outlook product was based on the sea surface-layer temperature predicted by",
+  "product_version": "5.0",
+  "week02": [
+   "20110919",
+   "20110926"
+  ],
+  "week17": [
+   "20120102",
+   "20120109"
+  ]
+ },
+ {
+  "ic": "20110918",
+  "date_issued": "20190716T202321Z",
+  "lag_days": 2858,
+  "start": "2011-09-26",
+  "stop": "2012-01-30",
+  "start_minus_ic": 8,
+  "length": 126,
+  "monotonicity_violations": 0,
+  "source": "This Outlook product was based on the sea surface-layer temperature predicted by",
+  "product_version": "5.0",
+  "week02": [
+   "20110926",
+   "20111003"
+  ],
+  "week17": [
+   "20120109",
+   "20120116"
+  ]
+ },
+ {
+  "ic": "20110925",
+  "date_issued": "20190716T202436Z",
+  "lag_days": 2851,
+  "start": "2011-10-03",
+  "stop": "2012-01-30",
+  "start_minus_ic": 8,
+  "length": 119,
+  "monotonicity_violations": 0,
+  "source": "This Outlook product was based on the sea surface-layer temperature predicted by",
+  "product_version": "5.0",
+  "week02": [
+   "20111003",
+   "20111010"
+  ],
+  "week17": [
+   "20120116",
+   "20120123"
+  ]
+ },
+ {
+  "ic": "20111002",
+  "date_issued": "20190716T202544Z",
+  "lag_days": 2844,
+  "start": "2011-10-10",
+  "stop": "2012-01-30",
+  "start_minus_ic": 8,
+  "length": 112,
+  "monotonicity_violations": 0,
+  "source": "This Outlook product was based on the sea surface-layer temperature predicted by",
+  "product_version": "5.0",
+  "week02": [
+   "20111010",
+   "20111017"
+  ],
+  "week17": [
+   "20120123",
+   "20120130"
+  ]
+ },
+ {
+  "ic": "20111009",
+  "date_issued": "20190716T202641Z",
+  "lag_days": 2837,
+  "start": "2011-10-17",
+  "stop": "2012-01-30",
+  "start_minus_ic": 8,
+  "length": 105,
+  "monotonicity_violations": 0,
+  "source": "This Outlook product was based on the sea surface-layer temperature predicted by",
+  "product_version": "5.0",
+  "week02": [
+   "20111017",
+   "20111024"
+  ],
+  "week17": [
+   "20120130",
+   "20120206"
+  ]
+ },
+ {
+  "ic": "20111016",
+  "date_issued": "20190716T202740Z",
+  "lag_days": 2830,
+  "start": "2011-10-24",
+  "stop": "2012-01-30",
+  "start_minus_ic": 8,
+  "length": 98,
+  "monotonicity_violations": 0,
+  "source": "This Outlook product was based on the sea surface-layer temperature predicted by",
+  "product_version": "5.0",
+  "week02": [
+   "20111024",
+   "20111031"
+  ],
+  "week17": [
+   "20120206",
+   "20120213"
+  ]
+ },
+ {
+  "ic": "20111023",
+  "date_issued": "20190717T183945Z",
+  "lag_days": 2824,
+  "start": "2011-10-31",
+  "stop": "2012-02-27",
+  "start_minus_ic": 8,
+  "length": 119,
+  "monotonicity_violations": 0,
+  "source": "This Outlook product was based on the sea surface-layer temperature predicted by",
+  "product_version": "5.0",
+  "week02": [
+   "20111031",
+   "20111107"
+  ],
+  "week17": [
+   "20120213",
+   "20120220"
+  ]
+ },
+ {
+  "ic": "20111030",
+  "date_issued": "20190717T184642Z",
+  "lag_days": 2817,
+  "start": "2011-11-07",
+  "stop": "2012-02-27",
+  "start_minus_ic": 8,
+  "length": 112,
+  "monotonicity_violations": 0,
+  "source": "This Outlook product was based on the sea surface-layer temperature predicted by",
+  "product_version": "5.0",
+  "week02": [
+   "20111107",
+   "20111114"
+  ],
+  "week17": [
+   "20120220",
+   "20120227"
+  ]
+ },
+ {
+  "ic": "20111106",
+  "date_issued": "20190717T184818Z",
+  "lag_days": 2810,
+  "start": "2011-11-14",
+  "stop": "2012-02-27",
+  "start_minus_ic": 8,
+  "length": 105,
+  "monotonicity_violations": 0,
+  "source": "This Outlook product was based on the sea surface-layer temperature predicted by",
+  "product_version": "5.0",
+  "week02": [
+   "20111114",
+   "20111121"
+  ],
+  "week17": [
+   "20120227",
+   "20120305"
+  ]
+ },
+ {
+  "ic": "20111113",
+  "date_issued": "20190717T185123Z",
+  "lag_days": 2803,
+  "start": "2011-11-21",
+  "stop": "2012-02-27",
+  "start_minus_ic": 8,
+  "length": 98,
+  "monotonicity_violations": 0,
+  "source": "This Outlook product was based on the sea surface-layer temperature predicted by",
+  "product_version": "5.0",
+  "week02": [
+   "20111121",
+   "20111128"
+  ],
+  "week17": [
+   "20120305",
+   "20120312"
+  ]
+ },
+ {
+  "ic": "20111120",
+  "date_issued": "20190717T185206Z",
+  "lag_days": 2796,
+  "start": "2011-11-28",
+  "stop": "2012-03-26",
+  "start_minus_ic": 8,
+  "length": 119,
+  "monotonicity_violations": 0,
+  "source": "This Outlook product was based on the sea surface-layer temperature predicted by",
+  "product_version": "5.0",
+  "week02": [
+   "20111128",
+   "20111205"
+  ],
+  "week17": [
+   "20120312",
+   "20120319"
+  ]
+ },
+ {
+  "ic": "20111127",
+  "date_issued": "20190717T185320Z",
+  "lag_days": 2789,
+  "start": "2011-12-05",
+  "stop": "2012-03-26",
+  "start_minus_ic": 8,
+  "length": 112,
+  "monotonicity_violations": 0,
+  "source": "This Outlook product was based on the sea surface-layer temperature predicted by",
+  "product_version": "5.0",
+  "week02": [
+   "20111205",
+   "20111212"
+  ],
+  "week17": [
+   "20120319",
+   "20120326"
+  ]
+ },
+ {
+  "ic": "20111204",
+  "date_issued": "20190717T185624Z",
+  "lag_days": 2782,
+  "start": "2011-12-12",
+  "stop": "2012-03-26",
+  "start_minus_ic": 8,
+  "length": 105,
+  "monotonicity_violations": 0,
+  "source": "This Outlook product was based on the sea surface-layer temperature predicted by",
+  "product_version": "5.0",
+  "week02": [
+   "20111212",
+   "20111219"
+  ],
+  "week17": [
+   "20120326",
+   "20120402"
+  ]
+ },
+ {
+  "ic": "20111211",
+  "date_issued": "20190717T185722Z",
+  "lag_days": 2775,
+  "start": "2011-12-19",
+  "stop": "2012-03-26",
+  "start_minus_ic": 8,
+  "length": 98,
+  "monotonicity_violations": 0,
+  "source": "This Outlook product was based on the sea surface-layer temperature predicted by",
+  "product_version": "5.0",
+  "week02": [
+   "20111219",
+   "20111226"
+  ],
+  "week17": [
+   "20120402",
+   "20120409"
+  ]
+ },
+ {
+  "ic": "20111218",
+  "date_issued": "20190717T185807Z",
+  "lag_days": 2768,
+  "start": "2011-12-26",
+  "stop": "2012-04-30",
+  "start_minus_ic": 8,
+  "length": 126,
+  "monotonicity_violations": 0,
+  "source": "This Outlook product was based on the sea surface-layer temperature predicted by",
+  "product_version": "5.0",
+  "week02": [
+   "20111226",
+   "20120102"
+  ],
+  "week17": [
+   "20120409",
+   "20120416"
+  ]
+ },
+ {
+  "ic": "20111225",
+  "date_issued": "20190717T185937Z",
+  "lag_days": 2761,
+  "start": "2012-01-02",
+  "stop": "2012-04-30",
+  "start_minus_ic": 8,
+  "length": 119,
+  "monotonicity_violations": 0,
+  "source": "This Outlook product was based on the sea surface-layer temperature predicted by",
+  "product_version": "5.0",
+  "week02": [
+   "20120102",
+   "20120109"
+  ],
+  "week17": [
+   "20120416",
+   "20120423"
+  ]
+ }
+]
