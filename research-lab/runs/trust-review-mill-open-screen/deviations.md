@@ -130,3 +130,23 @@ Each entry gives an NZ timestamp (from `date`) and whether it came before or aft
   - F1000 venues provide exposure sources only. No outcome is measured on them; H1 is on PLOS.
   - G2 will report coverage by venue.
 - **eLife** finished at about 04:40: 8,356 of 8,356 targets listed ("elife fetch finished").
+
+## D7. Exposure table frozen (2026-12-07 11:52 NZDT; after detection, before the G7 sample is labelled and before any outcome linkage)
+
+`code/run_full.sh` ran from 11:46 to 11:51 (PID 26326, `logs/run_full.log`) with no deviation from its script.
+- **Extraction.** F1000 platform: 25,244 versions listed; 1,324 without XML. Of those, 1,022 are HRB Open Research
+  (39 refused with 403, 983 not tried; D6) and 302 have no XML link in Crossref, so they could never be fetched.
+  That leaves 16,078 articles, 13,862 with reports, 41,728 reports. eLife: 4,067 reviewed preprints, all with
+  reports (19,427).
+- **Cleaning.** 241,081 reports read; 157,439 kept at 100 words or more (PLOS 108,145; F1000 30,589; eLife
+  18,705); 45 boilerplate lines removed.
+- **Recall check** at cap 500: recall 1.0 at containment 0.50 on 2,000 planted passages, so cap 500 passes the 0.99
+  rule.
+- **Detection.** 157,439 reports on 62,279 articles. 5,075 verified pairs at containment 0.30 or more; 265 pairs
+  sharing an author were excluded by rule. Flagged reports at the primary 0.50: PLOS 550, F1000 133, eLife 5
+  (0.40: 768, 199, 6; 0.60: 374, 77, 5). 237 components with more than one report.
+- **Frozen:** `data/exposure.tsv`, SHA-256 `ac9418f69079c5811d21680358a83499915d8aa696377b3df812ec3e273a8425`.
+  `code/link_outcomes.py` must check this hash before it reads any outcome. The table itself stays in `data/`
+  (git-ignored) because it identifies reports; only aggregates are committed.
+- **Next, in plan order:** the G7 validation sample (seed 20261207), two blind labellers, adjudication; then
+  outcome linkage and `code/h1.py`.
