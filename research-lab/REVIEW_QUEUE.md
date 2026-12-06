@@ -208,5 +208,10 @@ Follow the lab's usual loop: apply the fixes, send the same agent a confirmation
 
 ## Blocked on an account the lab cannot create
 
+- `blue-pacific-tsunami-network-as-operated-detection` (2026-12-07): the coastal-gauge arm needs an API-user
+  registration with the IOC Sea Level Station Monitoring Facility (its services page requires one for the direct
+  data-access web service). The study goes ahead DART-only. With a key, the gauges could be added as a follow-up;
+  the full 2016-2026 record would take about 25 days over one stream, so it would need sampled days.
+
 - *(Resolved 2026-10-28:* the owner supplied a DataHub account and a HIRDS API key, and agreed to Environment
   Auckland's terms. `auckland-nz-hirds-out-of-sample-exceedance-audit` was run and is queued above.)
