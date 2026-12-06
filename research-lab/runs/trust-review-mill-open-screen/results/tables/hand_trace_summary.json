@@ -1,0 +1,20 @@
+{
+ "exposed, qualifying event": {
+  "exposure_matches": true,
+  "time_matches": true,
+  "event_matches": true,
+  "event_decided_by": "Retraction Watch"
+ },
+ "exposed, no event": {
+  "exposure_matches": true,
+  "time_matches": true,
+  "event_matches": true,
+  "event_decided_by": "no retraction"
+ },
+ "unexposed, qualifying event": {
+  "exposure_matches": true,
+  "time_matches": true,
+  "event_matches": true,
+  "event_decided_by": "Retraction Watch"
+ }
+}

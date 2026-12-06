@@ -1,0 +1,69 @@
+{
+ "C1 PLOS articles (allofplos, e-published in window)": {
+  "attempted": 127668,
+  "ok": 46895,
+  "fallback": 0,
+  "dropped": 80773,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "no published review history (not in C1)": 80773
+  }
+ },
+ "C2 F1000-platform versions": {
+  "attempted": 25244,
+  "ok": 23920,
+  "fallback": 0,
+  "dropped": 1324,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "HRB Open Research refused (403, D6)": 1022,
+   "no XML link in Crossref (never fetchable, D7)": 302
+  }
+ },
+ "C3 eLife reviewed preprints": {
+  "attempted": 4067,
+  "ok": 4067,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "missing JSON": 0
+  }
+ },
+ "Reports kept for detection (>= 100 words after cleaning)": {
+  "attempted": 241081,
+  "ok": 157439,
+  "fallback": 0,
+  "dropped": 83642,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "under 100 words after cleaning": 83642
+  }
+ },
+ "Verified candidate pairs (containment >= 0.30)": {
+  "attempted": 5075,
+  "ok": 4810,
+  "fallback": 0,
+  "dropped": 265,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "articles share an author (excluded by rule)": 265
+  }
+ },
+ "First retractions in C1 (outcome linkage)": {
+  "attempted": 198,
+  "ok": 105,
+  "fallback": 0,
+  "dropped": 93,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "peer-review reason: competing event, censors follow-up": 93
+  }
+ }
+}

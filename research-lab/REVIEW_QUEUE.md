@@ -12,7 +12,10 @@ log below). A reviewer cut off by a limit is resumed, not relaunched, and the re
 
 **Re-planned slots after the usage-limit pause (2026-12-06 20:54; one run per 5 h from 20:45):** PLOS confirmation
 12-07 01:45 · device review 06:45, confirmation 11:45 · Methanex 16:45, 21:45 · EDB 12-08 02:45, 07:45 · waitlist
-12:45, 17:45 · XRD 22:45, 12-09 03:45 · then CRW, place-name, solar, ICU outlooks (inputs in LFS or re-downloadable; new machine).
+12:45, 17:45 · XRD 22:45, 12-09 03:45 · review-mill 12-09 08:45 (and its confirmation at 13:45 if the VM is still up) · then CRW,
+place-name, solar, ICU outlooks (inputs in LFS or re-downloadable; new machine). The review-mill study goes ahead of CRW
+(decided 2026-12-07): its corpora would take about 18 h to re-fetch, the allofplos snapshot of 2026-01-21 may no
+longer be served, and its exposure table (flagged DOIs) can never go to git or LFS.
 The slip is about 6 h against the plan in AGENTS.md section 7, so the XRD confirmation now lands on the VM's last day.
 
 | start | study | run | outcome |
@@ -175,6 +178,7 @@ The slip is about 6 h against the plan in AGENTS.md section 7, so the XRD confir
 | `energy-movement-rooftop-solar-equity-cost-shift` | (this commit) | H1 Supported, not fragile (RR(Q1/Q5) 2.41, TA cluster bootstrap 2.08 to 3.02, 1,880 harmonised units; lower 2.88, calibrated 2.53, upper 2.19); H2 Refuted (12 of 29 EDBs under $10 at s = 0.40, 19 at 0.25; national C $10.10, AR $19.8m); S4 RR 1.34 with tenure and housing; S7 DY2022/DY2025 0.90; S8 net -$9.62 (Q1) to +$1.60 (Q5); D6 Westpower 40.5 kW per residential ICP (post-result check, verdict unchanged) | awaiting review after place-name. Irreplaceable inputs (EA snapshot, SA2 layers, PVGIS yields) are in LFS; ComCom, census and NZDep files are re-downloadable, so it can be reviewed on a new machine |
 | `blue-pacific-icu-outlook-proper-score-verification` | (this commit) | H1 Refuted (dRPSS 0.083, 0.045 to 0.121, 5,245 rows, 231 issues; CMAP 0.088; not robust to S7 expanding terciles: 0.046, 0.0197 to 0.071); H2 Inconclusive (near-normal excess 0.003, -0.024 to 0.032); H3 Supported (RPSS 0.120, 0.076 to 0.166); S9 2019-22 below raw NMME (-0.069), level with adjusted (0.002); D5 post-result: model-averaging wording starts at issue 95, not 107 (exploratory split added). Frozen forecast table committed; bulletins and GPCP/CMAP re-downloadable, so it can be reviewed on a new machine |
 | `frontier-xrd-domain-randomised-sim2real` | fe63e316 | H1 Supported (RRUFF-325 Top-5 85.2% vs bundled prior 43.7%: 0.415, 0.354 to 0.474; mineral-clustered 0.328 to 0.500); H2 Supported (vs ideal simulation 0.409, 0.351 to 0.468); H3: background 0.089 and Poisson noise 0.071 matter (both versions), preferred orientation 0.049 at 95% only; RRUFF-473 0.829 vs 0.514, opXRD-98 0.551 vs 0.296; caveat: RRUFF compounds can be in MP training (D5 traces) | review 2026-12-08 22:45, confirmation 2026-12-09 03:45. Per-seed probabilities in LFS (`archive/eval_probs_main.tar.zst`, D4), so a reviewer on a new machine can finish it without the weights |
+| `trust-review-mill-open-screen` | (this commit) | H1 Supported (HR 3.79, 1.82 to 7.90; 7 of 105 qualifying events among 501 exposed PLOS articles; exact RR 5.36, 2.34 to 10.59); flag noisy (precision 0.653, 0.574 to 0.725, below 0.70; S2 at 0.60: 3.06, 1.22 to 7.67, 4 events); D10 exploratory: all 12 event pairs reused text; S7 23 of 36 known-mill PLOS articles exposed | review 12-09 08:45 (on this VM: corpora and flagged-DOI table cannot be archived) |
 
 ## Order to run them in
 
