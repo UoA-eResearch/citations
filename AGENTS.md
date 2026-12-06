@@ -184,7 +184,9 @@ data/, venv/, logs/, out/  git-ignored
 
 1. `leads.json`: set `status`, `report_url`, `verdict_tag`, `verdict_note`, `headline`, and refresh `plain_summary`.
    Bump `updated`.
-2. `python3 -I research-lab/tools/sync_index.py` to copy leads.json into `index.html`; `--check` should then pass.
+2. `python3 -I research-lab/tools/lead_dates.py` to stamp `date_published` (and `date_scouted` on any new lead),
+   then `python3 -I research-lab/tools/sync_index.py` to copy leads.json into `index.html`; `--check` should then
+   pass for both.
 3. Add a row to the deep-dive table in `research-lab/README.md` and mark the study published in `REVIEW_QUEUE.md`.
 4. Run the secret check, commit with explicit paths, and push.
 5. `python3 research-lab/build_artifact.py OUT.html`, then republish OUT.html to the Golden Quadrant artifact.
@@ -229,6 +231,13 @@ Notes on the collectors:
   Optional fields: `status`, `report_url`, `headline`, `verdict_tag`, `verdict_note`, `local_relevance`,
   `needs_engagement`, `time_sensitive`, `critic_note`, `scout_*`. A lead with no `status` has not been started.
   Skipped leads carry a `skipped · …` status.
+
+  Date fields (added 2026-12-07 at the owner's request, so the explorer table can be sorted to show what's new):
+  - `date_scouted`: every lead has one;
+  - `date_published`: every lead with a `report_url` has one.
+  `research-lab/tools/lead_dates.py` fills missing ones from git history (the first commit containing the lead, and
+  the first commit giving it a `report_url`; today's date if not yet committed) and never overwrites a value.
+  `--check` exits non-zero if any is missing.
 - **Review queue (REVIEW_QUEUE.md), one Fable run per 5 h.** Planned slots, NZ time. They were re-planned at
   2026-12-06 20:54, after a usage-limit pause; the slip is about 6 h:
 
