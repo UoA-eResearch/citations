@@ -229,25 +229,27 @@ Notes on the collectors:
   Optional fields: `status`, `report_url`, `headline`, `verdict_tag`, `verdict_note`, `local_relevance`,
   `needs_engagement`, `time_sensitive`, `critic_note`, `scout_*`. A lead with no `status` has not been started.
   Skipped leads carry a `skipped · …` status.
-- **Review queue (REVIEW_QUEUE.md), one Fable run per 5 h.** Planned slots, NZ time:
+- **Review queue (REVIEW_QUEUE.md), one Fable run per 5 h.** Planned slots, NZ time. They were re-planned at
+  2026-12-06 20:54, after a usage-limit pause; the slip is about 6 h:
 
   | Study | Review | Confirmation |
   |---|---|---|
   | `future-health-bowel-screening-colonoscopy-crowd-out` | 12-05 16:51 (done) | 12-06 02:51 (done; published 12-06) |
   | `energy-movement-hydro-inflow-stationarity-backtest` | 12-05 21:51 (done) | 12-06 07:51 (done; published 12-06) |
-  | `trust-plos-reviewer-verdicts-predict-amendments` | 12-06 12:51 | 12-06 17:51 |
-  | `future-health-nz-device-recall-reliance-lag` | 12-06 22:51 | 12-07 03:51 |
-  | `energy-movement-methanex-gas-circuit-breaker` | 12-07 08:51 | 12-07 13:51 |
-  | `energy-movement-edb-peak-forecast-calibration` | 12-07 18:51 | 12-07 23:51 |
-  | `future-health-waitlist-validation-sweeps` | 12-08 04:51 | 12-08 09:51 |
-  | `frontier-xrd-domain-randomised-sim2real` | 12-08 14:51 | 12-08 19:51 |
+  | `trust-plos-reviewer-verdicts-predict-amendments` | 12-06 12:51, cut off by the usage limit; resumed 20:45 (done; D4) | 12-07 01:45 |
+  | `future-health-nz-device-recall-reliance-lag` | 12-07 06:45 | 12-07 11:45 |
+  | `energy-movement-methanex-gas-circuit-breaker` | 12-07 16:45 | 12-07 21:45 |
+  | `energy-movement-edb-peak-forecast-calibration` | 12-08 02:45 | 12-08 07:45 |
+  | `future-health-waitlist-validation-sweeps` | 12-08 12:45 (inputs in LFS since 12-06) | 12-08 17:45 |
+  | `frontier-xrd-domain-randomised-sim2real` | 12-08 22:45 | 12-09 03:45 (D4: per-seed probabilities saved for an LFS bundle, so it can be reviewed without the weights) |
   | `blue-pacific-crw-bleaching-outlook-vs-persistence` | after XRD (inputs re-downloadable; can wait for a new machine) | |
   | `ancestral-maori-placename-orthography-propagation` | after CRW (inputs in LFS; new machine) | |
   | `energy-movement-rooftop-solar-equity-cost-shift` | after place-name (inputs in LFS; new machine) | |
 
   - Publish each study after its confirmation.
   - All must be published before the VM ends on 2026-12-09, because their data (`runs/*/data`) live only on the
-    VM.
+    VM. After the slip, only the XRD confirmation (12-09 03:45) is at risk. Its evaluation probabilities go to LFS,
+    so a reviewer on a new machine can finish it.
   - The device study adds H4 (scored after 2028-05-01) to section 6 when published.
   - The EDB study's frozen forecasts (`prospective_frozen.csv`, S8) can be scored each August from 2027 to 2031.
 - **Published 2026-12-06: hydro inflow stationarity backtest** (H1 Refuted, fragile: −4.1%, −15.1 to +4.6, against
@@ -264,7 +266,9 @@ Notes on the collectors:
     a 25 bar. Nationally it is $10.10.
   - D6 is a post-result check of Westpower's 40.5 kW per "residential" installation; the verdict is unchanged.
 - **Started 2026-12-06: reviewer-only links census** (`trust-availability-reviewer-only-links`). Plan 6057e49f;
-  full text from PMC's open-access S3 bucket (D4). Checks run to 2026-12-08 09:00 at most. H3 re-checks the frozen
+  full text from PMC's open-access S3 bucket (D4). Checks run to 2026-12-08 09:00 at most. D5 (20:48, before any
+  statistic) fixed figshare API throttling being read as FAIL_AUTH and typographic dashes in printed URLs; the
+  affected targets are being re-checked, and the first versions are kept as `*_v1.jsonl`. H3 re-checks the frozen
   OSF at-risk set after 2027-03-01 (add to section 6 on publication).
 - **Drafted 2026-12-06 and queued: Māori place-name propagation** (H1 Refuted: 60.3% of names exact in OSM at day
   180, 54.9 to 65.5%; one changeset made 151 of 172 adoptions; streams 10 of 133). H2 is prospective: after
