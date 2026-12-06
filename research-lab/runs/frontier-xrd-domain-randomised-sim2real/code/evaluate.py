@@ -2,7 +2,9 @@
 training has finished.
 
   venv/bin/python -I code/evaluate.py [--tag main]
-    -> results/tables/eval.json, results/tables/eval_per_seed.csv, results/tables/predictions_rruff325.csv
+    -> results/tables/eval.json, results/tables/eval_per_seed.csv, results/tables/predictions_rruff325.csv,
+       data/eval_probs_<tag>.npz (D4: every seed's softmax on every benchmark, plus labels, so all statistics can be
+       recomputed without the model weights; archived to LFS)
 
 Arm statistic: softmax averaged over the arm's seeds, per pattern. Paired bootstrap over patterns: 10,000 resamples,
 seed 20261205, percentile intervals (95%; 99.5% for the Bonferroni version of H3).
@@ -141,6 +143,7 @@ def main():
     data = load_benchmarks()
     bundled, mpfreq = priors()
     probs, per_seed, meta = {}, [], {}
+    seedprobs = {f"labels__{k}": y.astype(np.int16) for k, (X, y) in data.items()}   # D4
     for arm in ARMS:
         fs = sorted(glob.glob(str(RUN / "data" / "models" / a.tag / f"{arm}_s*.pt")))
         if not fs:
@@ -156,9 +159,11 @@ def main():
                     p = torch.cat([torch.softmax(m(torch.from_numpy(X[i:i + 128]).to(dev)).float(), 1)
                                    for i in range(0, len(X), 128)]).cpu().numpy()
                 acc[k].append(p)
+                seedprobs[f"{arm}_s{int(ck['seed'])}__{k}"] = p.astype(np.float32)
                 per_seed.append({"arm": arm, "seed": int(ck["seed"]), "benchmark": k,
                                  "top1": float(correct_k(p, y, 1).mean()), "top5": float(correct_k(p, y, 5).mean())})
         probs[arm] = {k: np.mean(v, 0) for k, v in acc.items()}
+    np.savez_compressed(RUN / "data" / f"eval_probs_{a.tag}.npz", **seedprobs)   # D4
     res = {"arms_scored": {k: v for k, v in meta.items()}, "benchmarks": {}}
     dist = topo_dist()
     for k, (X, y) in data.items():

@@ -112,3 +112,13 @@ restarted afterwards.
   restarted at 2 at a time. Total throughput is about the same, and a run should take about 1.8 hours. The aborted
   logs are kept in `logs/aborted_conc4/`. Measured at 2 at a time: 1,664 patterns a second for arm A and 2,066
   for arm B, so a run takes about 1.4-1.7 hours and the 36 runs about 30 hours (to about 23:00 on 2026-12-06).
+
+## D4. Evaluation also saves every seed's probabilities (2026-12-06 20:59, before any model is scored on real data)
+
+`code/evaluate.py` now also writes `data/eval_probs_<tag>.npz`. It holds each seed's softmax output on each of the
+three benchmarks, plus the labels. A later bundle archives it to Git LFS.
+- **Why.** The Fable review and confirmation now fall on 2026-12-08 22:45 and 2026-12-09 03:45, at the end of the
+  VM allocation. A reviewer on another machine must be able to recompute every statistic without the 370 MB of
+  model weights or a GPU.
+- **No other change.** No statistic, arm average, bootstrap or rule is altered. The script has not yet run on the
+  real benchmarks; it runs once, after all 36 runs finish.
