@@ -110,6 +110,7 @@ The slip is about 6 h against the plan in AGENTS.md section 7, so the XRD confir
 | 2026-12-06 12:51 | `trust-plos-reviewer-verdicts-predict-amendments` | review (Fable 5.2, fresh; draft a204126a; 5 h after the 07:51 hydro confirmation) | cut off by the 5-hour usage limit at about 13:20, after partial checks (review/reviewer_checks/rc1-rc4); no review.md |
 | 2026-12-06 20:45 | `trust-plos-reviewer-verdicts-predict-amendments` | review, same reviewer resumed (counts as a run; the lab was paused by the usage limit until 20:44) | publish with edits (8 findings; H1 Inconclusive stands; exposure mostly read before an editor-accepted revision, post hoc split, retraction claims) -> D4 5f121197 |
 | 2026-12-07 01:45 | `trust-plos-reviewer-verdicts-predict-amendments` | confirmation (Fable 5.2, same reviewer resumed; D4 commit 5f121197; 5 h after the 20:45 resumed review) | publish: all 8 fixed; four minor wording points (N1-N4) -> D5 -> PUBLISHED 2026-12-07 |
+| 2026-12-07 06:45 | `future-health-nz-device-recall-reliance-lag` | review (Fable 5.2, fresh; draft 2b54211c; 5 h after the 01:45 PLOS confirmation) | running |
 
 **Pre-review gate (from 2026-10-25, METHODS.md):** before launching a draft's Fable review, run G5 (`tools/overclaim_check.py RUN --verify`) and G6 (`tools/attribution.py check RUN`) on it, fix what they find as a D-entry, and add the standard gate-check block to its `review/prompt.md`. New leads apply all of G1–G7.
 
