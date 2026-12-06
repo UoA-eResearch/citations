@@ -17,3 +17,22 @@
 - **Noted, not changed (plan 2.1: the record stands).** TeleGeography lists Hawaiki with a landing at Neiafu, Tonga
   (RFS July 2018), which makes Tonga multi-cable. It lists SEA-US with a landing in the Federated States of
   Micronesia. The report will flag both as places where the classification rests on TeleGeography's record.
+
+## D2. Two implementation details and one added sensitivity analysis (2026-12-07 12:31 NZDT; before the coverage table, any detection or any cause search)
+
+1. **Coders run in batches.** Each coder role (L1, L2) is run as several fresh agents, each given one batch of events
+   (`code/coding.py packets N`). Every batch agent gets the same codebook and sees only its own batch: never the
+   cable status, the hypotheses, the event ids or the other role's work. One agent cannot search the web for up to
+   200 events within its context, so this is how "two independent coders" is carried out.
+   Tokens are random and differ between the two roles, and each role sees the events in its own random order. The
+   adjudicator works the same way (batches of 15).
+2. **H2 as coded.** A Poisson model whose only covariate is cable status has a rate ratio MLE equal to the ratio of
+   crude rates (events per country-month), so `code/analyse.py` computes that directly. The country-cluster
+   bootstrap resamples countries with replacement.
+   A resample with no multi-cable events gives an infinite ratio and is kept. A resample with no events in either
+   group is undefined and dropped; the count of dropped resamples is reported.
+3. **Added S8 (sensitivity, no verdict).** H2 is recomputed on country-months where at least two signals are usable
+   for at least half the month (`detectable_2plus` ≥ 0.5 in `coverage_signals.csv`).
+   - Reason: countries whose signals are too thin for the detector still contribute country-months to H2's
+     denominators, which pulls their group's rate towards zero.
+   - Written before the coverage table or any event exists.
