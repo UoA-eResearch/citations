@@ -82,7 +82,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-
   <h1>How long after Australia or the United States does New Zealand list the same medical-device recall? A median of 7 days, and a median of 0 days behind Australia</h1>
   <p class="subtitle">New Zealand requires no pre-market approval for medical devices, so its public record of device safety problems is Medsafe&#x27;s online recalls database. This study linked every Medsafe device recall action from 2016 to 2025 (2,994) to recall records of Australia&#x27;s Therapeutic Goods Administration (TGA) and the US Food and Drug Administration (FDA). It measured how many days after the first overseas action each New Zealand action started. The plan was committed before any New Zealand record was compared with an overseas one. The matcher was tuned on 2012-2015 records and frozen, with the analysis code, before any 2016-2025 pair was generated. The matcher&#x27;s accuracy was checked by blind labellers before any lag was computed.</p>
   <div class="meta">
-    <span>Report · 2026-12-05 · under independent review</span>
+    <span>Report · 2026-12-07 · under independent review</span>
     <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/future-health-nz-device-recall-reliance-lag/plan.md">Preregistration</a>
     <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/future-health-nz-device-recall-reliance-lag/deviations.md">Deviations log</a>
     <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/future-health-nz-device-recall-reliance-lag/code">Code</a>
@@ -285,7 +285,8 @@ TGA-only actions truly lack a US recall is unknown: a missed earlier FDA link wo
 <ul>
 <li>423 Class I TGA or FDA recalls matched a brand on Pharmac's hospital medical devices schedule.</li>
 <li>208 of them (49.2%, 44.4% to 53.9%) had no linked Medsafe action within 180 days. Counting rule links only,
-  294 (69.5%) had none. False links push the first figure down, so neither is an upper bound on a coverage gap.</li>
+  294 (69.5%) had none. False links push the first figure down and missed links push
+  the second up; with loose brand matching on top, neither bounds the true gap.</li>
 <li>The brand match is mostly a match on the firm's name. Pharmac's brand field often holds the supplier's name, and
   the shortest matching brand is a single word for 340 of the 423 recalls (for example medtronic 56, baxter 24,
   olympus 21, bd 18). Listing is also by brand, not lot. H4 inherits this, so D5 adds an H4 sensitivity that excludes

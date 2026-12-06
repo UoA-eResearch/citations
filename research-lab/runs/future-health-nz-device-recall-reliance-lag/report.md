@@ -124,7 +124,8 @@ TGA-only actions truly lack a US recall is unknown: a missed earlier FDA link wo
 
 - 423 Class I TGA or FDA recalls matched a brand on Pharmac's hospital medical devices schedule.
 - 208 of them (49.2%, 44.4% to 53.9%) had no linked Medsafe action within 180 days. Counting rule links only,
-  294 (69.5%) had none. False links push the first figure down, so neither is an upper bound on a coverage gap.
+  294 (69.5%) had none. False links push the first figure down and missed links push
+  the second up; with loose brand matching on top, neither bounds the true gap.
 - The brand match is mostly a match on the firm's name. Pharmac's brand field often holds the supplier's name, and
   the shortest matching brand is a single word for 340 of the 423 recalls (for example medtronic 56, baxter 24,
   olympus 21, bd 18). Listing is also by brand, not lot. H4 inherits this, so D5 adds an H4 sensitivity that excludes
