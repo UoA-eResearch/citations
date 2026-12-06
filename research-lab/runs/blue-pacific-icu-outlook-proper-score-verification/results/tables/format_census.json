@@ -1,0 +1,4288 @@
+{
+ "summary": {
+  "pdf_triple": 103,
+  "pdf_image": 32,
+  "html": 52,
+  "none": 68,
+  "pdf_text": 44
+ },
+ "issues": {
+  "14": {
+   "reason": "",
+   "year": 2001,
+   "month": 11,
+   "format": "pdf_triple",
+   "rows": 19,
+   "source": "icu-2001-11.pdf",
+   "page": 3,
+   "season": [
+    11,
+    1,
+    2002
+   ],
+   "model_note": 0
+  },
+  "15": {
+   "reason": "layout: unmapped names Pacific Islands are given in the adjacent table.; Rainfall estimates for the next three months for",
+   "year": 2001,
+   "month": 12,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "icu-2001-12.pdf",
+   "page": 3,
+   "season": [
+    12,
+    2,
+    2002
+   ],
+   "model_note": 0
+  },
+  "16": {
+   "reason": "layout: unmapped names Pacific Islands are given in the adjacent table.; Rainfall estimates for the next three months for",
+   "year": 2002,
+   "month": 1,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "icu-2002-01.pdf",
+   "page": 3,
+   "season": [
+    1,
+    3,
+    2002
+   ],
+   "model_note": 0
+  },
+  "17": {
+   "reason": "",
+   "year": 2002,
+   "month": 2,
+   "format": "pdf_triple",
+   "rows": 19,
+   "source": "icu-2002-02.pdf",
+   "page": 3,
+   "season": [
+    2,
+    4,
+    2002
+   ],
+   "model_note": 0
+  },
+  "18": {
+   "reason": "",
+   "year": 2002,
+   "month": 3,
+   "format": "pdf_triple",
+   "rows": 19,
+   "source": "icu-2002-03.pdf",
+   "page": 3,
+   "season": [
+    3,
+    5,
+    2002
+   ],
+   "model_note": 0
+  },
+  "19": {
+   "reason": "",
+   "year": 2002,
+   "month": 4,
+   "format": "pdf_triple",
+   "rows": 19,
+   "source": "icu-2002-04.pdf",
+   "page": 3,
+   "season": [
+    4,
+    6,
+    2002
+   ],
+   "model_note": 0
+  },
+  "20": {
+   "reason": "",
+   "year": 2002,
+   "month": 5,
+   "format": "pdf_triple",
+   "rows": 19,
+   "source": "icu-2002-05.pdf",
+   "page": 3,
+   "season": [
+    5,
+    7,
+    2002
+   ],
+   "model_note": 0
+  },
+  "21": {
+   "reason": "",
+   "year": 2002,
+   "month": 6,
+   "format": "pdf_triple",
+   "rows": 19,
+   "source": "icu-2002-06.pdf",
+   "page": 3,
+   "season": [
+    6,
+    8,
+    2002
+   ],
+   "model_note": 0
+  },
+  "22": {
+   "reason": "",
+   "year": 2002,
+   "month": 7,
+   "format": "pdf_triple",
+   "rows": 19,
+   "source": "icu-2002-07.pdf",
+   "page": 3,
+   "season": [
+    7,
+    9,
+    2002
+   ],
+   "model_note": 0
+  },
+  "23": {
+   "reason": "",
+   "year": 2002,
+   "month": 8,
+   "format": "html",
+   "rows": 19,
+   "source": "island-climate-update__island-climate-update-23-august-2002__three-month-outlook.html",
+   "page": null,
+   "season": [
+    8,
+    10,
+    2002
+   ],
+   "model_note": 0
+  },
+  "24": {
+   "reason": "",
+   "year": 2002,
+   "month": 9,
+   "format": "html",
+   "rows": 19,
+   "source": "island-climate-update__island-climate-update-24-september-2002__three-month-outlook.html",
+   "page": null,
+   "season": [
+    8,
+    10,
+    2002
+   ],
+   "model_note": 0
+  },
+  "25": {
+   "reason": "",
+   "year": 2002,
+   "month": 10,
+   "format": "pdf_triple",
+   "rows": 19,
+   "source": "icu-2002-10.pdf",
+   "page": 3,
+   "season": [
+    10,
+    12,
+    2002
+   ],
+   "model_note": 0
+  },
+  "26": {
+   "reason": "",
+   "year": 2002,
+   "month": 11,
+   "format": "pdf_triple",
+   "rows": 19,
+   "source": "icu-2002-11.pdf",
+   "page": 3,
+   "season": [
+    11,
+    1,
+    2003
+   ],
+   "model_note": 0
+  },
+  "27": {
+   "reason": "",
+   "year": 2002,
+   "month": 12,
+   "format": "pdf_triple",
+   "rows": 19,
+   "source": "icu-2002-12.pdf",
+   "page": 3,
+   "season": [
+    12,
+    2,
+    2003
+   ],
+   "model_note": 0
+  },
+  "28": {
+   "reason": "",
+   "year": 2003,
+   "month": 1,
+   "format": "pdf_triple",
+   "rows": 19,
+   "source": "icu-2003-01.pdf",
+   "page": 3,
+   "season": [
+    1,
+    3,
+    2003
+   ],
+   "model_note": 0
+  },
+  "29": {
+   "reason": "",
+   "year": 2003,
+   "month": 2,
+   "format": "pdf_triple",
+   "rows": 19,
+   "source": "icu-2003-02.pdf",
+   "page": 3,
+   "season": [
+    2,
+    4,
+    2003
+   ],
+   "model_note": 0
+  },
+  "30": {
+   "reason": "",
+   "year": 2003,
+   "month": 3,
+   "format": "pdf_triple",
+   "rows": 19,
+   "source": "icu-2003-03.pdf",
+   "page": 3,
+   "season": [
+    3,
+    5,
+    2003
+   ],
+   "model_note": 0
+  },
+  "31": {
+   "reason": "",
+   "year": 2003,
+   "month": 4,
+   "format": "pdf_triple",
+   "rows": 19,
+   "source": "icu-2003-04.pdf",
+   "page": 3,
+   "season": [
+    4,
+    6,
+    2003
+   ],
+   "model_note": 0
+  },
+  "32": {
+   "reason": "",
+   "year": 2003,
+   "month": 5,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "icu-2003-05.pdf",
+   "page": 3,
+   "season": [
+    5,
+    7,
+    2003
+   ],
+   "model_note": 0
+  },
+  "33": {
+   "reason": "",
+   "year": 2003,
+   "month": 6,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "icu-2003-06.pdf",
+   "page": 3,
+   "season": [
+    6,
+    8,
+    2003
+   ],
+   "model_note": 0
+  },
+  "34": {
+   "reason": "",
+   "year": 2003,
+   "month": 7,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "icu-2003-07.pdf",
+   "page": 3,
+   "season": [
+    7,
+    9,
+    2003
+   ],
+   "model_note": 0
+  },
+  "35": {
+   "reason": "",
+   "year": 2003,
+   "month": 8,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "icu-2003-08.pdf",
+   "page": 3,
+   "season": [
+    8,
+    10,
+    2003
+   ],
+   "model_note": 0
+  },
+  "36": {
+   "reason": "",
+   "year": 2003,
+   "month": 9,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-36-september-2003__three-month-outlook.html",
+   "page": null,
+   "season": [
+    9,
+    11,
+    2003
+   ],
+   "model_note": 0
+  },
+  "37": {
+   "reason": "",
+   "year": 2003,
+   "month": 10,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "icu-2003-10.pdf",
+   "page": 3,
+   "season": [
+    10,
+    12,
+    2003
+   ],
+   "model_note": 0
+  },
+  "38": {
+   "reason": "",
+   "year": 2003,
+   "month": 11,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "icu-2003-11.pdf",
+   "page": 3,
+   "season": [
+    11,
+    1,
+    2004
+   ],
+   "model_note": 0
+  },
+  "39": {
+   "reason": "",
+   "year": 2003,
+   "month": 12,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "icu-2003-12.pdf",
+   "page": 3,
+   "season": [
+    12,
+    2,
+    2004
+   ],
+   "model_note": 0
+  },
+  "40": {
+   "reason": "",
+   "year": 2004,
+   "month": 1,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "icu-2004-01.pdf",
+   "page": 3,
+   "season": [
+    1,
+    3,
+    2004
+   ],
+   "model_note": 0
+  },
+  "41": {
+   "reason": "",
+   "year": 2004,
+   "month": 2,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "icu-2004-02.pdf",
+   "page": 3,
+   "season": [
+    2,
+    4,
+    2004
+   ],
+   "model_note": 0
+  },
+  "42": {
+   "reason": "",
+   "year": 2004,
+   "month": 3,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "icu-2004-03.pdf",
+   "page": 3,
+   "season": [
+    3,
+    5,
+    2004
+   ],
+   "model_note": 0
+  },
+  "43": {
+   "reason": "",
+   "year": 2004,
+   "month": 4,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-43-april-2004__three-month-outlook.html",
+   "page": null,
+   "season": [
+    4,
+    6,
+    2004
+   ],
+   "model_note": 0
+  },
+  "44": {
+   "reason": "",
+   "year": 2004,
+   "month": 5,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "icu-2004-05.pdf",
+   "page": 3,
+   "season": [
+    5,
+    7,
+    2004
+   ],
+   "model_note": 0
+  },
+  "45": {
+   "reason": "",
+   "year": 2004,
+   "month": 6,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "icu-2004-06.pdf",
+   "page": 3,
+   "season": [
+    6,
+    8,
+    2004
+   ],
+   "model_note": 0
+  },
+  "46": {
+   "reason": "",
+   "year": 2004,
+   "month": 7,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "icu-2004-07.pdf",
+   "page": 3,
+   "season": [
+    7,
+    9,
+    2004
+   ],
+   "model_note": 0
+  },
+  "47": {
+   "reason": "",
+   "year": 2004,
+   "month": 8,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "icu-2004-08.pdf",
+   "page": 3,
+   "season": [
+    8,
+    10,
+    2004
+   ],
+   "model_note": 0
+  },
+  "48": {
+   "reason": "",
+   "year": 2004,
+   "month": 9,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": [
+    9,
+    11,
+    2004
+   ],
+   "model_note": 0
+  },
+  "49": {
+   "reason": "",
+   "year": 2004,
+   "month": 10,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "icu-2004-10.pdf",
+   "page": 3,
+   "season": [
+    10,
+    12,
+    2004
+   ],
+   "model_note": 0
+  },
+  "50": {
+   "reason": "",
+   "year": 2004,
+   "month": 11,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "icu-2004-11.pdf",
+   "page": 3,
+   "season": [
+    11,
+    1,
+    2005
+   ],
+   "model_note": 0
+  },
+  "51": {
+   "reason": "",
+   "year": 2004,
+   "month": 12,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "icu-2004-12.pdf",
+   "page": 3,
+   "season": [
+    12,
+    2,
+    2005
+   ],
+   "model_note": 0
+  },
+  "52": {
+   "reason": "",
+   "year": 2005,
+   "month": 1,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "icu-2005-01.pdf",
+   "page": 3,
+   "season": [
+    1,
+    3,
+    2005
+   ],
+   "model_note": 0
+  },
+  "53": {
+   "reason": "",
+   "year": 2005,
+   "month": 2,
+   "format": "pdf_triple",
+   "rows": 15,
+   "source": "icu-2005-02.pdf",
+   "page": 3,
+   "season": [
+    2,
+    4,
+    2005
+   ],
+   "model_note": 0
+  },
+  "54": {
+   "reason": "",
+   "year": 2005,
+   "month": 3,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "icu-2005-03.pdf",
+   "page": 3,
+   "season": [
+    3,
+    5,
+    2005
+   ],
+   "model_note": 0
+  },
+  "55": {
+   "reason": "",
+   "year": 2005,
+   "month": 4,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "icu-2005-04.pdf",
+   "page": 3,
+   "season": [
+    4,
+    6,
+    2005
+   ],
+   "model_note": 0
+  },
+  "56": {
+   "reason": "",
+   "year": 2005,
+   "month": 5,
+   "format": "pdf_triple",
+   "rows": 19,
+   "source": "icu-2005-05.pdf",
+   "page": 3,
+   "season": [
+    5,
+    7,
+    2005
+   ],
+   "model_note": 0
+  },
+  "57": {
+   "reason": "",
+   "year": 2005,
+   "month": 6,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "icu-2005-06.pdf",
+   "page": 3,
+   "season": [
+    6,
+    8,
+    2005
+   ],
+   "model_note": 0
+  },
+  "58": {
+   "reason": "",
+   "year": 2005,
+   "month": 7,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "icu-2005-07.pdf",
+   "page": 3,
+   "season": [
+    7,
+    9,
+    2005
+   ],
+   "model_note": 0
+  },
+  "59": {
+   "reason": "",
+   "year": 2005,
+   "month": 8,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-59-august-2005__three-month-outlook.html",
+   "page": null,
+   "season": [
+    8,
+    10,
+    2005
+   ],
+   "model_note": 0
+  },
+  "60": {
+   "reason": "",
+   "year": 2005,
+   "month": 9,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-60-september-2005__three-month-outlook.html",
+   "page": null,
+   "season": [
+    9,
+    11,
+    2005
+   ],
+   "model_note": 0
+  },
+  "61": {
+   "reason": "",
+   "year": 2005,
+   "month": 10,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-61-october-2005__three-month-outlook.html",
+   "page": null,
+   "season": [
+    10,
+    12,
+    2005
+   ],
+   "model_note": 0
+  },
+  "62": {
+   "reason": "",
+   "year": 2005,
+   "month": 11,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-62-november-2005__three-month-outlook.html",
+   "page": null,
+   "season": [
+    11,
+    1,
+    2006
+   ],
+   "model_note": 0
+  },
+  "63": {
+   "reason": "",
+   "year": 2005,
+   "month": 12,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-63-december-2005__three-month-outlook.html",
+   "page": null,
+   "season": [
+    12,
+    2,
+    2006
+   ],
+   "model_note": 0
+  },
+  "64": {
+   "reason": "",
+   "year": 2006,
+   "month": 1,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-64-january-2006__three-month-outlook.html",
+   "page": null,
+   "season": [
+    1,
+    3,
+    2006
+   ],
+   "model_note": 0
+  },
+  "65": {
+   "reason": "",
+   "year": 2006,
+   "month": 2,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-65-february-2006__three-month-outlook.html",
+   "page": null,
+   "season": [
+    2,
+    4,
+    2006
+   ],
+   "model_note": 0
+  },
+  "66": {
+   "reason": "",
+   "year": 2006,
+   "month": 3,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-66-march-2006__three-month-outlook.html",
+   "page": null,
+   "season": [
+    3,
+    5,
+    2006
+   ],
+   "model_note": 0
+  },
+  "67": {
+   "reason": "",
+   "year": 2006,
+   "month": 4,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-67-april-2006__three-month-outlook.html",
+   "page": null,
+   "season": [
+    4,
+    6,
+    2006
+   ],
+   "model_note": 0
+  },
+  "68": {
+   "reason": "",
+   "year": 2006,
+   "month": 5,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-68-may-2006__three-month-outlook.html",
+   "page": null,
+   "season": [
+    5,
+    7,
+    2006
+   ],
+   "model_note": 0
+  },
+  "69": {
+   "reason": "",
+   "year": 2006,
+   "month": 6,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-69-june-2006__three-month-outlook.html",
+   "page": null,
+   "season": [
+    6,
+    8,
+    2006
+   ],
+   "model_note": 0
+  },
+  "70": {
+   "reason": "",
+   "year": 2006,
+   "month": 7,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-70-july-2006__three-month-outlook.html",
+   "page": null,
+   "season": [
+    7,
+    9,
+    2006
+   ],
+   "model_note": 0
+  },
+  "71": {
+   "reason": "",
+   "year": 2006,
+   "month": 8,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-71-august-2006__three-month-outlook.html",
+   "page": null,
+   "season": [
+    8,
+    10,
+    2006
+   ],
+   "model_note": 0
+  },
+  "72": {
+   "reason": "",
+   "year": 2006,
+   "month": 9,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-72-september-2006__three-month-outlook.html",
+   "page": null,
+   "season": [
+    8,
+    10,
+    2006
+   ],
+   "model_note": 0
+  },
+  "73": {
+   "reason": "",
+   "year": 2006,
+   "month": 10,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-73-october-2006__three-month-outlook.html",
+   "page": null,
+   "season": [
+    10,
+    12,
+    2006
+   ],
+   "model_note": 0
+  },
+  "74": {
+   "reason": "",
+   "year": 2006,
+   "month": 11,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-74-november-2006__three-month-outlook.html",
+   "page": null,
+   "season": [
+    11,
+    1,
+    2007
+   ],
+   "model_note": 0
+  },
+  "75": {
+   "reason": "",
+   "year": 2006,
+   "month": 12,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-75-december-2006__three-month-outlook.html",
+   "page": null,
+   "season": [
+    12,
+    2,
+    2007
+   ],
+   "model_note": 0
+  },
+  "76": {
+   "reason": "",
+   "year": 2007,
+   "month": 1,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-76-january-2007__three-month-outlook.html",
+   "page": null,
+   "season": [
+    1,
+    3,
+    2007
+   ],
+   "model_note": 0
+  },
+  "77": {
+   "reason": "",
+   "year": 2007,
+   "month": 2,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-77-february-2007__three-month-outlook.html",
+   "page": null,
+   "season": [
+    2,
+    4,
+    2007
+   ],
+   "model_note": 0
+  },
+  "78": {
+   "reason": "",
+   "year": 2007,
+   "month": 3,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-78-march-2007__three-month-outlook.html",
+   "page": null,
+   "season": [
+    3,
+    5,
+    2007
+   ],
+   "model_note": 0
+  },
+  "79": {
+   "reason": "",
+   "year": 2007,
+   "month": 4,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-79-april-2007__three-month-outlook.html",
+   "page": null,
+   "season": [
+    4,
+    6,
+    2007
+   ],
+   "model_note": 0
+  },
+  "80": {
+   "reason": "",
+   "year": 2007,
+   "month": 5,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-80-may-2007__three-month-outlook.html",
+   "page": null,
+   "season": [
+    5,
+    7,
+    2007
+   ],
+   "model_note": 0
+  },
+  "81": {
+   "reason": "",
+   "year": 2007,
+   "month": 6,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-81-june-2007__three-month-outlook.html",
+   "page": null,
+   "season": [
+    6,
+    8,
+    2007
+   ],
+   "model_note": 0
+  },
+  "82": {
+   "reason": "",
+   "year": 2007,
+   "month": 7,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-82-july-2007__three-month-outlook.html",
+   "page": null,
+   "season": [
+    7,
+    9,
+    2007
+   ],
+   "model_note": 0
+  },
+  "83": {
+   "reason": "",
+   "year": 2007,
+   "month": 8,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-83-august-2007__three-month-outlook.html",
+   "page": null,
+   "season": [
+    8,
+    10,
+    2007
+   ],
+   "model_note": 0
+  },
+  "84": {
+   "reason": "",
+   "year": 2007,
+   "month": 9,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-84-september-2007__three-month-outlook.html",
+   "page": null,
+   "season": [
+    9,
+    11,
+    2007
+   ],
+   "model_note": 0
+  },
+  "85": {
+   "reason": "",
+   "year": 2007,
+   "month": 10,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-85-october-2007__three-month-outlook.html",
+   "page": null,
+   "season": [
+    10,
+    12,
+    2007
+   ],
+   "model_note": 0
+  },
+  "86": {
+   "reason": "",
+   "year": 2007,
+   "month": 11,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-86-november-2007__three-month-outlook.html",
+   "page": null,
+   "season": [
+    11,
+    1,
+    2008
+   ],
+   "model_note": 0
+  },
+  "87": {
+   "reason": "",
+   "year": 2007,
+   "month": 12,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-87-december-2007__three-month-outlook.html",
+   "page": null,
+   "season": [
+    12,
+    2,
+    2008
+   ],
+   "model_note": 0
+  },
+  "88": {
+   "reason": "",
+   "year": 2008,
+   "month": 1,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-88-january-2008__three-month-outlook.html",
+   "page": null,
+   "season": [
+    1,
+    3,
+    2008
+   ],
+   "model_note": 0
+  },
+  "89": {
+   "reason": "",
+   "year": 2008,
+   "month": 2,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-89-february-2008__three-month-outlook.html",
+   "page": null,
+   "season": [
+    2,
+    4,
+    2008
+   ],
+   "model_note": 0
+  },
+  "90": {
+   "reason": "",
+   "year": 2008,
+   "month": 3,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-90-march-2008__three-month-outlook.html",
+   "page": null,
+   "season": [
+    3,
+    5,
+    2008
+   ],
+   "model_note": 0
+  },
+  "91": {
+   "reason": "",
+   "year": 2008,
+   "month": 4,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-91-april-2008__three-month-outlook.html",
+   "page": null,
+   "season": [
+    4,
+    6,
+    2008
+   ],
+   "model_note": 0
+  },
+  "92": {
+   "reason": "",
+   "year": 2008,
+   "month": 5,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-92-may-2008__three-month-outlook.html",
+   "page": null,
+   "season": [
+    5,
+    7,
+    2008
+   ],
+   "model_note": 0
+  },
+  "93": {
+   "reason": "",
+   "year": 2008,
+   "month": 6,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-93-june-2008__three-month-outlook.html",
+   "page": null,
+   "season": [
+    6,
+    8,
+    2008
+   ],
+   "model_note": 0
+  },
+  "94": {
+   "reason": "",
+   "year": 2008,
+   "month": 7,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-94-july-2008__three-month-outlook.html",
+   "page": null,
+   "season": [
+    7,
+    9,
+    2008
+   ],
+   "model_note": 0
+  },
+  "95": {
+   "reason": "",
+   "year": 2008,
+   "month": 8,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-95-august-2008__three-month-outlook.html",
+   "page": null,
+   "season": [
+    8,
+    10,
+    2008
+   ],
+   "model_note": 0
+  },
+  "96": {
+   "reason": "",
+   "year": 2008,
+   "month": 9,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-96-september-2008__three-month-outlook.html",
+   "page": null,
+   "season": [
+    9,
+    11,
+    2008
+   ],
+   "model_note": 0
+  },
+  "97": {
+   "reason": "",
+   "year": 2008,
+   "month": 10,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-97-october-2008__three-month-outlook.html",
+   "page": null,
+   "season": [
+    10,
+    12,
+    2008
+   ],
+   "model_note": 0
+  },
+  "98": {
+   "reason": "",
+   "year": 2008,
+   "month": 11,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-98-november-2008__three-month-outlook.html",
+   "page": null,
+   "season": [
+    11,
+    1,
+    2009
+   ],
+   "model_note": 0
+  },
+  "99": {
+   "reason": "",
+   "year": 2008,
+   "month": 12,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-99-december-2008__three-month-outlook.html",
+   "page": null,
+   "season": [
+    12,
+    2,
+    2009
+   ],
+   "model_note": 0
+  },
+  "100": {
+   "reason": "",
+   "year": 2009,
+   "month": 1,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-100-january-2009__three-month-outlook.html",
+   "page": null,
+   "season": [
+    1,
+    3,
+    2009
+   ],
+   "model_note": 0
+  },
+  "101": {
+   "reason": "",
+   "year": 2009,
+   "month": 2,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-101-february-2009__three-month-outlook.html",
+   "page": null,
+   "season": [
+    2,
+    4,
+    2009
+   ],
+   "model_note": 0
+  },
+  "102": {
+   "reason": "",
+   "year": 2009,
+   "month": 3,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-102-march-2009__three-month-outlook.html",
+   "page": null,
+   "season": [
+    3,
+    5,
+    2009
+   ],
+   "model_note": 0
+  },
+  "103": {
+   "reason": "",
+   "year": 2009,
+   "month": 4,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-103-april-2009__three-month-outlook.html",
+   "page": null,
+   "season": [
+    4,
+    6,
+    2009
+   ],
+   "model_note": 0
+  },
+  "104": {
+   "reason": "",
+   "year": 2009,
+   "month": 5,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-104-may-2009__three-month-outlook.html",
+   "page": null,
+   "season": [
+    5,
+    7,
+    2009
+   ],
+   "model_note": 0
+  },
+  "105": {
+   "reason": "",
+   "year": 2009,
+   "month": 6,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-105-june-2009__three-month-outlook.html",
+   "page": null,
+   "season": [
+    6,
+    8,
+    2009
+   ],
+   "model_note": 0
+  },
+  "106": {
+   "reason": "",
+   "year": 2009,
+   "month": 7,
+   "format": "html",
+   "rows": 20,
+   "source": "island-climate-update__island-climate-update-106-july-2009__three-month-outlook.html",
+   "page": null,
+   "season": [
+    7,
+    9,
+    2009
+   ],
+   "model_note": 0
+  },
+  "107": {
+   "reason": "",
+   "year": 2009,
+   "month": 8,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "ICU_107_Final.pdf",
+   "page": 5,
+   "season": [
+    8,
+    10,
+    2009
+   ],
+   "model_note": 1
+  },
+  "108": {
+   "reason": "",
+   "year": 2009,
+   "month": 9,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "ICU_108_Finallow.pdf",
+   "page": 5,
+   "season": [
+    9,
+    11,
+    2009
+   ],
+   "model_note": 1
+  },
+  "109": {
+   "reason": "",
+   "year": 2009,
+   "month": 10,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "ICU_109_Finalprint.pdf",
+   "page": 5,
+   "season": [
+    10,
+    12,
+    2009
+   ],
+   "model_note": 1
+  },
+  "110": {
+   "reason": "",
+   "year": 2009,
+   "month": 11,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "ICU_110_low.pdf",
+   "page": 5,
+   "season": [
+    11,
+    1,
+    2010
+   ],
+   "model_note": 0
+  },
+  "111": {
+   "reason": "",
+   "year": 2009,
+   "month": 12,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "ICU_111_Final.pdf",
+   "page": 5,
+   "season": [
+    12,
+    2,
+    2010
+   ],
+   "model_note": 1
+  },
+  "112": {
+   "reason": "",
+   "year": 2010,
+   "month": 1,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "113": {
+   "reason": "",
+   "year": 2010,
+   "month": 2,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "ICU_113_Final.pdf",
+   "page": 5,
+   "season": [
+    2,
+    4,
+    2010
+   ],
+   "model_note": 1
+  },
+  "114": {
+   "reason": "",
+   "year": 2010,
+   "month": 3,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "ICU_114_Final.pdf",
+   "page": 3,
+   "season": [
+    3,
+    5,
+    2010
+   ],
+   "model_note": 1
+  },
+  "115": {
+   "reason": "",
+   "year": 2010,
+   "month": 4,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "ICU_115_Final.pdf",
+   "page": 3,
+   "season": [
+    4,
+    6,
+    2010
+   ],
+   "model_note": 1
+  },
+  "116": {
+   "reason": "",
+   "year": 2010,
+   "month": 5,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "ICU_116_Final.pdf",
+   "page": 3,
+   "season": [
+    5,
+    7,
+    2010
+   ],
+   "model_note": 1
+  },
+  "117": {
+   "reason": "",
+   "year": 2010,
+   "month": 6,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "ICU_117_Final.pdf",
+   "page": 3,
+   "season": [
+    6,
+    8,
+    2010
+   ],
+   "model_note": 1
+  },
+  "118": {
+   "reason": "",
+   "year": 2010,
+   "month": 7,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "ICU_118_Final.pdf",
+   "page": 3,
+   "season": [
+    7,
+    9,
+    2010
+   ],
+   "model_note": 1
+  },
+  "119": {
+   "reason": "",
+   "year": 2010,
+   "month": 8,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": [
+    8,
+    10,
+    2010
+   ],
+   "model_note": 0
+  },
+  "120": {
+   "reason": "",
+   "year": 2010,
+   "month": 9,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": [
+    9,
+    11,
+    2010
+   ],
+   "model_note": 0
+  },
+  "121": {
+   "reason": "",
+   "year": 2010,
+   "month": 10,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": [
+    10,
+    12,
+    2010
+   ],
+   "model_note": 0
+  },
+  "122": {
+   "reason": "",
+   "year": 2010,
+   "month": 11,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": [
+    11,
+    1,
+    2011
+   ],
+   "model_note": 0
+  },
+  "123": {
+   "reason": "",
+   "year": 2010,
+   "month": 12,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": [
+    12,
+    2,
+    2011
+   ],
+   "model_note": 0
+  },
+  "124": {
+   "reason": "",
+   "year": 2011,
+   "month": 1,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": [
+    1,
+    3,
+    2011
+   ],
+   "model_note": 0
+  },
+  "125": {
+   "reason": "",
+   "year": 2011,
+   "month": 2,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": [
+    2,
+    4,
+    2011
+   ],
+   "model_note": 0
+  },
+  "126": {
+   "reason": "",
+   "year": 2011,
+   "month": 3,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": [
+    3,
+    5,
+    2011
+   ],
+   "model_note": 0
+  },
+  "127": {
+   "reason": "",
+   "year": 2011,
+   "month": 4,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": [
+    4,
+    6,
+    2011
+   ],
+   "model_note": 0
+  },
+  "128": {
+   "reason": "",
+   "year": 2011,
+   "month": 5,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": [
+    5,
+    7,
+    2011
+   ],
+   "model_note": 0
+  },
+  "129": {
+   "reason": "",
+   "year": 2011,
+   "month": 6,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": [
+    6,
+    8,
+    2011
+   ],
+   "model_note": 0
+  },
+  "130": {
+   "reason": "",
+   "year": 2011,
+   "month": 7,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": [
+    7,
+    9,
+    2011
+   ],
+   "model_note": 0
+  },
+  "131": {
+   "reason": "",
+   "year": 2011,
+   "month": 8,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": [
+    8,
+    10,
+    2011
+   ],
+   "model_note": 0
+  },
+  "132": {
+   "reason": "",
+   "year": 2011,
+   "month": 9,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": [
+    9,
+    11,
+    2011
+   ],
+   "model_note": 0
+  },
+  "133": {
+   "reason": "",
+   "year": 2011,
+   "month": 10,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "island_climate_update_133.pdf",
+   "page": 3,
+   "season": [
+    10,
+    12,
+    2011
+   ],
+   "model_note": 1
+  },
+  "134": {
+   "reason": "",
+   "year": 2011,
+   "month": 11,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "island_climate_update_134.pdf",
+   "page": 3,
+   "season": [
+    11,
+    1,
+    2012
+   ],
+   "model_note": 1
+  },
+  "135": {
+   "reason": "",
+   "year": 2011,
+   "month": 12,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "island_climate_update_135.pdf",
+   "page": 3,
+   "season": [
+    12,
+    2,
+    2012
+   ],
+   "model_note": 1
+  },
+  "136": {
+   "reason": "",
+   "year": 2012,
+   "month": 1,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "island_climate_update_136.pdf",
+   "page": 3,
+   "season": [
+    1,
+    3,
+    2012
+   ],
+   "model_note": 1
+  },
+  "137": {
+   "reason": "",
+   "year": 2012,
+   "month": 2,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "icu_137_final.pdf",
+   "page": 3,
+   "season": [
+    2,
+    4,
+    2012
+   ],
+   "model_note": 1
+  },
+  "138": {
+   "reason": "",
+   "year": 2012,
+   "month": 3,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "icu_138_final.pdf",
+   "page": 3,
+   "season": [
+    3,
+    5,
+    2012
+   ],
+   "model_note": 1
+  },
+  "139": {
+   "reason": "",
+   "year": 2012,
+   "month": 4,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "icu_139_final.pdf",
+   "page": 3,
+   "season": [
+    4,
+    6,
+    2012
+   ],
+   "model_note": 1
+  },
+  "140": {
+   "reason": "",
+   "year": 2012,
+   "month": 5,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "icu_140_final.pdf",
+   "page": 3,
+   "season": [
+    5,
+    7,
+    2012
+   ],
+   "model_note": 1
+  },
+  "141": {
+   "reason": "",
+   "year": 2012,
+   "month": 6,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "icu_141_final.pdf",
+   "page": 3,
+   "season": [
+    6,
+    8,
+    2012
+   ],
+   "model_note": 1
+  },
+  "142": {
+   "reason": "",
+   "year": 2012,
+   "month": 7,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "icu142.pdf",
+   "page": 3,
+   "season": [
+    7,
+    9,
+    2012
+   ],
+   "model_note": 1
+  },
+  "143": {
+   "reason": "",
+   "year": 2012,
+   "month": 8,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "icu143_aso_2012.pdf",
+   "page": 3,
+   "season": [
+    8,
+    10,
+    2012
+   ],
+   "model_note": 1
+  },
+  "144": {
+   "reason": "",
+   "year": 2012,
+   "month": 9,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "icu144_son_2012.pdf",
+   "page": 3,
+   "season": [
+    9,
+    11,
+    2012
+   ],
+   "model_note": 1
+  },
+  "145": {
+   "reason": "",
+   "year": 2012,
+   "month": 10,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "icu145_ond_2012.pdf",
+   "page": 3,
+   "season": [
+    10,
+    12,
+    2012
+   ],
+   "model_note": 1
+  },
+  "146": {
+   "reason": "",
+   "year": 2012,
+   "month": 11,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "icu146_ndj_1213.pdf",
+   "page": 3,
+   "season": [
+    11,
+    1,
+    2013
+   ],
+   "model_note": 1
+  },
+  "147": {
+   "reason": "",
+   "year": 2012,
+   "month": 12,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "icu147_djf_1213.pdf",
+   "page": 3,
+   "season": [
+    12,
+    2,
+    2013
+   ],
+   "model_note": 1
+  },
+  "148": {
+   "reason": "",
+   "year": 2013,
+   "month": 1,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "icu148_final.pdf",
+   "page": 3,
+   "season": [
+    1,
+    3,
+    2013
+   ],
+   "model_note": 1
+  },
+  "149": {
+   "reason": "",
+   "year": 2013,
+   "month": 2,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "icu149_fma_2013.pdf",
+   "page": 3,
+   "season": [
+    2,
+    4,
+    2013
+   ],
+   "model_note": 1
+  },
+  "150": {
+   "reason": "",
+   "year": 2013,
+   "month": 3,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "icu150_mam_2013.pdf",
+   "page": 3,
+   "season": [
+    3,
+    5,
+    2013
+   ],
+   "model_note": 1
+  },
+  "151": {
+   "reason": "",
+   "year": 2013,
+   "month": 4,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "icu151_amj_2013.pdf",
+   "page": 3,
+   "season": [
+    4,
+    6,
+    2013
+   ],
+   "model_note": 1
+  },
+  "152": {
+   "reason": "",
+   "year": 2013,
+   "month": 5,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "icu152_mjj_2013.pdf",
+   "page": 3,
+   "season": [
+    5,
+    7,
+    2013
+   ],
+   "model_note": 1
+  },
+  "153": {
+   "reason": "",
+   "year": 2013,
+   "month": 6,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "icu153_jja_2013.pdf",
+   "page": 3,
+   "season": [
+    6,
+    8,
+    2013
+   ],
+   "model_note": 1
+  },
+  "154": {
+   "reason": "",
+   "year": 2013,
+   "month": 7,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": [
+    7,
+    9,
+    2013
+   ],
+   "model_note": 0
+  },
+  "155": {
+   "reason": "",
+   "year": 2013,
+   "month": 8,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "icu155_aso_2013.pdf",
+   "page": 3,
+   "season": [
+    8,
+    10,
+    2013
+   ],
+   "model_note": 1
+  },
+  "156": {
+   "reason": "",
+   "year": 2013,
+   "month": 9,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "icu156_son_2013.pdf",
+   "page": 3,
+   "season": [
+    9,
+    11,
+    2013
+   ],
+   "model_note": 1
+  },
+  "157": {
+   "reason": "",
+   "year": 2013,
+   "month": 10,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "icu157_ond_2013.pdf",
+   "page": 3,
+   "season": [
+    10,
+    12,
+    2013
+   ],
+   "model_note": 1
+  },
+  "158": {
+   "reason": "",
+   "year": 2013,
+   "month": 11,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "icu158_ndj_2014.pdf",
+   "page": 3,
+   "season": [
+    11,
+    1,
+    2014
+   ],
+   "model_note": 1
+  },
+  "159": {
+   "reason": "",
+   "year": 2013,
+   "month": 12,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "icu159_djf_2014_0.pdf",
+   "page": 3,
+   "season": [
+    12,
+    2,
+    2014
+   ],
+   "model_note": 1
+  },
+  "160": {
+   "reason": "",
+   "year": 2014,
+   "month": 1,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "icu160_jfm_2014.pdf",
+   "page": 3,
+   "season": [
+    1,
+    3,
+    2014
+   ],
+   "model_note": 1
+  },
+  "161": {
+   "reason": "",
+   "year": 2014,
+   "month": 2,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "icu161_fma_2014.pdf",
+   "page": 3,
+   "season": [
+    2,
+    4,
+    2014
+   ],
+   "model_note": 1
+  },
+  "162": {
+   "reason": "",
+   "year": 2014,
+   "month": 3,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "icu162_mam_2014_0.pdf",
+   "page": 3,
+   "season": [
+    3,
+    5,
+    2014
+   ],
+   "model_note": 1
+  },
+  "163": {
+   "reason": "",
+   "year": 2014,
+   "month": 4,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "icu163_amj_%20April2014.pdf",
+   "page": 3,
+   "season": [
+    4,
+    6,
+    2014
+   ],
+   "model_note": 1
+  },
+  "164": {
+   "reason": "",
+   "year": 2014,
+   "month": 5,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "ICU164_MJJ_2014.pdf",
+   "page": 3,
+   "season": [
+    5,
+    7,
+    2014
+   ],
+   "model_note": 1
+  },
+  "165": {
+   "reason": "",
+   "year": 2014,
+   "month": 6,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "ICU165_JJA_2014%20%282%29.pdf",
+   "page": 3,
+   "season": [
+    6,
+    8,
+    2014
+   ],
+   "model_note": 1
+  },
+  "166": {
+   "reason": "",
+   "year": 2014,
+   "month": 7,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "ICU166_JAS_2014_0.pdf",
+   "page": 3,
+   "season": [
+    7,
+    9,
+    2014
+   ],
+   "model_note": 1
+  },
+  "167": {
+   "reason": "",
+   "year": 2014,
+   "month": 8,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "ICU167_ASO_2014.pdf",
+   "page": 2,
+   "season": [
+    8,
+    10,
+    2014
+   ],
+   "model_note": 1
+  },
+  "168": {
+   "reason": "",
+   "year": 2014,
+   "month": 9,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "ICU168_SON_2014.pdf",
+   "page": 3,
+   "season": [
+    9,
+    11,
+    2014
+   ],
+   "model_note": 1
+  },
+  "169": {
+   "reason": "",
+   "year": 2014,
+   "month": 10,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "ICU169_OND_2014.pdf",
+   "page": 3,
+   "season": [
+    10,
+    12,
+    2014
+   ],
+   "model_note": 1
+  },
+  "170": {
+   "reason": "",
+   "year": 2014,
+   "month": 11,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "ICU170_NDJ_2014_15.pdf",
+   "page": 3,
+   "season": [
+    11,
+    1,
+    2015
+   ],
+   "model_note": 1
+  },
+  "171": {
+   "reason": "",
+   "year": 2014,
+   "month": 12,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "ICU171_DJF_2014_15.pdf",
+   "page": 3,
+   "season": [
+    12,
+    2,
+    2015
+   ],
+   "model_note": 1
+  },
+  "172": {
+   "reason": "",
+   "year": 2015,
+   "month": 1,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "ICU_172_final.pdf",
+   "page": 3,
+   "season": [
+    1,
+    3,
+    2015
+   ],
+   "model_note": 1
+  },
+  "173": {
+   "reason": "",
+   "year": 2015,
+   "month": 2,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "ICU173_FMA_2015.pdf",
+   "page": 3,
+   "season": [
+    2,
+    4,
+    2015
+   ],
+   "model_note": 1
+  },
+  "174": {
+   "reason": "",
+   "year": 2015,
+   "month": 3,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "ICU174_MAM_2015.pdf",
+   "page": 3,
+   "season": [
+    3,
+    5,
+    2015
+   ],
+   "model_note": 1
+  },
+  "175": {
+   "reason": "",
+   "year": 2015,
+   "month": 4,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "ICU175_AMJ_2015.pdf",
+   "page": 3,
+   "season": [
+    4,
+    6,
+    2015
+   ],
+   "model_note": 1
+  },
+  "176": {
+   "reason": "",
+   "year": 2015,
+   "month": 5,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "ICU176_MJJ_2015.pdf",
+   "page": 3,
+   "season": [
+    5,
+    7,
+    2015
+   ],
+   "model_note": 1
+  },
+  "177": {
+   "reason": "",
+   "year": 2015,
+   "month": 6,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "ICU_177_JJA_2015.pdf",
+   "page": 3,
+   "season": [
+    6,
+    8,
+    2015
+   ],
+   "model_note": 1
+  },
+  "178": {
+   "reason": "",
+   "year": 2015,
+   "month": 7,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "ICU_178_JAS_2015.pdf",
+   "page": 3,
+   "season": [
+    7,
+    9,
+    2015
+   ],
+   "model_note": 1
+  },
+  "179": {
+   "reason": "",
+   "year": 2015,
+   "month": 8,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "ICU_179_AOS_2015.pdf",
+   "page": 3,
+   "season": [
+    8,
+    10,
+    2015
+   ],
+   "model_note": 1
+  },
+  "180": {
+   "reason": "",
+   "year": 2015,
+   "month": 9,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "ICU_180_SON_2015.pdf",
+   "page": 3,
+   "season": [
+    9,
+    11,
+    2015
+   ],
+   "model_note": 1
+  },
+  "181": {
+   "reason": "",
+   "year": 2015,
+   "month": 10,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "ICU_181_OND_2015.pdf",
+   "page": 3,
+   "season": [
+    10,
+    12,
+    2015
+   ],
+   "model_note": 1
+  },
+  "182": {
+   "reason": "",
+   "year": 2015,
+   "month": 11,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "ICU_182_NDJ_2016.pdf",
+   "page": 3,
+   "season": [
+    11,
+    1,
+    2016
+   ],
+   "model_note": 1
+  },
+  "183": {
+   "reason": "",
+   "year": 2015,
+   "month": 12,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "ICU_183_DJF_2016.pdf",
+   "page": 3,
+   "season": [
+    12,
+    2,
+    2016
+   ],
+   "model_note": 1
+  },
+  "184": {
+   "reason": "",
+   "year": 2016,
+   "month": 1,
+   "format": "pdf_triple",
+   "rows": 19,
+   "source": "ICU_184_JFM_2016.pdf",
+   "page": 3,
+   "season": [
+    1,
+    3,
+    2016
+   ],
+   "model_note": 1
+  },
+  "185": {
+   "reason": "",
+   "year": 2016,
+   "month": 2,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "ICU_185_FMA_2016_0.pdf",
+   "page": 3,
+   "season": [
+    2,
+    4,
+    2016
+   ],
+   "model_note": 1
+  },
+  "186": {
+   "reason": "",
+   "year": 2016,
+   "month": 3,
+   "format": "pdf_triple",
+   "rows": 21,
+   "source": "ICU_186_MAM_2016.pdf",
+   "page": 3,
+   "season": [
+    3,
+    5,
+    2016
+   ],
+   "model_note": 1
+  },
+  "187": {
+   "reason": "",
+   "year": 2016,
+   "month": 4,
+   "format": "pdf_triple",
+   "rows": 20,
+   "source": "ICU_187_AMJ_2016_0.pdf",
+   "page": 3,
+   "season": [
+    4,
+    6,
+    2016
+   ],
+   "model_note": 1
+  },
+  "188": {
+   "reason": "",
+   "year": 2016,
+   "month": 5,
+   "format": "pdf_triple",
+   "rows": 22,
+   "source": "ICU_188_MJJ_2016.pdf",
+   "page": 3,
+   "season": [
+    5,
+    7,
+    2016
+   ],
+   "model_note": 1
+  },
+  "189": {
+   "reason": "",
+   "year": 2016,
+   "month": 6,
+   "format": "pdf_triple",
+   "rows": 22,
+   "source": "ICU_189_JJA_2016.pdf",
+   "page": 3,
+   "season": [
+    6,
+    8,
+    2016
+   ],
+   "model_note": 1
+  },
+  "190": {
+   "reason": "",
+   "year": 2016,
+   "month": 7,
+   "format": "pdf_text",
+   "rows": 22,
+   "source": "ICU-July-2016.pdf",
+   "page": 2,
+   "season": [
+    7,
+    9,
+    2016
+   ],
+   "model_note": 1
+  },
+  "191": {
+   "reason": "",
+   "year": 2016,
+   "month": 8,
+   "format": "pdf_text",
+   "rows": 22,
+   "source": "ICU-August-2016.pdf",
+   "page": 2,
+   "season": [
+    8,
+    10,
+    2016
+   ],
+   "model_note": 1
+  },
+  "192": {
+   "reason": "",
+   "year": 2016,
+   "month": 9,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "ICU-September-2016.pdf",
+   "page": 2,
+   "season": [
+    9,
+    11,
+    2016
+   ],
+   "model_note": 1
+  },
+  "193": {
+   "reason": "",
+   "year": 2016,
+   "month": 10,
+   "format": "pdf_text",
+   "rows": 22,
+   "source": "ICU-October-2016.pdf",
+   "page": 2,
+   "season": [
+    10,
+    12,
+    2016
+   ],
+   "model_note": 1
+  },
+  "194": {
+   "reason": "",
+   "year": 2016,
+   "month": 11,
+   "format": "pdf_text",
+   "rows": 22,
+   "source": "ICU-November-2016.pdf",
+   "page": 2,
+   "season": [
+    11,
+    1,
+    2017
+   ],
+   "model_note": 0
+  },
+  "195": {
+   "reason": "",
+   "year": 2016,
+   "month": 12,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "ICU-December-2016.pdf",
+   "page": 2,
+   "season": [
+    12,
+    2,
+    2017
+   ],
+   "model_note": 1
+  },
+  "196": {
+   "reason": "",
+   "year": 2017,
+   "month": 1,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "ICU-January-2017.pdf",
+   "page": 2,
+   "season": [
+    1,
+    3,
+    2017
+   ],
+   "model_note": 1
+  },
+  "197": {
+   "reason": "",
+   "year": 2017,
+   "month": 2,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "ICU-February-2017_0.pdf",
+   "page": 2,
+   "season": [
+    2,
+    4,
+    2017
+   ],
+   "model_note": 1
+  },
+  "198": {
+   "reason": "",
+   "year": 2017,
+   "month": 3,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "ICU-MAM-2017_0.pdf",
+   "page": 2,
+   "season": [
+    2,
+    4,
+    2017
+   ],
+   "model_note": 1
+  },
+  "199": {
+   "reason": "",
+   "year": 2017,
+   "month": 4,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "ICU-April-2017.pdf",
+   "page": 2,
+   "season": [
+    4,
+    6,
+    2017
+   ],
+   "model_note": 1
+  },
+  "200": {
+   "reason": "",
+   "year": 2017,
+   "month": 5,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "ICU-May-2017.pdf",
+   "page": 2,
+   "season": [
+    5,
+    7,
+    2017
+   ],
+   "model_note": 1
+  },
+  "201": {
+   "reason": "",
+   "year": 2017,
+   "month": 6,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "ICU-June-2017.pdf",
+   "page": 2,
+   "season": [
+    6,
+    8,
+    2017
+   ],
+   "model_note": 1
+  },
+  "202": {
+   "reason": "",
+   "year": 2017,
+   "month": 7,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "ICU-July-2017_0.pdf",
+   "page": 2,
+   "season": [
+    7,
+    9,
+    2017
+   ],
+   "model_note": 1
+  },
+  "203": {
+   "reason": "",
+   "year": 2017,
+   "month": 8,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "ICU-August-2017.pdf",
+   "page": 2,
+   "season": [
+    8,
+    10,
+    2017
+   ],
+   "model_note": 1
+  },
+  "204": {
+   "reason": "",
+   "year": 2017,
+   "month": 9,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "ICU-September-2017.pdf",
+   "page": 2,
+   "season": [
+    9,
+    11,
+    2017
+   ],
+   "model_note": 1
+  },
+  "205": {
+   "reason": "",
+   "year": 2017,
+   "month": 10,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "ICU-October-2017.pdf",
+   "page": 2,
+   "season": [
+    10,
+    12,
+    2017
+   ],
+   "model_note": 1
+  },
+  "206": {
+   "reason": "",
+   "year": 2017,
+   "month": 11,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU-November-2017.pdf",
+   "page": 2,
+   "season": [
+    11,
+    1,
+    2018
+   ],
+   "model_note": 1
+  },
+  "207": {
+   "reason": "",
+   "year": 2017,
+   "month": 12,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "ICU-December-2017.pdf",
+   "page": 2,
+   "season": [
+    12,
+    2,
+    2018
+   ],
+   "model_note": 1
+  },
+  "208": {
+   "reason": "",
+   "year": 2018,
+   "month": 1,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "ICU-January-2018.pdf",
+   "page": 2,
+   "season": [
+    1,
+    3,
+    2018
+   ],
+   "model_note": 1
+  },
+  "209": {
+   "reason": "",
+   "year": 2018,
+   "month": 2,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "ICU-February-2018.pdf",
+   "page": 2,
+   "season": [
+    2,
+    4,
+    2018
+   ],
+   "model_note": 1
+  },
+  "210": {
+   "reason": "",
+   "year": 2018,
+   "month": 3,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "ICU-March-2018.pdf",
+   "page": 2,
+   "season": [
+    3,
+    5,
+    2018
+   ],
+   "model_note": 1
+  },
+  "211": {
+   "reason": "",
+   "year": 2018,
+   "month": 4,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "212": {
+   "reason": "",
+   "year": 2018,
+   "month": 5,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "ICU-May-2018.pdf",
+   "page": 2,
+   "season": [
+    5,
+    7,
+    2018
+   ],
+   "model_note": 1
+  },
+  "213": {
+   "reason": "",
+   "year": 2018,
+   "month": 6,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "ICU-June-2018.pdf",
+   "page": 2,
+   "season": [
+    6,
+    8,
+    2018
+   ],
+   "model_note": 1
+  },
+  "214": {
+   "reason": "",
+   "year": 2018,
+   "month": 7,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "ICU-July-2018.pdf",
+   "page": 2,
+   "season": [
+    7,
+    9,
+    2018
+   ],
+   "model_note": 1
+  },
+  "215": {
+   "reason": "",
+   "year": 2018,
+   "month": 8,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "ICU-August-2018.pdf",
+   "page": 2,
+   "season": [
+    8,
+    10,
+    2018
+   ],
+   "model_note": 1
+  },
+  "216": {
+   "reason": "",
+   "year": 2018,
+   "month": 9,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "ICU-September-2018_0.pdf",
+   "page": 2,
+   "season": [
+    9,
+    11,
+    2018
+   ],
+   "model_note": 1
+  },
+  "217": {
+   "reason": "",
+   "year": 2018,
+   "month": 10,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "ICU_October_2018.pdf",
+   "page": 2,
+   "season": [
+    10,
+    12,
+    2018
+   ],
+   "model_note": 1
+  },
+  "218": {
+   "reason": "",
+   "year": 2018,
+   "month": 11,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "ICU_November_2018.pdf",
+   "page": 2,
+   "season": [
+    11,
+    1,
+    2019
+   ],
+   "model_note": 1
+  },
+  "219": {
+   "reason": "",
+   "year": 2018,
+   "month": 12,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "ICU_December_2018.pdf",
+   "page": 2,
+   "season": [
+    12,
+    2,
+    2019
+   ],
+   "model_note": 1
+  },
+  "220": {
+   "reason": "",
+   "year": 2019,
+   "month": 1,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "ICU-January-2019.pdf",
+   "page": 2,
+   "season": [
+    1,
+    3,
+    2019
+   ],
+   "model_note": 1
+  },
+  "221": {
+   "reason": "",
+   "year": 2019,
+   "month": 2,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "ICU_February_2019.pdf",
+   "page": 2,
+   "season": [
+    2,
+    4,
+    2019
+   ],
+   "model_note": 1
+  },
+  "222": {
+   "reason": "",
+   "year": 2019,
+   "month": 3,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "ICU_March_2019.pdf",
+   "page": 2,
+   "season": [
+    3,
+    5,
+    2019
+   ],
+   "model_note": 1
+  },
+  "223": {
+   "reason": "",
+   "year": 2019,
+   "month": 4,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_AMJ_2019.pdf",
+   "page": 2,
+   "season": [
+    4,
+    6,
+    2019
+   ],
+   "model_note": 1
+  },
+  "224": {
+   "reason": "",
+   "year": 2019,
+   "month": 5,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_MJJ_2019.pdf",
+   "page": 2,
+   "season": [
+    5,
+    7,
+    2019
+   ],
+   "model_note": 1
+  },
+  "225": {
+   "reason": "",
+   "year": 2019,
+   "month": 6,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_JJA_2019.pdf",
+   "page": 2,
+   "season": [
+    6,
+    8,
+    2019
+   ],
+   "model_note": 1
+  },
+  "226": {
+   "reason": "",
+   "year": 2019,
+   "month": 7,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_JAS_2019.pdf",
+   "page": 2,
+   "season": [
+    6,
+    8,
+    2019
+   ],
+   "model_note": 1
+  },
+  "227": {
+   "reason": "",
+   "year": 2019,
+   "month": 8,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_ASO_2019.pdf",
+   "page": 2,
+   "season": [
+    8,
+    10,
+    2019
+   ],
+   "model_note": 1
+  },
+  "230": {
+   "reason": "",
+   "year": 2019,
+   "month": 11,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_NDJ.pdf",
+   "page": 2,
+   "season": [
+    11,
+    1,
+    2020
+   ],
+   "model_note": 1
+  },
+  "231": {
+   "reason": "",
+   "year": 2019,
+   "month": 12,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_DJF.pdf",
+   "page": 2,
+   "season": [
+    12,
+    2,
+    2020
+   ],
+   "model_note": 1
+  },
+  "232": {
+   "reason": "",
+   "year": 2020,
+   "month": 1,
+   "format": "pdf_image",
+   "rows": 0,
+   "source": "ICU_JFM_2020_1_.pdf",
+   "page": 2,
+   "season": [
+    1,
+    3,
+    2020
+   ],
+   "model_note": 1
+  },
+  "233": {
+   "reason": "",
+   "year": 2020,
+   "month": 2,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_FMA-Feb2020-NIWA.pdf",
+   "page": 2,
+   "season": [
+    2,
+    4,
+    2020
+   ],
+   "model_note": 1
+  },
+  "234": {
+   "reason": "",
+   "year": 2020,
+   "month": 3,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_MAM_2020.pdf",
+   "page": 2,
+   "season": [
+    3,
+    5,
+    2020
+   ],
+   "model_note": 1
+  },
+  "235": {
+   "reason": "",
+   "year": 2020,
+   "month": 4,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_AMJ_2020.pdf",
+   "page": 2,
+   "season": [
+    4,
+    6,
+    2020
+   ],
+   "model_note": 1
+  },
+  "236": {
+   "reason": "",
+   "year": 2020,
+   "month": 5,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_MJJ_2020.pdf",
+   "page": 2,
+   "season": [
+    5,
+    7,
+    2020
+   ],
+   "model_note": 1
+  },
+  "237": {
+   "reason": "",
+   "year": 2020,
+   "month": 6,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_JJA_2020_0.pdf",
+   "page": 2,
+   "season": [
+    6,
+    8,
+    2020
+   ],
+   "model_note": 1
+  },
+  "238": {
+   "reason": "",
+   "year": 2020,
+   "month": 7,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_July_2020.pdf",
+   "page": 2,
+   "season": [
+    7,
+    9,
+    2020
+   ],
+   "model_note": 1
+  },
+  "239": {
+   "reason": "",
+   "year": 2020,
+   "month": 8,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_ASO_2020.pdf",
+   "page": 2,
+   "season": [
+    8,
+    10,
+    2020
+   ],
+   "model_note": 1
+  },
+  "240": {
+   "reason": "",
+   "year": 2020,
+   "month": 9,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_SON_2020.pdf",
+   "page": 2,
+   "season": [
+    9,
+    11,
+    2020
+   ],
+   "model_note": 1
+  },
+  "241": {
+   "reason": "",
+   "year": 2020,
+   "month": 10,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_OND_2020.pdf",
+   "page": 2,
+   "season": [
+    10,
+    12,
+    2020
+   ],
+   "model_note": 1
+  },
+  "242": {
+   "reason": "",
+   "year": 2020,
+   "month": 11,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_NDJ_2020.pdf",
+   "page": 2,
+   "season": [
+    11,
+    1,
+    2021
+   ],
+   "model_note": 1
+  },
+  "243": {
+   "reason": "",
+   "year": 2020,
+   "month": 12,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_DJF_2020V2.pdf",
+   "page": 2,
+   "season": [
+    12,
+    2,
+    2021
+   ],
+   "model_note": 1
+  },
+  "244": {
+   "reason": "",
+   "year": 2021,
+   "month": 1,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_JFM_2021.pdf",
+   "page": 2,
+   "season": [
+    1,
+    3,
+    2021
+   ],
+   "model_note": 1
+  },
+  "245": {
+   "reason": "",
+   "year": 2021,
+   "month": 2,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_FMA_2021.pdf",
+   "page": 2,
+   "season": [
+    2,
+    4,
+    2021
+   ],
+   "model_note": 1
+  },
+  "246": {
+   "reason": "",
+   "year": 2021,
+   "month": 3,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_MAM_2021.pdf",
+   "page": 2,
+   "season": [
+    3,
+    5,
+    2021
+   ],
+   "model_note": 1
+  },
+  "247": {
+   "reason": "",
+   "year": 2021,
+   "month": 4,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_AMJ_2021.pdf",
+   "page": 2,
+   "season": [
+    4,
+    6,
+    2021
+   ],
+   "model_note": 1
+  },
+  "248": {
+   "reason": "",
+   "year": 2021,
+   "month": 5,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_MJJ_2021.pdf",
+   "page": 2,
+   "season": [
+    5,
+    7,
+    2021
+   ],
+   "model_note": 1
+  },
+  "249": {
+   "reason": "",
+   "year": 2021,
+   "month": 6,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_JJA_2021.pdf",
+   "page": 2,
+   "season": [
+    6,
+    8,
+    2021
+   ],
+   "model_note": 1
+  },
+  "250": {
+   "reason": "",
+   "year": 2021,
+   "month": 7,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_JAS_2021.pdf",
+   "page": 2,
+   "season": [
+    7,
+    9,
+    2021
+   ],
+   "model_note": 1
+  },
+  "251": {
+   "reason": "",
+   "year": 2021,
+   "month": 8,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_ASO_2021.pdf",
+   "page": 2,
+   "season": [
+    8,
+    10,
+    2021
+   ],
+   "model_note": 1
+  },
+  "252": {
+   "reason": "",
+   "year": 2021,
+   "month": 9,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_SON_2021.pdf",
+   "page": 2,
+   "season": [
+    9,
+    11,
+    2021
+   ],
+   "model_note": 1
+  },
+  "253": {
+   "reason": "",
+   "year": 2021,
+   "month": 10,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_OND_2021.pdf",
+   "page": 2,
+   "season": [
+    10,
+    12,
+    2021
+   ],
+   "model_note": 1
+  },
+  "254": {
+   "reason": "",
+   "year": 2021,
+   "month": 11,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_NDJ_2022.pdf",
+   "page": 2,
+   "season": [
+    11,
+    1,
+    2022
+   ],
+   "model_note": 1
+  },
+  "255": {
+   "reason": "",
+   "year": 2021,
+   "month": 12,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_DJF_2022.pdf",
+   "page": 2,
+   "season": [
+    12,
+    2,
+    2022
+   ],
+   "model_note": 1
+  },
+  "256": {
+   "reason": "",
+   "year": 2022,
+   "month": 1,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_JFM_2022_0.pdf",
+   "page": 2,
+   "season": [
+    1,
+    3,
+    2022
+   ],
+   "model_note": 1
+  },
+  "257": {
+   "reason": "",
+   "year": 2022,
+   "month": 2,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_FMA_2022.pdf",
+   "page": 2,
+   "season": [
+    2,
+    4,
+    2022
+   ],
+   "model_note": 1
+  },
+  "258": {
+   "reason": "",
+   "year": 2022,
+   "month": 3,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_MAM_2022.pdf",
+   "page": 2,
+   "season": [
+    1,
+    3,
+    2022
+   ],
+   "model_note": 1
+  },
+  "259": {
+   "reason": "",
+   "year": 2022,
+   "month": 4,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_AMJ_2022.pdf",
+   "page": 2,
+   "season": [
+    4,
+    6,
+    2022
+   ],
+   "model_note": 1
+  },
+  "260": {
+   "reason": "",
+   "year": 2022,
+   "month": 5,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_MJJ_2022.pdf",
+   "page": 2,
+   "season": [
+    5,
+    7,
+    2022
+   ],
+   "model_note": 1
+  },
+  "261": {
+   "reason": "",
+   "year": 2022,
+   "month": 6,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_JJA_2022.pdf",
+   "page": 2,
+   "season": [
+    6,
+    8,
+    2022
+   ],
+   "model_note": 1
+  },
+  "262": {
+   "reason": "",
+   "year": 2022,
+   "month": 7,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_JAS_2022.pdf",
+   "page": 2,
+   "season": [
+    7,
+    9,
+    2022
+   ],
+   "model_note": 1
+  },
+  "263": {
+   "reason": "",
+   "year": 2022,
+   "month": 8,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_ASO_2022.pdf",
+   "page": 2,
+   "season": [
+    8,
+    10,
+    2022
+   ],
+   "model_note": 1
+  },
+  "264": {
+   "reason": "",
+   "year": 2022,
+   "month": 9,
+   "format": "pdf_text",
+   "rows": 29,
+   "source": "ICU_SON_2022_v2.pdf",
+   "page": 2,
+   "season": [
+    9,
+    11,
+    2022
+   ],
+   "model_note": 1
+  },
+  "265": {
+   "reason": "",
+   "year": 2022,
+   "month": 10,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "266": {
+   "reason": "",
+   "year": 2022,
+   "month": 12,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "267": {
+   "reason": "",
+   "year": 2023,
+   "month": 1,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "268": {
+   "reason": "",
+   "year": 2023,
+   "month": 2,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "269": {
+   "reason": "",
+   "year": 2023,
+   "month": 3,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "270": {
+   "reason": "",
+   "year": 2023,
+   "month": 4,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "271": {
+   "reason": "",
+   "year": 2023,
+   "month": 5,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "272": {
+   "reason": "",
+   "year": 2023,
+   "month": 6,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "273": {
+   "reason": "",
+   "year": 2023,
+   "month": 7,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "274": {
+   "reason": "",
+   "year": 2023,
+   "month": 8,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "275": {
+   "reason": "",
+   "year": 2023,
+   "month": 9,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "276": {
+   "reason": "",
+   "year": 2023,
+   "month": 10,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "277": {
+   "reason": "",
+   "year": 2023,
+   "month": 11,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "278": {
+   "reason": "",
+   "year": 2023,
+   "month": 12,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "279": {
+   "reason": "",
+   "year": 2024,
+   "month": 1,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "280": {
+   "reason": "",
+   "year": 2024,
+   "month": 2,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "281": {
+   "reason": "",
+   "year": 2024,
+   "month": 3,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "282": {
+   "reason": "",
+   "year": 2024,
+   "month": 4,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "283": {
+   "reason": "",
+   "year": 2024,
+   "month": 5,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "284": {
+   "reason": "",
+   "year": 2024,
+   "month": 6,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "285": {
+   "reason": "",
+   "year": 2024,
+   "month": 7,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "286": {
+   "reason": "",
+   "year": 2024,
+   "month": 8,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "287": {
+   "reason": "",
+   "year": 2024,
+   "month": 9,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "288": {
+   "reason": "",
+   "year": 2024,
+   "month": 10,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "289": {
+   "reason": "",
+   "year": 2024,
+   "month": 11,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "290": {
+   "reason": "",
+   "year": 2024,
+   "month": 12,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "291": {
+   "reason": "",
+   "year": 2025,
+   "month": 1,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "292": {
+   "reason": "",
+   "year": 2025,
+   "month": 2,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "293": {
+   "reason": "",
+   "year": 2025,
+   "month": 3,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "294": {
+   "reason": "",
+   "year": 2025,
+   "month": 4,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "295": {
+   "reason": "",
+   "year": 2025,
+   "month": 5,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "296": {
+   "reason": "",
+   "year": 2025,
+   "month": 6,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "297": {
+   "reason": "",
+   "year": 2025,
+   "month": 7,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "298": {
+   "reason": "",
+   "year": 2025,
+   "month": 8,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "299": {
+   "reason": "",
+   "year": 2025,
+   "month": 9,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "300": {
+   "reason": "",
+   "year": 2025,
+   "month": 10,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "301": {
+   "reason": "",
+   "year": 2025,
+   "month": 11,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "302": {
+   "reason": "",
+   "year": 2025,
+   "month": 12,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "303": {
+   "reason": "",
+   "year": 2026,
+   "month": 1,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "304": {
+   "reason": "",
+   "year": 2026,
+   "month": 2,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "305": {
+   "reason": "",
+   "year": 2026,
+   "month": 3,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "306": {
+   "reason": "",
+   "year": 2026,
+   "month": 4,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "307": {
+   "reason": "",
+   "year": 2026,
+   "month": 5,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "308": {
+   "reason": "",
+   "year": 2026,
+   "month": 6,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "309": {
+   "reason": "",
+   "year": 2026,
+   "month": 7,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "310": {
+   "reason": "",
+   "year": 2026,
+   "month": 8,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "311": {
+   "reason": "",
+   "year": 2026,
+   "month": 9,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "312": {
+   "reason": "",
+   "year": 2026,
+   "month": 10,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "313": {
+   "reason": "",
+   "year": 2026,
+   "month": 11,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  },
+  "314": {
+   "reason": "",
+   "year": 2026,
+   "month": 12,
+   "format": "none",
+   "rows": 0,
+   "source": "",
+   "page": null,
+   "season": null,
+   "model_note": 0
+  }
+ }
+}

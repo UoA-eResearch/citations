@@ -1,0 +1,109 @@
+group,code,point,lat,lon,polygons,km_to_admin0,km_to_minor_island,via,ok
+Papua New Guinea,PNG,Port Moresby,-9.44,147.18,2,0.0,,admin0,1
+Papua New Guinea,PNG,Lae,-6.72,147.0,2,0.0,,admin0,1
+Papua New Guinea,PNG,Madang,-5.22,145.79,2,0.0,,admin0,1
+Papua New Guinea,PNG,Wewak,-3.55,143.63,2,0.0,,admin0,1
+Papua New Guinea,PNG,Mount Hagen,-5.86,144.23,2,0.0,,admin0,1
+Papua New Guinea,PNG,Daru,-9.07,143.21,2,3.25,,admin0,1
+Papua New Guinea,PNG,Alotau,-10.31,150.46,2,0.0,,admin0,1
+Papua New Guinea,PNG,Rabaul,-4.2,152.17,2,0.0,,admin0,1
+Papua New Guinea,PNG,Kavieng,-2.57,150.8,2,1.3,,admin0,1
+Papua New Guinea,PNG,Lorengau,-2.03,147.27,2,0.0,,admin0,1
+Papua New Guinea,PNG,Buka,-5.43,154.67,2,0.0,,admin0,1
+Solomon Islands,SLB,Honiara,-9.43,159.95,1,0.41,,admin0,1
+Solomon Islands,SLB,Auki,-8.77,160.7,1,0.25,,admin0,1
+Solomon Islands,SLB,Gizo,-8.1,156.84,1,0.38,,admin0,1
+Solomon Islands,SLB,Kirakira,-10.45,161.92,1,0.0,,admin0,1
+Solomon Islands,SLB,Lata,-10.73,165.84,1,0.0,,admin0,1
+Solomon Islands,SLB,Taro,-6.71,156.4,1,5.81,,admin0,1
+Vanuatu (North),VUT,Luganville,-15.52,167.18,1,0.23,,admin0,1
+Vanuatu (North),VUT,Sola,-13.88,167.55,1,0.71,,admin0,1
+Vanuatu (North),VUT,Lakatoro,-16.11,167.42,1,0.0,,admin0,1
+Vanuatu (North),VUT,Ambae,-15.4,167.83,1,0.0,,admin0,1
+Vanuatu (South),VUT,Port Vila,-17.73,168.32,1,0.0,,admin0,1
+Vanuatu (South),VUT,Lenakel,-19.53,169.27,1,0.0,,admin0,1
+Vanuatu (South),VUT,Erromango,-18.8,169.1,1,0.0,,admin0,1
+Vanuatu (South),VUT,Aneityum,-20.2,169.78,1,0.0,,admin0,1
+New Caledonia,NCL,Noumea,-22.27,166.46,1,0.0,,admin0,1
+New Caledonia,NCL,Kone,-21.06,164.86,1,0.0,,admin0,1
+New Caledonia,NCL,Poindimie,-20.94,165.33,1,0.0,,admin0,1
+New Caledonia,NCL,Lifou,-20.92,167.27,1,0.0,,admin0,1
+New Caledonia,NCL,Mare,-21.5,167.98,1,0.0,,admin0,1
+Fiji,FJI,Suva,-18.14,178.44,1,0.0,,admin0,1
+Fiji,FJI,Nadi,-17.8,177.42,1,0.0,,admin0,1
+Fiji,FJI,Labasa,-16.43,179.37,1,0.0,,admin0,1
+Fiji,FJI,Kadavu,-19.05,178.18,1,0.0,,admin0,1
+Fiji,FJI,Lakeba,-18.2,-178.82,1,0.0,,admin0,1
+Tonga,TON,Nuku'alofa,-21.14,-175.2,1,1.7,,admin0,1
+Tonga,TON,Lifuka,-19.8,-174.35,1,0.0,,admin0,1
+Tonga,TON,Neiafu,-18.65,-173.98,1,0.0,,admin0,1
+Tonga,TON,Niuatoputapu,-15.96,-173.76,1,202.51,0.0,minor_islands,1
+Niue,NIU,Alofi,-19.06,-169.92,1,0.0,,admin0,1
+Samoa,WSM,Apia,-13.83,-171.76,1,0.0,,admin0,1
+Samoa,WSM,Salelologa,-13.73,-172.21,1,0.0,,admin0,1
+American Samoa,ASM,Pago Pago,-14.28,-170.7,1,0.0,,admin0,1
+American Samoa,ASM,Ta'u,-14.24,-169.47,1,0.0,,admin0,1
+Wallis & Futuna,WLF,Mata-Utu,-13.28,-176.17,1,0.0,,admin0,1
+Wallis & Futuna,WLF,Leava,-14.29,-178.16,1,0.0,,admin0,1
+Tuvalu,TUV,Funafuti,-8.52,179.2,1,0.38,,admin0,1
+Tuvalu,TUV,Nanumea,-5.67,176.13,1,0.83,,admin0,1
+Tuvalu,TUV,Nui,-7.21,177.15,1,1.11,,admin0,1
+Tuvalu,TUV,Niulakita,-10.79,179.48,1,156.79,3.18,minor_islands,1
+Tokelau,TKL,Atafu,-8.54,-172.52,1,1.95,,admin0,1
+Tokelau,TKL,Nukunonu,-9.17,-171.81,1,68.72,3.27,minor_islands,1
+Tokelau,TKL,Fakaofo,-9.37,-171.21,1,2.54,,admin0,1
+Kiribati (Gilbert Islands),KIR,Tarawa,1.33,172.98,1,3.57,,admin0,1
+Kiribati (Gilbert Islands),KIR,Butaritari,3.07,172.79,1,3.08,,admin0,1
+Kiribati (Gilbert Islands),KIR,Abemama,0.47,173.85,1,3.01,,admin0,1
+Kiribati (Gilbert Islands),KIR,Tabiteuea,-1.35,174.88,1,14.75,,admin0,1
+Kiribati (Gilbert Islands),KIR,Arorae,-2.64,176.82,1,0.0,,admin0,1
+Kiribati (Phoenix Islands),KIR,Kanton,-2.81,-171.67,1,1.59,,admin0,1
+Kiribati (Phoenix Islands),KIR,Enderbury,-3.13,-171.08,1,0.35,,admin0,1
+Kiribati (Phoenix Islands),KIR,Nikumaroro,-4.67,-174.52,1,0.0,,admin0,1
+Kiribati (Line Islands),KIR,Kiritimati,1.87,-157.43,1,0.0,,admin0,1
+Kiribati (Line Islands),KIR,Tabuaeran,3.86,-159.34,1,1.35,,admin0,1
+Kiribati (Line Islands),KIR,Teraina,4.68,-160.38,1,3.0,,admin0,1
+Cook Islands (Northern),COK,Tongareva,-9.01,-158.05,1,7.65,,admin0,1
+Cook Islands (Northern),COK,Manihiki,-10.42,-161.0,1,4.14,,admin0,1
+Cook Islands (Northern),COK,Rakahanga,-10.03,-161.09,1,0.6,,admin0,1
+Cook Islands (Northern),COK,Pukapuka,-10.88,-165.85,1,2.79,,admin0,1
+Cook Islands (Northern),COK,Nassau,-11.56,-165.42,1,84.86,0.16,minor_islands,1
+Cook Islands (Southern),COK,Rarotonga,-21.23,-159.78,1,0.0,,admin0,1
+Cook Islands (Southern),COK,Aitutaki,-18.86,-159.79,1,0.0,,admin0,1
+Cook Islands (Southern),COK,Mangaia,-21.92,-157.93,1,0.0,,admin0,1
+Cook Islands (Southern),COK,Atiu,-19.99,-158.12,1,0.0,,admin0,1
+Cook Islands (Southern),COK,Mauke,-20.16,-157.34,1,0.0,,admin0,1
+Society Islands,PYF,Papeete,-17.54,-149.57,1,0.0,,admin0,1
+Society Islands,PYF,Raiatea,-16.83,-151.44,1,0.0,,admin0,1
+Society Islands,PYF,Bora Bora,-16.5,-151.74,1,0.98,,admin0,1
+Society Islands,PYF,Huahine,-16.73,-151.03,1,0.0,,admin0,1
+Society Islands,PYF,Maupiti,-16.45,-152.25,1,0.25,,admin0,1
+Tuamotu Islands,PYF,Rangiroa,-15.13,-147.65,1,14.38,,admin0,1
+Tuamotu Islands,PYF,Takapoto,-14.63,-145.2,1,3.36,,admin0,1
+Tuamotu Islands,PYF,Fakarava,-16.3,-145.62,1,8.79,,admin0,1
+Tuamotu Islands,PYF,Anaa,-17.35,-145.51,1,7.91,,admin0,1
+Tuamotu Islands,PYF,Makemo,-16.63,-143.57,1,0.63,,admin0,1
+Tuamotu Islands,PYF,Hao,-18.08,-140.95,1,0.04,,admin0,1
+Marquesas,PYF,Taiohae,-8.91,-140.1,1,0.0,,admin0,1
+Marquesas,PYF,Atuona,-9.8,-139.03,1,0.0,,admin0,1
+Marquesas,PYF,Ua Pou,-9.4,-140.08,1,0.0,,admin0,1
+Austral Islands,PYF,Tubuai,-23.37,-149.47,1,0.0,,admin0,1
+Austral Islands,PYF,Rurutu,-22.45,-151.35,1,0.81,,admin0,1
+Austral Islands,PYF,Raivavae,-23.87,-147.66,1,0.26,,admin0,1
+Austral Islands,PYF,Rapa,-27.62,-144.33,1,0.0,,admin0,1
+Pitcairn Islands,PCN,Adamstown,-25.07,-130.1,1,0.0,,admin0,1
+Federated States of Micronesia,FSM,Palikir,6.92,158.16,1,0.0,,admin0,1
+Federated States of Micronesia,FSM,Weno,7.45,151.85,1,0.81,,admin0,1
+Federated States of Micronesia,FSM,Colonia,9.51,138.13,1,0.0,,admin0,1
+Federated States of Micronesia,FSM,Kosrae,5.32,162.98,1,0.0,,admin0,1
+Palau,PLW,Koror,7.34,134.48,1,0.65,,admin0,1
+Palau,PLW,Melekeok,7.49,134.63,1,0.16,,admin0,1
+Marshall Islands,MHL,Majuro,7.09,171.38,1,1.15,,admin0,1
+Marshall Islands,MHL,Kwajalein,8.72,167.73,1,0.54,,admin0,1
+Marshall Islands,MHL,Jaluit,5.92,169.64,1,0.65,,admin0,1
+Marshall Islands,MHL,Wotje,9.46,170.24,1,0.0,,admin0,1
+Nauru,NRU,Yaren,-0.55,166.92,1,0.19,,admin0,1
+Guam,GUM,Hagatna,13.48,144.75,1,0.0,,admin0,1
+Northern Marianas,MNP,Saipan,15.18,145.75,1,0.0,,admin0,1
+Northern Marianas,MNP,Tinian,15.0,145.63,1,0.0,,admin0,1
+Northern Marianas,MNP,Rota,14.15,145.21,1,0.0,,admin0,1
