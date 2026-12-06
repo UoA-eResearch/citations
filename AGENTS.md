@@ -214,12 +214,12 @@ Notes on the collectors:
   `.gitattributes`. `lfs_archive_nightly.sh` commits only archive paths. `--final` is scheduled for 2026-12-08 18:10,
   at the switch-over.
 
-## 7. State on 2026-12-06
+## 7. State on 2026-12-07
 
-- **149 leads.** 87 have reports, with verdicts: 40 Inconclusive, 28 Refuted, 15 Supported, 2 Unsupported and 2
+- **149 leads.** 88 have reports, with verdicts: 41 Inconclusive, 28 Refuted, 15 Supported, 2 Unsupported and 2
   Pending (the City Rail Link test and the meta-study paper). 9 were skipped. Eight drafts await review (not yet in
-  these counts), 1 study is collecting data, and 2 are running (`frontier-xrd-domain-randomised-sim2real` and
-  `trust-availability-reviewer-only-links`). 43 have not been started, 38 of them within reach.
+  these counts), 1 study is collecting data, and 2 are running (`trust-availability-reviewer-only-links` and
+  `trust-review-mill-open-screen`). 41 have not been started, 36 of them within reach.
 - **leads.json schema.** Every lead has:
   - `id`, `title`, `domain`, `hypothesis`, `gap`;
   - `value_score`, `cost_score` and their rationales, `est_wall_time`, `est_data_gb`;
@@ -236,7 +236,7 @@ Notes on the collectors:
   |---|---|---|
   | `future-health-bowel-screening-colonoscopy-crowd-out` | 12-05 16:51 (done) | 12-06 02:51 (done; published 12-06) |
   | `energy-movement-hydro-inflow-stationarity-backtest` | 12-05 21:51 (done) | 12-06 07:51 (done; published 12-06) |
-  | `trust-plos-reviewer-verdicts-predict-amendments` | 12-06 12:51, cut off by the usage limit; resumed 20:45 (done; D4) | 12-07 01:45 |
+  | `trust-plos-reviewer-verdicts-predict-amendments` | 12-06 12:51, cut off by the usage limit; resumed 20:45 (done; D4) | 12-07 01:45 (done; D5; published 12-07) |
   | `future-health-nz-device-recall-reliance-lag` | 12-07 06:45 | 12-07 11:45 |
   | `energy-movement-methanex-gas-circuit-breaker` | 12-07 16:45 | 12-07 21:45 |
   | `energy-movement-edb-peak-forecast-calibration` | 12-08 02:45 | 12-08 07:45 |
@@ -252,6 +252,14 @@ Notes on the collectors:
     so a reviewer on a new machine can finish it.
   - The device study adds H4 (scored after 2028-05-01) to section 6 when published.
   - The EDB study's frozen forecasts (`prospective_frozen.csv`, S8) can be scored each August from 2027 to 2031.
+- **Published 2026-12-07: PLOS reviewer verdicts** (H1 Inconclusive: HR 1.22, 0.97 to 1.52, across 37,199
+  articles, against a 1.5-fold bar; substantive corrections alone 1.50, retractions and EoCs alone 1.01; post hoc,
+  objection in the accepting letter 1.83).
+- **Started 2026-12-06: review-mill open screen** (`trust-review-mill-open-screen`). Plan 786be32e. PLOS, the five
+  F1000-platform venues and eLife; the MDPI arm is out of reach (its CDN returns 403 to this machine). D1-D5 are
+  all before detection and outcome linkage; the synthetic check (D4-D5) fixed a NaN robust SE and Newton failures.
+  F1000 and eLife fetches finish about 12-07 08:00, then `code/run_full.sh`, the exposure SHA-256 freeze, G7
+  validation, outcome linkage and `h1.py`. No flagged-DOI list or reviewer name is ever committed.
 - **Published 2026-12-06: hydro inflow stationarity backtest** (H1 Refuted, fragile: −4.1%, −15.1 to +4.6, against
   a 5% bar; H3 Refuted, fragile; H2 Supported: winter's share of South Island inflow +3.4 points).
 - **Published 2026-12-06: bowel screening and colonoscopy crowd-out** (H1 Inconclusive: −2.1 points, −12.1 to
