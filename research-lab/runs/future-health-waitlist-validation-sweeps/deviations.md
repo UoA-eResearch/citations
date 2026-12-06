@@ -93,3 +93,23 @@ plan.md specifies S8 as flag rates by calendar month across **2016-2019**. The f
 pooled all baseline years (2015-2019, 2022, 2023). Both are now reported: `S8` (all years, first version kept) and
 `S8_2016_2019` (as planned). `analyse.py` was rerun; nothing else in `analysis.json` changed (checked against the
 previous output, which is kept outside the repo).
+
+## D5 (2026-12-07 07:15 NZDT; after the results, before the independent review; wording only, no verdict changes)
+
+G5 was extended to "Key results" and "What this does and does not show" (87 rows), because both earlier reviews in
+this lab found disputed sentences outside the default sections. Every number in the scope section was checked
+against `results/tables/report_numbers.json`, `monthly_national.csv` and plan.md. One sentence changed:
+- "2022-2024 showed no such January-to-June fall" was too strong. The peak-to-June falls were 2.0% (2022), 4.3%
+  (2023) and 1.6% (2024), against 13.5% (2025) and 17.1% (2026). It now reads "in 2022-2024 the same months fell
+  only 1.6% to 4.3%".
+
+Confirmed in the same pass:
+- flagged volume February-June: 827 of an 11,591 fall in 2025, and 629 of 13,741 in 2026;
+- V3 0.84 (0.74 to 0.95) and un-netted 5.18;
+- S9 1.33 (1.04 to 1.69);
+- H3 19 drops (placebo W 0.67);
+- revision survival 63-99%;
+- 14 unmapped specialties (plan.md section 3).
+- "H2's verdict rests on the counts not falling at all" contradicted the verdict block, where West Coast was 2.4
+  log points below trend in December 2025. It now reads "the counts barely moving: no named district fell more than
+  2.4 log points below its local trend".

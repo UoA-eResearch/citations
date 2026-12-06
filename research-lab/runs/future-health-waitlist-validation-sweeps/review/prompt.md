@@ -37,7 +37,8 @@ Exploratory (D3, after the results):
 
 **What to read:**
 - plan.md (committed e4be95e3 before any FSA count was tabulated) and SCOPING.md.
-- deviations.md: D1 precedes the results; D2-D4 follow them.
+- deviations.md: D1 precedes the results; D2-D4 follow them. D5 is a pre-review wording pass: G5 extended to the
+  scope section (87 rows); two sentences corrected (2022-2024 Jan-Jun falls; H2 'not falling at all'). Check it too.
 - report.md, results/plausibility.md, results/attribution_ledger.csv, review/overclaim_check.md.
 - results/tables/: analysis.json, explore_checks.json, report_numbers.json, synthetic_checks.json, coverage.json,
   coverage_build.json, hand_traces.json, rates_by_period.csv, threshold_summary.json, flags_window.csv,

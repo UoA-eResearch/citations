@@ -269,7 +269,8 @@ shaded. Caption: `results/figures/fig4_south_island.txt`.
 - **No visible dent from the South Island project.** It left no visible fall in the named districts' FSA long-waiter
   totals in December 2025 or January 2026.
 - **A fall spread over months and cells.** The national improvement came as falls from a January or February peak to
-  June, in 2025 and in 2026, mostly not as flagged cell-level drops; 2022-2024 showed no such January-to-June fall.
+  June, in 2025 and in 2026, mostly not as flagged cell-level drops; in 2022-2024 the same months fell only
+  1.6% to 4.3%.
 
 **It does not show:**
 - **That validation removed few people.** Validation spread over many months, or removals made as part of routine
@@ -284,7 +285,8 @@ shaded. Caption: `results/figures/fig4_south_island.txt`.
 **Limits stated in advance, and found later.**
 - **The confirmatory detector has almost no power in these data.** This was found after the results; the synthetic
   worlds used to design it had no near-zero early years.
-  - **Why the verdicts still stand.** H2's verdict rests on the counts not falling at all. H1b's verdict is backed
+  - **Why the verdicts still stand.** H2's verdict rests on the counts barely moving: no named district fell
+    more than 2.4 log points below its local trend. H1b's verdict is backed
     by the post-result 15% rule, whose ratio is 0.84 (0.74 to 0.95).
   - **What remains uncertain.** H1a's netted share depends on the netting, which turns any non-excess of abrupt drops
     into zero. The un-netted share under the 15% rule (5.18) shows that ordinary month-to-month churn dwarfs the net
