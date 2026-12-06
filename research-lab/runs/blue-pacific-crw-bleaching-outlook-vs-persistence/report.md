@@ -238,11 +238,12 @@ handful of independent seasons each.
   - A recalibration table built from the 2011-2019 outlooks brings the outlook level with the baseline (E1,
     exploratory).
   - Even with both perfectly recalibrated in-sample, the baseline keeps a small edge (E2).
-- **It does not show** that the outlook is useless. It beat climatology (+0.24), it rarely missed an event, and it
-  scored well when El Niño was under way and in the 2023-25 event. Those subsets are small and were not the
+- **It does not show** that the outlook is useless. Its point estimate beat climatology (+0.24, interval −0.11 to 0.49), it rarely missed an
+  event, and its point estimates were positive when El Niño was under way (+0.46, 49 issues) and in the 2023-25 event
+  (+0.15). Those subsets are small and were not the
   preregistered test.
-- **It does not show** anything about bleaching itself. The truth is satellite heat stress, from the same family of
-  sea-surface temperature data that starts the outlook (Skirving et al. 2020).
+- **It does not show** anything about bleaching itself. The truth is satellite heat stress from Coral Reef Watch's 5 km product suite, built on the
+  CoralTemp sea-surface temperature dataset (Skirving et al. 2020, doi:10.3390/rs12233856), not observed bleaching.
 - **It does not show** that the baseline would have done as well operationally. It is fitted on the current version
   of the station series, which may have been revised since the outlooks were issued (G1). Any such revision favours
   the baseline.
@@ -258,7 +259,7 @@ handful of independent seasons each.
 - **One period.** 2019-2026 includes a strong La Niña run (221 of 380 issues) and the 2023-25 global event. Results
   may not carry over to other periods.
 - **Missing days.** Pairs touching station gaps are left out (683 for gaps in the window, 228 for missing features).
-  The gaps are outages, not related to heat stress.
+  The gaps look like station outages; whether they relate to heat stress was not checked.
 - **Baseline training.** The baseline learned from 1985 onward and underforecast in a warmer period. A baseline
   trained on recent years only might have scored better. That was not tested, and it would favour the baseline
   further.

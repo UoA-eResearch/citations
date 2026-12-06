@@ -31,7 +31,8 @@ a persistence-plus-ENSO statistical baseline at Pacific island reefs?
 
 **What to read:**
 - SCOPING.md; plan.md (committed 6880f3b3 before any primary-sample download; check in git).
-- deviations.md. D1-D4 are claimed to come before any primary result; D5 is post-result. Check the commit order:
+- deviations.md. D1-D4 are claimed to come before any primary result; D5 is post-result. D6 is a pre-review wording
+  pass (G5 extended to 87 rows; two sentences corrected; Skirving 2020 added to the ledger as A15). Check it too. Check the commit order:
   plan 6880f3b3 → code and D1-D3 9da34280 → D4 and frozen code e772c56a → expected ranges af1c8933 → primary
   results 2e770766. Check that `code/` at 2e770766 equals e772c56a, and check `results/tables/primary/*` mtimes
   against e772c56a.

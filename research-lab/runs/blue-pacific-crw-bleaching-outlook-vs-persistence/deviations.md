@@ -110,3 +110,31 @@ nothing in the primary analysis.
      have issued; it is reported as a point estimate.
 
    Neither changes H1, which stays decided by the preregistered comparison.
+
+## D6 — Pre-review wording pass (2026-12-07 07:22 NZDT; after the results, before the independent review; no verdict changes)
+
+G5 was extended to "Results", "What this does and does not show" and "Limits" (87 rows), because both earlier
+reviews in this lab found disputed sentences outside the default sections. Every number in the scope and limits
+sections was checked against `results/tables/primary/summary.json`, `exploratory.json`, `coverage.json` and
+`synthetic_check.json`. Two sentences changed:
+1. "It beat climatology (+0.24) ... and it scored well when El Niño was under way and in the 2023-25 event" now gives
+   the interval, which crosses zero (−0.11 to 0.49). The subset figures are now called point estimates: El Niño
+   +0.46 on 49 issues, and 2023-25 +0.15, interval −0.37 to 0.48.
+2. "The gaps are outages, not related to heat stress" was not checked. It now reads "look like station outages;
+   whether they relate to heat stress was not checked".
+
+Confirmed in the same pass:
+- 0.5-0.9 bins verify at 0.283-0.670, and 0.9 at 0.67;
+- reliability 0.0257 against 0.0117, so 0.014 of the 0.020 Brier gap;
+- AUC 0.901 and 0.914;
+- E1 +0.03 and E2 −0.07;
+- S10 −0.08 to −0.31;
+- 81-87% coverage at block 52;
+- La Niña 221 of 380;
+- 683 and 228 pairs dropped;
+- the baseline underforecasts in every bin.
+3. **G6 gap found (2026-12-07 07:23).** The report cited Skirving et al. 2020 for "the same family of sea-surface temperature data
+   that starts the outlook", but the work was in neither the ledger nor the references. It is resolved:
+   doi:10.3390/rs12233856, OpenAlex W3107846761. Its abstract supports only the truth half: CRW's v3.1 heat-stress
+   suite is built on CoralTemp. The outlook files state that they are built from CFSv2-predicted SST. The sentence
+   now claims only the truth half, and ledger row A15 is added.
