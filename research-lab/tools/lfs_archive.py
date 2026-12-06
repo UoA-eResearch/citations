@@ -173,6 +173,8 @@ def main():
     one_off("energy-movement-rooftop-solar-equity-cost-shift", [r / "sa2", r / "pvgis"], "inputs_20261206")
     m = ROOT / "ancestral-maori-placename-orthography-propagation" / "data" / "archive"   # code/archive_prep.py
     one_off("ancestral-maori-placename-orthography-propagation", [m], "inputs_20261206")
+    w = ROOT / "future-health-waitlist-validation-sweeps" / "data" / "raw"   # Health NZ replaces the rolling extract
+    one_off("future-health-waitlist-validation-sweeps", [w], "inputs_20261206")
 
 
 if __name__ == "__main__":
