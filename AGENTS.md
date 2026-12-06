@@ -254,6 +254,7 @@ Notes on the collectors:
   | `blue-pacific-crw-bleaching-outlook-vs-persistence` | after XRD (inputs re-downloadable; can wait for a new machine) | |
   | `ancestral-maori-placename-orthography-propagation` | after CRW (inputs in LFS; new machine) | |
   | `energy-movement-rooftop-solar-equity-cost-shift` | after place-name (inputs in LFS; new machine) | |
+  | `blue-pacific-icu-outlook-proper-score-verification` | after solar (frozen table committed; bulletins and rainfall data re-downloadable) | |
 
   - Publish each study after its confirmation.
   - All must be published before the VM ends on 2026-12-09, because their data (`runs/*/data`) live only on the
@@ -261,6 +262,12 @@ Notes on the collectors:
     so a reviewer on a new machine can finish it.
   - The device study adds H4 (scored after 2028-05-01) to section 6 when published.
   - The EDB study's frozen forecasts (`prospective_frozen.csv`, S8) can be scored each August from 2027 to 2031.
+- **Drafted 2026-12-07 and queued: Island Climate Update outlooks** (`blue-pacific-icu-outlook-proper-score-verification`).
+  H1 Refuted: the outlooks beat an ENSO-only baseline by ΔRPSS 0.083 (0.045 to 0.121) over 5,245 island-group
+  forecasts, 2001-2022, against a 0.02 bar; not robust to expanding-window terciles (S7: 0.046, 0.0197 to 0.071).
+  H2 Inconclusive, H3 Supported (RPSS 0.120). D5 (post-result): the bulletins' model-averaging wording starts at
+  issue 95, not 107 as the plan assumed. At publication, correct the lead's `lit_against` ("since about 2013") and
+  `lit_for` (Barnston 2010 reliability is the other way round; ledger A14, A18).
 - **Published 2026-12-07: PLOS reviewer verdicts** (H1 Inconclusive: HR 1.22, 0.97 to 1.52, across 37,199
   articles, against a 1.5-fold bar; substantive corrections alone 1.50, retractions and EoCs alone 1.01; post hoc,
   objection in the accepting letter 1.83).

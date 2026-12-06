@@ -1,0 +1,68 @@
+{
+ "gpcp": {
+  "issues_before_95": {
+   "n_rows": 1563,
+   "n_issues": 80,
+   "delta_rpss": 0.0224284130915696,
+   "rpss_icu": 0.04153700195305143,
+   "rpss_enso": 0.019108588861482367,
+   "delta_ci": [
+    -0.027572243225729424,
+    0.06933700126797035
+   ]
+  },
+  "issues_95_to_106": {
+   "n_rows": 240,
+   "n_issues": 12,
+   "delta_rpss": 0.07934425565119674,
+   "rpss_icu": 0.1393380155834245,
+   "rpss_enso": 0.059993759932227775,
+   "delta_ci": null,
+   "note": "fewer than 24 issues: no interval"
+  },
+  "issues_from_95": {
+   "n_rows": 3682,
+   "n_issues": 151,
+   "delta_rpss": 0.10774965699627617,
+   "rpss_icu": 0.15154399300028343,
+   "rpss_enso": 0.04379433600400695,
+   "delta_ci": [
+    0.06330178824899153,
+    0.15183069132086147
+   ]
+  }
+ },
+ "cmap": {
+  "issues_before_95": {
+   "n_rows": 1563,
+   "n_issues": 80,
+   "delta_rpss": 0.02807240812651802,
+   "rpss_icu": 0.04649243251893209,
+   "rpss_enso": 0.018420024392414414,
+   "delta_ci": [
+    -0.028828529370567162,
+    0.07698737221888205
+   ]
+  },
+  "issues_95_to_106": {
+   "n_rows": 240,
+   "n_issues": 12,
+   "delta_rpss": 0.15090555450254795,
+   "rpss_icu": 0.1203213345653652,
+   "rpss_enso": -0.030584219937182633,
+   "delta_ci": null,
+   "note": "fewer than 24 issues: no interval"
+  },
+  "issues_from_95": {
+   "n_rows": 3682,
+   "n_issues": 151,
+   "delta_rpss": 0.11176067011216777,
+   "rpss_icu": 0.15893132285519362,
+   "rpss_enso": 0.04717065274302612,
+   "delta_ci": [
+    0.06759740024292364,
+    0.15083170621541728
+   ]
+  }
+ }
+}

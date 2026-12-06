@@ -121,3 +121,24 @@ abort threshold of 2%. I recomputed the matches from its file and got the same r
 
 **Freeze.** `data/outlooks_final.csv` is frozen; its SHA-256 is in plan section 9, and a copy is in
 `results/tables/`. Truth (GPCP, CMAP) is downloaded only after this commit.
+
+## D5 (2026-12-07 11:29 NZDT, after the results): the issue-107 era split rests on a wrong premise
+
+**What.** Plan section 3 (S3) splits the record at issue 107 (August 2009), described as "the first issue stating
+that the probabilities are derived from the average of several global climate models", with "earlier PDFs" saying
+"interpretation of several global climate models". While checking that sentence for the report, I searched the
+archived files of issues 80-112 for both phrases (a regex match only; nothing else was read or displayed). The result:
+- The PDF bulletins say "averages of several global climate models" from **issue 95 (August 2008)**; issues 80-85
+  say "interpretation".
+- The HTML outlook pages of issues 86-106 keep the "interpretation" wording, and the scoring used those pages for
+  issues up to 106. That is where the 107 boundary came from.
+- So the wording changed in August 2008, not August 2009. Whether the method changed then, or only the wording,
+  the bulletins do not say.
+
+**What changes.**
+- The preregistered S3 split at 107 is kept and reported as planned, but the report no longer calls 107 the
+  start of model averaging.
+- An exploratory split at issue 95 is added (`code/explore_split95.py`, `results/tables/explore_split95.json`),
+  labelled post-result. GPCP: before 95, ΔRPSS 0.022 (−0.028 to 0.069), 80 issues; from 95, 0.108 (0.063 to
+  0.152), 151 issues. Issues 95-106 alone (12 issues) are too few for an interval.
+- No verdict changes: S3 is secondary, and H1 is pooled over all issues.
