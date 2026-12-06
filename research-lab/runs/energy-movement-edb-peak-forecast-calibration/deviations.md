@@ -52,3 +52,24 @@
 - **E6. Firm-capacity drop split.** 1,742 zero (single-transformer, "N" security substations) and 90 missing.
 - **E7. The same target year forecast by successive vintages (2024, 2025, 2026).** Added after E4 was seen, to tell
   a shared target-year shock from a change between plan vintages.
+
+## D4 (2026-12-07 07:13 NZDT; after the results, before the independent review; wording only, no verdict changes)
+
+G5 was extended to "Key results" and "What this does and does not show", because both earlier reviews in this lab
+found disputed sentences outside the default sections. Every number in those sections was checked against
+`results/tables/report_numbers.json`, `coverage_build.json`, `edb_centroids.json` and `data/network_pairs.csv`.
+Two sentences changed:
+1. **S2.** "The bias appears by two years ahead" understated it. One year ahead it is already 1.4% (0.6 to 2.3), and
+   by two years ahead it is 2.7%. Reworded.
+2. **Excluded substations.** "About 29% of matched pairs were single-transformer sites with no firm capacity +5" is
+   now exact: 1,832 of 6,317, with a zero (1,742) or missing (90) firm capacity +5. A zero usually marks a
+   single-transformer site.
+
+Confirmed in the same pass:
+- Buller's realised peaks (9.7 to 11.5 MW for 2013-2025, 7.66 MW for 2026), and that it enters H1 once (plan 2021);
+- 27 of 29 distributors have a weather centroid;
+- the S4 extremes, the E2, E3, E4 and E7 figures, and the S9 magnitudes.
+3. **H3 scope heading.** "The H3 gap is mostly mechanical, or at least cannot be told apart from mechanics"
+   claimed more than the study measured. The verdict block says the size of the mechanical part was not estimated,
+   and below 100% utilisation the gap is still 4.7 points (1.7 to 8.0). It now reads "The H3 gap cannot be told
+   apart from mechanics". Also "exactly this pattern" became "this kind of pattern".

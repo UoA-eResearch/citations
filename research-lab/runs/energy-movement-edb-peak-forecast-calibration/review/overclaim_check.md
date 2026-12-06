@@ -47,3 +47,56 @@ Fill in every row: backing = the table/figure and number that supports the sente
 | 41 | plain terms | Plans written a year or two earlier had overshot the same peaks by 1-3%. | E7: 2020-2021 plans 0.9-3.1% | Exploratory-labelled |  |
 | 42 | plain terms | We have locked in today's forecasts so the next five years can test this. | S8 seal | Supported |  |
 | 43 | plain terms | This does not show that the companies forecast badly on purpose: the rules don't say whether a forecast should be a best guess or a cautious planning figure. | [A8] | Supported |  |
+| 44 | Key results | **Table 1. | Table 1 caption | Supported |  |
+| 45 | Key results | Confirmatory results (plans of 2013-2021, five years ahead).** | Table 1 caption; plan | Supported |  |
+| 46 | Key results | **Magnitude beside pattern (S9).** | heading | Supported |  |
+| 47 | Key results | **Network.** The typical miss in either direction is 5.2% (median absolute log ratio), and 30% of pairs miss by more than 10%. | report_numbers.json H1 mabs 5.2, off10 30 | Supported |  |
+| 48 | Key results | **Substations.** The typical miss is 12.2%, and 56% of pairs miss by more than 10%. | report_numbers.json H2 mabs 12.2, off10 56 | Supported |  |
+| 49 | Key results | So a single substation forecast is a rough guide at best. | H2 off10 56%, mabs 12.2% | Supported |  |
+| 50 | Key results | The bias in the medians is small next to the scatter around them. | H1 median 2.6 vs mabs 5.2; H2 6.2 vs 12.2 | Supported |  |
+| 51 | Key results | **Table 2. | Table 2 caption | Supported |  |
+| 52 | Key results | Secondary analyses (preregistered).** Notes on the secondaries: | plan section 2 secondaries | Supported |  |
+| 53 | Key results | **S2 (horizon).** The bias is already present one year ahead (1.4%), reaches about its five-year size by two years ahead (2.7%) and grows little after that (Figure 1). | report_numbers.json S2 h1 1.4 (0.6-2.3), h2 2.7, h3 2.4, h4 2.0, h5 2.6 (D4) | Supported |  |
+| 54 | Key results | **S3 (plan year).** At five years ahead, the median by plan year ranges from −1.1% (2017) to 3.6% (2019); 8 of the 9 plan years are positive. | report_numbers.json S3_vint 2017 -1.1, 2019 3.6; 8 of 9 > 0 | Supported |  |
+| 55 | Key results | **S4 (distributors).** | heading | Supported |  |
+| 56 | Key results | 20 distributors over-forecast on median and 9 under-forecast (sign test p = 0.06; Figure 2). | report_numbers.json S4 over 20, under 9, p 0.06 | Supported |  |
+| 57 | Key results | The largest medians run from Counties Energy (+15.9%) to Scanpower (−14.6%). | report_numbers.json S4 hi Counties log 0.1476 -> +15.9%, lo Scanpower -0.1582 -> -14.6% | Supported |  |
+| 58 | Key results | Each rests on at most nine pairs. | 9 plan years 2013-2021, one H1 pair per distributor per plan | Supported |  |
+| 59 | Key results | **S5 (weather).** Colder winters did not detectably lower the ratio: 0.6 log points per 100 heating degree days, interval −1.0 to 4.7. | report_numbers.json S5 slope 0.6 (-1.0 to 4.7) | Supported |  |
+| 60 | Key results | The adjustment leaves the bias where it was. | report_numbers.json S5 intercept 2.9 vs H1 2.6 | Supported |  |
+| 61 | Key results | **S6 (capacity).** The definition of utilisation +5 does not say whether its denominator is current or future firm capacity [A6]. | A6 | Supported |  |
+| 62 | Key results | Where the two are equal, the result barely moves. | report_numbers.json S6 5.6 vs H2 6.2 | Supported |  |
+| 63 | Key results | **Exploratory checks (D3, after the results; no verdict depends on them).** | D3, labelled in the sentence | Exploratory-labelled |  |
+| 64 | Key results | **E3, the H3 gap and forecast utilisation (Figure 3).** | heading; D3 | Exploratory-labelled |  |
+| 65 | Key results | The over-forecast rises steadily with the forecast's own utilisation: −0.6% where the forecast was under half of firm capacity, 12.8% where it was over 120%. | report_numbers.json E3 bands -0.6, 3.5, 7.1, 7.7, 9.2, 12.8 (monotone) | Exploratory-labelled |  |
+| 66 | Key results | Within substations forecast at or above 100% of firm capacity, flagged and unflagged substations differ by only 2.1 points (−3.6 to 9.2). | report_numbers.json E3_ge1 2.1 (-3.6 to 9.2) | Exploratory-labelled |  |
+| 67 | Key results | Below 100%, they differ by 4.7 points (1.7 to 8.0). | report_numbers.json E3_lt1 4.7 (1.7 to 8.0) | Exploratory-labelled |  |
+| 68 | Key results | **E2, H3 where load transfers are less likely.** | heading; D3 | Exploratory-labelled |  |
+| 69 | Key results | Where firm capacity stayed the same, the gap is 4.7 points (1.5 to 7.4). | report_numbers.json E2_S6 4.7 (1.5 to 7.4) | Exploratory-labelled |  |
+| 70 | Key results | In distributor windows with no new substation, it is 3.4 points (−2.0 to 6.9), from only 191 flagged pairs. | report_numbers.json E2_S7 3.4 (-2.0 to 6.9), n_con 191 | Exploratory-labelled |  |
+| 71 | Key results | **E4 and E7, recent plans (Figures 1 and 4).** | heading; D3 | Exploratory-labelled |  |
+| 72 | Key results | **Table 3. | Table 3 caption | Exploratory-labelled |  |
+| 73 | Key results | Network over-forecast by plan era (E4).** Holding the target year fixed (E7) rules out a single cold or warm year as the explanation: | report_numbers.json E7: same target year, forecasts 0.9 vs 7.0-9.4 (2025), 3.1 vs 8.1-10.0 (2026) | Exploratory-labelled |  |
+| 74 | What this does and does not show | **Over-forecast is not the same as error.** | heading; A8 | Supported |  |
+| 75 | What this does and does not show | Directors certify that the forecasts rest on "objective and reasonable assumptions" [A8]. | A8 | Supported |  |
+| 76 | What this does and does not show | Plans must say how far uncertain large projects are built into the forecasts [A7]. | A7 | Supported |  |
+| 77 | What this does and does not show | The determination does not say whether a forecast is an expected value or a prudent planning figure [A8]. | A8 | Supported |  |
+| 78 | What this does and does not show | A planner who deliberately plans for a cold winter or a large new connection would produce this kind of pattern, so the excess may be by design. | A7, A8; hedged 'may' | Supported |  |
+| 79 | What this does and does not show | **The H3 gap cannot be told apart from mechanics.** | verdict H3 caution; E3 (D4 item 3) | Supported |  |
+| 80 | What this does and does not show | Substations are flagged largely because their forecast exceeds firm capacity. | explore_checks E3 share_constrained 0.05-0.07 below 0.9, 0.48-0.55 at or above 1.0 | Supported |  |
+| 81 | What this does and does not show | Any forecast that came out high by chance is more likely to be flagged and then to fall back (Figure 3). | regression to the mean; E3 Figure 3 | Supported |  |
+| 82 | What this does and does not show | A flagged substation is also where a distributor is most likely to shift load to a neighbour or a new site. | hedged reasoning; no transfer data | Supported |  |
+| 83 | What this does and does not show | Either way the realised peak falls without the forecast having been wrong about local demand. | follows from rows 81-82 | Supported |  |
+| 84 | What this does and does not show | The gap narrows where those routes are less likely (E2, E3). | report_numbers.json E2 4.7 and 3.4, E3_lt1 4.7, vs H3 5.2 | Exploratory-labelled |  |
+| 85 | What this does and does not show | The study cannot separate selection, intervention and deliberate inflation. | no data on transfers or intent | Supported |  |
+| 86 | What this does and does not show | **The recent-plan overshoot is descriptive.** | heading; D3 | Exploratory-labelled |  |
+| 87 | What this does and does not show | It rests on target years 2023-2026 and on few pairs at three and four years ahead. | report_numbers.json E4 n new: 58 at 3 yr, 29 at 4 yr; realised to 2026 | Exploratory-labelled |  |
+| 88 | What this does and does not show | Its cause is not identified: electrification assumptions, delayed large connections or an economic slowdown that plans of 2022-2024 did not foresee would all fit. | hedged list; not tested | Supported |  |
+| 89 | What this does and does not show | The frozen forecasts (S8) let the next five years test it. | prospective_seal.json sha256 dcf43ff4, 3,096 rows | Supported |  |
+| 90 | What this does and does not show | **The substation results describe substations with firm capacity.** About 29% of matched pairs (1,832 of 6,317) had a firm capacity +5 of zero (1,742) or missing (90); a zero usually marks a single-transformer site. | coverage_build H2 drops: firm capacity +5 = 0 or missing 1,832 of 6,317; E6 zero 1,742, missing 90 | Supported |  |
+| 91 | What this does and does not show | They were excluded, because the implied forecast is undefined there. | plan H2 definition (utilisation x firm capacity) | Supported |  |
+| 92 | What this does and does not show | **Realised values are the distributors' own disclosures, which this study cannot audit.** | heading | Supported |  |
+| 93 | What this does and does not show | One value looks odd: Buller Electricity reports 7.66 MW for 2026, against 9.7-11.5 MW in every earlier year. | network_pairs.csv Buller realised 2013-2025 9.705-11.5, 2026 7.66 | Supported |  |
+| 94 | What this does and does not show | It enters H1 once and cannot move a median of 256 pairs by more than one rank. | one H1 pair (plan 2021, target 2026) | Supported |  |
+| 95 | What this does and does not show | **Two distributors have no weather centroid,** so S5 covers 27 of 29. | A9; edb_centroids.json 27 distributors; S5 n 238 | Supported |  |
+| 96 | What this does and does not show | Scanpower has no usable substation pairs. | report_numbers.json H2 edbs 28; A9 | Supported |  |

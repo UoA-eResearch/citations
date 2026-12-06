@@ -36,7 +36,9 @@ Exploratory (D3, after results):
 
 **What to read:**
 - plan.md, committed as 643e4e2c before any demand value was read, and SCOPING.md.
-- deviations.md: D1 precedes the results; D2.1 precedes them; D2.2-D2.4 and D3 follow them.
+- deviations.md: D1 precedes the results; D2.1 precedes them; D2.2-D2.4 and D3 follow them. D4 is a pre-review wording
+  pass: G5 extended to Key results and the scope section (96 rows); S2, the excluded-substation count and the H3
+  scope heading were corrected. Check that pass too.
 - report.md, results/plausibility.md, results/attribution_ledger.csv, review/overclaim_check.md.
 - results/tables/: analysis.json, explore_checks.json, report_numbers.json, coverage.json, coverage_build.json,
   hand_traces.json, synthetic_checks.json, fuzzy_matches.csv, edb_centroids.json, prospective_frozen.csv,

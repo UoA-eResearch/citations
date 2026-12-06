@@ -140,7 +140,8 @@ them.
 | S7 H2 without distributor windows that gained a new substation | 5.7% | 3.8% to 8.1% | 1,047 |
 
 Notes on the secondaries:
-- **S2 (horizon).** The bias appears by two years ahead and grows little after that (Figure 1).
+- **S2 (horizon).** The bias is already present one year ahead (1.4%), reaches about its five-year size by two
+  years ahead (2.7%) and grows little after that (Figure 1).
 - **S3 (plan year).** At five years ahead, the median by plan year ranges from −1.1% (2017) to 3.6% (2019); 8 of the
   9 plan years are positive.
 - **S4 (distributors).**
@@ -186,9 +187,10 @@ Holding the target year fixed (E7) rules out a single cold or warm year as the e
   - Directors certify that the forecasts rest on "objective and reasonable assumptions" [A8].
   - Plans must say how far uncertain large projects are built into the forecasts [A7].
   - The determination does not say whether a forecast is an expected value or a prudent planning figure [A8].
-  - A planner who deliberately plans for a cold winter or a large new connection would produce exactly this pattern,
+  - A planner who deliberately plans for a cold winter or a large new connection would produce this kind of
+    pattern,
     so the excess may be by design.
-- **The H3 gap is mostly mechanical, or at least cannot be told apart from mechanics.**
+- **The H3 gap cannot be told apart from mechanics.**
   - Substations are flagged largely because their forecast exceeds firm capacity. Any forecast that came out high by
     chance is more likely to be flagged and then to fall back (Figure 3).
   - A flagged substation is also where a distributor is most likely to shift load to a neighbour or a new site. Either
@@ -200,8 +202,9 @@ Holding the target year fixed (E7) rules out a single cold or warm year as the e
   - Its cause is not identified: electrification assumptions, delayed large connections or an economic slowdown that
     plans of 2022-2024 did not foresee would all fit.
   - The frozen forecasts (S8) let the next five years test it.
-- **The substation results describe substations with firm capacity.** About 29% of matched pairs were single-
-  transformer sites with no firm capacity +5. They were excluded, because the implied forecast is undefined there.
+- **The substation results describe substations with firm capacity.** About 29% of matched pairs (1,832 of 6,317) had a firm
+  capacity +5 of zero (1,742) or missing (90); a zero usually marks a single-transformer site. They were excluded,
+  because the implied forecast is undefined there.
 - **Realised values are the distributors' own disclosures, which this study cannot audit.**
   - One value looks odd: Buller Electricity reports 7.66 MW for 2026, against 9.7-11.5 MW in every earlier year.
   - It enters H1 once and cannot move a median of 256 pairs by more than one rank.
