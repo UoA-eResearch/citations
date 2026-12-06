@@ -1,0 +1,1 @@
+Figure 2. H3: Top-5 accuracy of arm A minus each leave-one-factor-out arm on RRUFF-325, in percentage points. Dark bars: 95% paired-bootstrap intervals; pale bars: 99.5% (Bonferroni over ten factors). A factor 'matters' if the difference is at least 3 points and the interval's lower bound is above 0. Source: results/tables/eval.json.
