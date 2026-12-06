@@ -67,10 +67,10 @@ def cox(df, exp, t, e, covariates=True):
     base = dict(n=int(len(df)), events=int(ev.sum()), events_exposed=int(df.loc[df[exp] == 1, e].sum()),
                 exposed=int(df[exp].sum()), dropped_covariates=drop, robust_clusters=int(groups.max() + 1))
     try:
-        r = m.fit(method="newton", maxiter=100)
-        se_naive = float(r.bse[0])
-        se = robust_se(m, r.params, groups)
-        b = float(r.params[0])
+        params = fit_params(m)
+        se_naive = float(math.sqrt(np.linalg.inv(-m.hessian(params))[0, 0]))
+        se = robust_se(m, params, groups)
+        b = float(params[0])
         if not (np.isfinite(b) and np.isfinite(se) and se > 0):
             raise np.linalg.LinAlgError("non-finite estimate")
     except np.linalg.LinAlgError as err:
@@ -79,6 +79,29 @@ def cox(df, exp, t, e, covariates=True):
                     se_model=float("nan"), p=float("nan"), fit_failed=repr(err), **base)
     return dict(HR=math.exp(b), lo=math.exp(b - Z * se), hi=math.exp(b + Z * se), log_hr=b, se=se,
                 se_model=se_naive, p=float(2 * stats.norm.sf(abs(b / se))), **base)
+
+
+def fit_params(m):
+    """Maximise the partial likelihood: BFGS, then a Newton polish from the BFGS solution (D5).
+
+    Plain Newton-Raphson from zero failed with a singular Hessian in 42.5% of synthetic cohorts with a true HR of 8
+    (code/synthetic_h1.py). The solution is accepted only if the largest absolute score is below 1e-4.
+    """
+    import warnings
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore")
+        r = m.fit(method="bfgs", maxiter=2000, disp=False)
+        params = np.asarray(r.params, float)
+        try:
+            r2 = m.fit(method="newton", maxiter=50, start_params=params, disp=False)
+            if np.all(np.isfinite(r2.params)) and m.loglike(r2.params) >= m.loglike(params) - 1e-9:
+                params = np.asarray(r2.params, float)
+        except np.linalg.LinAlgError:
+            pass
+    sc = np.max(np.abs(m.score(params)))
+    if not np.isfinite(sc) or sc > 1e-4:
+        raise np.linalg.LinAlgError(f"not converged (max |score| {sc:.2g})")
+    return params
 
 
 def robust_se(model, params, groups):

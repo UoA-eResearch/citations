@@ -1,0 +1,52 @@
+{
+ "1.0": {
+  "mean_cox_log_hr": -6.333860125420818,
+  "median_cox_log_hr": -0.337447218738668,
+  "true_log_hr": 0.0,
+  "cox_fit_failed": 0.025,
+  "cox_coverage": 0.7846153846153846,
+  "exact_coverage": 0.99,
+  "rule_coverage": 0.99,
+  "mean_events": 156.475,
+  "mean_exposed_events": 1.475,
+  "exact_rule_used": 0.99,
+  "verdicts": {
+   "Inconclusive": 121,
+   "Refuted": 77,
+   "Supported": 2
+  }
+ },
+ "3.0": {
+  "mean_cox_log_hr": 0.7777114827434094,
+  "median_cox_log_hr": 1.0401201627327084,
+  "true_log_hr": 1.0986122886681098,
+  "cox_fit_failed": 0.005,
+  "cox_coverage": 0.9547738693467337,
+  "exact_coverage": 0.94,
+  "rule_coverage": 0.94,
+  "mean_events": 160.995,
+  "mean_exposed_events": 4.69,
+  "exact_rule_used": 0.5,
+  "verdicts": {
+   "Inconclusive": 107,
+   "Supported": 89,
+   "Refuted": 4
+  }
+ },
+ "8.0": {
+  "mean_cox_log_hr": 1.7421163832003164,
+  "median_cox_log_hr": 1.8059623027616867,
+  "true_log_hr": 2.0794415416798357,
+  "cox_fit_failed": 0.425,
+  "cox_coverage": 0.9478260869565217,
+  "exact_coverage": 0.92,
+  "rule_coverage": 0.54,
+  "mean_events": 166.055,
+  "mean_exposed_events": 11.865,
+  "exact_rule_used": 0.025,
+  "verdicts": {
+   "Supported": 112,
+   "Inconclusive": 88
+  }
+ }
+}

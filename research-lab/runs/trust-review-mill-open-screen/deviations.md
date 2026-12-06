@@ -87,3 +87,24 @@ Each entry gives an NZ timestamp (from `date`) and whether it came before or aft
 - **Failed fits.** With no exposed events the Hessian is singular and the fit raised an error. `cox()` now reports
   a failed fit (NaN), and the preregistered low-event rule decides. Fits use Newton-Raphson (at most 100
   iterations).
+
+## D5. Cox optimiser (2026-12-07 00:34, before any outcome linkage)
+
+- **What the first full synthetic run showed** (`results/tables/synthetic_h1_v1.json`; 200 cohorts per true HR,
+  shaped like the PLOS cohort):
+  - true HR 1: the low-event rule decided in 99% of cohorts; false "Supported" in 1%;
+  - true HR 3: false "Refuted" in 2%;
+  - true HR 8: plain Newton-Raphson from zero failed with a singular Hessian in 42.5% of cohorts, which then fell
+    through to "Inconclusive".
+- **Change.** `h1.fit_params` maximises by BFGS, then polishes with Newton from the BFGS solution. It accepts the
+  result only if the largest absolute score is below 1e-4. On the failing cohorts BFGS and L-BFGS agree to 3
+  decimals.
+- **Re-run (00:52).** The synthetic check was re-run on the fixed code (`synthetic_h1.json`; the report gives both
+  runs). No fit failed when there were exposed events. Verdicts by true HR:
+  - HR 1: "Supported" 0.5%, "Refuted" 33.5%, "Inconclusive" 66%;
+  - HR 3: "Supported" 42%, "Refuted" 2.5%;
+  - HR 8: "Supported" 98%.
+
+  Interval coverage of the decision estimate was 0.99, 0.945 and 0.905 at HR 1, 3 and 8. The shortfall at HR 8
+  is consistent with the simulated shared frailty within components. At this cohort's expected size, a true HR of
+  3 is about as likely to come out Inconclusive as Supported: the plan's power caveat, now quantified.
