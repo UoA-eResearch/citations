@@ -1,0 +1,50 @@
+# Deviations: review-mill open screen
+
+Each entry gives an NZ timestamp (from `date`) and whether it came before or after the results it could affect.
+
+## D1. Implementation details of extraction and cleaning (2026-12-07 00:09, before any full-corpus detection, before any outcome linkage)
+
+- **PLOS segmentation, generalised.** Plan section 1 described the PLOS ONE layout: free text under "Comments to the
+  Author", up to the next `**********`. Other PLOS journals (NTDs, Pathogens, Computational Biology) put the
+  questionnaire in several sections, each with its own `Reviewer #n:` answers. The segmenter therefore:
+  - starts at the first of "Reviewer's Responses to Questions", "Reviewers' comments:" or "Comments to the
+    Author(s)", and stops at the identity question;
+  - takes each `Reviewer #n:` segment up to the next label or the next `*****` separator, whichever comes first;
+  - drops one-word questionnaire answers (Yes, No, Partly, N/A, I Don't Know, No Response);
+  - joins each reviewer's remaining segments in order.
+
+  This was found on the 2% pilot (plan section 6).
+- **Author responses excluded by title** as well as by article type ("Author response to Decision Letter n"), so that
+  an author's reply quoting the reviewers is never read as a report. The pilot counts did not change: article type
+  already excluded them.
+- **The "lines beginning with >" rule has nothing to act on.** Extraction collapses whitespace, so line structure is
+  lost. The quoted-passage rule (8 or more words in double quotation marks) still applies.
+- **F1000 reports deduplicated by report id.** A version's XML repeats the reports on all earlier versions.
+- **Covariates parsed by this run.** Corresponding-author country and top-level subjects are parsed with the same
+  rules as the PLOS study's `parse_exposure.py`.
+- **Signed names hashed.** They are hashed (blake2b, 8 bytes) in `clean.py` before S5 uses them; raw names stay in
+  `data/`.
+- **Code environment.** The run's `venv` was built with uv from `code/requirements.txt` (the PLOS run's pins).
+
+## D2. Publisher-template list frozen from the pilot (2026-12-07 00:09, before any full-corpus detection, before any outcome linkage)
+
+- **What the pilot found.** On the 2% pilot, before any template removal, 589 pairs reached containment 0.50, and
+  almost all of them shared PLOS NTDs section prompts ("Summary and General Comments: Use this section to..."). The
+  pilot's flagged pairs were read only to find publisher-authored text, as plan section 6 allows.
+- **The frozen list.** `code/boilerplate.txt` (45 passages; SHA-256 prefix
+  ee9677558fe666ff) holds only publisher-authored text:
+  - PLOS questionnaire, instruction and data-policy text;
+  - the PACE figure-tool notice;
+  - PLOS ONE's publication criteria;
+  - the NTDs-style section prompts;
+  - the "(No Response)" placeholder.
+
+  Reviewer-written phrases, however generic ("all comments have been addressed"), are not on it. The passages are
+  removed from the normalised text.
+- **F1000 questionnaire stripped by structure.** It differs by article type. Extraction removes the trailing run of
+  (paragraph containing "?", answer of at most 12 words) pairs that ends each report before "Reviewer Expertise".
+- **Pilot after D1-D2.** 3,387 reports of at least 100 words; 1 pair at containment 0.30 or above, and it shares
+  authors (excluded by rule); none flagged at 0.50. Few duplicates are expected in a 2% sample, because both members
+  of a pair must fall in it.
+- **Recall on the pilot corpus** (cap 500): 1.00 for 1,997 planted pairs with containment 0.50 or above. The plan's
+  check is repeated on the full corpus before linkage.

@@ -1,0 +1,27 @@
+{
+ "reports": 3387,
+ "articles": 1329,
+ "cap": 500,
+ "unique_shingles": 1290988,
+ "shingles_2_to_cap": 83205,
+ "verified_pairs_c030": 1,
+ "pairs_author_shared": 1,
+ "flagged_reports": {
+  "0.4": {
+   "elife": 0,
+   "f1000": 0,
+   "plos": 0
+  },
+  "0.5": {
+   "elife": 0,
+   "f1000": 0,
+   "plos": 0
+  },
+  "0.6": {
+   "elife": 0,
+   "f1000": 0,
+   "plos": 0
+  }
+ },
+ "components_gt1": 0
+}
