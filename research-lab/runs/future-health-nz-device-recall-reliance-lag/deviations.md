@@ -119,3 +119,57 @@ All of these were made on pilot NZ actions (2012-07-01 to 2015-12-31) and are fr
 4. **Descriptive shares against TGA alone**, computed while checking a report sentence (G5). Of 2,393 TGA-linked
    actions, 15.0% start on the same day, 33.1% within ±1 day, 40.6% within ±2 days and 65.0% within ±7 days. A draft
    sentence saying "usually within a day or two" was rewritten to "two in three within a week".
+
+## D5 — changes after the independent review (2026-12-07 07:05 NZDT; AFTER all results; no verdict changes)
+
+The review (`review/review.md`, 2026-12-07 06:45) returned "publish with edits" with nine findings. Each number
+below was checked against the reviewer's script outputs (`review/reviewer_checks/rc1`-`rc6`) or recomputed
+independently from `data/primary/links.jsonl` and the action files. The lag split, the rule-only comparison and
+the 574 / 316 counts all reproduce exactly.
+
+1. **Lag split by regulator** (exploratory, post-result). Medians: both TGA and FDA linked (1,567) 14 days (10 to
+   18); TGA only (826) 1; FDA only (198) 11.5. Both regulators with language-model links over 90 days apart dropped:
+   10 (8 to 13). The bias paragraph now says that errors push both ways, and the plain-terms sentence "does not,
+   typically, hear about device recalls weeks late" is replaced. H1 stays Refuted under its rule; `verdict_note`
+   carries the split.
+2. **Rule-only reading corrected.** On the same 1,974 rule-linked actions the median is 3 with rule links only and 7
+   with all links. An LLM link sets the earliest date in 574 of them, and in 316 of the 443 lags over 90 days. The
+   report now says that the true value for these actions lies between 3 and 7, and that excluding the 617 LLM-only
+   actions leaves the median at 7.
+3. **Recall conditional.** The two below-band strata (203,633 pairs, 0 of 160 sampled SAME) add no variance. Recall
+   0.938 (0.855 to 1.000) is now stated as conditional on their holding no true matches, with the 1-in-160 (0.83) and
+   3.7% (0.37) sensitivities. The recall-adjusted H2 of 92.3% is called an upper figure.
+4. **S4 and S5 as ranges, not upper bounds.**
+   - S4: 66.5% with all links, 33.7% with rule links only. 38 of the 638 are counted on a Medsafe action more than
+     180 days before the FDA event, and ±180 days gives 625 (65.2%).
+   - S5: 49.2% with no NZ action (all links), 69.5% (rule links only).
+5. **S5 brand match and an H4 sensitivity (logged now, before any H4 data exist).** Pharmac's brand field often holds
+   the supplier's name, and the shortest matching brand is one word for 340 of 423 S5 recalls. H4's preregistered
+   rule is unchanged. A secondary H4 sensitivity is added:
+   - it repeats H4, excluding recalls whose only matching Pharmac brands are single-word strings that are also
+     supplier names on the 1 February 2027 schedule, or firm cores in the matcher's alias table;
+   - it is reported beside H4 with the same Wilson rule, and does not decide H4.
+6. **G1 reworded.** Notice text was not stripped of years or reference numbers. 297 of 15,236 band prompts carry a
+   TGA RC reference, as do 71 of 2,697 LLM links and 10 of 400 labeller items, and the item layout reveals each
+   side's country. This touches under 3% of LLM links.
+7. **H3 sensitivity.**
+   - 150 of 249 implants are classed from linked overseas text. With NZ text alone (99) the difference is 2 days
+     (−1 to 8), which would be Inconclusive.
+   - Adding the NZ issue text to the IVD rule gives 1 day (−3 to 4).
+   - The verdict is kept, with the sensitivity stated.
+8. **D1's pilot figures** (1,291 outright pairs, 5,209 band pairs, 1,049 linked actions) come from the tuning build.
+   The frozen pilot run gives 1,288, 5,268 and 1,053 (`data/pilot_frozen`; S7's 1,053).
+9. **Disclosures.**
+   - About 8% of the reviewer's precision resamples fall below 0.80, and labeller B alone gives 0.818; both now sit
+     beside the CI.
+   - The labelling pace (each instance 200 pairs in about three minutes; two instances of one model) is stated.
+   - The unsourced "two-day embargo" clause is removed from `results/plausibility.md`, with a note.
+   - G5 is extended to "How good was the matching?" and "What this does and does not show", and re-run.
+10. **Wording fixed during the extended G5 pass** (same session, before the confirmation pass).
+    - The verdict block now carries the H3 sensitivity.
+    - "False links lengthen lags" now reads "False links added to a true one lengthen lags".
+    - "The 90-day tail is overstated" now reads "probably overstated".
+    - "False links among them do not pull the median down" now refers to the LLM-only group as a whole.
+    - The both-regulator median of 14 is marked exploratory wherever it appears.
+    - The labeller blinding sentence now notes that 10 of the 400 items carry a TGA reference with a year.
+    - The labelling pace was checked against the subagent transcripts: 2.3 to 3.0 minutes per 200-item instance.

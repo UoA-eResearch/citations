@@ -4,8 +4,10 @@
 
 Sources for the expectations: the lead's own reasoning (trans-Tasman sponsors often issue the same notice on the
 same day in Australia and New Zealand; FDA's start date is the firm's own initiation date, usually the earliest);
-Medsafe's two-day publication embargo and weekly database updates (which do not touch the commencement date); and
-the pilot linkage count seen while tuning (1,049 of 1,217, D1 item 8). No lag has been computed on any window.
+Medsafe's weekly database updates (which do not touch the commencement date); and
+the pilot linkage count seen while tuning (1,049 of 1,217, D1 item 8). [D5, 2026-12-07: a clause citing a Medsafe
+"two-day publication embargo" was removed here; it had no source in the attribution ledger and no expectation
+depended on it.] No lag has been computed on any window.
 
 | Quantity | Expected range | Why |
 |---|---|---|

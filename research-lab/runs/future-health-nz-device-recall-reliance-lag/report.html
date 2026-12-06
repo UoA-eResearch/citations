@@ -82,7 +82,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-
   <h1>How long after Australia or the United States does New Zealand list the same medical-device recall? A median of 7 days, and a median of 0 days behind Australia</h1>
   <p class="subtitle">New Zealand requires no pre-market approval for medical devices, so its public record of device safety problems is Medsafe&#x27;s online recalls database. This study linked every Medsafe device recall action from 2016 to 2025 (2,994) to recall records of Australia&#x27;s Therapeutic Goods Administration (TGA) and the US Food and Drug Administration (FDA). It measured how many days after the first overseas action each New Zealand action started. The plan was committed before any New Zealand record was compared with an overseas one. The matcher was tuned on 2012-2015 records and frozen, with the analysis code, before any 2016-2025 pair was generated. The matcher&#x27;s accuracy was checked by blind labellers before any lag was computed.</p>
   <div class="meta">
-    <span>Report · 2026-12-05 · pre-review draft</span>
+    <span>Report · 2026-12-05 · under independent review</span>
     <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/future-health-nz-device-recall-reliance-lag/plan.md">Preregistration</a>
     <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/future-health-nz-device-recall-reliance-lag/deviations.md">Deviations log</a>
     <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/future-health-nz-device-recall-reliance-lag/code">Code</a>
@@ -99,12 +99,18 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-
   refutes H1 under its preregistered rule.</li>
 <li>17.1% of lags exceed 90 days (14.2% to 19.6%). That share is probably inflated by false links (an exploratory check, see below). With outright
   rule links alone it is 8.2%.</li>
+<li><strong>The 7-day median mixes two groups</strong> (exploratory, after the results; D5). Actions linked to both a TGA and an
+  FDA action (1,567) have a median of 14 days (10 to 18), at H1's threshold. Actions linked to TGA only (826) have a
+  median of 1 day, and FDA only (198) 11.5. With doubtful long-gap language-model links dropped, the both-regulator
+  median is 10 (8 to 13). The verdict follows its preregistered rule, but the margin rests on the TGA-only group.</li>
 </ul>
 <p><strong>H2 Supported.</strong> 86.5% of New Zealand actions (82.6% to 89.4%) link to a TGA or FDA action within a year. This
 counts every link as correct. A rough, exploratory correction for the matcher's errors gives about 78%, still above
 the 70% threshold.</p>
 <p><strong>H3 Refuted.</strong> Diagnostic-test (IVD) and software recalls do not lag 7 or more days longer than implant recalls,
-as hypothesised: the difference in medians is 1 day (−3.5 to 5).</p>
+as hypothesised: the difference in medians is 1 day (−3.5 to 5). The verdict depends on how implants are
+identified: with New Zealand text alone, the difference is 2 days (−1 to 8), which would be Inconclusive (exploratory,
+D5).</p>
 <p><strong>H4 Pending.</strong> A prospective test of high-risk overseas recalls of brands on Pharmac's hospital device schedule,
 from February 2027 to January 2028, scored after 1 May 2028.</p>
 <h2>In plain terms</h2>
@@ -118,10 +124,12 @@ one.</p>
 <p>The typical gap was a week. Against Australia alone it was zero days: two in three matched Australian and New
 Zealand recalls started within a week of each other, and New Zealand went first about a third of the time. Against the United States
 the typical gap was 11 days. Recalls of laboratory tests and software were not noticeably slower than recalls of implants (about a day apart).</p>
-<p>So New Zealand does not, typically, hear about device recalls weeks late. Two cautions remain. First, a minority of
+<p>So the typical New Zealand listing comes within one to two weeks of the first overseas recall. Where both an Australian and an American recall were matched, the typical gap was two weeks (a check added after
+the results). Two cautions remain. First, a minority of
 recalls do start months after the overseas one, but some of these long gaps come from the matching step wrongly
-pairing two different recalls by the same company. Second, about a third of the American recalls whose distribution
-lists name New Zealand had no matching New Zealand recall within six months. That may mean the affected batches never
+pairing two different recalls by the same company. Second, between a third and two-thirds of the American recalls
+whose distribution lists name New Zealand had no matching New Zealand recall within six months, depending on whether
+the less certain matches are counted. That may mean the affected batches never
 reached New Zealand, or that the matching missed them. It is a question for Medsafe's own records, not a finding of
 missed recalls.</p>
 <h2>Key results</h2>
@@ -208,16 +216,63 @@ means New Zealand started first. CIs come from a cluster bootstrap over New Zeal
 are limited to ±365 days by the matching window. The interquartile range of H1's lags is 1 to 36 days.</p>
 <figure><a href="results/figures/fig1_lag_distribution.png"><img src="results/figures/fig1_lag_distribution.png" alt="Distribution of lags"></a><figcaption>Figure 1. Lag between each linked Medsafe device recall action (2016-2025, n = 2591) and the earliest linked TGA or FDA action for the same problem, in 14-day bins. Solid line: median; dashed line: 90 days; dotted line: same day. Lags are limited to +-365 days by the matching window.</figcaption></figure>
 <p><strong>H2.</strong> 2,591 of 2,994 primary actions (86.5%, 95% CI 82.6% to 89.4%) have at least one link. Dividing by the
-matcher's estimated recall gives 92.3% (exploratory). Rule links alone cover 1,974 actions (65.9%). A rough
+matcher's estimated recall gives 92.3% (exploratory). This is an upper figure, since the recall estimate assumes the
+below-band strata hold no true matches. Rule links alone cover 1,974 actions (65.9%). A rough
 correction for false links, weighting rule-linked and LLM-only actions by their validated precision, gives about
 78% (exploratory, D4).</p>
 <p><strong>H3.</strong> 958 actions were classed as IVD or software-related and 249 as implants. Their median lags are 8 and 7 days;
-the difference is 1 day (95% CI −3.5 to 5).</p>
+the difference is 1 day (95% CI −3.5 to 5). The verdict depends on how implants are identified (exploratory, D5).
+150 of the 249 implants are classed from the linked overseas notices. With New Zealand text alone (99 implants) the
+difference is 2 days (−1 to 8), which would be Inconclusive. Adding the New Zealand issue text to the IVD rule changes
+nothing (1 day, −3 to 4).</p>
+<p><strong>Exploratory: lag by which regulators are linked</strong> (after the results, prompted by the independent review; D5).</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Linked to</th>
+<th>NZ actions</th>
+<th>Median lag (days, 95% CI)</th>
+<th>Over 90 days</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Both TGA and FDA</td>
+<td>1,567</td>
+<td>14 (10 to 18)</td>
+<td>21.6%</td>
+</tr>
+<tr>
+<td>Both, language-model links with a gap over 90 days dropped</td>
+<td>1,435</td>
+<td>10 (8 to 13)</td>
+<td>7.1%</td>
+</tr>
+<tr>
+<td>TGA only</td>
+<td>826</td>
+<td>1 (0 to 1)</td>
+<td>9.1%</td>
+</tr>
+<tr>
+<td>FDA only</td>
+<td>198</td>
+<td>11.5 (8 to 14)</td>
+<td>14.6%</td>
+</tr>
+</tbody>
+</table></div>
+<p>For actions linked to both, FDA's action was the earlier in 1,191 and TGA's in 326 (50 ties). Whether the 826
+TGA-only actions truly lack a US recall is unknown: a missed earlier FDA link would make their lags longer.</p>
 <p><strong>S3: by year.</strong> The median lag was 13 days in 2016 and between 5 and 9 days in every year from 2017 to 2025.</p>
 <figure><a href="results/figures/fig2_by_year.png"><img src="results/figures/fig2_by_year.png" alt="Median lag by year"></a><figcaption>Figure 2. Median lag (points) and interquartile range (bars) by the year the Medsafe action started, linked actions only. Counts per year: 2016 288, 2017 273, 2018 232, 2019 268, 2020 261, 2021 243, 2022 225, 2023 241, 2024 291, 2025 269.</figcaption></figure>
 <p><strong>S4: FDA recalls whose distribution list names New Zealand (2016-2024).</strong></p>
 <ul>
-<li>959 such FDA events. 638 (66.5%, Wilson 95% CI 63.5% to 69.4%) have a linked Medsafe action within 180 days.</li>
+<li>959 such FDA events. 638 (66.5%, Wilson 95% CI 63.5% to 69.4%) have a linked Medsafe action within 180 days,
+  counting every link. Counting rule links only, 323 (33.7%) do. The true share lies in that range, depending on
+  how many language-model links are correct.</li>
+<li>38 of the 638 are counted on a Medsafe action that started more than 180 days before the FDA event. Requiring
+  the Medsafe action within 180 days either side gives 625 (65.2%).</li>
 <li>Cumulative share with a Medsafe action: 16% by the FDA start date, 44% within 14 days, 56% within 30 days and 69%
   within a year (Kaplan-Meier).</li>
 <li>The remaining third is not evidence of missed recalls. The FDA's distribution list covers all of an event's
@@ -229,18 +284,26 @@ the difference is 1 day (95% CI −3.5 to 5).</p>
 <p><strong>S5: Pharmac-listed brands (2016 to mid-2025).</strong></p>
 <ul>
 <li>423 Class I TGA or FDA recalls matched a brand on Pharmac's hospital medical devices schedule.</li>
-<li>208 of them (49.2%, 44.4% to 53.9%) had no linked Medsafe action within 180 days.</li>
-<li>This is an upper bound on any coverage gap. Listing is by brand, not lot, and brand-name matching is loose.</li>
+<li>208 of them (49.2%, 44.4% to 53.9%) had no linked Medsafe action within 180 days. Counting rule links only,
+  294 (69.5%) had none. False links push the first figure down, so neither is an upper bound on a coverage gap.</li>
+<li>The brand match is mostly a match on the firm's name. Pharmac's brand field often holds the supplier's name, and
+  the shortest matching brand is a single word for 340 of the 423 recalls (for example medtronic 56, baxter 24,
+  olympus 21, bd 18). Listing is also by brand, not lot. H4 inherits this, so D5 adds an H4 sensitivity that excludes
+  firm-name brands.</li>
 </ul>
 <h2>How good was the matching? (G7)</h2>
 <ul>
-<li><strong>Labelling.</strong> Two blind labellers labelled 400 candidate pairs, stratified into five bands of 80. They saw no
-  score, decision or date, and each had their own shuffled order and sides. They agreed on 397 (kappa 0.98), and a
-  blind third pass settled the other 3.</li>
+<li><strong>Labelling.</strong> Two blind labellers labelled 400 candidate pairs, stratified into five bands of 80. They saw no score, decision or date field, and each had their own shuffled order and sides. Notice text was
+  not stripped, though: 10 of the 400 items carry a TGA reference number, which includes a year (D5). They agreed on 397 (kappa 0.98), and a
+  blind third pass settled the other 3. Each labeller was two fresh instances of the same model (D2, D3). Each
+  instance labelled its 200 pairs in about three minutes, according to the session logs (independent review, D5).</li>
 <li><strong>Precision.</strong> Validated precision of links is <strong>0.838 (95% CI 0.783 to 0.889)</strong>. This passes the preregistered
-  gate of 0.80 on its point estimate, but the CI reaches below 0.80.</li>
-<li><strong>Recall.</strong> Within blocked pairs, recall is 0.938 (0.855 to 1.000). True matches that blocking never proposed
-  are not counted.</li>
+  gate of 0.80 on its point estimate, but the CI reaches below 0.80: about 8% of bootstrap resamples fall below
+  it, and labeller B's labels alone give 0.818.</li>
+<li><strong>Recall.</strong> Within blocked pairs, recall is 0.938 (0.855 to 1.000), but only if the two below-band strata hold
+  no true matches: 203,633 pairs, none of 160 sampled labelled SAME. Those strata add no variance to the interval.
+  At a true rate of 1 in 160 in one of them, recall would be 0.83. At the 95% upper bound for 0 of 80 (3.7%) in
+  both, it would be 0.37. True matches that blocking never proposed are not counted either.</li>
 <li><strong>Where the errors are.</strong> Outright rule links (strong product and fault-text similarity) were correct 96% of the
   time. Links that a local language model judged SAME in both orders were correct 70% of the time.</li>
 <li><strong>Error audit.</strong> I read 20 sampled false links and both misses. 13 false links were sibling recalls: the same
@@ -253,9 +316,14 @@ the difference is 1 day (95% CI −3.5 to 5).</p>
 lag longer.</li>
 <li>For an action whose only links are false (most likely among the 617 linked only by the language model), the lag
 is arbitrary within ±365 days, in either direction.</li>
-<li>Rule links alone, 96% correct, give a median of 3 days and 8.2% over 90 days. These are actions with strongly
-matching notices, so that is a different subset, not a corrected estimate.</li>
-<li>Even so, nothing here suggests the 7-day median is understated. The 90-day tail is overstated (D4).</li>
+<li>On the same 1,974 rule-linked actions, the median is 3 days with rule links only and 7 with all links. A
+language-model link sets the earliest overseas date in 574 of them, and in 316 of all 443 lags over 90 days.
+For these actions the true median lies between 3 and 7 days, depending on how many of those links are correct.</li>
+<li>Excluding the 617 actions linked only by the language model leaves the median at 7. So including that group, whatever its errors,
+does not pull the overall median down (its own median is 8).</li>
+<li>Errors push both ways. False links added to a true one lengthen lags. Missed earlier links shorten them, most plausibly among the
+826 actions linked to TGA only, and so does the ±365-day window. The 90-day tail is probably overstated (D4). The median
+could be understated if earlier FDA actions were missed (D5).</li>
 </ul>
 </li>
 </ul>
@@ -263,7 +331,9 @@ matching notices, so that is a different subset, not a corrected estimate.</li>
 <p><strong>It shows:</strong></p>
 <ul>
 <li>When a device recall reaches New Zealand's public database and a matching Australian or US recall exists, the
-  New Zealand action typically starts within about a week of the first overseas one.</li>
+  New Zealand action typically starts within one to two weeks of the first overseas one: a median of 7 days
+  overall, and 14 where both an Australian and a US action are linked
+  (exploratory, D5).</li>
 <li>Against Australia alone, the typical gap is zero. New Zealand starts first in about a third of linked pairs, on
   the same day in 15%, and within a week either way in 65% (descriptive, D4).</li>
 <li>This fits trans-Tasman sponsors issuing one notice for both countries. Medsafe's Recall Code asks sponsors to
@@ -272,8 +342,8 @@ matching notices, so that is a different subset, not a corrected estimate.</li>
 </ul>
 <p><strong>It does not show:</strong></p>
 <ul>
-<li><strong>Whether every overseas recall that should have reached New Zealand did.</strong> S4 and S5 are upper bounds on a gap,
-  not counts of missed recalls. Lot-level distribution data would settle it, and they are not public.</li>
+<li><strong>Whether every overseas recall that should have reached New Zealand did.</strong> S4 and S5 give a range between the
+  all-links and rule-links figures, and neither counts missed recalls. Lot-level distribution data would settle it, and they are not public.</li>
 <li><strong>How long New Zealand patients were exposed.</strong> "Date Commenced" is when the recall action started, not when
   every device was retrieved or corrected.</li>
 <li><strong>Like-for-like start dates.</strong> Regulators define them differently. FDA's date is when the firm first began
@@ -297,11 +367,22 @@ matching notices, so that is a different subset, not a corrected estimate.</li>
   upward.</li>
 <li><strong>D4, after the results (exploratory).</strong> Link precision by date gap, the hand traces and the rough
   precision-adjusted H2 share. None changes a verdict.</li>
+<li><strong>D5, after the independent review.</strong><ul>
+<li>Added the lag split by regulator and corrected the reading of the rule-only figures.</li>
+<li>Recall is now stated as conditional, and S4 and S5 as ranges.</li>
+<li>Added the firm-name caveat and a new H4 sensitivity (logged before any 2027 data).</li>
+<li>Reworded G1, and added the H3 sensitivity and the G7 disclosures.</li>
+<li>No verdict changes.</li>
+</ul>
+</li>
 </ul>
 <h2>Gates</h2>
 <ul>
-<li><strong>G1 (leakage).</strong> Dates entered only the ±365-day block. The matcher, language model and labellers saw no dates,
-  IDs or file names. Tuning used pilot New Zealand actions only.</li>
+<li><strong>G1 (leakage).</strong> Date fields entered only the ±365-day block, and the matcher saw no file names. Notice text,
+  however, was not stripped of years or reference numbers. 297 of 15,236 band prompts contain a TGA recall
+  reference (RC-YYYY-…), which carries a year; so do 71 of the 2,697 language-model links and 10 of the 400
+  labeller items. The item layout also reveals each side's country. This touches under 3% of language-model links
+  (D5). Tuning used pilot New Zealand actions only.</li>
 <li><strong>G2 (coverage).</strong> All 4,515 Medsafe pages, 36,053 parse units, 173 TGA months and 20,504 language-model pair
   judgements (each asked in both orders) succeeded (<code>results/tables/coverage.json</code>).</li>
 <li><strong>G3 (plausibility).</strong> Every observed quantity was inside its pre-written range except precision (0.838 against
