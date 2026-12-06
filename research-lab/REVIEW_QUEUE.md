@@ -102,7 +102,8 @@ log below). A reviewer cut off by a limit is resumed, not relaunched, and the re
 | 2026-12-05 21:51 | `energy-movement-hydro-inflow-stationarity-backtest` | review (Fable 5.2, launched by me; draft 37b911e; 5 h after the 16:51 bowel review) | publish with edits (verdicts stand; 'fragile' reasons, H2 as two steps, per-lake metric, win count) -> D4 |
 | 2026-12-06 02:51 | `future-health-bowel-screening-colonoscopy-crowd-out` | confirmation (Fable 5.2, same reviewer resumed; D3 commit 07a461d3; 5 h after the 21:51 hydro review) | publish: all 11 findings fixed; three optional wording touches -> D4 |
 | 2026-12-06 07:51 | `energy-movement-hydro-inflow-stationarity-backtest` | confirmation (Fable 5.2, same reviewer resumed; D4 commit 14063d91; 5 h after the 02:51 bowel confirmation) | publish: all 8 fixed; optional N1 wording touch -> D5 -> PUBLISHED 2026-12-06 |
-| 2026-12-06 12:51 | `trust-plos-reviewer-verdicts-predict-amendments` | review (Fable 5.2, fresh; draft a204126a; 5 h after the 07:51 hydro confirmation) | running |
+| 2026-12-06 12:51 | `trust-plos-reviewer-verdicts-predict-amendments` | review (Fable 5.2, fresh; draft a204126a; 5 h after the 07:51 hydro confirmation) | cut off by the 5-hour usage limit at about 13:20, after partial checks (review/reviewer_checks/rc1-rc4); no review.md |
+| 2026-12-06 20:45 | `trust-plos-reviewer-verdicts-predict-amendments` | review, same reviewer resumed (counts as a run; the lab was paused by the usage limit until 20:44) | running |
 
 **Pre-review gate (from 2026-10-25, METHODS.md):** before launching a draft's Fable review, run G5 (`tools/overclaim_check.py RUN --verify`) and G6 (`tools/attribution.py check RUN`) on it, fix what they find as a D-entry, and add the standard gate-check block to its `review/prompt.md`. New leads apply all of G1–G7.
 
