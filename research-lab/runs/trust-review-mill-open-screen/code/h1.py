@@ -63,13 +63,38 @@ def cox(df, exp, t, e, covariates=True):
             and ((X[c].values * ev).sum() == 0 or ((1 - X[c].values) * ev).sum() == 0)]
     X = X.drop(columns=drop)
     groups = pd.factorize(df["cluster"])[0]
-    r = PHReg(df[t].values.astype(float), X.values, status=ev, strata=df["stratum"].values,
-              ties="breslow").fit(groups=groups)
-    b, se = float(r.params[0]), float(r.bse[0])
+    m = PHReg(df[t].values.astype(float), X.values, status=ev, strata=df["stratum"].values, ties="breslow")
+    base = dict(n=int(len(df)), events=int(ev.sum()), events_exposed=int(df.loc[df[exp] == 1, e].sum()),
+                exposed=int(df[exp].sum()), dropped_covariates=drop, robust_clusters=int(groups.max() + 1))
+    try:
+        r = m.fit(method="newton", maxiter=100)
+        se_naive = float(r.bse[0])
+        se = robust_se(m, r.params, groups)
+        b = float(r.params[0])
+        if not (np.isfinite(b) and np.isfinite(se) and se > 0):
+            raise np.linalg.LinAlgError("non-finite estimate")
+    except np.linalg.LinAlgError as err:
+        # e.g. no events among the exposed: the Cox estimate does not exist (the low-event rule then decides)
+        return dict(HR=float("nan"), lo=float("nan"), hi=float("nan"), log_hr=float("nan"), se=float("nan"),
+                    se_model=float("nan"), p=float("nan"), fit_failed=repr(err), **base)
     return dict(HR=math.exp(b), lo=math.exp(b - Z * se), hi=math.exp(b + Z * se), log_hr=b, se=se,
-                p=float(r.pvalues[0]), n=int(len(df)), events=int(ev.sum()),
-                events_exposed=int(df.loc[df[exp] == 1, e].sum()), exposed=int(df[exp].sum()),
-                dropped_covariates=drop, robust_clusters=int(groups.max() + 1))
+                se_model=se_naive, p=float(2 * stats.norm.sf(abs(b / se))), **base)
+
+
+def robust_se(model, params, groups):
+    """Cluster-robust (Lin-Wei sandwich) SE of the first coefficient.
+
+    statsmodels' PHReg.robust_covariance returns NaN whenever any row is never in a risk set at an event time (rows
+    in strata without events, or censored before their stratum's first event): score_residuals marks those rows NaN.
+    Such rows contribute exactly zero to the partial-likelihood score, so they are set to 0 here before the group
+    sums (found by code/synthetic_h1.py on 2026-12-07, before any outcome was linked).
+    """
+    sr = np.nan_to_num(model.score_residuals(params), nan=0.0)
+    g = np.zeros((int(groups.max()) + 1, sr.shape[1]))
+    np.add.at(g, groups, sr)
+    hinv = np.linalg.inv(model.hessian(params))
+    cov = hinv @ (g.T @ g) @ hinv
+    return float(math.sqrt(cov[0, 0]))
 
 
 def exact_rr(df, exp, t, e):

@@ -20,6 +20,9 @@ Each entry gives an NZ timestamp (from `date`) and whether it came before or aft
 - **The "lines beginning with >" rule has nothing to act on.** Extraction collapses whitespace, so line structure is
   lost. The quoted-passage rule (8 or more words in double quotation marks) still applies.
 - **F1000 reports deduplicated by report id.** A version's XML repeats the reports on all earlier versions.
+  Article identity removes the version suffix, including old-style `.vN` suffixes (fixed 00:13, before any full run),
+  so versions of one article never pair with each other. All versions are fetched: in 2 of 273 multi-version
+  articles checked, the latest version's XML lacked earlier reports.
 - **Covariates parsed by this run.** Corresponding-author country and top-level subjects are parsed with the same
   rules as the PLOS study's `parse_exposure.py`.
 - **Signed names hashed.** They are hashed (blake2b, 8 bytes) in `clean.py` before S5 uses them; raw names stay in
@@ -48,3 +51,37 @@ Each entry gives an NZ timestamp (from `date`) and whether it came before or aft
   of a pair must fall in it.
 - **Recall on the pilot corpus** (cap 500): 1.00 for 1,997 planted pairs with containment 0.50 or above. The plan's
   check is repeated on the full corpus before linkage.
+
+## D3. PLOS Medicine and PLOS Biology letter layouts (2026-12-07 00:20, after the first full PLOS extraction, before any full-corpus cleaning or detection, before any outcome linkage)
+
+- **How it was found.** A G2 coverage check of the first full extraction (00:12) sampled 1,500 articles. Of decision
+  letters carrying `Reviewer #n` labels, 114 of about 2,900 (4%) gave no segment, almost all from PLOS Medicine
+  and PLOS Biology.
+- **Why.** Those journals open the reviewer section with "Comments from the reviewers:" or "REVIEWS:" instead of
+  the PLOS ONE-style headers.
+- **Change to the start marker.** `START_RE` adds both. "REVIEWS:" matches upper case only.
+- **Change to the end marker.** `END_A` adds four markers that close those journals' reviewer sections:
+  - "Any attachments provided with reviews can be seen";
+  - "Requests from the editors:";
+  - "To submit your revised manuscript";
+  - "General editorial requests:".
+
+  A rule ending the block at any dashed line was tried and dropped: it truncated PLOS NTDs letters (169 of 10,151
+  sampled letters changed, 5% of words lost).
+- **Effect.** In two random samples of 3,000 articles from the other journals, the segments are identical to
+  before. PLOS Medicine and Biology gain about 2,050 letters (6,629 reports); 2 of those reports keep a fragment of
+  editor-policy text.
+- **First version kept.** The first extraction's outputs are kept as `data/*_plos_v1.*`.
+
+## D4. Estimator fixes from the synthetic check (2026-12-07 00:20, before any outcome linkage)
+
+`code/synthetic_h1.py` found two faults in `h1.py` before it had seen any real outcome:
+
+- **Robust interval.** statsmodels' `PHReg` cluster-robust covariance returns NaN when any row is never in a risk
+  set at an event time: `score_residuals` marks such rows NaN. Every real cohort has such rows (strata with no
+  events, rows censored before their stratum's first event). Such rows contribute exactly zero to the score, so
+  `h1.robust_se` computes the Lin-Wei sandwich with them set to 0. On data where statsmodels' value is defined, the
+  two agree to 16 digits.
+- **Failed fits.** With no exposed events the Hessian is singular and the fit raised an error. `cox()` now reports
+  a failed fit (NaN), and the preregistered low-event rule decides. Fits use Newton-Raphson (at most 100
+  iterations).

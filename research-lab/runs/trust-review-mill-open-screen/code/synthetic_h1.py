@@ -61,12 +61,14 @@ def main():
             x = h1.exact_rr(df, "exp050", "t_primary", "e_primary")
             use_exact = c["events_exposed"] < 5
             est, lo, hi = (x["RR"], x["lo"], x["hi"]) if use_exact else (c["HR"], c["lo"], c["hi"])
-            rows.append(dict(cox_log=c["log_hr"], cox_cover=c["lo"] <= hr <= c["hi"], ev=c["events"],
+            rows.append(dict(cox_log=c["log_hr"], cox_cover=(c["lo"] <= hr <= c["hi"]) if "fit_failed" not in c
+                             else np.nan, cox_failed="fit_failed" in c, ev=c["events"],
                              ev_exp=c["events_exposed"], ex_cover=x["lo"] <= hr <= x["hi"],
                              rule_cover=lo <= hr <= hi, verdict=h1.verdict(est, lo, hi), exact_used=use_exact))
         r = pd.DataFrame(rows)
-        out[str(hr)] = dict(mean_cox_log_hr=float(r["cox_log"].mean()), true_log_hr=float(np.log(hr)),
-                            cox_coverage=float(r["cox_cover"].mean()), exact_coverage=float(r["ex_cover"].mean()),
+        out[str(hr)] = dict(mean_cox_log_hr=float(r["cox_log"].mean()), median_cox_log_hr=float(r["cox_log"].median()),
+                            true_log_hr=float(np.log(hr)), cox_fit_failed=float(r["cox_failed"].mean()),
+                            cox_coverage=float(r["cox_cover"].astype(float).mean()), exact_coverage=float(r["ex_cover"].mean()),
                             rule_coverage=float(r["rule_cover"].mean()), mean_events=float(r["ev"].mean()),
                             mean_exposed_events=float(r["ev_exp"].mean()), exact_rule_used=float(r["exact_used"].mean()),
                             verdicts=r["verdict"].value_counts().to_dict())

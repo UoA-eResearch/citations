@@ -71,7 +71,10 @@ def _date(seg, tag):
 _z = None
 REV = re.compile(r"Reviewer\s*#\s*(\d+)\s*:")
 HEAD_A = re.compile(r"Review Comments to the Author")
-END_A = re.compile(r"PLOS authors have the option to publish|Do you want your identity to be public")
+END_A = re.compile(r"PLOS authors have the option to publish|Do you want your identity to be public"
+                   # D3: PLOS Medicine / PLOS Biology letters end the reviewer section differently
+                   r"|Any attachments provided with reviews can be seen|Requests from (?:the )?[Ee]ditors?\s*:"
+                   r"|To submit your revised manuscript|(?:General )?[Ee]ditorial requests\s*:")
 IDENT = re.compile(r"Do you want your identity to be public for this peer review\?(.*?)(?:\[NOTE|\*{5,}\s*\[|$)", re.S)
 INSTR = re.compile(r"^\s*Please use the space provided to explain your answers.*?20,000 characters\)\s*", re.S)
 
@@ -105,7 +108,8 @@ def split_reviewers(block):
     return out
 
 
-START_RE = re.compile(r"Reviewer'?s'? Responses to Questions|Reviewers'? ?comments\s*:|Comments to the Authors?\b", re.I)
+START_RE = re.compile(r"Reviewer'?s'? Responses to Questions|Reviewers'? ?comments\s*:|Comments to the Authors?\b"
+                      r"|Comments from (?:the )?reviewers?\s*:|(?-i:REVIEWS\s*:)", re.I)   # last two: D3
 ANSWER_ONLY = re.compile(r"^\(?(Yes|No|Partly|I Don't Know|N/?A|No Response|None)\)?\.?$", re.I)
 
 
