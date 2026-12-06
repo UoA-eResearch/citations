@@ -156,7 +156,11 @@ three-month total.
   - the M−1 Niño 3.4 value, an upper bound on what ENSO alone could give, since that value was not published at
     issue time.
 - S9. NMME comparator (CPC real-time tercile probabilities, regridded to the same groups), only if at least 24 table
-  issues have target seasons from January 2019 onward.
+  issues have target seasons from January 2019 onward. `code/nmme.py`: ICU issue M is paired with the NMME run of
+  initial condition M−1 (released around the 8th-11th of M−1, before the bulletin is written) and the season
+  starting in month M (lead 1). The raw probabilities (`prob.seas`) are used; the adjusted ones (`prob.adj.seas`)
+  are a sensitivity check. NMME files start at initial condition January 2019, so issues from February 2019 to
+  September 2022 qualify (D3).
 - S10. Transcription and parsing audit results (G4).
 - S11. H1 without the four issues whose season statements conflict.
 

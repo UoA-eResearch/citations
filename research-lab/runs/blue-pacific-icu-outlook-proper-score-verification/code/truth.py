@@ -133,9 +133,14 @@ def gpcp():
     d = DATA / "gpcp"
     d.mkdir(parents=True, exist_ok=True)
     files = []
-    for y in range(1979, 2027):
+    # 1979-2023: the last scored season (issue 264, Sep-Nov 2022) ends in 2022; 2023 is a margin. A missing year
+    # listing is an error (never treated as an empty year).
+    for y in range(1979, 2024):
         idx = get(f"{GPCP}{y}/").decode()
         names = sorted(set(re.findall(r'href="(gpcp_v02r03_monthly_d\d{6}_c\d{8}\.nc)"', idx)))
+        months = {re.search(r"_d\d{4}(\d{2})_", n).group(1) for n in names}
+        if len(months) != 12:
+            raise RuntimeError(f"GPCP {y}: {len(months)} months listed")
         for n in names:
             p = d / n
             if not p.exists():

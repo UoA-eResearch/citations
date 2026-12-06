@@ -195,6 +195,11 @@ def main():
         truth[(r["group"], int(r["start_month"]))][int(r["year"])] = float(r["total"])
     nino = load_index(DATA / "nino34.csv")
     roni = load_index(DATA / "roni.csv") if (DATA / "roni.csv").exists() else {}
+    nmme = {}  # S9: (issue, group, kind) -> probabilities, from code/nmme.py
+    if (DATA / "nmme_probs.csv").exists():
+        for r in read_csv(DATA / "nmme_probs.csv"):
+            nmme[(int(r["issue"]), r["group"], r["kind"])] = np.array(
+                [float(r["p_below"]), float(r["p_normal"]), float(r["p_above"])])
 
     def pred(idx, y, m, lag):
         return idx.get(add_months(y, m, -lag))
@@ -272,6 +277,8 @@ def main():
                    rps_ord=rps(out["ordinal"], cat) if out["ordinal"] is not None else np.nan,
                    rps_roni=rps(out["roni"], cat) if out["roni"] is not None else np.nan,
                    rps_m1=rps(out["m1"], cat) if out["m1"] is not None else np.nan,
+                   rps_nmme=rps(nmme[(int(r["issue"]), g, "raw")], cat) if (int(r["issue"]), g, "raw") in nmme else np.nan,
+                   rps_nmme_adj=rps(nmme[(int(r["issue"]), g, "adj")], cat) if (int(r["issue"]), g, "adj") in nmme else np.nan,
                    model_era=int(r.get("model_era", "0") or 0),
                    season_conflict=int(r.get("season_conflict", "0") or 0))
         scored.append(rec)
@@ -390,6 +397,21 @@ def summarise(scored, excluded, b=B):
         out[name] = dict(n_rows=len(ss), delta_rpss=delta_stat(MM, 0, 1, 2),
                          rpss_baseline=1 - MM[:, 1].sum() / MM[:, 2].sum(),
                          ci=list(ci(block_bootstrap(MM, lambda S: d_sums(S, 0, 1, 2), b=2000))))
+    # S9 NMME comparator (only if at least 24 issues have NMME probabilities): ICU against NMME and NMME against
+    # the ENSO baseline, on the same rows
+    for col, name in (("rps_nmme", "S9_nmme_raw"), ("rps_nmme_adj", "S9_nmme_adj")):
+        ss = [s for s in scored if not math.isnan(s[col])]
+        if len({s["issue"] for s in ss}) < 24:
+            out[name] = dict(n_rows=len(ss), n_issues=len({s["issue"] for s in ss}), note="fewer than 24 issues; not run")
+            continue
+        _, MM = per_issue_matrix(ss, ["rps_icu", col, "rps_clim", "rps_enso"])
+        out[name] = dict(n_rows=len(ss), n_issues=len({s["issue"] for s in ss}),
+                         rpss_icu=1 - MM[:, 0].sum() / MM[:, 2].sum(), rpss_nmme=1 - MM[:, 1].sum() / MM[:, 2].sum(),
+                         rpss_enso=1 - MM[:, 3].sum() / MM[:, 2].sum(),
+                         delta_icu_minus_nmme=delta_stat(MM, 0, 1, 2),
+                         ci_icu_minus_nmme=list(ci(block_bootstrap(MM, lambda S: d_sums(S, 0, 1, 2), b=2000))),
+                         delta_nmme_minus_enso=delta_stat(MM, 1, 3, 2),
+                         ci_nmme_minus_enso=list(ci(block_bootstrap(MM, lambda S: d_sums(S, 1, 3, 2), b=2000))))
     # S2 reliability: per category, binned forecast probability against observed frequency
     rel = {}
     edges = [0, 0.2, 0.3, 0.4, 0.5, 1.0001]

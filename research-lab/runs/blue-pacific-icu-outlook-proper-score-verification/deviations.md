@@ -38,3 +38,21 @@ METHODS asks, before the real truth is downloaded.
   - H1 can be Supported only if ΔRPSS is below about −0.07, and Refuted only if it is above about 0.11.
   - **An Inconclusive H1 is therefore the likely outcome, and the report will say so.** This was written before any
     precipitation data were read.
+
+## D3 (2026-12-07 09:30 NZDT, before any truth data): S9 implemented; truth years; hand-trace script
+
+- **S9 (NMME comparator) is now implemented.** The plan listed it, but no code existed.
+  - `code/nmme.py` downloads CPC's real-time NMME seasonal tercile probabilities (forecasts, not truth). They start
+    at initial condition January 2019.
+  - ICU issue M is paired with initial condition M−1 and the season starting in M (lead 1). That run is released
+    around the 8th-11th of M−1, so it was available before the bulletin was written.
+  - The raw probabilities are primary and CPC's adjusted ones a sensitivity check. Group values are cell means,
+    as for truth.
+  - `code/score.py` scores both kinds on the same rows: ICU against NMME and NMME against the ENSO baseline, with
+    block-bootstrap intervals. The structure was checked on one probe file: seven seasonal targets, the target coded
+    as the season's first month, and probabilities as fractions that sum to 1.
+- **`code/truth.py` fetches GPCP for 1979-2023 only.** The last scored season ends in November 2022. An incomplete
+  year listing is now an error, so a missing month is never read as an empty one.
+- **`code/hand_trace.py` (G3).** It recomputes one row from the raw GPCP files with separately written code: cell
+  lookup, season totals, terciles, the training set, a Newton-method logit (score.py uses BFGS) and the RPS terms.
+  It then compares the result with score.py's output.
