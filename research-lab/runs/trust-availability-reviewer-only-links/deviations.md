@@ -97,3 +97,11 @@ analysis code has run on the confirmatory checks.
 - **Operational.** The Dryad checker was restarted on the patched code, and figshare_api re-run. Both keep the
   original 30 h cap, which ends at 2026-12-07 18:56. OSF is slowed by the server's rate limits (HTTP 429, all resolved
   on retry), not by a bug, and was not restarted.
+
+**D5 addendum — 2026-12-06 20:56 (before any statistic).** The figshare private-link checker was still running the
+pre-patch code: Python had loaded the module at launch. It was stopped at 5,484 targets. `figshare_s_v1.jsonl`
+keeps every first-version row.
+- The D5 rule re-queued 3,920 rows: 3,534 OK_KEY_ONLY and 386 FAIL_EMPTY, each with item IDs on the page and no
+  public item.
+- The other 1,564 rows stand: 1,371 OK_PUBLIC, 176 FAIL_GONE, 17 UNVERIFIABLE.
+- The checker was relaunched on the patched code. It keeps the original cap (2026-12-07 18:56).
