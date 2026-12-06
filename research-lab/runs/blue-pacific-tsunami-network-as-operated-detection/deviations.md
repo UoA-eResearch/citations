@@ -38,3 +38,31 @@ a conditional share.
 
 The thresholds are unchanged. Also: travel time with no offset is used for the 30-minute test, as "within 30
 minutes of travel time" says. `code/analysis.py` implements both.
+
+## D3. Arrival-pick rule made precise (2026-12-07 12:54 NZDT; before any event-mode record was opened or any travel time computed)
+
+Plan 2.4 says "the first sample at least 2 cm from a tidal fit over the 3 hours before the origin time". Taken
+literally, that rule cannot work, for three reasons:
+- A polynomial fitted to 3 hours of tide drifts by more than 2 cm within an hour of extrapolation, while arrivals
+  come 0.5 to 8 hours after origin.
+- Seismic shaking of the bottom-pressure sensor gives large excursions minutes after origin.
+- One noisy sample would count as an arrival.
+
+`code/validate.py` therefore uses:
+- **Tide:** a harmonic fit (mean, linear trend, M2, S2, N2, K1, O1, Q1) to the standard-mode rows over the 28 days
+  before origin, with at least 14 days of rows required.
+- **Level:** the median of (height − tide) over the 3 hours before origin (the plan's 3-hour window keeps this role).
+- **Search:** from origin + distance/2.5 km s⁻¹ + 10 min to origin + 10 h.
+- **Pick:** the first event-mode sample at least 2 cm off the tide whose next three event-mode samples are also at
+  least 2 cm off, on the same side.
+
+Further details:
+- The threshold (2 cm) and the 10% target are unchanged.
+- NDBC stations are placed at the position on their current station page, because the archive does not give
+  2009 or 2021 deployment positions. A redeployment tens of kilometres away shifts the modelled time by a few
+  minutes; the report states this.
+- The M7.4 Kermadec foreshock (17:41 UTC, 4 March 2021) falls inside the 3-hour levelling window of the M8.1. The
+  median is robust to it, and nothing else is changed for it.
+- **Supplementary set (not part of the 10% test):** GeoNet `15s` records for March 2021, scored with the same
+  rule, using GeoNet `15m` rows as standard mode.
+- **G7:** the blind plots are numbered P001 onward and show no station, event, threshold or modelled time.
