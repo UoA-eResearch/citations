@@ -171,3 +171,20 @@ gives Westpower's residential segment 40.5 kW per installation, against 6.1 kW n
 probably labelled residential. The confirmatory analysis keeps K_e as published, as the plan specifies. The report adds one
 labelled post-result line: at 6.1 kW per installation, Westpower's C_e would be $5.66 / $9.05 / $13.57 (s = 0.25 /
 0.40 / 0.60). The H2 counts would become 20 and 13 instead of 19 and 12, and the verdict (Refuted) is unchanged.
+
+## D7 (2026-12-07 07:17 NZDT, after the results, before the independent review). Wording only; no verdict changes.
+
+G5 had covered only the title and "In plain terms" (21 rows). This report puts its verdict under a "## Verdict"
+heading, which the tool does not treat as a default section. G5 now also covers "Verdict", "Abstract" and "What this
+shows, and what it does not" (82 rows).
+
+Every number in those sections was recomputed from `results/tables/`, and all matched:
+- s11_edb_table.csv: 12 of 29 EDBs under $10 at s = 0.40 and 19 at 0.25; median $11.84; $1.81 to $60.03; five
+  EDBs at $20 or more; $19.8 million, $10.10 per non-solar connection;
+- h1_rr.csv: 2.41 (2.08 to 3.02); 2.88, 2.53, 2.19; AIC 15,908 against 15,186;
+- s8_incidence.csv: quintile 5 +$1.60, quintile 1 −$9.62;
+- coverage.json: 2,395 / 2,269 / 126; 36 of 35,973; 32; 39; 2;
+- synthetic_summary_sa2023.json: midpoint −6.2% at RR 2.0.
+
+One sentence was wrong. "Westpower's C_e fell outside" omitted Electricity Invercargill ($1.81, below the $2
+floor). `results/plausibility.md` lists both. Reworded.

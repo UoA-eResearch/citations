@@ -308,7 +308,8 @@ Our $222 is the line-charge part of the bill saving, before any network saving.
 raw files (all matched), and invariants.
 - All but two quantities fell in their expected ranges.
 - The analysis-set count fell outside because harmonised units replaced SA2s (D4).
-- Westpower's C_e fell outside, as described above.
+- C_e at s = 0.40 fell outside at both ends: Electricity Invercargill
+  ($1.81) below and Westpower ($60.03) above. Both are traced in `results/plausibility.md`.
 
 ## Deviations
 

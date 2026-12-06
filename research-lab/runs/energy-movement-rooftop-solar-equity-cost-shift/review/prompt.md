@@ -33,7 +33,8 @@ output in review/).
 **What to read:**
 - SCOPING.md and plan.md (committed 1cd88c9c before any deciding join; check in git).
 - deviations.md: D1-D3 are claimed before any deciding data, D4-D5 after the deciding build but before any H1/H2
-  statistic, and D6 after the result.
+  statistic, and D6 after the result. D7 is a pre-review wording pass: G5 had covered only the title and plain terms; it now
+  covers Verdict, Abstract and the scope section (83 rows), and one G3 sentence was corrected. Check it too.
   - Commit order: plan 1cd88c9c → build and D1/D2 c1feec58 → code and G3 ranges 2691bc59 → synthetic and D3
     e1c9b16f → D4 712ff2a6 → D5 2a06b716.
   - Results, report and ledger are uncommitted at review time. Check file mtimes against 2a06b716 (09:27 NZDT).

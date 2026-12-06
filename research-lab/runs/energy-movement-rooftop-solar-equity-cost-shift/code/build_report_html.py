@@ -32,6 +32,9 @@ DATE = _report_date()
 # silently carrying another study's title (it did, for three reports, until 2026-11-05).
 PAGE_TITLES = {'energy-movement-rooftop-solar-equity-cost-shift': 'Rooftop Solar Equity Check'}
 PAGE_TITLE = PAGE_TITLES[RUN.name]
+DESC = ("Rooftop solar per household is 2.41 times as common in New Zealand's least deprived fifth of "
+        "neighbourhoods as in the most deprived. The network revenue it avoids, recovered from other households, "
+        "is about $10 a year per non-solar connection nationally, and over $10 in 17 of 29 networks.")
 def _status():
     """The review status from the lab's record (leads.json), not from a file name: confirmations are now written into
     review/review.md, so the old confirmation.md test labelled reviewed studies as drafts."""
@@ -106,7 +109,7 @@ def main():
     body = "".join(x if x.startswith(("<code>", "<pre>")) else x for x in parts)
     # wide tables scroll inside their own container
     body = body.replace("<table>", '<div class="table-wrap"><table>').replace("</table>", "</table></div>")
-    page = TEMPLATE.replace("__PAGETITLE__", html.escape(PAGE_TITLE)).replace("__TITLE__", html.escape(title)).replace("__SUBTITLE__", html.escape(subtitle)).replace("__DESC__", html.escape(subtitle[:300].rsplit(" ", 1)[0] if len(subtitle) > 300 else subtitle)) \
+    page = TEMPLATE.replace("__PAGETITLE__", html.escape(PAGE_TITLE)).replace("__TITLE__", html.escape(title)).replace("__SUBTITLE__", html.escape(subtitle)).replace("__DESC__", html.escape(DESC)) \
                    .replace("__TILES__", tiles()).replace("__BODY__", body).replace("__BLOB__", REPO_BLOB) \
                    .replace("__DATE__", DATE).replace("__STATUS__", STATUS)
     (RUN / "report.html").write_text(page)
