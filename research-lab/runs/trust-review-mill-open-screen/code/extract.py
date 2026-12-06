@@ -268,7 +268,7 @@ def run_f1000():
                 missing += 1
                 continue
             x = gzip.decompress(p.read_bytes()).decode("utf-8", "replace")
-            base = re.sub(r"\.\d+$", "", doi)
+            base = re.sub(r"\.v?\d+$", "", doi)   # 10.12688/f1000research.12345.2 and old-style ...1-62.v2
             cut = x.find("<sub-article")
             main = x if cut < 0 else x[:cut]
             a = arts.setdefault(base, dict(article_id=base, corpus="f1000", venue=r["venue"], pub_date=r["published"],
