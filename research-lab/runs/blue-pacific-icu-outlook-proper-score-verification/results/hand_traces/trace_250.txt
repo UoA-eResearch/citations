@@ -1,0 +1,15 @@
+1. Issue 250 (2021-07), Nauru (printed 'Na uru'), format pdf_text: [0.86, 0.11, 0.03], target season starts 2021-07
+2. 1 points -> cells (lat, lon centres): [(np.float64(-1.25), np.float64(166.25))]
+3. Target season:
+   2021-07: cells mm/day [np.float64(1.862)] x 31 days = 57.736 mm
+   2021-08: cells mm/day [np.float64(0.459)] x 31 days = 14.227 mm
+   2021-09: cells mm/day [np.float64(0.622)] x 30 days = 18.667 mm
+   season total 90.630 mm
+4. 1991-2020 totals sorted: [54.8, 97.5, 105.2, 113.0, 121.5, 135.5, 149.1, 153.4, 174.8, 179.7, 206.7, 236.1, 278.7, 318.1, 331.6, 355.1, 359.6, 429.3, 434.7, 446.2, 477.6, 523.2, 540.9, 587.1, 597.8, 616.6, 639.0, 737.4, 766.4, 863.2]
+   terciles 193.169, 461.905 -> category below
+5. Baseline: 126 training seasons (categories [38, 43, 45]), Nino3.4 at (2021, 5) = -0.46, z = -0.663; probabilities [0.4362, 0.4082, 0.1556]
+6. RPS ICU 0.0205 = (0.8600-1)^2 + (0.9700-1)^2
+   RPS ENSO 0.3421 = (0.4362-1)^2 + (0.8444-1)^2
+   RPS clim 0.5556 = (0.3333-1)^2 + (0.6667-1)^2
+   score.py: cat 0, rps_icu 0.0205, rps_enso 0.3421, rps_clim 0.5556
+   MATCH

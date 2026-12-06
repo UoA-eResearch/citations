@@ -1,0 +1,15 @@
+1. Issue 57 (2005-06), Wallis & Futuna (printed 'Wallis & Futuna'), format pdf_triple: [0.2, 0.45, 0.35], target season starts 2005-06
+2. 2 points -> cells (lat, lon centres): [(np.float64(-13.75), np.float64(181.25)), (np.float64(-13.75), np.float64(183.75))]
+3. Target season:
+   2005-06: cells mm/day [np.float64(7.999), np.float64(9.203)] x 30 days = 258.042 mm
+   2005-07: cells mm/day [np.float64(2.872), np.float64(3.498)] x 31 days = 98.728 mm
+   2005-08: cells mm/day [np.float64(5.137), np.float64(3.28)] x 31 days = 130.467 mm
+   season total 487.236 mm
+4. 1991-2020 totals sorted: [109.6, 136.3, 174.4, 198.0, 199.1, 203.3, 250.5, 268.1, 284.6, 288.6, 290.1, 295.1, 302.3, 307.4, 310.5, 317.8, 326.8, 334.9, 344.6, 360.5, 361.1, 387.2, 426.6, 427.9, 458.0, 469.4, 487.2, 515.0, 521.9, 553.3]
+   terciles 289.357, 360.809 -> category above
+5. Baseline: 78 training seasons (categories [31, 29, 18]), Nino3.4 at (2005, 4) = 0.26, z = 0.485; probabilities [0.4096, 0.3433, 0.2471]
+6. RPS ICU 0.4625 = (0.2000-0)^2 + (0.6500-0)^2
+   RPS ENSO 0.7346 = (0.4096-0)^2 + (0.7529-0)^2
+   RPS clim 0.5556 = (0.3333-0)^2 + (0.6667-0)^2
+   score.py: cat 2, rps_icu 0.4625, rps_enso 0.7346, rps_clim 0.5556
+   MATCH

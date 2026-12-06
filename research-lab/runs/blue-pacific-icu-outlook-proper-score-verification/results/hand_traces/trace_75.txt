@@ -1,0 +1,15 @@
+1. Issue 75 (2006-12), Society Islands (printed 'Society Islands'), format html: [0.25, 0.45, 0.3], target season starts 2006-12
+2. 5 points -> cells (lat, lon centres): [(np.float64(-18.75), np.float64(211.25)), (np.float64(-16.25), np.float64(208.75))]
+3. Target season:
+   2006-12: cells mm/day [np.float64(4.804), np.float64(4.147)] x 31 days = 138.736 mm
+   2007-01: cells mm/day [np.float64(15.801), np.float64(15.015)] x 31 days = 477.650 mm
+   2007-02: cells mm/day [np.float64(4.157), np.float64(3.349)] x 28 days = 105.082 mm
+   season total 721.469 mm
+4. 1991-2020 totals sorted: [192.6, 311.1, 322.1, 332.3, 379.8, 400.2, 439.7, 458.5, 468.2, 493.3, 493.6, 511.6, 520.5, 540.3, 585.6, 622.3, 669.9, 672.2, 710.7, 715.9, 721.5, 722.8, 727.1, 727.7, 766.7, 811.3, 829.3, 938.4, 1044.0, 1162.2]
+   terciles 493.430, 718.699 -> category above
+5. Baseline: 81 training seasons (categories [27, 34, 20]), Nino3.4 at (2006, 10) = 0.7, z = 0.698; probabilities [0.2452, 0.478, 0.2768]
+6. RPS ICU 0.5525 = (0.2500-0)^2 + (0.7000-0)^2
+   RPS ENSO 0.5831 = (0.2452-0)^2 + (0.7232-0)^2
+   RPS clim 0.5556 = (0.3333-0)^2 + (0.6667-0)^2
+   score.py: cat 2, rps_icu 0.5525, rps_enso 0.5831, rps_clim 0.5556
+   MATCH

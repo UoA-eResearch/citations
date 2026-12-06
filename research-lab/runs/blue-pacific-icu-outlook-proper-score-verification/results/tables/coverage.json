@@ -1,0 +1,84 @@
+{
+ "crawl_files": {
+  "attempted": 1499,
+  "ok": 1463,
+  "fallback": 0,
+  "dropped": 36,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "not found (404)": 30,
+   "no response": 4,
+   "HTTP 503": 2
+  }
+ },
+ "issues_with_table": {
+  "attempted": 299,
+  "ok": 231,
+  "fallback": 0,
+  "dropped": 68,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "no outlook table in issue (before 265)": 18,
+   "map-only outlook (issue 265 on; out of scope)": 50
+  }
+ },
+ "passA_pages": {
+  "attempted": 179,
+  "ok": 175,
+  "fallback": 4,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {
+   "token limit -> page read by eye against the text parse (D4)": 4
+  },
+  "drop_reasons": {}
+ },
+ "forecast_rows": {
+  "attempted": 5268,
+  "ok": 5245,
+  "fallback": 0,
+  "dropped": 23,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "sum outside 95-105": 20,
+   "group printed twice with different numbers": 2,
+   "missing probability": 1
+  }
+ },
+ "scored_rows_gpcp": {
+  "attempted": 5245,
+  "ok": 5245,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "no truth for season": 0
+  }
+ },
+ "scored_rows_cmap": {
+  "attempted": 5245,
+  "ok": 5245,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "no truth for season": 0
+  }
+ },
+ "nmme_raw_rows": {
+  "attempted": 1218,
+  "ok": 1203,
+  "fallback": 0,
+  "dropped": 15,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "no NMME value (cell missing or file missing)": 15
+  }
+ }
+}
