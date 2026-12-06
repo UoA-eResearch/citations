@@ -150,3 +150,11 @@ Each entry gives an NZ timestamp (from `date`) and whether it came before or aft
   (git-ignored) because it identifies reports; only aggregates are committed.
 - **Next, in plan order:** the G7 validation sample (seed 20261207), two blind labellers, adjudication; then
   outcome linkage and `code/h1.py`.
+
+## D8. Validation item tokens made random (2026-12-07 11:53 NZDT; before the validation sample is drawn or any packet written)
+
+`code/validation.py packets` built each item token from a fixed prefix plus the pair's row number in
+`sample.tsv`. That file is written bin by bin (containment 0.50-0.70, 0.70-0.90, 0.90-1.00, then 0.30-0.50), so a
+labeller could have read each pair's containment bin from its token, against plan section 5 ("no containment
+score"). Tokens are now 8 random hex digits from a separate seeded generator (20261207 + 99), unique and unrelated
+to sample order. Nothing else in the sample, packets or labels changes.

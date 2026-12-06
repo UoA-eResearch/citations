@@ -94,7 +94,14 @@ def packets():
             r = json.loads(line)
             if r["report_id"] in need:
                 txt[r["report_id"]] = " ".join(C.clean(r["text"], B)[0].split()[:600])
-    tok = {r["pair"]: f"i{random.Random(20261207).randrange(10**6):06d}{n:03d}" for n, r in enumerate(rows)}
+    # D8: tokens are random and carry no sample index (sample.tsv is ordered by containment bin)
+    trng = random.Random(20261207 + 99)
+    tok = {}
+    for r in rows:
+        t = f"i{trng.randrange(16 ** 8):08x}"
+        while t in tok.values():
+            t = f"i{trng.randrange(16 ** 8):08x}"
+        tok[r["pair"]] = t
     for L in (1, 2):
         order = list(rows)
         random.Random(20261207 + L).shuffle(order)
