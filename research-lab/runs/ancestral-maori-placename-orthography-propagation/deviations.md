@@ -84,3 +84,23 @@ in the run's venv. It was installed and the run repeated unchanged (fixed seeds)
 - **Post-result exploratory checks** (`code/exploratory.py`, labelled in the report): P180 by notice, the share
   resting on the largest changeset, streams against other features, and counts of distinct mappers and changesets.
   None changes H1's rule or verdict.
+
+## D9 (2026-12-07 07:25 NZDT; after the results, before the independent review; wording only, no verdict changes)
+
+G5 was extended to "Results", "What this does and does not show" and "Limits" (73 rows), because both earlier
+reviews in this lab found disputed sentences outside the default sections. Every number was checked against
+`results/tables/` (cohort_summary.json, exploratory_concentration.json, coverage.json, cohort.csv,
+cohort_matches.csv). Three sentences changed:
+1. "Some iwi prefer double vowels, though none appeared here" had no source in the attribution ledger. It now reads
+   "Local or iwi usage may differ from the gazetted spelling; this was not checked."
+2. "248 of the 473 elements were exact, close to the name-level share" now gives 52% against 60% of names, and says
+   the name-level rule gives a somewhat higher share.
+3. "H2's Far North cohort is a second, independent test" now reads "a second test, on a different notice and region".
+   The same mappers could edit both cohorts, so independence is not established.
+
+Confirmed in the same pass:
+- 151 of 172 adoptions by day 180 in one changeset;
+- streams 10 of 133 at day 180 and 173 of 178 at the snapshot;
+- unmatched names 5 (R) and 60 (P);
+- the Wikidata, GeoNames and Overture shares;
+- 2025-ln5442 holds 329 of the 376 R names.

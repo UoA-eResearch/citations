@@ -46,3 +46,34 @@ Fill in every row: backing = the table/figure and number that supports the sente
 | 40 | plain terms | Wikidata had about two thirds of all official macronised names exactly right. | results/summary.json S1 ALL wikidata_en 1847/2704 = 68.3% | Supported |  |
 | 41 | plain terms | GeoNames, another open place-name database, had almost none. | results/summary.json S1 ALL geonames 16/2318 | Supported |  |
 | 42 | plain terms | So the official spelling did reach OpenStreetMap, but in this group of names it depended on a handful of mappers, and streams waited a long time. | results/summary.json H1, S2 snap; S6 5 mappers; S3 streams | Supported |  |
+| 43 | What this does and does not show | **It shows:** | heading | Supported |  |
+| 44 | What this does and does not show | For names gazetted from 2025 to mid-2026, most matched OSM features carried the exact official spelling within 180 days. | H1 60.3% of names exact at day 180 (verdict); 248 of 473 elements | Supported |  |
+| 45 | What this does and does not show | By December 2026 almost all did. | exploratory_concentration.json E3 snapshot: streams 173/178, other 192/193 | Exploratory-labelled |  |
+| 46 | What this does and does not show | The fast part of that came from very few edits: one changeset made 151 of the 172 changes before day 180. | exploratory_concentration.json E2 151 of 172 | Exploratory-labelled |  |
+| 47 | What this does and does not show | Streams were the exception at day 180. | exploratory_concentration.json E3 streams d180 10/133 | Exploratory-labelled |  |
+| 48 | What this does and does not show | They caught up later. | exploratory_concentration.json E3 streams snapshot 173/178 | Exploratory-labelled |  |
+| 49 | What this does and does not show | GeoNames carries almost none of the official macronised spellings; Wikidata carries about two thirds. | S1: GeoNames 16 of 2,318; Wikidata 1,847 of 2,704 (68.3%) | Supported |  |
+| 50 | What this does and does not show | **It does not show:** | heading | Supported |  |
+| 51 | What this does and does not show | **How OSM handles official names in general.** The cohort is dominated by one notice, and that notice by one mapper's edit. | A2: 329 of 376 R names; exploratory_concentration.json E2 151 of 172 | Supported |  |
+| 52 | What this does and does not show | The bootstrap over map cells does not capture that dependence. | method: cluster bootstrap on 25 km cells | Supported |  |
+| 53 | What this does and does not show | Each name stays at its location, but the edit that changed most of them was a single event. | exploratory_concentration.json E2 | Supported |  |
+| 54 | What this does and does not show | Another region, or a year in which nobody runs such an update, could look very different. | hedged 'could' | Supported |  |
+| 55 | What this does and does not show | H2's Far North cohort is a second test, on a different notice and region. | A3 (2026-ln6468, Far North) (D9) | Supported |  |
+| 56 | What this does and does not show | **That the map is wrong where it is not exact.** An unnamed or unmacronised map feature was not checked against local usage. | not checked; scope statement | Supported |  |
+| 57 | What this does and does not show | Local or iwi usage may differ from the gazetted spelling; this was not checked. | not checked, stated as such (D9) | Supported |  |
+| 58 | What this does and does not show | **What happens on other platforms over time.** S1 is one date per platform. | S1 single dates (A7, A8, A9) | Supported |  |
+| 59 | What this does and does not show | **Anything about the communities named.** It measures databases, not people. | method | Supported |  |
+| 60 | What this does and does not show | The names belong to hapū and iwi of Hawke's Bay (including Wairoa) and Te Tai Tokerau, who may value these figures as a check on how their restored names travel. | A2, A3 (regions); care note | Supported |  |
+| 61 | What this does and does not show | The New Zealand Geographic Board and the OSM and Wikidata communities may value them too. | care note; hedged 'may' | Supported |  |
+| 62 | Limits | **Matching.** Names the matcher could not link to any element (5 in R, 60 in P) are outside H1 and H2. | cohort.csv vs cohort_matches.csv: 5 R, 60 P; coverage osm_match dropped 65 | Supported |  |
+| 63 | Limits | The pilot near misses suggest the matcher also misses some true elements of matched names. | g7_pilot.json near misses; hedged 'suggest' | Supported |  |
+| 64 | Limits | If missed elements are less often exact (for example unlinked stream ways), P180 is an upper bound for those names. | conditional statement | Supported |  |
+| 65 | Limits | **The 50% element rule.** A name with two stream ways, one exact and one unnamed, counts as exact. | plan H1 rule | Supported |  |
+| 66 | Limits | At day 180, 248 of the 473 elements (52%) were exact, against 60% of names, so the name-level rule gives a somewhat higher share. | Results: 248 of 473 at day 180; H1 60.3% (D9) | Supported |  |
+| 67 | Limits | **One 25 km cell holds many names.** The cluster bootstrap allows for spatial dependence, not for one edit touching names in many cells (above). | method; exploratory_concentration.json E2 | Supported |  |
+| 68 | Limits | **Absent names.** An element with no name tag counts as not exact (plan section 0). | plan section 0 | Supported |  |
+| 69 | Limits | For streams this mixes "mapped but unnamed" with "named wrongly". | plan section 0; stream elements | Supported |  |
+| 70 | Limits | Both mean the official name is not on the map. | definition | Supported |  |
+| 71 | Limits | **GeoNames and Overture** are matched by name and distance only. | A8, A9; method (name and distance) | Supported |  |
+| 72 | Limits | Overture's coverage of natural features is thin, so its share rests on 360 names. | S1: Overture 360 names | Supported |  |
+| 73 | Limits | **The pilot is non-macron names.** Precision on macron names was checked separately by the cohort audit. | g7_pilot.json, g7_cohort.json | Supported |  |

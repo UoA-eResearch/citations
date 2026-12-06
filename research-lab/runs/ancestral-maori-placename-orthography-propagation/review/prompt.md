@@ -32,7 +32,9 @@ OpenStreetMap in their exact official form within 180 days of the Gazette notice
 
 **What to read:**
 - SCOPING.md; plan.md (committed 6c6ea29a before any platform name of a cohort feature was read; check in git).
-- deviations.md: D1-D6 are claimed to come before the deciding run, D7 is a crash fix, and D8 is after the result.
+- deviations.md: D1-D6 are claimed to come before the deciding run, D7 is a crash fix, and D8 is after the result. D9 is a
+  pre-review wording pass (G5 extended to 73 rows; three sentences corrected, including an unsourced claim about
+  iwi orthography). Check it too.
   - Commit order: plan 6c6ea29a → code and D1 f65561cf → expected ranges 7a339656 → pilot and D2 bb81e1bb →
     G7 pilot and D3 1b0aae30 → D4 2a06b716 → D5 6f1bdc81 → cohort audit 4ece6aae → D6 0a5eb6d1.
   - The results are uncommitted at review time (check file mtimes against 0a5eb6d1).

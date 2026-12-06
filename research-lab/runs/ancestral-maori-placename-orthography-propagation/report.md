@@ -215,9 +215,9 @@ threshold.*
 - **How OSM handles official names in general.** The cohort is dominated by one notice, and that notice by one
   mapper's edit. The bootstrap over map cells does not capture that dependence. Each name stays at its location,
   but the edit that changed most of them was a single event. Another region, or a year in which nobody runs such
-  an update, could look very different. H2's Far North cohort is a second, independent test.
+  an update, could look very different. H2's Far North cohort is a second test, on a different notice and region.
 - **That the map is wrong where it is not exact.** An unnamed or unmacronised map feature was not checked against
-  local usage. Some iwi prefer double vowels, though none appeared here.
+  local usage. Local or iwi usage may differ from the gazetted spelling; this was not checked.
 - **What happens on other platforms over time.** S1 is one date per platform.
 - **Anything about the communities named.** It measures databases, not people. The names belong to hapū and iwi of
   Hawke's Bay (including Wairoa) and Te Tai Tokerau, who may value these figures as a check on how their restored names
@@ -229,8 +229,8 @@ threshold.*
   - The pilot near misses suggest the matcher also misses some true elements of matched names.
   - If missed elements are less often exact (for example unlinked stream ways), P180 is an upper bound for those
     names.
-- **The 50% element rule.** A name with two stream ways, one exact and one unnamed, counts as exact. At day 180,
-  248 of the 473 elements were exact, close to the name-level share.
+- **The 50% element rule.** A name with two stream ways, one exact and one unnamed, counts as exact. At day 180, 248 of the 473 elements (52%) were exact, against
+  60% of names, so the name-level rule gives a somewhat higher share.
 - **One 25 km cell holds many names.** The cluster bootstrap allows for spatial dependence, not for one edit
   touching names in many cells (above).
 - **Absent names.** An element with no name tag counts as not exact (plan section 0). For streams this mixes "mapped
