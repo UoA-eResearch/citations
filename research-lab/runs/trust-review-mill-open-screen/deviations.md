@@ -158,3 +158,31 @@ Each entry gives an NZ timestamp (from `date`) and whether it came before or aft
 labeller could have read each pair's containment bin from its token, against plan section 5 ("no containment
 score"). Tokens are now 8 random hex digits from a separate seeded generator (20261207 + 99), unique and unrelated
 to sample order. Nothing else in the sample, packets or labels changes.
+
+## D9. Validation results and error audit (2026-12-07 12:01 NZDT; after labelling, before any outcome linkage; no rule changed)
+
+- **Labelling.** Two blind labellers (eight fresh agents, one per 50-item packet per labeller; same brief; labeller
+  2 saw the A/B sides swapped and a different order) labelled all 200 pairs. Agreement 93.5%, Cohen's kappa 0.868
+  (checked with `tools/agreement.py`). The 13 disagreements went to a third blind pass (`code/adjudication_packet.py`:
+  new random tokens and order, sides drawn at random, no score or prior label shown). All 11 flagged-pair
+  disagreements were B against C; the adjudicator chose C for all 11, so the A count is the same under either
+  labeller and after adjudication.
+- **Precision of the flag** (share A among the 150 flagged pairs): 98 of 150, 0.653 (Wilson 0.574 to 0.725). Below
+  0.70, so plan section 5 applies as written: the report states that the flag is noisy and shows S2 (containment
+  0.60) beside the primary result. The verdict rule is unchanged. By corpus pair: PLOS-PLOS 79 of 130 (0.608);
+  F1000-F1000 15 of 15; F1000-PLOS 4 of 4; eLife-eLife 0 of 1. By bin: 0.50-0.70 0.86, 0.70-0.90 0.68, 0.90-1.00
+  0.42. Near-threshold pairs (0.30-0.50): 37 of 50 A.
+- **Error audit (G4).** 52 flagged pairs are B or C (ids, bins and labels in `results/tables/error_audit.json`;
+  labellers' reasons stay in `data/validation/` because they may echo report text).
+  - B (26): PLOS pairs whose only overlap is publisher text the D2 template list did not remove: the figure-tool,
+    data-policy, protocols and retraction-check notes appended to reports, or the reviewer-form questions; one
+    decision-letter template and one automated screening-tool preamble.
+  - C (26): 5 pairs are the same review of the same manuscript under two records (identical manuscript-specific
+    text); 2 share only section headings. In the other 19 the labellers saw no shared passage in the 600-word
+    excerpts. Most of these pair a long review with a short one carrying the PLOS questionnaire, so the overlap
+    most probably lies past the excerpt cut and is template text. This is a limit of the validation design (the
+    600-word cut was fixed in the plan), not a rule change; such pairs are counted as not A.
+- **Implication, stated before linkage.** Residual PLOS template text is the main source of false flags, and it
+  is concentrated at high containment. The exposure is therefore noisy in the direction of non-differential
+  misclassification, which would bias the hazard ratio towards 1. S2 at 0.60 does not remove template pairs
+  (precision 0.42 in the 0.90-1.00 bin), so neither the primary nor S2 is a clean exposure.
