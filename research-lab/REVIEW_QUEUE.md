@@ -10,6 +10,11 @@ log below). A reviewer cut off by a limit is resumed, not relaunched, and the re
 
 ### Fable run log (start times, NZDT)
 
+**Re-planned slots after the usage-limit pause (2026-12-06 21:05; one run per 5 h from 20:45):** PLOS confirmation
+12-07 01:45 · device review 06:45, confirmation 11:45 · Methanex 16:45, 21:45 · EDB 12-08 02:45, 07:45 · waitlist
+12:45, 17:45 · XRD 22:45, 12-09 03:45 · then CRW, place-name, solar (inputs in LFS or re-downloadable; new machine).
+The slip is about 6 h against the plan in AGENTS.md section 7, so the XRD confirmation now lands on the VM's last day.
+
 | start | study | run | outcome |
 |---|---|---|---|
 | 2026-10-21 ~17:52 | `frontier-eaa-accessibility-natural-experiment` | confirmation pass |
@@ -103,7 +108,7 @@ log below). A reviewer cut off by a limit is resumed, not relaunched, and the re
 | 2026-12-06 02:51 | `future-health-bowel-screening-colonoscopy-crowd-out` | confirmation (Fable 5.2, same reviewer resumed; D3 commit 07a461d3; 5 h after the 21:51 hydro review) | publish: all 11 findings fixed; three optional wording touches -> D4 |
 | 2026-12-06 07:51 | `energy-movement-hydro-inflow-stationarity-backtest` | confirmation (Fable 5.2, same reviewer resumed; D4 commit 14063d91; 5 h after the 02:51 bowel confirmation) | publish: all 8 fixed; optional N1 wording touch -> D5 -> PUBLISHED 2026-12-06 |
 | 2026-12-06 12:51 | `trust-plos-reviewer-verdicts-predict-amendments` | review (Fable 5.2, fresh; draft a204126a; 5 h after the 07:51 hydro confirmation) | cut off by the 5-hour usage limit at about 13:20, after partial checks (review/reviewer_checks/rc1-rc4); no review.md |
-| 2026-12-06 20:45 | `trust-plos-reviewer-verdicts-predict-amendments` | review, same reviewer resumed (counts as a run; the lab was paused by the usage limit until 20:44) | running |
+| 2026-12-06 20:45 | `trust-plos-reviewer-verdicts-predict-amendments` | review, same reviewer resumed (counts as a run; the lab was paused by the usage limit until 20:44) | publish with edits (8 findings; H1 Inconclusive stands; exposure mostly read before an editor-accepted revision, post hoc split, retraction claims) -> D4 5f121197 |
 
 **Pre-review gate (from 2026-10-25, METHODS.md):** before launching a draft's Fable review, run G5 (`tools/overclaim_check.py RUN --verify`) and G6 (`tools/attribution.py check RUN`) on it, fix what they find as a D-entry, and add the standard gate-check block to its `review/prompt.md`. New leads apply all of G1–G7.
 
@@ -157,7 +162,7 @@ log below). A reviewer cut off by a limit is resumed, not relaunched, and the re
 | `extra-open-energy-system-modeling-specification-curve-pypsa-conclusions` | 45efdd9 -> D6 792f34a | H1 Refuted (2 of 5 claims Robust over 30 weather x cost cells at 40 nodes) | review publish with edits (D6); confirmation 2026-12-05 11:51: confirmed, two minor edits (D7) -> PUBLISHED 2026-12-05 |
 | `future-health-bowel-screening-colonoscopy-crowd-out` | 507274d | H1, H2, H3 Inconclusive (go-live -2.1 points, -12.1 to +8.0); H4 Pending (2027) | review publish with edits (D3); confirmation 2026-12-06 02:51: publish, three wording touches (D4) -> PUBLISHED 2026-12-06 |
 | `energy-movement-hydro-inflow-stationarity-backtest` | 37b911e | H1 Refuted (fragile: R -0.041, -0.151 to +0.046; Inconclusive under the D2 x1.38 widening), H3 Refuted (fragile), H2 Supported (+3.4 points) | review publish with edits (D4); confirmation 2026-12-06 07:51: publish, one wording touch (D5) -> PUBLISHED 2026-12-06 |
-| `trust-plos-reviewer-verdicts-predict-amendments` | a204126a | H1 Inconclusive (HR 1.22, 0.97 to 1.52; S2 substantive corrections 1.50, S1 retraction/EoC 1.01); D3 post-result harvest fix (v1 1.23, same verdict) | awaiting review, not before 2026-12-06 12:51 (after the hydro confirmation) |
+| `trust-plos-reviewer-verdicts-predict-amendments` | a204126a | H1 Inconclusive (HR 1.22, 0.97 to 1.52; S2 substantive corrections 1.50, S1 retraction/EoC 1.01); D3 post-result harvest fix (v1 1.23, same verdict) | review 2026-12-06 12:51 + 20:45 (resumed): publish with edits -> D4 5f121197; confirmation 12-07 01:45 |
 | `future-health-nz-device-recall-reliance-lag` | 2b54211c | H1 Refuted (median lag 7 days, 6 to 11; 17.1% over 90 days, inflated by false links); H2 Supported (86.5% linked; rough precision-adjusted ~78%); H3 Refuted (1 day, -3.5 to 5); H4 Pending (2028); G7 precision 0.838 (0.783-0.889) | awaiting review, not before 2026-12-06 22:51 (after the PLOS confirmation); confirmation ~03:51 2026-12-07 |
 | `energy-movement-methanex-gas-circuit-breaker` | 89794f1e | H1 Refuted (6.61 PJ released Jul-Oct 2024 vs 7 PJ bar; other baselines 3.8/11.1/12.8 PJ; pass-through 0.67, -0.79 to 1.15); H2 Supported (max other episode 2.83 PJ); H3 Refuted (pooled pass-through 0.26, 0.09 to 0.46) | awaiting review, not before 2026-12-07 08:51 (after the device confirmation); confirmation ~13:51 2026-12-07 |
 | `energy-movement-edb-peak-forecast-calibration` | 32435675 | H1 Refuted (network 5-year median +2.6%, 1.0 to 4.0, vs 5% bar); H2 Refuted (substation +6.2%, 4.4 to 7.5, vs 8%); H3 Supported (constrained minus unconstrained 5.2 points, 3.0 to 7.0; tracks forecast utilisation, E3); exploratory: 2022-24 plans over-forecast 2025-26 peaks by 7-10% | awaiting review, not before 2026-12-07 18:51 (after the Methanex confirmation); confirmation ~23:51 2026-12-07; publish 2026-12-08 |
