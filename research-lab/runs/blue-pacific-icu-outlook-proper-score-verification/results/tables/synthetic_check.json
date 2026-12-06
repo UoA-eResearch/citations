@@ -1,0 +1,41 @@
+{
+ "scenarios": {
+  "near_0.005": {
+   "rho": 0.1,
+   "shrink": 0.0,
+   "population_delta": 0.004612297257697543,
+   "coverage": 0.922,
+   "median_half_width": 0.006922688422564968,
+   "mean_estimate": 0.005007036403928528,
+   "widen_to_95": 1.1,
+   "sims": 500,
+   "boot": 1000
+  },
+  "boundary_0.02": {
+   "rho": 0.2,
+   "shrink": 0.0,
+   "population_delta": 0.01936862802277385,
+   "coverage": 0.9,
+   "median_half_width": 0.013908589437897969,
+   "mean_estimate": 0.020616307387484916,
+   "widen_to_95": 1.2,
+   "sims": 500,
+   "boot": 1000
+  },
+  "near_0.04": {
+   "rho": 0.3,
+   "shrink": 0.0,
+   "population_delta": 0.04453735740908428,
+   "coverage": 0.902,
+   "median_half_width": 0.020281536144337097,
+   "mean_estimate": 0.045767430180214785,
+   "widen_to_95": 1.15,
+   "sims": 500,
+   "boot": 1000
+  }
+ },
+ "worst_coverage": 0.9,
+ "widen_factor": 1.0,
+ "n_rows": 5245,
+ "rule": "widen if any scenario's coverage < 0.90, by the largest factor restoring 0.95 (plan section 4)"
+}

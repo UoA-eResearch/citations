@@ -11,7 +11,7 @@ import json
 import random
 import re
 import sys
-from collections import Counter
+from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -56,25 +56,41 @@ def main():
                              group_raw=r["group_raw"], b=r["b"], n=r["n"], a=r["a"], label=r.get("label", ""),
                              conf=r.get("conf", ""), note=""))
     out, excl, unknown = [], Counter(), Counter()
-    seen = set()
+    seen, excl_rows = set(), []
+
+    def drop(r, why):
+        excl[why] += 1
+        excl_rows.append(dict(issue=r["issue"], group_raw=r["group_raw"], b=r.get("b", ""), n=r.get("n", ""),
+                              a=r.get("a", ""), reason=why))
+
+    # A group printed twice in one issue with different numbers (issue 38: Tuamotu Islands) has no single forecast to
+    # score, so both rows are excluded (D4); an identical repeat keeps one row.
+    versions = defaultdict(set)
+    for r in rows:
+        g = ALIASES.get(key(r["group_raw"]))
+        if g is not None:
+            versions[(int(r["issue"]), g)].add((r.get("b"), r.get("n"), r.get("a")))
     for r in rows:
         issue = int(r["issue"])
         g = ALIASES.get(key(r["group_raw"]))
         if g is None:
             unknown[r["group_raw"]] += 1
-            excl["group not in aliases"] += 1
+            drop(r, "group not in aliases")
+            continue
+        if len(versions[(issue, g)]) > 1:
+            drop(r, "group printed twice with different numbers")
             continue
         if (issue, g) in seen:
-            excl["duplicate group in issue"] += 1
+            drop(r, "duplicate group in issue")
             continue
         try:
             b, n, a = int(r["b"]), int(r["n"]), int(r["a"])
         except (TypeError, ValueError):
-            excl["missing probability"] += 1
+            drop(r, "missing probability")
             continue
         tot = b + n + a
         if not 95 <= tot <= 105:
-            excl["sum outside 95-105"] += 1
+            drop(r, "sum outside 95-105")
             continue
         seen.add((issue, g))
         y, m = int(r["year"]), int(r["month"])
@@ -100,6 +116,10 @@ def main():
         w = csv.DictWriter(f, fieldnames=list(out[0]))
         w.writeheader()
         w.writerows(out)
+    with (DATA / "outlooks_excluded.csv").open("w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=["issue", "group_raw", "b", "n", "a", "reason"])
+        w.writeheader()
+        w.writerows(excl_rows)
     # G4 audit samples: 10% of image rows, 5% of parsed rows (seeded)
     rng = random.Random(SEED)
     img = [r for r in out if r["fmt"] == "pdf_image"]

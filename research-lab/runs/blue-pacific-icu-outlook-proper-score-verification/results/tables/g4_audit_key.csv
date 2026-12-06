@@ -1,0 +1,307 @@
+aid,issue,group,group_raw,fmt,method,p_below,p_normal,p_above,sum_raw
+G001,15,Samoa,Samoa,pdf_image,image,0.45,0.45,0.1,100
+G002,15,Society & Tuamotu Islands,Society & Tuamoto Islands,pdf_image,image,0.3,0.45,0.25,100
+G003,16,Marquesas,Marquesas,pdf_image,image,0.619048,0.238095,0.142857,105
+G004,16,Pitcairn Islands,Pitcairn Island,pdf_image,image,0.25,0.65,0.1,100
+G005,17,Cook Islands (Southern),Southern Cook Islands,pdf_triple,strip,0.25,0.6,0.15,100
+G006,17,Tonga,Tonga,pdf_triple,strip,0.2,0.6,0.2,100
+G007,19,Tokelau,Tokelau Islands,pdf_triple,strip,0.3,0.6,0.1,100
+G008,20,Niue,Niue,pdf_triple,strip,0.1,0.6,0.3,100
+G009,21,Samoa,Samoa,pdf_triple,strip,0.45,0.35,0.2,100
+G010,21,Solomon Islands,Solomon Islands,pdf_triple,strip,0.3,0.45,0.25,100
+G011,23,Wallis & Futuna,Wallis & Futuna,html,html,0.2,0.45,0.35,100
+G012,24,Tonga,Tonga,html,html,0.4,0.4,0.2,100
+G013,24,Vanuatu,Vanuatu,html,html,0.25,0.5,0.25,100
+G014,27,Tokelau,Tokelau,pdf_triple,strip,0.2,0.45,0.35,100
+G015,29,Pitcairn Islands,Pitcairn Island,pdf_triple,strip,0.5,0.3,0.2,100
+G016,30,Tonga,Tonga,pdf_triple,strip,0.4,0.4,0.2,100
+G017,31,Fiji,Fiji,pdf_triple,strip,0.35,0.4,0.25,100
+G018,31,Society Islands,Society Islands,pdf_triple,strip,0.1,0.6,0.3,100
+G019,32,New Caledonia,New Caledonia,pdf_triple,strip,0.35,0.45,0.2,100
+G020,32,Society Islands,Society Islands,pdf_triple,strip,0.15,0.45,0.4,100
+G021,32,Tuamotu Islands,Tuamotu Islands,pdf_triple,strip,0.35,0.45,0.2,100
+G022,33,Austral Islands,Austral Islands,pdf_triple,strip,0.35,0.4,0.25,100
+G023,33,Kiribati (Western),Western Kiribati,pdf_triple,strip,0.25,0.5,0.25,100
+G024,33,Marquesas,Marquesas Islands,pdf_triple,strip,0.35,0.4,0.25,100
+G025,33,Niue,Niue,pdf_triple,strip,0.3,0.4,0.3,100
+G026,34,Austral Islands,Austral Islands,pdf_triple,strip,0.2,0.5,0.3,100
+G027,34,Pitcairn Islands,Pitcairn Island,pdf_triple,strip,0.25,0.5,0.25,100
+G028,34,Tokelau,Tokelau,pdf_triple,strip,0.15,0.4,0.45,100
+G029,35,Cook Islands (Southern),Southern Cook Islands,pdf_triple,strip,0.35,0.45,0.2,100
+G030,37,Tonga,Tonga,pdf_triple,strip,0.25,0.55,0.2,100
+G031,37,Vanuatu,Vanuatu,pdf_triple,strip,0.4,0.5,0.1,100
+G032,38,Fiji,Fiji,pdf_triple,strip,0.4,0.4,0.2,100
+G033,38,Tuvalu,Tuvalu,pdf_triple,strip,0.1,0.6,0.3,100
+G034,40,Cook Islands (Northern),Northern Cook Islands,pdf_triple,strip,0.1,0.45,0.45,100
+G035,40,Pitcairn Islands,Pitcairn Island,pdf_triple,strip,0.25,0.5,0.25,100
+G036,41,Solomon Islands,Solomon Islands,pdf_triple,strip,0.15,0.35,0.5,100
+G037,45,Austral Islands,Austral Islands,pdf_triple,strip,0.15,0.35,0.5,100
+G038,45,New Caledonia,New Caledonia,pdf_triple,strip,0.3,0.45,0.25,100
+G039,46,New Caledonia,New Caledonia,pdf_triple,strip,0.35,0.4,0.25,100
+G040,46,Papua New Guinea,Papua New Guinea,pdf_triple,strip,0.25,0.45,0.3,100
+G041,47,Vanuatu,Vanuatu,pdf_triple,strip,0.4,0.4,0.2,100
+G042,49,Kiribati (Eastern),Eastern Kiribati,pdf_triple,strip,0.25,0.3,0.45,100
+G043,49,Niue,Niue,pdf_triple,strip,0.3,0.5,0.2,100
+G044,49,Tonga,Tonga,pdf_triple,strip,0.4,0.45,0.15,100
+G045,49,Vanuatu,Vanuatu,pdf_triple,strip,0.4,0.4,0.2,100
+G046,51,Cook Islands (Northern),Northern Cook Islands,pdf_triple,strip,0.2,0.3,0.5,100
+G047,51,Tuvalu,Tuvalu,pdf_triple,strip,0.25,0.3,0.45,100
+G048,52,Pitcairn Islands,Pitcairn Island,pdf_triple,strip,0.3,0.5,0.2,100
+G049,54,Austral Islands,Austral Islands,pdf_triple,strip,0.2,0.4,0.4,100
+G050,54,Papua New Guinea,Papua New Guinea,pdf_triple,strip,0.3,0.45,0.25,100
+G051,55,Cook Islands (Northern),Northern Cook Islands,pdf_triple,strip,0.15,0.45,0.4,100
+G052,56,Society Islands,Society Islands,pdf_triple,strip,0.2,0.5,0.3,100
+G053,57,Kiribati (Western),Western Kiribati,pdf_triple,strip,0.15,0.45,0.4,100
+G054,58,New Caledonia,New Caledonia,pdf_triple,strip,0.35,0.35,0.3,100
+G055,59,Society Islands,Society Islands,html,html,0.2,0.5,0.3,100
+G056,61,Cook Islands (Northern),Northern Cook Islands,html,html,0.2,0.4,0.4,100
+G057,61,Tuvalu,Tuvalu,html,html,0.4,0.4,0.2,100
+G058,62,Austral Islands,Austral Islands,html,html,0.2,0.4,0.4,100
+G059,62,Kiribati (Eastern),Eastern Kiribati,html,html,0.5,0.3,0.2,100
+G060,63,Austral Islands,Austral Islands,html,html,0.2,0.4,0.4,100
+G061,63,Wallis & Futuna,Wallis & Futuna,html,html,0.2,0.4,0.4,100
+G062,64,Cook Islands (Southern),Southern Cook Islands,html,html,0.2,0.3,0.5,100
+G063,66,Tuamotu Islands,Tuamotu Islands,html,html,0.4,0.4,0.2,100
+G064,67,Vanuatu,Vanuatu,html,html,0.15,0.4,0.45,100
+G065,68,Samoa,Samoa,html,html,0.25,0.5,0.25,100
+G066,69,Pitcairn Islands,Pitcairn Island,html,html,0.3,0.45,0.25,100
+G067,69,Vanuatu,Vanuatu,html,html,0.2,0.4,0.4,100
+G068,70,Tonga,Tonga,html,html,0.2,0.4,0.4,100
+G069,74,Marquesas,Marquesas Islands,html,html,0.45,0.3,0.25,100
+G070,74,Vanuatu,Vanuatu,html,html,0.45,0.4,0.15,100
+G071,75,Papua New Guinea,Papua New Guinea,html,html,0.4,0.4,0.2,100
+G072,75,Solomon Islands,Solomon Islands,html,html,0.2,0.4,0.4,100
+G073,76,Vanuatu,Vanuatu,html,html,0.45,0.3,0.25,100
+G074,79,Kiribati (Eastern),Eastern Kiribati,html,html,0.5,0.3,0.2,100
+G075,79,Solomon Islands,Solomon Islands,html,html,0.2,0.4,0.4,100
+G076,79,Tonga,Tonga,html,html,0.3,0.45,0.25,100
+G077,79,Tuamotu Islands,Tuamotu Islands,html,html,0.2,0.35,0.45,100
+G078,80,Austral Islands,Austral Islands,html,html,0.2,0.4,0.4,100
+G079,80,Niue,Niue,html,html,0.3,0.4,0.3,100
+G080,81,Tuvalu,Tuvalu,html,html,0.45,0.35,0.2,100
+G081,82,Cook Islands (Northern),Northern Cook Islands,html,html,0.3,0.25,0.45,100
+G082,83,Samoa,Samoa,html,html,0.2,0.35,0.45,100
+G083,85,Society Islands,Society Islands,html,html,0.2,0.4,0.4,100
+G084,87,Kiribati (Eastern),Eastern Kiribati,html,html,0.5,0.3,0.2,100
+G085,88,Papua New Guinea,Papua New Guinea,html,html,0.3,0.4,0.3,100
+G086,89,Kiribati (Eastern),Kiribati (Eastern),html,html,0.6,0.25,0.15,100
+G087,89,Papua New Guinea,Papua New Guinea,html,html,0.3,0.3,0.4,100
+G088,90,Tuvalu,Tuvalu,html,html,0.55,0.25,0.2,100
+G089,91,Papua New Guinea,Papua New Guinea,html,html,0.3,0.35,0.35,100
+G090,91,Vanuatu,Vanuatu,html,html,0.1,0.25,0.65,100
+G091,92,Papua New Guinea,Papua New Guinea,html,html,0.15,0.3,0.55,100
+G092,93,Austral Islands,Austral Islands,html,html,0.4,0.3,0.3,100
+G093,96,Samoa,Samoa,html,html,0.3,0.35,0.35,100
+G094,100,Tonga,Tonga,html,html,0.2,0.3,0.5,100
+G095,101,Tonga,Tonga,html,html,0.2,0.35,0.45,100
+G096,102,Solomon Islands,Solomon Islands,html,html,0.315789,0.368421,0.315789,95
+G097,104,Tuvalu,Tuvalu,html,html,0.45,0.35,0.2,100
+G098,105,Cook Islands (Southern),Cook Islands (Southern),html,html,0.25,0.35,0.4,100
+G099,105,Tonga,Tonga,html,html,0.25,0.35,0.4,100
+G100,106,Papua New Guinea,Papua New Guinea,html,html,0.25,0.35,0.4,100
+G101,106,Pitcairn Islands,Pitcairn Island,html,html,0.3,0.35,0.35,100
+G102,108,Marquesas,Marquesas,pdf_triple,strip,0.45,0.35,0.2,100
+G103,109,Pitcairn Islands,Pitcairn Island,pdf_triple,strip,0.3,0.4,0.3,100
+G104,113,Kiribati (Western),Kiribati (Western),pdf_triple,strip,0.15,0.3,0.55,100
+G105,113,Society Islands,Society Islands,pdf_triple,strip,0.2,0.35,0.45,100
+G106,114,Tuamotu Islands,Tuamotu Islands,pdf_triple,strip,0.3,0.4,0.3,100
+G107,116,Tuamotu Islands,Tuamotu Islands,pdf_triple,strip,0.25,0.4,0.35,100
+G108,117,Pitcairn Islands,Pitcairn Island,pdf_triple,strip,0.35,0.4,0.25,100
+G109,118,Cook Islands (Northern),Cook Islands (Northern),pdf_triple,strip,0.25,0.4,0.35,100
+G110,118,Wallis & Futuna,Wallis & Futuna,pdf_triple,strip,0.2,0.35,0.45,100
+G111,133,Tuvalu,Tuvalu,pdf_triple,strip,0.55,0.3,0.15,100
+G112,134,New Caledonia,New Caledonia,pdf_triple,strip,0.15,0.35,0.5,100
+G113,134,Papua New Guinea,Papua New Guinea,pdf_triple,strip,0.2,0.35,0.45,100
+G114,135,Niue,Niue,pdf_triple,strip,0.15,0.3,0.55,100
+G115,136,Tuamotu Islands,Tuamotu Islands,pdf_triple,strip,0.45,0.35,0.2,100
+G116,136,Vanuatu,Vanuatu,pdf_triple,strip,0.15,0.35,0.5,100
+G117,138,Samoa,Samoa,pdf_triple,strip,0.4,0.35,0.25,100
+G118,138,Solomon Islands,Solomon Islands,pdf_triple,strip,0.3,0.4,0.3,100
+G119,139,Kiribati (Eastern),Kiribati (Eastern),pdf_triple,strip,0.3,0.35,0.35,100
+G120,142,Cook Islands (Northern),Cook Islands (Northern),pdf_triple,strip,0.4,0.35,0.25,100
+G121,142,Pitcairn Islands,Pitcairn Island,pdf_triple,strip,0.3,0.4,0.3,100
+G122,142,Tokelau,Tokelau,pdf_triple,strip,0.4,0.35,0.25,100
+G123,144,Wallis & Futuna,Wallis & Futuna,pdf_triple,strip,0.35,0.4,0.25,100
+G124,148,Niue,Niue,pdf_triple,strip,0.25,0.4,0.35,100
+G125,148,Society Islands,Society Islands,pdf_triple,strip,0.3,0.35,0.35,100
+G126,150,Samoa,Samoa,pdf_triple,strip,0.3,0.4,0.3,100
+G127,152,Tuvalu,Tuvalu,pdf_triple,strip,0.35,0.4,0.25,100
+G128,155,Wallis & Futuna,Wallis & Futuna,pdf_triple,strip,0.3,0.4,0.3,100
+G129,156,Samoa,Samoa,pdf_triple,strip,0.25,0.4,0.35,100
+G130,160,Austral Islands,Austral Islands,pdf_triple,strip,0.3,0.4,0.3,100
+G131,161,Austral Islands,Austral Islands,pdf_triple,strip,0.3,0.4,0.3,100
+G132,161,Kiribati (Western),Kiribati (Western),pdf_triple,strip,0.25,0.4,0.35,100
+G133,161,Papua New Guinea,Papua New Guinea,pdf_triple,strip,0.3,0.4,0.3,100
+G134,162,Tuvalu,Tuvalu,pdf_triple,strip,0.35,0.4,0.25,100
+G135,163,Tonga,Tonga,pdf_triple,strip,0.3,0.4,0.3,100
+G136,164,Kiribati (Eastern),Kiribati (Eastern),pdf_triple,strip,0.2,0.35,0.45,100
+G137,164,Pitcairn Islands,Pitcairn Island,pdf_triple,strip,0.3,0.4,0.3,100
+G138,165,Cook Islands (Northern),Cook Islands (Northern),pdf_triple,strip,0.4,0.35,0.25,100
+G139,165,Pitcairn Islands,Pitcairn Island,pdf_triple,strip,0.35,0.4,0.25,100
+G140,165,Tuamotu Islands,Tuamotu Islands,pdf_triple,strip,0.4,0.35,0.25,100
+G141,166,Cook Islands (Northern),Cook Islands (Northern),pdf_triple,strip,0.4,0.35,0.25,100
+G142,166,Vanuatu,Vanuatu,pdf_triple,strip,0.5,0.3,0.2,100
+G143,167,Kiribati (Eastern),Kiribati (Eastern),pdf_triple,strip,0.25,0.4,0.35,100
+G144,167,Tuvalu,Tuvalu,pdf_triple,strip,0.4,0.35,0.25,100
+G145,168,Solomon Islands,Solomon Islands,pdf_triple,strip,0.3,0.4,0.3,100
+G146,168,Tonga,Tonga,pdf_triple,strip,0.35,0.4,0.25,100
+G147,169,Austral Islands,Austral Islands,pdf_triple,strip,0.25,0.35,0.4,100
+G148,170,Marquesas,Marquesas,pdf_triple,strip,0.4,0.35,0.25,100
+G149,170,Society Islands,Society Islands,pdf_triple,strip,0.35,0.35,0.3,100
+G150,171,Vanuatu,Vanuatu,pdf_triple,strip,0.4,0.35,0.25,100
+G151,172,Fiji,Fiji,pdf_triple,strip,0.33,0.34,0.33,100
+G152,173,Tuamotu Islands,Tuamotu Islands,pdf_triple,strip,0.3,0.4,0.3,100
+G153,174,Kiribati (Eastern),Kiribati (Eastern),pdf_triple,strip,0.25,0.35,0.4,100
+G154,174,Marquesas,Marquesas,pdf_triple,strip,0.5,0.3,0.2,100
+G155,177,Tuamotu Islands,Tuamotu Islands,pdf_image,image,0.4,0.35,0.25,100
+G156,178,Kiribati (Eastern),Kiribati (Eastern),pdf_image,image,0.2,0.35,0.45,100
+G157,179,Fiji,Fiji,pdf_triple,strip,0.45,0.35,0.2,100
+G158,179,Marquesas,Marquesas,pdf_triple,strip,0.35,0.4,0.25,100
+G159,181,Tuamotu Islands,Tuamotu Islands,pdf_triple,strip,0.4,0.35,0.25,100
+G160,182,Samoa,Samoa,pdf_triple,strip,0.55,0.3,0.15,100
+G161,182,Society Islands,Society Islands,pdf_triple,strip,0.4,0.35,0.25,100
+G162,184,Tonga,Tonga,pdf_triple,strip,0.55,0.3,0.15,100
+G163,185,Federated States of Micronesia,Federated States of Micronesia,pdf_triple,page,0.6,0.3,0.1,100
+G164,185,Vanuatu (South),Vanuatu (South),pdf_triple,strip,0.6,0.3,0.1,100
+G165,186,Kiribati (Eastern),Kiribati (Eastern),pdf_triple,strip,0.1,0.3,0.6,100
+G166,186,Papua New Guinea,Papua New Guinea,pdf_triple,strip,0.25,0.35,0.4,100
+G167,188,Samoa,Samoa,pdf_triple,strip,0.3,0.35,0.35,100
+G168,189,Society Islands,Society Islands,pdf_triple,strip,0.25,0.35,0.4,100
+G169,189,Solomon Islands,Solomon Islands,pdf_triple,strip,0.3,0.4,0.3,100
+G170,190,Tonga,Tonga,pdf_text,strip,0.4,0.35,0.25,100
+G171,191,Samoa,Samoa,pdf_text,strip,0.4,0.35,0.25,100
+G172,192,Federated States of Micronesia,FSM,pdf_image,image,0.45,0.35,0.2,100
+G173,192,Fiji,Fiji,pdf_image,image,0.4,0.35,0.25,100
+G174,192,Kiribati (Eastern),Kiribati (Eastern),pdf_image,image,0.5,0.3,0.2,100
+G175,192,Tonga,Tonga,pdf_image,image,0.4,0.35,0.25,100
+G176,193,Kiribati (Western),Kiribati (Western),pdf_text,strip,0.5,0.3,0.2,100
+G177,193,Society Islands,Society Islands,pdf_text,strip,0.25,0.35,0.4,100
+G178,193,Tuvalu,Tuvalu,pdf_text,strip,0.35,0.35,0.3,100
+G179,194,Fiji,Fiji,pdf_text,strip,0.3,0.4,0.3,100
+G180,194,Pitcairn Islands,Pitcairn Island,pdf_text,strip,0.4,0.35,0.25,100
+G181,195,Austral Islands,Austral Islands,pdf_image,image,0.25,0.35,0.4,100
+G182,195,Cook Islands (Northern),Cook Islands (Northern),pdf_image,image,0.3,0.4,0.3,100
+G183,195,Kiribati (Phoenix Islands),Central Kiribati (Phoenix),pdf_image,image,0.5,0.3,0.2,100
+G184,195,Tonga,Tonga,pdf_image,image,0.25,0.35,0.4,100
+G185,195,Vanuatu (South),Vanuatu (South),pdf_image,image,0.3,0.4,0.3,100
+G186,195,Wallis & Futuna,Wallis & Futuna,pdf_image,image,0.3,0.35,0.35,100
+G187,196,Northern Marianas,N. Marianas,pdf_image,image,0.25,0.35,0.4,100
+G188,196,Papua New Guinea,Papua New Guinea,pdf_image,image,0.3,0.4,0.3,100
+G189,196,Society Islands,Society Islands,pdf_image,image,0.25,0.35,0.4,100
+G190,196,Vanuatu (South),Vanuatu (South),pdf_image,image,0.25,0.35,0.4,100
+G191,197,Fiji,Fiji,pdf_image,image,0.25,0.4,0.35,100
+G192,197,New Caledonia,New Caledonia,pdf_image,image,0.3,0.4,0.3,100
+G193,198,Northern Marianas,N. Marianas,pdf_image,image,0.25,0.35,0.4,100
+G194,198,Samoa,Samoa,pdf_image,image,0.3,0.35,0.35,100
+G195,198,Vanuatu (North),Vanuatu (North),pdf_image,image,0.3,0.4,0.3,100
+G196,199,Kiribati (Eastern),Kiribati (Eastern),pdf_image,image,0.4,0.35,0.25,100
+G197,199,Niue,Niue,pdf_image,image,0.3,0.4,0.3,100
+G198,199,Vanuatu (North),Vanuatu (North),pdf_image,image,0.35,0.4,0.25,100
+G199,200,Marquesas,Marquesas,pdf_image,image,0.35,0.4,0.25,100
+G200,200,Tuamotu Islands,Tuamotu Islands,pdf_image,image,0.35,0.4,0.25,100
+G201,201,Marquesas,Marquesas,pdf_image,image,0.35,0.4,0.25,100
+G202,201,Tokelau,Tokelau,pdf_image,image,0.25,0.4,0.35,100
+G203,202,Austral Islands,Austral Islands,pdf_image,image,0.35,0.45,0.2,100
+G204,202,New Caledonia,New Caledonia,pdf_image,image,0.35,0.45,0.2,100
+G205,202,Solomon Islands,Solomon Islands,pdf_image,image,0.2,0.35,0.45,100
+G206,203,Cook Islands (Northern),Cook Islands (Northern),pdf_image,image,0.45,0.35,0.2,100
+G207,204,Kiribati (Eastern),Kiribati (Eastern),pdf_image,image,0.4,0.35,0.25,100
+G208,204,Tonga,Tonga,pdf_image,image,0.25,0.35,0.4,100
+G209,204,Tuamotu Islands,Tuamotu Islands,pdf_image,image,0.4,0.35,0.25,100
+G210,205,Kiribati (Western),Kiribati (Western),pdf_image,image,0.5,0.3,0.2,100
+G211,205,Pitcairn Islands,Pitcairn Island,pdf_image,image,0.3,0.4,0.3,100
+G212,205,Tokelau,Tokelau,pdf_image,image,0.4,0.35,0.25,100
+G213,206,Niue,Niue,pdf_text,strip,0.2,0.35,0.45,100
+G214,206,Solomon Islands,Solomon Islands,pdf_text,strip,0.25,0.4,0.35,100
+G215,206,Tuamotu Islands,Tuamotu Islands,pdf_text,strip,0.4,0.35,0.25,100
+G216,207,Tuvalu,Tuvalu,pdf_image,image,0.45,0.35,0.2,100
+G217,209,Kiribati (Eastern),Kiribati (Eastern),pdf_image,image,0.55,0.3,0.15,100
+G218,209,Society Islands,Society Islands,pdf_image,image,0.25,0.4,0.35,100
+G219,210,Cook Islands (Northern),Cook Islands (Northern),pdf_image,image,0.35,0.4,0.25,100
+G220,210,Palau,Palau,pdf_image,image,0.2,0.3,0.5,100
+G221,210,Samoa,Samoa,pdf_image,image,0.2,0.35,0.45,100
+G222,212,Nauru,Nauru,pdf_image,image,0.45,0.35,0.2,100
+G223,213,Solomon Islands,Solomon Islands,pdf_image,image,0.45,0.35,0.2,100
+G224,214,Marshall Islands,Marshall Islands,pdf_image,image,0.2,0.4,0.4,100
+G225,214,New Caledonia,New Caledonia,pdf_image,image,0.5,0.3,0.2,100
+G226,214,Vanuatu (North),Vanuatu (North),pdf_image,image,0.45,0.35,0.2,100
+G227,215,Federated States of Micronesia,FSM,pdf_image,image,0.25,0.4,0.35,100
+G228,215,Nauru,Nauru,pdf_image,image,0.3,0.4,0.3,100
+G229,215,Niue,Niue,pdf_image,image,0.25,0.35,0.4,100
+G230,215,Vanuatu (South),Vanuatu (South),pdf_image,image,0.4,0.35,0.25,100
+G231,215,Wallis & Futuna,Wallis & Futuna,pdf_image,image,0.4,0.35,0.25,100
+G232,216,Cook Islands (Southern),Cook Islands (Southern),pdf_image,image,0.25,0.4,0.35,100
+G233,216,Guam,Guam,pdf_image,image,0.25,0.4,0.35,100
+G234,216,Kiribati (Eastern),Kiribati (Eastern),pdf_image,image,0.25,0.4,0.35,100
+G235,216,Marshall Islands,Marshall Islands,pdf_image,image,0.2,0.4,0.4,100
+G236,216,New Caledonia,New Caledonia,pdf_image,image,0.6,0.3,0.1,100
+G237,216,Niue,Niue,pdf_image,image,0.25,0.35,0.4,100
+G238,216,Northern Marianas,N. Marianas,pdf_image,image,0.4,0.35,0.25,100
+G239,216,Society Islands,Society Islands,pdf_image,image,0.4,0.35,0.25,100
+G240,216,Tokelau,Tokelau,pdf_image,image,0.45,0.35,0.2,100
+G241,217,Austral Islands,Austral Islands,pdf_image,image,0.25,0.35,0.4,100
+G242,217,Cook Islands (Northern),Cook Islands (Northern),pdf_image,image,0.5,0.3,0.2,100
+G243,217,Federated States of Micronesia,FSM,pdf_image,image,0.4,0.35,0.25,100
+G244,217,Marquesas,Marquesas,pdf_image,image,0.45,0.35,0.2,100
+G245,218,Kiribati (Western),Kiribati (Western),pdf_image,image,0.25,0.4,0.35,100
+G246,218,Marquesas,Marquesas,pdf_image,image,0.5,0.3,0.2,100
+G247,218,Niue,Niue,pdf_image,image,0.3,0.4,0.3,100
+G248,219,Cook Islands (Northern),Cook Islands (Northern),pdf_image,image,0.45,0.35,0.2,100
+G249,219,Society Islands,Society Islands,pdf_image,image,0.45,0.4,0.15,100
+G250,220,Marshall Islands,Marshall Islands,pdf_image,image,0.25,0.29,0.46,100
+G251,221,Nauru,Nauru,pdf_image,image,0.08,0.08,0.84,100
+G252,221,Pitcairn Islands,Pitcairn Island,pdf_image,image,0.35,0.34,0.31,100
+G253,221,Solomon Islands,Solomon Islands,pdf_image,image,0.23,0.29,0.48,100
+G254,221,Tuvalu,Tuvalu,pdf_image,image,0.14,0.16,0.7,100
+G255,222,Cook Islands (Northern),Northern Cook Islands,pdf_image,image,0.54,0.24,0.22,100
+G256,222,Cook Islands (Southern),Southern Cook Islands,pdf_image,image,0.38,0.33,0.29,100
+G257,222,Nauru,Nauru,pdf_image,image,0.07,0.08,0.85,100
+G258,222,New Caledonia,New Caledonia,pdf_image,image,0.67,0.18,0.15,100
+G259,222,Samoa,Samoa,pdf_image,image,0.28,0.33,0.39,100
+G260,223,Papua New Guinea,Papua New Guinea,pdf_text,strip,0.43,0.31,0.26,100
+G261,223,Tokelau,Tokelau,pdf_text,strip,0.31,0.31,0.38,100
+G262,224,Marshall Islands,Marshall Islands,pdf_text,strip,0.7,0.19,0.11,100
+G263,224,Solomon Islands,Solomon Islands,pdf_text,strip,0.32,0.35,0.33,100
+G264,225,Kiribati (Phoenix Islands),Kiribati: Phoenix Islands,pdf_text,strip,0.18,0.23,0.59,100
+G265,227,Austral Islands,Austral Islands,pdf_text,strip,0.3,0.3,0.4,100
+G266,227,Kiribati (Line Islands),Kiribati: Line Islands,pdf_text,strip,0.43,0.38,0.19,100
+G267,227,Society Islands,Society Islands,pdf_text,strip,0.43,0.34,0.23,100
+G268,230,Kiribati (Line Islands),Kiribati: Line Islands,pdf_text,strip,0.72,0.21,0.07,100
+G269,231,Austral Islands,Austral Islands,pdf_text,strip,0.35,0.36,0.29,100
+G270,232,Federated States of Micronesia,FSM,pdf_image,image,0.2,0.22,0.58,100
+G271,232,Kiribati (Phoenix Islands),Kiribati: Phoenix Islands,pdf_image,image,0.8,0.1,0.1,100
+G272,233,Palau,Palau,pdf_text,strip,0.51,0.25,0.24,100
+G273,234,Tokelau,Tokelau,pdf_text,strip,0.74,0.14,0.12,100
+G274,235,Nauru,Nauru,pdf_text,strip,0.58,0.22,0.2,100
+G275,235,Vanuatu (South),Vanuatu South,pdf_text,strip,0.25,0.35,0.4,100
+G276,236,American Samoa,American Samoa,pdf_text,strip,0.32,0.35,0.33,100
+G277,237,Vanuatu (North),Vanuatu North,pdf_text,strip,0.38,0.33,0.29,100
+G278,238,Austral Islands,Austral Islands,pdf_text,strip,0.42,0.33,0.25,100
+G279,239,Solomon Islands,Solomon Islands,pdf_text,strip,0.2,0.23,0.57,100
+G280,241,New Caledonia,New Caledonia,pdf_text,strip,0.13,0.33,0.54,100
+G281,242,American Samoa,American Samoa,pdf_text,strip,0.15,0.15,0.7,100
+G282,242,Tuvalu,Tuvalu,pdf_text,strip,0.84,0.08,0.08,100
+G283,243,Cook Islands (Northern),Northern Cook Islands,pdf_text,strip,0.94,0.03,0.03,100
+G284,243,Cook Islands (Southern),Southern Cook Islands,pdf_text,strip,0.16,0.18,0.66,100
+G285,244,Vanuatu (South),Va nuatu South,pdf_text,strip,0.13,0.16,0.71,100
+G286,246,Marshall Islands,Marshall Islands,pdf_text,strip,0.24,0.28,0.48,100
+G287,246,Vanuatu (North),Vanuatu North,pdf_text,strip,0.21,0.29,0.5,100
+G288,247,Pitcairn Islands,Pitcairn Islands,pdf_text,strip,0.53,0.25,0.22,100
+G289,247,Samoa,Samoa,pdf_text,strip,0.56,0.23,0.21,100
+G290,249,Northern Marianas,Northern Marianas,pdf_text,strip,0.34,0.37,0.29,100
+G291,249,Samoa,Samoa,pdf_text,strip,0.51,0.27,0.22,100
+G292,250,Cook Islands (Southern),Southern Cook Islands,pdf_text,strip,0.37,0.33,0.3,100
+G293,250,Kiribati (Line Islands),Ki ri bati: Line Islands,pdf_text,strip,0.39,0.45,0.16,100
+G294,253,Nauru,Nauru,pdf_text,strip,0.97,0.02,0.01,100
+G295,254,Palau,Pa l au,pdf_text,strip,0.14,0.14,0.72,100
+G296,255,Cook Islands (Southern),Southern Cook Islands,pdf_text,strip,0.22,0.24,0.54,100
+G297,255,Samoa,Samoa,pdf_text,strip,0.52,0.24,0.24,100
+G298,257,Fiji,Fiji,pdf_text,strip,0.17,0.17,0.66,100
+G299,260,Tonga,Tonga,pdf_text,strip,0.16,0.22,0.62,100
+G300,260,Vanuatu (South),Vanuatu South,pdf_text,strip,0.09,0.13,0.78,100
+G301,261,Vanuatu (North),Va nuatu North,pdf_text,strip,0.08,0.09,0.83,100
+G302,262,Kiribati (Phoenix Islands),Kiribati: Phoenix Islands,pdf_text,strip,0.98,0.01,0.01,100
+G303,262,Northern Marianas,Northern Marianas,pdf_text,strip,0.79,0.13,0.08,100
+G304,262,Tuvalu,Tuvalu,pdf_text,strip,0.97,0.02,0.01,100
+G305,263,Federated States of Micronesia,FSM,pdf_text,strip,0.86,0.12,0.02,100
+G306,264,Pitcairn Islands,Pitcairn Islands,pdf_text,strip,0.68,0.18,0.14,100

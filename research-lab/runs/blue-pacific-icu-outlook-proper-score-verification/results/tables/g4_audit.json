@@ -1,0 +1,24 @@
+{
+ "rows": 306,
+ "mismatches": 0,
+ "error_rate": 0.0,
+ "abort_threshold": 0.02,
+ "by_method": {
+  "image": 88,
+  "strip": 167,
+  "html": 50,
+  "page": 1
+ },
+ "by_fmt": {
+  "pdf_image": 88,
+  "pdf_triple": 113,
+  "html": 50,
+  "pdf_text": 55
+ },
+ "auditor": "independent subagent, blind to plan and code (code/audit_brief.md)",
+ "notes": {
+  "G003": "printed sum 105 (rescaled)",
+  "G096": "printed sum 95 (rescaled)"
+ },
+ "final_sha256": "86c5dbc46c3c51a7e7db2d17fe3faef12a0eae5c43cbbb4133692da0dc3a121f"
+}

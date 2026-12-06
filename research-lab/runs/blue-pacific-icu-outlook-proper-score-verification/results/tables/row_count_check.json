@@ -1,0 +1,741 @@
+{
+ "issues": 147,
+ "mismatches": 0,
+ "per_issue": {
+  "14": {
+   "printed": 19,
+   "final": 19,
+   "excluded": 0
+  },
+  "17": {
+   "printed": 19,
+   "final": 19,
+   "excluded": 0
+  },
+  "18": {
+   "printed": 19,
+   "final": 19,
+   "excluded": 0
+  },
+  "19": {
+   "printed": 19,
+   "final": 19,
+   "excluded": 0
+  },
+  "20": {
+   "printed": 19,
+   "final": 18,
+   "excluded": 1
+  },
+  "21": {
+   "printed": 19,
+   "final": 19,
+   "excluded": 0
+  },
+  "22": {
+   "printed": 19,
+   "final": 18,
+   "excluded": 1
+  },
+  "25": {
+   "printed": 19,
+   "final": 19,
+   "excluded": 0
+  },
+  "26": {
+   "printed": 19,
+   "final": 19,
+   "excluded": 0
+  },
+  "27": {
+   "printed": 19,
+   "final": 19,
+   "excluded": 0
+  },
+  "28": {
+   "printed": 19,
+   "final": 19,
+   "excluded": 0
+  },
+  "29": {
+   "printed": 19,
+   "final": 19,
+   "excluded": 0
+  },
+  "30": {
+   "printed": 19,
+   "final": 19,
+   "excluded": 0
+  },
+  "31": {
+   "printed": 19,
+   "final": 19,
+   "excluded": 0
+  },
+  "32": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "33": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "34": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "35": {
+   "printed": 20,
+   "final": 19,
+   "excluded": 1
+  },
+  "37": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "38": {
+   "printed": 21,
+   "final": 19,
+   "excluded": 2
+  },
+  "39": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "40": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "41": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "42": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "44": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "45": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "46": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "47": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "49": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "50": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "51": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "52": {
+   "printed": 20,
+   "final": 19,
+   "excluded": 1
+  },
+  "53": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "54": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "55": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "56": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "57": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "58": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "107": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "108": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "109": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "110": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "111": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "113": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "114": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "115": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "116": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "117": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "118": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "133": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "134": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "135": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "136": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "137": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "138": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "139": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "140": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "141": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "142": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "143": {
+   "printed": 20,
+   "final": 20,
+   "excluded": 0
+  },
+  "144": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "145": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "146": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "147": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "148": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "149": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "150": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "151": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "152": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "153": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "155": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "156": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "157": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "158": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "159": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "160": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "161": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "162": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "163": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "164": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "165": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "166": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "167": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "168": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "169": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "170": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "171": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "172": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "173": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "174": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "175": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "176": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "179": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "180": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "181": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "182": {
+   "printed": 21,
+   "final": 21,
+   "excluded": 0
+  },
+  "183": {
+   "printed": 22,
+   "final": 22,
+   "excluded": 0
+  },
+  "184": {
+   "printed": 22,
+   "final": 22,
+   "excluded": 0
+  },
+  "185": {
+   "printed": 22,
+   "final": 22,
+   "excluded": 0
+  },
+  "186": {
+   "printed": 22,
+   "final": 22,
+   "excluded": 0
+  },
+  "187": {
+   "printed": 22,
+   "final": 22,
+   "excluded": 0
+  },
+  "188": {
+   "printed": 22,
+   "final": 22,
+   "excluded": 0
+  },
+  "189": {
+   "printed": 22,
+   "final": 22,
+   "excluded": 0
+  },
+  "190": {
+   "printed": 22,
+   "final": 22,
+   "excluded": 0
+  },
+  "191": {
+   "printed": 22,
+   "final": 22,
+   "excluded": 0
+  },
+  "193": {
+   "printed": 22,
+   "final": 22,
+   "excluded": 0
+  },
+  "194": {
+   "printed": 22,
+   "final": 22,
+   "excluded": 0
+  },
+  "206": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "223": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "224": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "225": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "226": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "227": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "230": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "231": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "233": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "234": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "235": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "236": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "237": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "238": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "239": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "240": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "241": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "242": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "243": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "244": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "245": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "246": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "247": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "248": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "249": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "250": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "251": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "252": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "253": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "254": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "255": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "256": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "257": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "258": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "259": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "260": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "261": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "262": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "263": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  },
+  "264": {
+   "printed": 29,
+   "final": 29,
+   "excluded": 0
+  }
+ }
+}

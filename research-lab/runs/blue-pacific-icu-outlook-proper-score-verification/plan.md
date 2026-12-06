@@ -237,8 +237,10 @@ contacted by the lab. Findings will be framed as product verification.
 ## 9. Frozen inputs
 
 - `data/archive/MANIFEST.tsv` SHA-256: a1381be17644f1bf3c6b72fc767f9720859587b3f36890e325520a672b5cf5b7 (1,499 files: 1,463 fetched, 30 not found, 6 failed).
-- Parsed and transcribed table: `data/outlooks_final.csv` SHA-256 «FINAL_SHA». It is frozen before truth is
-  downloaded.
+- Parsed and transcribed table: `data/outlooks_final.csv` SHA-256 86c5dbc46c3c51a7e7db2d17fe3faef12a0eae5c43cbbb4133692da0dc3a121f (5,245 rows, 231 issues;
+  copy in `results/tables/outlooks_final.csv`). It is frozen before truth is downloaded (D4).
 - Code: `code/crawl.py`, `code/parse_outlooks.py`, `code/geometry.py`, `code/check_geometry.py`,
   `code/transcribe.py`, `code/finalize_outlooks.py`, `code/truth.py`, `code/score.py` (which contains the ENSO
-  baseline) and `code/synthetic_check.py`. All are committed before truth is downloaded.
+  baseline) and `code/synthetic_check.py`; added by D3-D4: `code/adjudicate.py`, `code/adjudication_decisions.py`,
+  `code/table_crop.py`, `code/row_count_check.py`, `code/audit_strips.py`, `code/nmme.py` and
+  `code/hand_trace.py`. All are committed before truth is downloaded.

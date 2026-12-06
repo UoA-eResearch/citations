@@ -1,0 +1,105 @@
+issue,group,decision,b,n,a,note
+28,Wallis & Futuna,value,20,45,35,page shows 20:45:35; pass A copied the Samoa row
+53,Fiji,value,40,35,25,parse dropped the last five rows; page shows A's values
+53,Marquesas,value,45,35,20,parse dropped the last five rows; page shows A's values
+53,New Caledonia,value,40,40,20,parse dropped the last five rows; page shows A's values
+53,Samoa,value,40,35,25,parse dropped the last five rows; page shows A's values
+53,Vanuatu,value,45,40,15,parse dropped the last five rows; page shows A's values
+56,Vanuatu,value,20,40,40,parse dropped the row (label misspelt 'averae'); page shows 20:40:40
+111,Austral Islands,value,30,40,30,pass A hit the token limit; all 20 parsed rows match the page
+111,Cook Islands (Northern),value,25,40,35,pass A hit the token limit; all 20 parsed rows match the page
+111,Cook Islands (Southern),value,35,40,25,pass A hit the token limit; all 20 parsed rows match the page
+111,Fiji,value,40,35,25,pass A hit the token limit; all 20 parsed rows match the page
+111,Kiribati (Eastern),value,20,35,45,pass A hit the token limit; all 20 parsed rows match the page
+111,Kiribati (Western),value,15,30,55,pass A hit the token limit; all 20 parsed rows match the page
+111,Marquesas,value,40,35,25,pass A hit the token limit; all 20 parsed rows match the page
+111,New Caledonia,value,45,30,25,pass A hit the token limit; all 20 parsed rows match the page
+111,Niue,value,45,35,20,pass A hit the token limit; all 20 parsed rows match the page
+111,Papua New Guinea,value,30,40,30,pass A hit the token limit; all 20 parsed rows match the page
+111,Pitcairn Islands,value,40,35,25,pass A hit the token limit; all 20 parsed rows match the page
+111,Samoa,value,30,40,30,pass A hit the token limit; all 20 parsed rows match the page
+111,Society Islands,value,25,35,40,pass A hit the token limit; all 20 parsed rows match the page
+111,Solomon Islands,value,25,40,35,pass A hit the token limit; all 20 parsed rows match the page
+111,Tokelau,value,20,35,45,pass A hit the token limit; all 20 parsed rows match the page
+111,Tonga,value,45,35,20,pass A hit the token limit; all 20 parsed rows match the page
+111,Tuamotu Islands,value,30,40,30,pass A hit the token limit; all 20 parsed rows match the page
+111,Tuvalu,value,25,35,40,pass A hit the token limit; all 20 parsed rows match the page
+111,Vanuatu,value,45,35,20,pass A hit the token limit; all 20 parsed rows match the page
+111,Wallis & Futuna,value,35,40,25,pass A hit the token limit; all 20 parsed rows match the page
+115,Kiribati (Eastern),value,15,30,55,page shows 15:30:55; pass A read 15:35:55
+115,Society Islands,value,25,40,35,row present on page (25:40:35); pass A skipped it
+136,Fiji,value,15,35,50,page shows 15:35:50
+136,New Caledonia,value,15,35,50,page shows 15:35:50
+139,Austral Islands,value,30,40,30,pass A hit the token limit; all 20 parsed rows match the page
+139,Cook Islands (Northern),value,40,35,25,pass A hit the token limit; all 20 parsed rows match the page
+139,Cook Islands (Southern),value,30,35,35,pass A hit the token limit; all 20 parsed rows match the page
+139,Fiji,value,25,35,40,pass A hit the token limit; all 20 parsed rows match the page
+139,Kiribati (Eastern),value,30,35,35,pass A hit the token limit; all 20 parsed rows match the page
+139,Kiribati (Western),value,30,40,30,pass A hit the token limit; all 20 parsed rows match the page
+139,Marquesas,value,30,40,30,pass A hit the token limit; all 20 parsed rows match the page
+139,New Caledonia,value,25,35,40,pass A hit the token limit; all 20 parsed rows match the page
+139,Niue,value,25,40,35,pass A hit the token limit; all 20 parsed rows match the page
+139,Papua New Guinea,value,20,35,45,pass A hit the token limit; all 20 parsed rows match the page
+139,Pitcairn Islands,value,30,40,30,pass A hit the token limit; all 20 parsed rows match the page
+139,Samoa,value,35,40,25,pass A hit the token limit; all 20 parsed rows match the page
+139,Society Islands,value,35,40,25,pass A hit the token limit; all 20 parsed rows match the page
+139,Solomon Islands,value,30,40,30,pass A hit the token limit; all 20 parsed rows match the page
+139,Tokelau,value,40,35,25,pass A hit the token limit; all 20 parsed rows match the page
+139,Tonga,value,25,35,40,pass A hit the token limit; all 20 parsed rows match the page
+139,Tuamotu Islands,value,30,40,30,pass A hit the token limit; all 20 parsed rows match the page
+139,Tuvalu,value,40,35,25,pass A hit the token limit; all 20 parsed rows match the page
+139,Vanuatu,value,25,35,40,pass A hit the token limit; all 20 parsed rows match the page
+139,Wallis & Futuna,value,30,40,30,pass A hit the token limit; all 20 parsed rows match the page
+166,Austral Islands,value,30,40,30,pass A hit the token limit; all 21 parsed rows match the page
+166,Cook Islands (Northern),value,40,35,25,pass A hit the token limit; all 21 parsed rows match the page
+166,Cook Islands (Southern),value,25,40,35,pass A hit the token limit; all 21 parsed rows match the page
+166,Federated States of Micronesia,value,25,35,40,pass A hit the token limit; all 21 parsed rows match the page
+166,Fiji,value,35,35,30,pass A hit the token limit; all 21 parsed rows match the page
+166,Kiribati (Eastern),value,25,40,35,pass A hit the token limit; all 21 parsed rows match the page
+166,Kiribati (Western),value,25,40,35,pass A hit the token limit; all 21 parsed rows match the page
+166,Marquesas,value,40,35,25,pass A hit the token limit; all 21 parsed rows match the page
+166,New Caledonia,value,40,35,25,pass A hit the token limit; all 21 parsed rows match the page
+166,Niue,value,30,35,35,pass A hit the token limit; all 21 parsed rows match the page
+166,Papua New Guinea,value,40,40,20,pass A hit the token limit; all 21 parsed rows match the page
+166,Pitcairn Islands,value,30,40,30,pass A hit the token limit; all 21 parsed rows match the page
+166,Samoa,value,30,40,30,pass A hit the token limit; all 21 parsed rows match the page
+166,Society Islands,value,40,35,25,pass A hit the token limit; all 21 parsed rows match the page
+166,Solomon Islands,value,30,40,30,pass A hit the token limit; all 21 parsed rows match the page
+166,Tokelau,value,40,35,25,pass A hit the token limit; all 21 parsed rows match the page
+166,Tonga,value,30,40,30,pass A hit the token limit; all 21 parsed rows match the page
+166,Tuamotu Islands,value,40,35,25,pass A hit the token limit; all 21 parsed rows match the page
+166,Tuvalu,value,40,35,25,pass A hit the token limit; all 21 parsed rows match the page
+166,Vanuatu,value,50,30,20,pass A hit the token limit; all 21 parsed rows match the page
+166,Wallis & Futuna,value,35,35,30,pass A hit the token limit; all 21 parsed rows match the page
+181,Federated States of Micronesia,value,45,35,20,page shows FSM 45:35:20; parse missed it (FSM also in the SST table)
+182,Federated States of Micronesia,value,55,30,15,page shows FSM 55:30:15
+183,Austral Islands,value,40,35,25,pass A hit the token limit; all 21 parsed rows match the page (FSM added below)
+183,Cook Islands (Northern),value,20,30,50,pass A hit the token limit; all 21 parsed rows match the page (FSM added below)
+183,Cook Islands (Southern),value,55,30,15,pass A hit the token limit; all 21 parsed rows match the page (FSM added below)
+183,Fiji,value,60,30,10,pass A hit the token limit; all 21 parsed rows match the page (FSM added below)
+183,Kiribati (Eastern),value,10,30,60,pass A hit the token limit; all 21 parsed rows match the page (FSM added below)
+183,Kiribati (Western),value,10,30,60,pass A hit the token limit; all 21 parsed rows match the page (FSM added below)
+183,Marquesas,value,25,35,40,pass A hit the token limit; all 21 parsed rows match the page (FSM added below)
+183,New Caledonia,value,45,35,20,pass A hit the token limit; all 21 parsed rows match the page (FSM added below)
+183,Niue,value,60,30,10,pass A hit the token limit; all 21 parsed rows match the page (FSM added below)
+183,Papua New Guinea,value,35,35,30,pass A hit the token limit; all 21 parsed rows match the page (FSM added below)
+183,Pitcairn Islands,value,25,40,35,pass A hit the token limit; all 21 parsed rows match the page (FSM added below)
+183,Samoa,value,55,30,15,pass A hit the token limit; all 21 parsed rows match the page (FSM added below)
+183,Society Islands,value,40,35,25,pass A hit the token limit; all 21 parsed rows match the page (FSM added below)
+183,Solomon Islands,value,35,35,30,pass A hit the token limit; all 21 parsed rows match the page (FSM added below)
+183,Tokelau,value,20,30,50,pass A hit the token limit; all 21 parsed rows match the page (FSM added below)
+183,Tonga,value,60,30,10,pass A hit the token limit; all 21 parsed rows match the page (FSM added below)
+183,Tuamotu Islands,value,25,35,40,pass A hit the token limit; all 21 parsed rows match the page (FSM added below)
+183,Tuvalu,value,20,30,50,pass A hit the token limit; all 21 parsed rows match the page (FSM added below)
+183,Vanuatu (North),value,60,30,10,pass A hit the token limit; all 21 parsed rows match the page (FSM added below)
+183,Vanuatu (South),value,50,30,20,pass A hit the token limit; all 21 parsed rows match the page (FSM added below)
+183,Wallis & Futuna,value,50,30,20,pass A hit the token limit; all 21 parsed rows match the page (FSM added below)
+184,Federated States of Micronesia,value,60,30,10,"page shows FSM 60:30:10, Tokelau 20:35:45, Wallis & Futuna 50:30:20 (tall rows the parse missed)"
+184,Tokelau,value,20,35,45,"page shows FSM 60:30:10, Tokelau 20:35:45, Wallis & Futuna 50:30:20 (tall rows the parse missed)"
+184,Wallis & Futuna,value,50,30,20,"page shows FSM 60:30:10, Tokelau 20:35:45, Wallis & Futuna 50:30:20 (tall rows the parse missed)"
+185,Federated States of Micronesia,value,60,30,10,"page shows FSM 60:30:10, Tuamotu 25:40:35"
+185,Tuamotu Islands,value,25,40,35,"page shows FSM 60:30:10, Tuamotu 25:40:35"
+186,Federated States of Micronesia,value,60,30,10,page shows FSM 60:30:10
+187,Kiribati (Eastern),value,25,35,40,"page shows Kiribati (Eastern) 25:35:40, Vanuatu (North) 50:30:20 (tall rows)"
+187,Vanuatu (North),value,50,30,20,"page shows Kiribati (Eastern) 25:35:40, Vanuatu (North) 50:30:20 (tall rows)"
+183,Federated States of Micronesia,add,60,30,10,"22nd row on the page (FSM, no confidence printed); missed by the parse, and pass A hit the token limit"

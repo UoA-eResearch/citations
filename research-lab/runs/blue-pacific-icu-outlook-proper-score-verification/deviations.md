@@ -56,3 +56,68 @@ METHODS asks, before the real truth is downloaded.
 - **`code/hand_trace.py` (G3).** It recomputes one row from the raw GPCP files with separately written code: cell
   lookup, season totals, terciles, the training set, a Newton-method logit (score.py uses BFGS) and the RPS terms.
   It then compares the result with score.py's output.
+
+## D4 (2026-12-07 10:35 NZDT, before any truth data): transcription outcome, adjudication tools, completeness check, duplicate rule
+
+**Pass A.** The model read all 179 table pages. It returned rows for 175. On 4 pages (issues 111, 139, 166, 183) it
+reasoned until it hit its 16,000-token limit and returned nothing.
+
+**Agreement.**
+- Image tables (32 issues): pass A and the blind pass B agree on all 885 rows.
+- Text tables (147 issues): pass A and the text parse agree on 3,240 rows, with 103 disagreements.
+
+**Adjudication.** I settled each disagreement by viewing the printed table, cropped from the page by
+`code/table_crop.py`. Decisions are recorded in `code/adjudication_decisions.py`, which takes numbers from the
+readings themselves, never from typed values.
+- 87 rows went to the parse: 83 rows pass A lacked (82 of them on its four empty pages, each checked in full) and all
+  4 numeric disagreements.
+- 16 rows went to pass A. The parse had dropped them: tall rows whose numbers sit below the name, FSM rows when FSM
+  also appears in the SST table, and one misspelt label.
+
+**New completeness check (G2): `code/row_count_check.py`.** Two readings that agree cannot reveal a row both
+missed.
+- For every text-PDF issue, the check counts the probability rows printed inside the rainfall table: triples, or
+  numbered text rows for the 2016-2022 column tables. It compares that count with kept plus excluded rows.
+- It found one row both readings missed: issue 183 prints FSM 60:30:10 as a 22nd row. That row was added after
+  viewing the page (`ADDITIONS`).
+- After the merge, all 147 issues balance.
+- For the 52 HTML issues, the table rows with triples also balance. Issues 95-106 print an SST table with triples as
+  well, and issue 65 prints New Caledonia without numbers.
+
+**Duplicate rule (not in the plan).** Issue 38 prints Tuamotu Islands twice, with different numbers (20:40:40 and
+25:50:25). There is no single forecast to score, so both rows are excluded. An identical repeat would keep one row.
+
+**Frozen table.**
+- 5,245 rows from 231 issues (14 to 264): pdf_triple 2,091, pdf_image 882, html 1,024, pdf_text 1,248.
+- 23 rows excluded: 20 with printed sums outside 95-105 (all confirmed by both readings), 2 duplicates, 1 printed
+  without numbers.
+- 87 rows rescaled; 257 rows labelled climatology.
+- The text-season statement differs from M..M+2 in 5 issues (24, 72, 198, 226, 258); those are scored as usual and
+  dropped in S11.
+
+**Other.**
+- `code/finalize_outlooks.py` now writes the excluded rows to `data/outlooks_excluded.csv`.
+- NMME files were prefetched against the provisional table (forecasts only). `code/nmme.py` is re-run on the
+  frozen table.
+
+**Synthetic check on the frozen table** (500 simulations, 1,000 bootstrap draws each;
+`results/tables/synthetic_check.json`). Coverage of the nominal 95% interval:
+
+| Scenario | Coverage | Median half-width |
+|---|---|---|
+| near_0.005 | 0.922 | 0.007 |
+| boundary_0.02 | 0.900 | 0.014 |
+| near_0.04 | 0.902 | 0.020 |
+
+- None is below 0.90, so under the preregistered rule the intervals are not widened (factor 1.0).
+- The boundary scenario sits exactly at the threshold, and the Monte Carlo standard error is about 0.013. The report
+  will say that the intervals probably under-cover somewhat (90-92% rather than 95%).
+- The report will also give the factors that would reach 95% (1.10 to 1.20) as a sensitivity.
+
+**G4 audit.** An independent subagent, briefed only by `code/audit_brief.md`, checked a seeded sample of 306 rows
+against the printed bulletins: 88 image rows (10%) and 218 parsed rows (5%). It found **0 mismatches**, against an
+abort threshold of 2%. I recomputed the matches from its file and got the same result. The audit is in
+`results/tables/g4_audit*.{json,csv}`.
+
+**Freeze.** `data/outlooks_final.csv` is frozen; its SHA-256 is in plan section 9, and a copy is in
+`results/tables/`. Truth (GPCP, CMAP) is downloaded only after this commit.

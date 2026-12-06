@@ -106,12 +106,13 @@ def merge():
     missing = [(t["issue"], t["group"]) for t in todo if (t["issue"], t["group"]) not in dec]
     if missing:
         sys.exit(f"{len(missing)} todo rows have no decision, e.g. {missing[:5]}")
-    final, corr = [], []
+    final, corr, done = [], [], set()
     for q in queue():
         iss, role = q["issue"], q["role"]
         other = B if role == "transcribe" else P
         a, o = A.get(iss, {}), other.get(iss, {})
         for g in sorted(set(a) | set(o)):
+            done.add((iss, g))
             d = dec.get((iss, g))
             if d is None:  # agreed
                 r = a[g]
@@ -133,6 +134,18 @@ def merge():
             if role == "transcribe":
                 final.append(dict(issue=iss, group_raw=raw, group=g, b=vals[0], n=vals[1], a=vals[2], label=label,
                                   conf=conf, source=src))
+    # Additions: rows printed on the page that neither reading has (decision "add", code/adjudication_decisions.py).
+    roles = {q["issue"]: q["role"] for q in queue()}
+    for (iss, g), d in dec.items():
+        if d["decision"] != "add":
+            continue
+        if (iss, g) in done:
+            sys.exit(f"addition {iss} {g} is already in a source")
+        if roles.get(iss) == "crosscheck":
+            corr.append(dict(issue=iss, group=g, action="set", b=d["b"], n=d["n"], a=d["a"], note=d.get("note", "")))
+        else:
+            final.append(dict(issue=iss, group_raw=g, group=g, b=d["b"], n=d["n"], a=d["a"], label="", conf="",
+                              source="adjudicated_added"))
     with (DATA / "transcription_final.csv").open("w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=["issue", "group_raw", "group", "b", "n", "a", "label", "conf", "source"])
         w.writeheader()
