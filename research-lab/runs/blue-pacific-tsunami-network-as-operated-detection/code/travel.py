@@ -3,6 +3,8 @@
   venv/bin/python -I code/travel.py grid [--res 2]     -> data/grid_<res>m.npz (Mercator depth grid)
   venv/bin/python -I code/travel.py run [--res 2]      -> results/tables/travel_times[_<res>m].csv
                                                           (sources.csv x inventory.csv)
+  venv/bin/python -I code/travel.py capitals [--res 2]   -> results/tables/travel_times_capitals.csv (S7; targets
+                                                          snapped to the nearest cell >= 20 m deep)
   venv/bin/python -I code/travel.py points SRC.csv OUT.csv [--res 2]
                                                        -> travel times from arbitrary sources
                                                           (validation events) to the inventory
@@ -117,16 +119,16 @@ def stations():
     return out
 
 
-def solve(srcs, res, out_path):
+def solve(srcs, res, out_path, targets=None, target_depth=STATION_DEPTH):
     elev, lons, lats, ym = load_grid(res)
     depth = np.where(elev < 0, -elev, 0.0)
     mask = depth < MIN_DEPTH
     speed = np.sqrt(G * np.maximum(depth, MIN_DEPTH)) / np.cos(np.radians(lats))[:, None]
     dx = [abs(ym[1] - ym[0]), R_E * math.radians(lons[1] - lons[0])]
     st = []
-    for key, la, lo in stations():
+    for key, la, lo in (targets if targets is not None else stations()):
         i, j = cell(lo, la, lons, lats)
-        si, sj, moved = snap(i, j, depth, STATION_DEPTH)
+        si, sj, moved = snap(i, j, depth, target_depth)
         st.append((key, si, sj, moved))
     rows = []
     for sid, la, lo in srcs:
@@ -155,6 +157,10 @@ def main():
     elif args[0] == "run":
         srcs = [(r["source_id"], float(r["lat"]), float(r["lon"])) for r in csv.DictReader(open(TAB / "sources.csv"))]
         solve(srcs, res, TAB / ("travel_times.csv" if res == 2 else f"travel_times_{res}m.csv"))
+    elif args[0] == "capitals":
+        srcs = [(r["source_id"], float(r["lat"]), float(r["lon"])) for r in csv.DictReader(open(TAB / "sources.csv"))]
+        caps = [(r["capital"], float(r["lat"]), float(r["lon"])) for r in csv.DictReader(open(RUN / "code" / "capitals.csv"))]
+        solve(srcs, res, TAB / "travel_times_capitals.csv", targets=caps, target_depth=MIN_DEPTH)
     elif args[0] == "points":
         srcs = [(r["source_id"], float(r["lat"]), float(r["lon"])) for r in csv.DictReader(open(args[1]))]
         solve(srcs, res, Path(args[2]))

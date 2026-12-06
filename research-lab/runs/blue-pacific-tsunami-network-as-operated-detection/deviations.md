@@ -27,3 +27,14 @@ D-entries with NZ timestamps (from `date`), each saying whether it came before o
 - ETOPO 2022 is fetched as the 60 arc-second surface GeoTIFF (NCEI's direct link), by 16 parallel range requests
   because one connection runs at about 60 KB/s. Its integrity is checked before use: total length, spot windows
   re-fetched over one connection, and a full decode.
+
+## D2. H2's denominator stated precisely (2026-12-07 12:51 NZDT; before any availability series or travel time)
+
+The plan's H2 wording ("at least 5% of source-days are blind ... when the as-designed network had one") is read as
+a conditional share.
+- **Denominator:** source-days on which the as-designed network has a station within 30 minutes of pure travel
+  time.
+- **Numerator:** those on which the as-operated network has none within 30 minutes.
+
+The thresholds are unchanged. Also: travel time with no offset is used for the 30-minute test, as "within 30
+minutes of travel time" says. `code/analysis.py` implements both.
