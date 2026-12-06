@@ -59,3 +59,20 @@
    test:
    - the dates of Methanex's idle spells in 2025 and 2026;
    - storage in May-June 2025, which stayed above its 10th percentile.
+
+## D4 (2026-12-07 07:11 NZDT; after the results, before the independent review; wording only, no verdict changes)
+
+G5 was extended to "Key results" and "What this does and does not show" (107 rows), because both earlier reviews
+in this lab found disputed sentences outside the default sections. Checking every number against
+`results/tables/analysis.json`, `data/panel.csv` and `data/storage_daily.csv` found two errors:
+1. **S7, 2024.** The first dip was described as "a five-day dip in late June". Methanex's offtake was below 80% of
+   its baseline (78.6 TJ/day) on two days, 21 and 22 June (53.6 and 44.9 TJ/day), and back at its baseline by 25
+   June. Reworded.
+2. **Single-window pass-through.** "The single-window intervals are too wide to separate 0.2 from 1. Only the pooled
+   estimate is informative." The 2020 episode (−0.23 to 0.86) and 2021 episode (−0.03 to 0.37) intervals exclude 1.
+   Reworded to "most", naming those two.
+
+Confirmed in the same pass: the idle spells (Methanex below 1 TJ/day from 14 May to 26 June 2025, 44 days, and from
+5 May to 22 June 2026, 49 days), and no day below the 10th percentile in May-June 2025 (0 of 61).
+3. **"Pre-arranged releases."** The scope bullet's heading called the 2025 and 2026 idle spells "pre-arranged
+   releases", which no attribution-ledger entry supports. It now reads "releases made outside a dry spell".

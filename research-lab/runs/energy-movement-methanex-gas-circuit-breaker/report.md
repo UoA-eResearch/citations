@@ -121,7 +121,8 @@ net injection into the Ahuroa gas store, which the workbook does not separate.
 baseline, Methanex's offtake first fell below 80% of its baseline before the episode began: 29, 17, 7 and 18 days
 before the episodes of October 2018, August 2020, February 2021 and July 2024.
 - The first figure is close to the search limit.
-- These first dips include short trips. In 2024 it was a five-day dip in late June, after which offtake recovered.
+- These first dips include short trips. In 2024 it was two days below the mark, 21 and 22 June, after which offtake
+  recovered to its baseline by 25 June.
 - S7 therefore says little about whether the releases were timed to storage.
 
 ## What this does and does not show
@@ -137,8 +138,9 @@ before the episodes of October 2018, August 2020, February 2021 and July 2024.
   - A pass-through well below 1 is consistent with the gas being stored, sold to other users, or offsetting falling
     field production. The Electricity Authority reports storage injections from mid-August 2024.
   - It does not show that the released gas was wasted, nor that it failed to help electricity supply later.
-  - The single-window intervals are too wide to separate 0.2 from 1. Only the pooled estimate is informative.
-- **Storage-defined episodes miss the pre-arranged releases.**
+  - Most single-window intervals are too wide to separate 0.2 from 1, including the
+    2024 winter's. The 2020 and 2021 episodes' intervals exclude 1, and the pooled estimate is the most informative.
+- **Storage-defined episodes miss releases made outside a dry spell.**
   - Methanex was idle from 14 May to 26 June 2025, and from 5 May to 22 June 2026.
   - In May and June 2025, national storage stayed above its 10th percentile for the date. So H2's episode rule, fixed
     in the lead before this study, does not count that release.

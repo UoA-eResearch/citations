@@ -35,7 +35,9 @@ LNG need in Concept Consulting's most stressed 2028 scenario for MBIE.
 
 **What to read:**
 - plan.md, committed as 1cddfff3 before any value was read, and SCOPING.md.
-- deviations.md: D1 and D2 are claimed to precede the results they touch; D3 follows them.
+- deviations.md: D1 and D2 are claimed to precede the results they touch; D3 follows them. D4 is a pre-review
+  wording pass: G5 was extended to Key results and the scope section (107 rows), and two factual errors and one
+  unsupported heading were corrected. Check that pass too.
 - report.md, results/plausibility.md, results/attribution_ledger.csv, review/overclaim_check.md.
 - results/tables/: analysis.json (and analysis_v1.json), episodes.json, coverage*.json, panel_checks.json,
   specific_energy.json, hand_traces.json, synthetic_checks.json, explore_checks.json, windows.csv.
