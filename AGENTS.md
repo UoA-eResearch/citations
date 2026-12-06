@@ -220,9 +220,9 @@ Notes on the collectors:
 ## 7. State on 2026-12-07
 
 - **149 leads.** 89 have reports, with verdicts: 41 Inconclusive, 29 Refuted, 15 Supported, 2 Unsupported and 2
-  Pending (the City Rail Link test and the meta-study paper). 10 were skipped. Eight drafts await review (not yet in
-  these counts), 1 study is collecting data, 2 are running (`trust-availability-reviewer-only-links` and
-  `trust-review-mill-open-screen`), and 1 is being scoped (`blue-pacific-connectivity-disruption-ledger`). 38 have
+  Pending (the City Rail Link test and the meta-study paper). 10 were skipped. Nine drafts await review (not yet in
+  these counts), 1 study is collecting data, and 2 are running (`trust-availability-reviewer-only-links` and
+  `blue-pacific-connectivity-disruption-ledger`). 38 have
   not been started, 33 of them within reach.
 - **leads.json schema.** Every lead has:
   - `id`, `title`, `domain`, `hypothesis`, `gap`;
@@ -253,7 +253,8 @@ Notes on the collectors:
   | `energy-movement-edb-peak-forecast-calibration` | 12-08 02:45 | 12-08 07:45 |
   | `future-health-waitlist-validation-sweeps` | 12-08 12:45 (inputs in LFS since 12-06) | 12-08 17:45 |
   | `frontier-xrd-domain-randomised-sim2real` | 12-08 22:45 | 12-09 03:45 (D4: per-seed probabilities saved for an LFS bundle, so it can be reviewed without the weights) |
-  | `blue-pacific-crw-bleaching-outlook-vs-persistence` | after XRD (inputs re-downloadable; can wait for a new machine) | |
+  | `trust-review-mill-open-screen` | 12-09 08:45, ahead of CRW: its corpora take about 18 h to re-fetch and its flagged-DOI table can never be archived | 12-09 13:45 if the VM is still up |
+  | `blue-pacific-crw-bleaching-outlook-vs-persistence` | after the review-mill study (inputs re-downloadable; can wait for a new machine) | |
   | `ancestral-maori-placename-orthography-propagation` | after CRW (inputs in LFS; new machine) | |
   | `energy-movement-rooftop-solar-equity-cost-shift` | after place-name (inputs in LFS; new machine) | |
   | `blue-pacific-icu-outlook-proper-score-verification` | after solar (frozen table committed; bulletins and rainfall data re-downloadable) | |
@@ -280,11 +281,19 @@ Notes on the collectors:
 - **Published 2026-12-07: PLOS reviewer verdicts** (H1 Inconclusive: HR 1.22, 0.97 to 1.52, across 37,199
   articles, against a 1.5-fold bar; substantive corrections alone 1.50, retractions and EoCs alone 1.01; post hoc,
   objection in the accepting letter 1.83).
-- **Started 2026-12-06: review-mill open screen** (`trust-review-mill-open-screen`). Plan 786be32e. PLOS, the five
-  F1000-platform venues and eLife; the MDPI arm is out of reach (its CDN returns 403 to this machine). D1-D5 are
-  all before detection and outcome linkage; the synthetic check (D4-D5) fixed a NaN robust SE and Newton failures.
-  F1000 and eLife fetches finish about 12-07 08:00, then `code/run_full.sh`, the exposure SHA-256 freeze, G7
-  validation, outcome linkage and `h1.py`. No flagged-DOI list or reviewer name is ever committed.
+- **Drafted 2026-12-07 and queued: review-mill open screen** (`trust-review-mill-open-screen`, draft f81c9c55).
+  H1 Supported: PLOS articles with a near-duplicate review report were retracted for reasons other than peer review
+  at HR 3.79 (1.82 to 7.90), on 7 of 105 qualifying events among 501 exposed articles. The flag is noisy: precision
+  0.653 (below the plan's 0.70 line); S2 at 0.60 gives 3.06 (1.22 to 7.67) on 4 events. D10 (exploratory): all 12
+  pairs behind the events are reused reviewer text. S7: 23 of 36 PLOS articles of a known review mill are flagged.
+  HRB Open Research and MDPI refused access. No flagged-DOI list, reviewer name or report text is ever committed;
+  the corpora cannot go to LFS, so a later reviewer re-fetches them (allofplos SHA-256 in plan.md section 0).
+- **Connectivity disruption ledger** (`blue-pacific-connectivity-disruption-ledger`): plan 9dbce1a9, cable panel
+  frozen (D1), detector with unit tests, synthetic recall, coding and analysis code and D2 all committed before
+  detection. IODA signal fetch running on 12-07 (`logs/fetch_signals.log`, PID in `logs/fetch_signals.pid`); then
+  the alerts fetch, `detect.py coverage`, `synthetic_recall.py recall`, `detect.py run` (record the events.csv
+  SHA-256 in a D-entry), `coding.py select` and `packets`, two blind coder roles plus an adjudicator,
+  `analyse.py`. Raw IODA data are never committed; a later machine re-fetches with `code/fetch_ioda.py`.
 - **Published 2026-12-06: hydro inflow stationarity backtest** (H1 Refuted, fragile: −4.1%, −15.1 to +4.6, against
   a 5% bar; H3 Refuted, fragile; H2 Supported: winter's share of South Island inflow +3.4 points).
 - **Published 2026-12-06: bowel screening and colonoscopy crowd-out** (H1 Inconclusive: −2.1 points, −12.1 to
