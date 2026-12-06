@@ -108,3 +108,25 @@ Each entry gives an NZ timestamp (from `date`) and whether it came before or aft
   Interval coverage of the decision estimate was 0.99, 0.945 and 0.905 at HR 1, 3 and 8. The shortfall at HR 8
   is consistent with the simulated shared frailty within components. At this cohort's expected size, a true HR of
   3 is about as likely to come out Inconclusive as Supported: the plan's power caveat, now quantified.
+
+## D6 — HRB Open Research refused; fetch resumed for the two venues not yet tried (2026-12-07 07:20 NZDT; before any F1000 or eLife report text is extracted, and before detection or any outcome)
+
+- **What happened.** The F1000-platform fetch works through the venues in turn.
+  - F1000Research (16,449 versions) and Gates Open Research (847) finished by 05:21.
+  - From the first HRB Open Research version, every request returned 403: 39 versions in a row, each tried three
+    times. The fetcher then waited 3 minutes per version, so it had stalled.
+  - A single re-check at 07:20 got a Cloudflare bot challenge ("Just a moment...").
+  - The fetcher was stopped at 07:19 by killing its Python child (PID 4007807); the timeout wrapper (4007805)
+    exited with it.
+- **Decision.** HRB Open Research (1,020 versions) joins MDPI as out of reach. The refusal is not circumvented: no
+  other client, user agent, header or route.
+  - One request each to Open Research Europe and Wellcome Open Research returned 200 at 07:20. Those two sites had
+    not been tried.
+  - The fetch resumes for those venues only, with the same client, one stream and at least 0.5 s between requests.
+    It stops at the original 12-hour cap end, 2026-12-07 11:49 (started 2026-12-06 23:49).
+  - Code change: `fetch_f1000.py fetch --skip-venue NAME --until YYYY-MM-DDTHH:MM`.
+- **Effect.** Plan section 8 makes whatever is fetched by the cap the corpus, with coverage in G2.
+  - HRB reports cannot be a source of reused text, so cross-corpus detection is a little less sensitive.
+  - F1000 venues provide exposure sources only. No outcome is measured on them; H1 is on PLOS.
+  - G2 will report coverage by venue.
+- **eLife** finished at about 04:40: 8,356 of 8,356 targets listed ("elife fetch finished").

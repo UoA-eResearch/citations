@@ -88,10 +88,15 @@ def fetch():
     if new:
         w.writerow(["doi", "status", "bytes", "at"])
     t0 = time.time()
-    todo = [r for r in rows if r["doi"] not in done and r["xml_url"]]
+    # D6: venues refused by their server are skipped (--skip-venue NAME, repeatable), and a resumed run stops at the
+    # original cap end (--until YYYY-MM-DDTHH:MM, local time).
+    args = sys.argv[2:]
+    skip = {args[i + 1] for i, a in enumerate(args) if a == "--skip-venue"}
+    until = next((time.mktime(time.strptime(args[i + 1], "%Y-%m-%dT%H:%M")) for i, a in enumerate(args) if a == "--until"), None)
+    todo = [r for r in rows if r["doi"] not in done and r["xml_url"] and r["venue"] not in skip]
     print(f"f1000 fetch: {len(todo)} to fetch ({len(done)} done)", file=sys.stderr)
     for i, r in enumerate(todo):
-        if time.time() - t0 > CAP_S:
+        if time.time() - t0 > CAP_S or (until is not None and time.time() > until):
             print("cap reached", file=sys.stderr)
             break
         t = time.time()
