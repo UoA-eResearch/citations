@@ -9930,7 +9930,9 @@
    "lit_against": [
     "Churilov 2026 found no evidence that the cross-model names still free to register had been registered maliciously or used in an attack.",
     "Press coverage (CSO Online, 2025) said neither Socket nor the paper documented any slopsquatting in the wild. Registrations may be mostly placeholders taken by defenders or researchers, so a high rate ratio need not mean attacks; the package classification step addresses this.",
-    "Hallucinated names are by construction names a developer might also pick, so ordinary registrations could explain any excess if the naturalness matching fails. Regenerated names will also only partly overlap the withheld original list."
+    "Hallucinated names are by construction names a developer might also pick, so ordinary registrations could explain any excess if the naturalness matching fails. Regenerated names will also only partly overlap the withheld original list.",
+    "Renu F.K., George J.S., Sundar G.N. (2026) Hallucinated package names attract malware: a time-capsule study of slopsquatting on PyPI and npm (code and aggregate tables, Zenodo 10.5281/zenodo.24561448; analysis plan preregistered 24 Nov 2026): 11 pre-2024 open code models on the Spracklen prompt sets and Jan-2024 snapshots, 26,820 hallucinated names vs shape-matched controls followed to Nov 2026; registration RR 1.83 (PyPI) and 1.06 (npm); OSV-malware OR about 9. This is the lead's design, so the lead was skipped",
+    "Okwor D. (2026) From Hallucination to Registration: Do the Package Names That LLMs Invent Actually Get Claimed? (Zenodo 10.5281/zenodo.21199426): 1,641 freshly invented names all unregistered; 22 of 149 publicly listed names registered, none malicious"
    ],
    "method": "A retrospective cohort design. Exposure is being a name an LLM hallucinated: absent from the 10 Jan 2024 snapshots, in a faithful rerun of the paper's experiments with the same open models, prompts and decoding settings. Recurrence is counted from 10 repeated runs on a fixed prompt subset. Controls are names sampled from a character-level language model trained on the Jan-2024 registry names, never emitted by any model, and matched 5:1 on ecosystem, length bin, token count and naturalness (log-likelihood) decile. The outcome is registration on PyPI or npm after 10 Jan 2024 and on or before 1 Dec 2026, read from the current indexes and creation times, npm security-holder tombstones, and OSV MAL records for removed packages. The primary analysis is a stratified rate ratio with a stratum bootstrap. Secondary analyses are: dose-response over recurrence and number of models; the malicious share among registered hallucinated names against all names first registered in the same window; and classification of registered packages as placeholder/defensive, functional or malicious, using preregistered rules plus a blinded manual audit of 200. Only aggregate statistics are published, and names that are still unregistered are withheld.",
    "plan": [
@@ -9948,7 +9950,8 @@
    "scout_value_score": 6,
    "critic_note": "Searched for 2026 measurement of registrations of hallucinated names. Found Churilov 2026 and the Socket/PyPI coordinated disclosure: of 127 cross-model names, PyPI rules already blocked 68 of 109, leaving 53 registrable (41 PyPI, 12 npm). Coverage also notes 2026 models hallucinate at 4.6-6.1%. Nobody has compared registrations of hallucinated names with matched-control names, so the core contrast is new. Two weaknesses: regenerated names will overlap only partly with the withheld 2024 list, and controls drawn from a character language model may differ in plausibility, which is the crux of the design. PyPI's prohibited-name normalisation must be applied equally to H and C. About 350 GB of model downloads, one model at a time, is feasible but note /mnt has 394 GB free, not 640 GB. Value lowered from 6 to 5; cost 4 holds.",
    "scout_round": 3,
-   "date_scouted": "2026-12-02"
+   "date_scouted": "2026-12-02",
+   "status": "skipped · novelty check (2026-12-07)"
   },
   {
    "id": "frontier-gnss-interference-ground-vs-air",
@@ -10177,11 +10180,16 @@
     "Release the linked dataset and code. Write up the results against the Medical Products Bill reliance design, including a plain-language summary."
    ],
    "risks": "Extracting TGA DRAC data depends on the page layout; Health Canada and FDA data are the fallback if it breaks. Matching errors could drive the results; the validation sample and threshold sensitivity analyses address this. Recall date definitions differ between regulators. Which lots reached NZ is unknown. MORD crawling must stay polite. TGA copyright means only derived links may be published, not full-text redistribution. Lags could be near zero for trans-Tasman sponsors, which would be a valid negative result.",
-   "plain_summary": "New Zealand does not approve medical devices before they are sold, so it relies on overseas regulators to spot problems. This study links every New Zealand device recall since 2012 to Australian, US and Canadian recall records. It measures how often New Zealand follows overseas warnings and how long it takes, then tests that for a year going forward.",
+   "plain_summary": "New Zealand does not approve medical devices before they are sold, so it relies on suppliers and overseas regulators to flag problems. This study matched almost 3,000 New Zealand device recalls from 2016 to 2025 with Australian and US recall records. The typical New Zealand recall came a week after the first overseas one: the same day as Australia's, and about two weeks after where both countries had acted. A follow-up test of high-risk recalls runs from 2027 to 2028.",
    "critic_note": "Searched for any NZ-vs-TGA/FDA device recall timing analysis. Found only Medsafe's recall code and database pages (ORD public since 1 Jul 2012, weekly updates with a two-day lag, Medsafe agrees the notice text); no linkage study, so the gap holds. Timely given the Medical Products Bill's reliance design. Risks: TGA DRAC needs a playwright scrape behind a disclaimer; trans-Tasman sponsors probably file on the same day, so the informative contrast is FDA and Health Canada vs Australasia; and Pharmac brand-level listing gives only an upper bound on coverage gaps. Related to future-health-nz-medicine-access-lag (regulatory timing) but a different object (devices, recalls), so not a duplicate. Value 6 and cost 3 confirmed.",
    "scout_round": 3,
-   "status": "deep dive · pre-review draft, awaiting independent review",
-   "date_scouted": "2026-12-02"
+   "status": "deep dive · report (revised after review and a confirmation pass)",
+   "date_scouted": "2026-12-02",
+   "report_url": "runs/future-health-nz-device-recall-reliance-lag/report.html",
+   "verdict_tag": "Refuted",
+   "verdict_note": "H1 Refuted: New Zealand device-recall actions of 2016-2025 started a median of 7 days (95% CI 6 to 11) after the first linked TGA or FDA action (2,591 linked actions), below the 14-day bar; 17.1% exceeded 90 days, a share probably inflated by false links. Exploratory: 14 days (10 to 18) where both regulators acted, 1 day where only TGA did, 11.5 where only FDA did. H2 Supported (86.5% linked within a year); H3 Refuted (implant definition matters); H4 Pending, scored after 2028-05-01.",
+   "headline": "How long after Australia or the US does New Zealand list the same medical-device recall? A median of 7 days (95% CI 6 to 11), so H1 is Refuted; 14 days where both regulators acted.",
+   "date_published": "2026-12-07"
   },
   {
    "id": "future-health-bowel-screening-colonoscopy-crowd-out",

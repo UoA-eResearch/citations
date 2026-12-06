@@ -21,7 +21,7 @@ Fill in every row: backing = the table/figure and number that supports the sente
 | 15 | verdict | **The 7-day median mixes two groups** (exploratory, after the results; D5). | D5 item 1; split recomputed from data/primary/links.jsonl | Exploratory-labelled |  |
 | 16 | verdict | Actions linked to both a TGA and an FDA action (1,567) have a median of 14 days (10 to 18), at H1's threshold. | recomputed median 14 on 1,567 actions; CI 10-18 from reviewer rc5_bounds (firm-cluster bootstrap); plan H1 threshold 14 | Exploratory-labelled |  |
 | 17 | verdict | Actions linked to TGA only (826) have a median of 1 day, and FDA only (198) 11.5. | recomputed: TGA only 826 median 1.0, FDA only 198 median 11.5 | Exploratory-labelled |  |
-| 18 | verdict | With doubtful long-gap language-model links dropped, the both-regulator median is 10 (8 to 13). | reviewer rc5_bounds: n=1,435 median 10 CI 8-13 (D5 item 1) | Exploratory-labelled |  |
+| 18 | verdict | With doubtful long-gap language-model links dropped, the both-regulator median is 10 (7 to 13). | run's cluster_boot via rc7_confirm.py: n 1,435, median 10 (7 to 13); D6 | Exploratory-labelled |  |
 | 19 | verdict | The verdict follows its preregistered rule, but the margin rests on the TGA-only group. | plan H1 rule (CI upper < 14 refutes); TGA-only median 1 vs both-regulator 14 (D5) | Exploratory-labelled |  |
 | 20 | verdict | **H2 Supported.** 86.5% of New Zealand actions (82.6% to 89.4%) link to a TGA or FDA action within a year. | analysis.json H2 rate 0.8654, CI 0.826-0.894, verdict Supported | Supported |  |
 | 21 | verdict | This counts every link as correct. | plan.md H2 rule counts linked actions; analyse.py | Supported |  |
@@ -31,17 +31,17 @@ Fill in every row: backing = the table/figure and number that supports the sente
 | 25 | verdict | **H4 Pending.** A prospective test of high-risk overseas recalls of brands on Pharmac's hospital device schedule, from February 2027 to January 2028, scored after 1 May 2028. | plan.md H4 | Supported |  |
 | 26 | plain terms | When a medical device used in New Zealand has a fault, the supplier usually recalls it in several countries. | H2: 86.5% of NZ recalls have a TGA or FDA counterpart | Supported |  |
 | 27 | plain terms | New Zealand does not approve devices before they are sold; suppliers only notify a database. | A1 (Medsafe WAND page) | Supported |  |
-| 28 | plain terms | One worry is therefore that New Zealand might hear about problems late, after Australia or the United States has already acted. | framing of the lead's question (lead.gap); not a finding | Supported |  |
-| 29 | plain terms | We matched almost 3,000 New Zealand device recalls from 2016 to 2025 with Australian and American recall records, using the firm's name, the product and the description of the fault. | 2,994 primary actions; firm, product (P, I) and fault text (T) features, plan.md section 0 | Supported |  |
-| 30 | plain terms | Most New Zealand recalls (about 87%) had a matching overseas recall. | H2 86.5% | Supported |  |
+| 28 | plain terms | One worry is that New Zealand might hear about problems late, after Australia or the United States has acted. | framing of the question (lead.gap; plan.md section 0) | Supported |  |
+| 29 | plain terms | We matched almost 3,000 New Zealand device recalls from 2016 to 2025 with Australian and American recall records, by firm, product and fault. | 2,994 Medsafe actions 2016-2025; matcher uses firm core, product and fault text (plan.md section 2) | Supported |  |
+| 30 | plain terms | About 87% of New Zealand recalls had a matching overseas recall. | H2: 86.5% linked (analysis.json) | Supported |  |
 | 31 | plain terms | For each match we counted the days between the first overseas recall and the New Zealand one. | plan.md Outcome | Supported |  |
 | 32 | plain terms | The typical gap was a week. | H1 median 7 days | Supported |  |
 | 33 | plain terms | Against Australia alone it was zero days: two in three matched Australian and New Zealand recalls started within a week of each other, and New Zealand went first about a third of the time. | S1_tga_only median 0, nz_first 35.1%; D4 item 4: 65.0% within 7 days | Supported |  |
 | 34 | plain terms | Against the United States the typical gap was 11 days. | S1_fda_only median 11 | Supported |  |
-| 35 | plain terms | Recalls of laboratory tests and software were not noticeably slower than recalls of implants (about a day apart). | H3 medians 8 vs 7, difference 1 (CI -3.5 to 5) | Supported |  |
+| 35 | plain terms | Laboratory tests and software were recalled about as fast as implants. | H3: IVD/software minus implants 1 day (-3.5 to 5), Refuted against the bar | Supported |  |
 | 36 | plain terms | So the typical New Zealand listing comes within one to two weeks of the first overseas recall. | analysis.json H1 median 7 (6-11); both-regulator 14 (10-18, D5); scope 'matched' set by the preceding paragraph | Supported |  |
-| 37 | plain terms | Where both an Australian and an American recall were matched, the typical gap was two weeks (a check added after the results). | D5 item 1, median 14; labelled post-result in the sentence | Exploratory-labelled |  |
-| 38 | plain terms | Two cautions remain. | structural | Supported |  |
+| 37 | plain terms | Where both an Australian and an American recall were matched, the typical gap was two weeks (checked after the results). | exploratory split: both 1,567, median 14 (10 to 18); labelled after the results (D5) | Exploratory-labelled |  |
+| 38 | plain terms | Two cautions. | lead-in | Supported |  |
 | 39 | plain terms | First, a minority of recalls do start months after the overseas one, but some of these long gaps come from the matching step wrongly pairing two different recalls by the same company. | H1 share over 90 17.1%; g7_precision_by_gap.json 18/35 correct when gap > 90 days (D4) | Supported |  |
 | 40 | plain terms | Second, between a third and two-thirds of the American recalls whose distribution lists name New Zealand had no matching New Zealand recall within six months, depending on whether the less certain matches are counted. | reviewer rc4: S4 638/959 linked within 180 d (all links) -> 33.5% without; 323/959 (rule only) -> 66.3% without (D5 item 4) | Supported |  |
 | 41 | plain terms | That may mean the affected batches never reached New Zealand, or that the matching missed them. | S4 caveats; matcher recall 0.938 within blocked pairs; A3 | Supported |  |
@@ -86,7 +86,7 @@ Fill in every row: backing = the table/figure and number that supports the sente
 | 80 | What this does and does not show | Medsafe's Recall Code asks sponsors to inform Medsafe "as soon as possible" when a recall occurs overseas. | A2 (Recall Code section 6.3.2) | Supported |  |
 | 81 | What this does and does not show | The typical lag has not grown over 2016-2025. | S3: 13 d in 2016, 5-9 d in 2017-2025 (analysis.json) | Supported |  |
 | 82 | What this does and does not show | **It does not show:** | heading, no claim | Supported |  |
-| 83 | What this does and does not show | **Whether every overseas recall that should have reached New Zealand did.** S4 and S5 give a range between the all-links and rule-links figures, and neither counts missed recalls. | D5 item 4; S4 33.7-66.5%, S5 49.2-69.5% | Supported |  |
+| 83 | What this does and does not show | **Whether every overseas recall that should have reached New Zealand did.** S4 and S5 give all-links and rule-links figures, and neither bounds the true value, because missed links are not counted. | analysis.json S4 66.5% (all links) vs 33.7% (rule links); S5 49.2% vs 69.5%; missed links uncounted (confirmation N2, D6) | Supported |  |
 | 84 | What this does and does not show | Lot-level distribution data would settle it, and they are not public. | FDA distribution_pattern is event-level free text; neither regulator publishes lot-level NZ distribution | Supported |  |
 | 85 | What this does and does not show | **How long New Zealand patients were exposed.** "Date Commenced" is when the recall action started, not when every device was retrieved or corrected. | plan Outcome (Medsafe 'Date Commenced') | Supported |  |
 | 86 | What this does and does not show | **Like-for-like start dates.** Regulators define them differently. | A4 (FDA event_date_initiated) vs Medsafe Date Commenced | Supported |  |
@@ -97,3 +97,5 @@ Fill in every row: backing = the table/figure and number that supports the sente
 
 
 Note (D5, 2026-12-07): the reviewed version's row 30 ("So New Zealand does not, typically, hear about device recalls weeks late"), which the reviewer asked to be re-labelled Partially supported, was rewritten (now rows 36-37) in line with the lag split. Rows 69, 71, 73 and 76 were reworded during this G5 pass, before labelling, and the H3 sensitivity (row 24) was added to the verdict block.
+
+Note (D6, 2026-12-07 11:49): regenerated after the confirmation pass with the same two --extra markers; rows 18, 28-30, 35, 37, 38 and 83 changed wording (N2-N4) and were re-labelled.

@@ -19,7 +19,7 @@ accuracy was checked by blind labellers before any lag was computed.*
 - **The 7-day median mixes two groups** (exploratory, after the results; D5). Actions linked to both a TGA and an
   FDA action (1,567) have a median of 14 days (10 to 18), at H1's threshold. Actions linked to TGA only (826) have a
   median of 1 day, and FDA only (198) 11.5. With doubtful long-gap language-model links dropped, the both-regulator
-  median is 10 (8 to 13). The verdict follows its preregistered rule, but the margin rests on the TGA-only group.
+  median is 10 (7 to 13). The verdict follows its preregistered rule, but the margin rests on the TGA-only group.
 
 **H2 Supported.** 86.5% of New Zealand actions (82.6% to 89.4%) link to a TGA or FDA action within a year. This
 counts every link as correct. A rough, exploratory correction for the matcher's errors gives about 78%, still above
@@ -36,20 +36,21 @@ from February 2027 to January 2028, scored after 1 May 2028.
 ## In plain terms
 
 When a medical device used in New Zealand has a fault, the supplier usually recalls it in several countries. New
-Zealand does not approve devices before they are sold; suppliers only notify a database. One worry is therefore
-that New Zealand might hear about problems late, after Australia or the United States has already acted.
+Zealand does not approve devices before they are sold; suppliers only notify a database. One worry is that New
+Zealand might hear about problems late, after Australia or the United States has acted.
 
 We matched almost 3,000 New Zealand device recalls from 2016 to 2025 with Australian and American recall records,
-using the firm's name, the product and the description of the fault. Most New Zealand recalls (about 87%) had a
+by firm, product and fault. About 87% of New Zealand recalls had a
 matching overseas recall. For each match we counted the days between the first overseas recall and the New Zealand
 one.
 
 The typical gap was a week. Against Australia alone it was zero days: two in three matched Australian and New
 Zealand recalls started within a week of each other, and New Zealand went first about a third of the time. Against the United States
-the typical gap was 11 days. Recalls of laboratory tests and software were not noticeably slower than recalls of implants (about a day apart).
+the typical gap was 11 days. Laboratory tests and software were recalled about as fast as implants.
 
-So the typical New Zealand listing comes within one to two weeks of the first overseas recall. Where both an Australian and an American recall were matched, the typical gap was two weeks (a check added after
-the results). Two cautions remain. First, a minority of
+So the typical New Zealand listing comes within one to two weeks of the first overseas recall. Where both an
+Australian and an American recall were matched, the typical gap was two weeks (checked after the results). Two
+cautions. First, a minority of
 recalls do start months after the overseas one, but some of these long gaps come from the matching step wrongly
 pairing two different recalls by the same company. Second, between a third and two-thirds of the American recalls
 whose distribution lists name New Zealand had no matching New Zealand recall within six months, depending on whether
@@ -93,9 +94,11 @@ nothing (1 day, −3 to 4).
 | Linked to | NZ actions | Median lag (days, 95% CI) | Over 90 days |
 |---|---|---|---|
 | Both TGA and FDA | 1,567 | 14 (10 to 18) | 21.6% |
-| Both, language-model links with a gap over 90 days dropped | 1,435 | 10 (8 to 13) | 7.1% |
+| Both, language-model links with a gap over 90 days dropped | 1,435 | 10 (7 to 13) | 7.1% |
 | TGA only | 826 | 1 (0 to 1) | 9.1% |
 | FDA only | 198 | 11.5 (8 to 14) | 14.6% |
+
+Intervals are from the run's own cluster bootstrap (`analyse.cluster_boot`; D6).
 
 For actions linked to both, FDA's action was the earlier in 1,191 and TGA's in 326 (50 ties). Whether the 826
 TGA-only actions truly lack a US recall is unknown: a missed earlier FDA link would make their lags longer.
@@ -107,8 +110,8 @@ TGA-only actions truly lack a US recall is unknown: a missed earlier FDA link wo
 **S4: FDA recalls whose distribution list names New Zealand (2016-2024).**
 
 - 959 such FDA events. 638 (66.5%, Wilson 95% CI 63.5% to 69.4%) have a linked Medsafe action within 180 days,
-  counting every link. Counting rule links only, 323 (33.7%) do. The true share lies in that range, depending on
-  how many language-model links are correct.
+  counting every link. Counting rule links only, 323 (33.7%) do. The two figures show how much rests on the
+  language-model links; neither bounds the true share, because missed links (which would raise it) are not counted.
 - 38 of the 638 are counted on a Medsafe action that started more than 180 days before the FDA event. Requiring
   the Medsafe action within 180 days either side gives 625 (65.2%).
 - Cumulative share with a Medsafe action: 16% by the FDA start date, 44% within 14 days, 56% within 30 days and 69%
@@ -181,8 +184,8 @@ TGA-only actions truly lack a US recall is unknown: a missed earlier FDA link wo
 
 **It does not show:**
 
-- **Whether every overseas recall that should have reached New Zealand did.** S4 and S5 give a range between the
-  all-links and rule-links figures, and neither counts missed recalls. Lot-level distribution data would settle it, and they are not public.
+- **Whether every overseas recall that should have reached New Zealand did.** S4 and S5 give all-links and
+  rule-links figures, and neither bounds the true value, because missed links are not counted. Lot-level distribution data would settle it, and they are not public.
 - **How long New Zealand patients were exposed.** "Date Commenced" is when the recall action started, not when
   every device was retrieved or corrected.
 - **Like-for-like start dates.** Regulators define them differently. FDA's date is when the firm first began
@@ -206,10 +209,13 @@ TGA-only actions truly lack a US recall is unknown: a missed earlier FDA link wo
   precision-adjusted H2 share. None changes a verdict.
 - **D5, after the independent review.**
   - Added the lag split by regulator and corrected the reading of the rule-only figures.
-  - Recall is now stated as conditional, and S4 and S5 as ranges.
+  - Recall is now stated as conditional, and S4 and S5 as two figures, neither a bound (D6).
   - Added the firm-name caveat and a new H4 sensitivity (logged before any 2027 data).
   - Reworded G1, and added the H3 sensitivity and the G7 disclosures.
   - No verdict changes.
+- **D6, after the confirmation pass.** The H4 firm-name sensitivity is now a mechanical rule (`code/h4_firm_name.py`,
+  before any H4 data); S4 wording; split-table intervals from the run's own bootstrap (one bound: 7 to 13); plain
+  terms trimmed. No verdict changes.
 
 ## Gates
 

@@ -207,6 +207,7 @@ The VM's cron collectors stop on 2026-12-08. From then on, everything runs on Gi
 | `future-health-bowel-screening-colonoscopy-crowd-out`, H4 | Rules in `plan.md` (H4); needs a fresh snapshot of Health NZ's diagnostic wait-time dashboard | Age-56 extension (8 districts from late Sep 2026): D56 over Oct 2026 – Mar 2027 against Apr – Sep 2026, other 12 districts as controls. Score once the dashboard publishes March 2027 (expected mid to late 2027). Supported if D56 ≤ −3.0 and p < 0.05; Refuted if D56 ≥ 0 |
 | `blue-pacific-crw-bleaching-outlook-vs-persistence`, H2 | Rules in `plan.md` (H2); outlooks fetched with `code/fetch.py prospective` (SHA-256 recorded at fetch), station truth from CRW's Regional Virtual Stations | Outlooks with IC 2026-12-06 to 2027-02-28, frozen as issued. Score with `code/score.py prospective` once the station data cover the last window (about July 2027). Same Supported/Refuted rule as H1 |
 | `energy-movement-rooftop-solar-equity-cost-shift` (collection only) | EA solar-installations files (street and region), monthly; the **`EA solar installations snapshot`** workflow uploads release assets `ea-solar-snapshots-YYYY` from 2026-12-08 (first VM snapshot 20261205T1841Z is in the run's data/ and its hashes in plan.md) | No date: a panel for a later uptake-trend study. The NSLR workflow keeps the schedule enabled |
+| `future-health-nz-device-recall-reliance-lag`, H4 | Rules in `plan.md` (H4); firm-name sensitivity in D5 item 5 and D6 (`code/h4_firm_name.py`); Medsafe, TGA and openFDA recall records plus the Pharmac hospital device schedule of 1 February 2027 | Recalls Feb 2027 - Jan 2028; score after **2028-05-01** with the frozen matcher |
 | `trust-retraction-risk-frozen-forecast`, H3 | `age`-encrypted forecast in LFS (`archive/*.age`); hashes in `forecast_seal.json` | Unseal on **2028-12-31**. Only the owner holds the private key; never publish the forecast before then |
 
 Notes on the collectors:
@@ -218,10 +219,11 @@ Notes on the collectors:
 
 ## 7. State on 2026-12-07
 
-- **149 leads.** 88 have reports, with verdicts: 41 Inconclusive, 28 Refuted, 15 Supported, 2 Unsupported and 2
-  Pending (the City Rail Link test and the meta-study paper). 9 were skipped. Eight drafts await review (not yet in
-  these counts), 1 study is collecting data, and 2 are running (`trust-availability-reviewer-only-links` and
-  `trust-review-mill-open-screen`). 41 have not been started, 36 of them within reach.
+- **149 leads.** 89 have reports, with verdicts: 41 Inconclusive, 29 Refuted, 15 Supported, 2 Unsupported and 2
+  Pending (the City Rail Link test and the meta-study paper). 10 were skipped. Eight drafts await review (not yet in
+  these counts), 1 study is collecting data, 2 are running (`trust-availability-reviewer-only-links` and
+  `trust-review-mill-open-screen`), and 1 is being scoped (`blue-pacific-connectivity-disruption-ledger`). 38 have
+  not been started, 33 of them within reach.
 - **leads.json schema.** Every lead has:
   - `id`, `title`, `domain`, `hypothesis`, `gap`;
   - `value_score`, `cost_score` and their rationales, `est_wall_time`, `est_data_gb`;
@@ -246,7 +248,7 @@ Notes on the collectors:
   | `future-health-bowel-screening-colonoscopy-crowd-out` | 12-05 16:51 (done) | 12-06 02:51 (done; published 12-06) |
   | `energy-movement-hydro-inflow-stationarity-backtest` | 12-05 21:51 (done) | 12-06 07:51 (done; published 12-06) |
   | `trust-plos-reviewer-verdicts-predict-amendments` | 12-06 12:51, cut off by the usage limit; resumed 20:45 (done; D4) | 12-07 01:45 (done; D5; published 12-07) |
-  | `future-health-nz-device-recall-reliance-lag` | 12-07 06:45 | 12-07 11:45 |
+  | `future-health-nz-device-recall-reliance-lag` | 12-07 06:45 (done; D5) | 12-07 11:45 (done; D6; published 12-07) |
   | `energy-movement-methanex-gas-circuit-breaker` | 12-07 16:45 | 12-07 21:45 |
   | `energy-movement-edb-peak-forecast-calibration` | 12-08 02:45 | 12-08 07:45 |
   | `future-health-waitlist-validation-sweeps` | 12-08 12:45 (inputs in LFS since 12-06) | 12-08 17:45 |
@@ -262,6 +264,13 @@ Notes on the collectors:
     so a reviewer on a new machine can finish it.
   - The device study adds H4 (scored after 2028-05-01) to section 6 when published.
   - The EDB study's frozen forecasts (`prospective_frozen.csv`, S8) can be scored each August from 2027 to 2031.
+- **Published 2026-12-07: device recall lag** (`future-health-nz-device-recall-reliance-lag`). H1 Refuted: New
+  Zealand recall actions started a median of 7 days (6 to 11) after the first linked TGA or FDA action, against a
+  14-day bar; exploratory, 14 days where both regulators acted. H2 Supported (86.5% linked), H3 Refuted, H4 Pending
+  (section 6; the firm-name sensitivity is the mechanical rule in `code/h4_firm_name.py`, D6).
+- **Skipped 2026-12-07: `frontier-slopsquatting-registration-audit`** (novelty: Renu, George and Sundar 2026 ran
+  the design). **Started 2026-12-07: `blue-pacific-connectivity-disruption-ledger`**, scoping in its SCOPING.md
+  (IODA works; Tonga 2022 has no active-probing series, so Google traffic is the planned third signal).
 - **Drafted 2026-12-07 and queued: Island Climate Update outlooks** (`blue-pacific-icu-outlook-proper-score-verification`).
   H1 Refuted: the outlooks beat an ENSO-only baseline by ΔRPSS 0.083 (0.045 to 0.121) over 5,245 island-group
   forecasts, 2001-2022, against a 0.02 bar; not robust to expanding-window terciles (S7: 0.046, 0.0197 to 0.071).

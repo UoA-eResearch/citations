@@ -173,3 +173,26 @@ the 574 / 316 counts all reproduce exactly.
     - The both-regulator median of 14 is marked exploratory wherever it appears.
     - The labeller blinding sentence now notes that 10 of the 400 items carry a TGA reference with a year.
     - The labelling pace was checked against the subagent transcripts: 2.3 to 3.0 minutes per 200-item instance.
+
+## D6 (2026-12-07 11:48 NZDT, after the confirmation pass): four edits from the reviewer's confirmation
+
+The confirmation (`review/confirmation.md`, verdict "publish with edits") found all nine findings fixed or
+re-scoped and raised four small points. I re-ran its `rc7_confirm.py`, which uses the run's own
+`analyse.cluster_boot`, and got the same intervals. No verdict changes.
+
+1. **N1: the H4 sensitivity is now mechanical** (logged before any H4 data exist). D5 item 5 said "single-word
+   strings that are also supplier names ... or firm cores in the alias table". That missed alias keys such as "bd"
+   and two-word firm names. The rule is now `code/h4_firm_name.py`: a matching brand counts as a firm name if
+   its `firm_core` is non-empty and equals the `firm_core` of a supplier on the 1 February 2027 schedule, or is a
+   key or value of `code/firm_aliases.tsv`. There is no word-count test. The sensitivity excludes recalls all of
+   whose matching brands are firm names. A self-test on fixed examples (bd, GE Healthcare, Boston Scientific,
+   Medtronic against Accu-Chek Guide and Freestyle Libre) passes. A product brand that starts with its maker's
+   name (e.g. "Medtronic MiniMed") also counts as a firm name under this rule; that is intended, since such a
+   brand does not identify a product line.
+2. **N2:** the S4 sentence "The true share lies in that range" and the matching "range" phrase under "It does not
+   show" are reworded. The all-links and rule-links figures show how much rests on language-model links; neither
+   bounds the true share, because missed links are not counted.
+3. **N3:** the split table's intervals now come from the run's own bootstrap. One changes: both regulators with
+   long-gap language-model links dropped, 10 (7 to 13) rather than (8 to 13), which came from the reviewer's rc5
+   bootstrap. A note under the table gives the source.
+4. **N4:** "In plain terms" is cut from 319 to 300 words without changing its content.
