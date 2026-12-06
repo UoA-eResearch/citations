@@ -120,3 +120,21 @@ statistic, its rule or the verdict (H1 Inconclusive).
   - typesetting fixes among "substantive" corrections.
 - **G5.** `tools/overclaim_check.py` gained an `--extra` option. The check now also covers "What this does and does
   not show" and "Further observations", and its rows are re-labelled.
+
+## D5 — 2026-12-07 01:47. Wording touches from the confirmation pass (after all results; verdict unchanged)
+
+The confirmation pass (`review/confirmation.md`, 2026-12-07 01:45) found all eight review findings fixed and
+returned "publish", with four minor wording points. Each was applied:
+
+- **N1.** A leftover draft paragraph at the end of "Exploratory: why adjustment raises the estimate" duplicated the
+  new one. It was deleted; its sentence "without review time the estimate is 1.04" is kept in the remaining
+  paragraph.
+- **N2.** "Mostly in the unexposed arm" for the 136 notices that mention peer review now gives the base rate: 107 of
+  136 (79%) against the arm's 76% share of the cohort (28,315 of 37,199). Changed in "Further observations" and
+  Limits.
+- **N3.** Censoring those notices removes 135 primary events, not 136: one article had an earlier substantive
+  correction. 480 − 345 = 135.
+- **N4.** The Limits entry now reads "mixes objections the authors had a chance to answer with ones still on the page
+  at acceptance". The old wording, "addressed or not", asserted something not measured.
+
+G5 was re-run (63 rows, 2 re-labelled) and passes `--verify`. `report.html` was re-rendered.

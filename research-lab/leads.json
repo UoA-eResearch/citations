@@ -10188,11 +10188,15 @@
     "Release the parsed reviewer-verdict dataset (CC BY), code and report with a plain-language summary."
    ],
    "risks": "Few events: about 188 retractions in the open-review subset, so the composite outcome and correct correction classification are essential. Prevalence of exposure may be low (under 5%), which widens intervals. Correction-notice classification depends on an LLM and needs a measured agreement rate. Questionnaire wording changed across journals and years, so the parser must handle variants. Results are associations, not causes. Report journal-level aggregates only and name no individual reviewers or editors.",
-   "plain_summary": "When a paper is accepted even though a reviewer still said its methods or statistics were not sound, is that paper more likely to be corrected or retracted later? PLOS publishes these reviewer answers in machine-readable form for tens of thousands of papers, so we can check whether they are an early-warning signal that journals already collect but do not use.",
+   "plain_summary": "PLOS publishes reviewers' answers to standard questions, such as whether a paper is technically sound, for tens of thousands of papers. This study asked whether papers where a reviewer still answered No or Partly in the last reviewed round were later retracted, flagged or substantively corrected more often. They were somewhat more often (about 1.2 times the rate), but the uncertainty runs from no difference to 1.5 times, so the answer is Inconclusive; most of those objections were followed by a revision the reviewers did not see again.",
    "scout_value_score": 7,
    "critic_note": "Searched for studies using PLOS structured reviewer answers as predictors of retraction or correction. Found PLOS reviewer guidelines and Zheng et al. 2023 (Clarivate reviews of later-retracted papers, no comparison group); nothing using the Yes/Partly/No answers, so the gap holds, and Barnett & Spick 2026 explicitly lacked verdict data. Power is the issue: about 188 retractions in the open-review subset, and exposure (an unresolved 'No' at acceptance) is probably under 5%. The composite outcome depends on LLM classification of corrections. The negative-control outcome is a good touch. Value lowered from 7 to 6 because the event count makes a CI excluding 1 at HR 1.5 uncertain. Cost 3 confirmed. Shares the allofplos parse with trust-review-mill-open-screen and trust-availability-reviewer-only-links; build once.",
    "scout_round": 3,
-   "status": "deep dive · pre-review draft, awaiting independent review"
+   "status": "deep dive · report (revised after review and a confirmation pass)",
+   "report_url": "runs/trust-plos-reviewer-verdicts-predict-amendments/report.html",
+   "verdict_tag": "Inconclusive",
+   "verdict_note": "H1 Inconclusive: PLOS papers with a reviewer objection in the last reviewed round (No/Partly on soundness, or No on statistics) had an adjusted hazard ratio of 1.22 (95% CI 0.97 to 1.52) for a later retraction, expression of concern or substantive correction (480 amendments among 37,199 articles), neither the 1.5-fold association sought nor ruled out. In 86.5% of exposed papers the objection was followed by a revision that drew no further reviewer answers. Secondaries: substantive corrections alone 1.50 (1.08 to 2.10); retractions and expressions of concern alone 1.01 (0.74 to 1.37); minor-correction negative control 1.05.",
+   "headline": "Do reviewer objections in the last reviewed round predict later amendments to PLOS papers? Not clearly: hazard ratio 1.22 (95% CI 0.97 to 1.52) across 37,199 articles, an Inconclusive result."
   },
   {
    "id": "trust-availability-reviewer-only-links",
@@ -10447,7 +10451,8 @@
    "plain_summary": "Some peer reviews are not genuine. 'Review mills' paste the same generic report into many papers, often asking authors to cite the mill's own work. Using the reviews that PLOS, MDPI and other journals publish openly, we build a free detector for copied reviews across publishers. We then test whether papers that received a copied review are more likely to be retracted later for other integrity problems.",
    "scout_value_score": 7,
    "critic_note": "Searched for an open cross-publisher duplicate-review screen. Found IOPP's internal Duplicate Review Checker (May 2026: about 500k reports, about 2,500 with high overlap; IOPP says it will share the method), Day 2022 (SAGE), Piniewski 2024 and the Nature news piece; no open screen across public corpora validated against outcomes, so the gap holds. Main risk is the polite MDPI crawl of 0.5-1M pages over 1-2 weeks; obey robots.txt, with the journal-subset fallback. Excluding retractions for peer-review manipulation weakens the test, but correctly. The ethical framing (withhold reviewer names, publish aggregates) is right. Value lowered from 7 to 6; cost 5 holds. Share the allofplos parsing with trust-plos-reviewer-verdicts.",
-   "scout_round": 3
+   "scout_round": 3,
+   "status": "deep dive · in progress (preregistered 2026-12-06)"
   },
   {
    "id": "space-weather-surya-flare-sealed-2027",
@@ -11100,7 +11105,7 @@
    "scout_round": 3
   }
  ],
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "critique_assessment_round2": "Coverage is broad: 10 domains and 31 leads, mostly audit-style or meta-science, with a few constructive benchmarks (PCBA-2026, the GloBI snapshot benchmark, the SWE cross-audit matrix). My web-search budget was used up, so novelty checks ran through the OpenAlex and arXiv APIs, arXiv abstract pages, and direct data or source checks (GBIF S3, the GBIF blog, tracker READMEs and issues). These checks are narrower than full web search, so there is residual risk of missed grey literature, especially econ working papers and law reviews.\n\nNo lead was killed. The one material pre-emption is arXiv 2602.16733 'Scaling Reproducibility', which automatically matches re-executed outputs at scale and invalidates the R-drift lead's gap statement; that lead should be reframed. The Boltz-2 decoy-shift hypothesis is contradicted in direction by the 2026 Pose-to-Affinity study.\n\nScouts over-scored: 10 values were lowered by 1-2 points, mostly 7s that are really audits of one preprint or folklore. Cost was well calibrated except Boltz-2 (6 to 4).\n\nLeads cluster around shared infrastructure, which affects scheduling more than it creates duplication. Pairs to schedule together: the two QuakeScope leads (same 111 GB archive), the three quantum mitigation and convergence leads (shared patch and noise code), R drift with agent repair (shared ground truth), and phantom citations with precedent erosion (same CourtListener dump). There are no true duplicates of existing leads. The SAE and transcoder seed leads are thematically close to llm-ml-science-curation-vs-seed-noise but measure different objects.\n\nStrongest picks: the 98-qubit peaked-circuit crack, the 74-qubit noisy twin, the activity-cliff noise ceiling, the NPP-vs-incompleteness-aware ETAS test, and the certified Lean contamination DiD.",
  "unscouted_angles_round1": [
   "Ecology and biodiversity informatics (GBIF, eBird, GLOBI, IUCN, TRY): sampling-effort-corrected range-shift estimation, species-distribution-model benchmark leakage and spatial-block validation, whether published climate-driven range shifts survive observer-effort nulls",

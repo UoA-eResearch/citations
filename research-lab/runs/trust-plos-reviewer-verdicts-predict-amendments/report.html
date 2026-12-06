@@ -80,7 +80,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-
   <h1>Do reviewer objections in the last reviewed round predict later amendments to PLOS papers? Not clearly: hazard ratio 1.22 (95% CI 0.97 to 1.52) across 37,199 articles</h1>
   <p class="subtitle">PLOS publishes, for tens of thousands of papers, the reviewers&#x27; answers to standard questions such as &quot;Is the manuscript technically sound, and do the data support the conclusions?&quot;. This study asked whether papers whose last reviewed round had at least one reviewer answering No or Partly (or No to the statistics question) were later retracted, flagged with an expression of concern, or substantively corrected more often than papers with no such objection. For 87% of these papers the authors then revised, and the revision drew no further reviewer answers; for 13% the objection sits in the letter that accepted the paper. The plan was committed before any amendment notice was harvested, and the correction classes were frozen before any notice was joined to an article (the 301 corrections added after the first results, D3, were classified the same way before the re-run).</p>
   <div class="meta">
-    <span>Report · 2026-12-05 · under independent review</span>
+    <span>Report · 2026-12-06 · under independent review</span>
     <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/trust-plos-reviewer-verdicts-predict-amendments/plan.md">Preregistration</a>
     <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/trust-plos-reviewer-verdicts-predict-amendments/deviations.md">Deviations log</a>
     <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/trust-plos-reviewer-verdicts-predict-amendments/code">Code</a>
@@ -315,8 +315,10 @@ exposure (unadjusted). After three years: 1.16% with an objection in the last re
   and EoCs, but the two intervals overlap.
 - <strong>Paper mills and compromised review.</strong> S9 censors the 16 retractions and EoCs whose notices match its
   preregistered keywords; the primary barely moves. Notices that mention peer review in other words are far more
-  common: 136 of the 281 first retractions or EoCs (S1's events), 107 of them in the unexposed arm. Where review itself was in
-  doubt, the reviewers' answers are not a valid exposure. Censoring all 136 (post hoc, reviewer-prompted) gives
+  common: 136 of the 281 first retractions or EoCs (S1's events), 107 (79%) of them in the unexposed arm, which holds 76% of
+  the cohort. Where review itself was in
+  doubt, the reviewers' answers are not a valid exposure. Censoring these notices (post hoc, reviewer-prompted; 135 primary events removed, since one article had an
+  earlier substantive correction) gives
   1.28 (0.98 to 1.66), 345 events, still Inconclusive; S1 under the same censoring is 1.02 (0.67 to 1.56).
 - <strong>Earlier rounds.</strong> An objection in any round (S5) shows no association (0.97, 0.80 to 1.18).
 - <strong>Two or more objecting reviewers</strong> do not show a larger effect (S4), though few articles have them.</p>
@@ -449,10 +451,9 @@ with fewer amendments. Adjusting for both raises the exposure estimate.</p>
 its first-round verdict was not all Yes. Rounds and review time are fixed before publication, so they are not
 mediators; they are parts of the process that defines the exposure, and conditioning on them changes which
 comparison is made. In the post hoc split above, the strata-only and adjusted estimates agree in direction for both
-groups, so the gap between 1.08 and 1.22 comes mostly from the earlier-letter group.</p>
-<p>Rounds and review time are part of the review process that produces the exposure, so they may not be confounders
-in the usual sense. The preregistered model adjusts for them. Without review time the estimate is 1.04, so
-the 1.22 should be read as conditional on how long and how many rounds the review took.</p>
+groups, so the gap between 1.08 and 1.22 comes mostly from the earlier-letter group. The preregistered model adjusts
+for both; without review time the estimate is 1.04, so the 1.22 should be read as conditional on how long and how
+many rounds the review took.</p>
 <h2>What this does and does not show</h2>
 <p><strong>It shows:</strong>
 - The structured answers are usable at scale: 37,199 articles with parsed per-reviewer verdicts, linked to 18,302
@@ -477,11 +478,13 @@ the 1.22 should be read as conditional on how long and how many rounds the revie
   often (28.7% against 36.7%), so the cohort under-represents the outcome S1 measures, and selection on hostile
   reviews could bias the HR either way.</li>
 <li><strong>When the exposure is read.</strong> For 86.5% of exposed articles the objecting round precedes a revision that drew no
-  further reviewer answers, so the exposure mixes objections that were addressed with ones that were not (D4).</li>
+  further reviewer answers, so the exposure mixes objections the authors had a chance to answer with ones still on the page at acceptance
+  (D4).</li>
 <li><strong>Stale answers.</strong> A reviewer may leave "Partly" unchanged after the authors fix the problem. This adds noise and
   pulls the HR toward 1.</li>
 <li><strong>Exposure validity where review was compromised.</strong> 136 of the 281 first retractions or EoCs (S1's events) mention concerns
-  about the peer review itself, mostly in the unexposed arm. Where the review was not genuine, a reviewer's Yes is
+  about the peer review itself; 79% of them are in the unexposed arm, close to its 76% share of the cohort. Where the
+  review was not genuine, a reviewer's Yes is
   not a valid exposure.</li>
 <li><strong>Short follow-up for recent articles.</strong> Retractions can take years, and 2025 articles have had about one year.</li>
 <li><strong>Snapshot lag.</strong> The corpus holds no article after October 2025 and, until D3, missed notices from August to

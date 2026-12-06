@@ -170,8 +170,10 @@ Further observations:
   and EoCs, but the two intervals overlap.
 - **Paper mills and compromised review.** S9 censors the 16 retractions and EoCs whose notices match its
   preregistered keywords; the primary barely moves. Notices that mention peer review in other words are far more
-  common: 136 of the 281 first retractions or EoCs (S1's events), 107 of them in the unexposed arm. Where review itself was in
-  doubt, the reviewers' answers are not a valid exposure. Censoring all 136 (post hoc, reviewer-prompted) gives
+  common: 136 of the 281 first retractions or EoCs (S1's events), 107 (79%) of them in the unexposed arm, which holds 76% of
+  the cohort. Where review itself was in
+  doubt, the reviewers' answers are not a valid exposure. Censoring these notices (post hoc, reviewer-prompted; 135 primary events removed, since one article had an
+  earlier substantive correction) gives
   1.28 (0.98 to 1.66), 345 events, still Inconclusive; S1 under the same censoring is 1.02 (0.67 to 1.56).
 - **Earlier rounds.** An objection in any round (S5) shows no association (0.97, 0.80 to 1.18).
 - **Two or more objecting reviewers** do not show a larger effect (S4), though few articles have them.
@@ -241,11 +243,9 @@ The single-round difference follows from the exposure's definition: a one-round 
 its first-round verdict was not all Yes. Rounds and review time are fixed before publication, so they are not
 mediators; they are parts of the process that defines the exposure, and conditioning on them changes which
 comparison is made. In the post hoc split above, the strata-only and adjusted estimates agree in direction for both
-groups, so the gap between 1.08 and 1.22 comes mostly from the earlier-letter group.
-
-Rounds and review time are part of the review process that produces the exposure, so they may not be confounders
-in the usual sense. The preregistered model adjusts for them. Without review time the estimate is 1.04, so
-the 1.22 should be read as conditional on how long and how many rounds the review took.
+groups, so the gap between 1.08 and 1.22 comes mostly from the earlier-letter group. The preregistered model adjusts
+for both; without review time the estimate is 1.04, so the 1.22 should be read as conditional on how long and how
+many rounds the review took.
 
 ## What this does and does not show
 
@@ -274,11 +274,13 @@ the 1.22 should be read as conditional on how long and how many rounds the revie
   often (28.7% against 36.7%), so the cohort under-represents the outcome S1 measures, and selection on hostile
   reviews could bias the HR either way.
 - **When the exposure is read.** For 86.5% of exposed articles the objecting round precedes a revision that drew no
-  further reviewer answers, so the exposure mixes objections that were addressed with ones that were not (D4).
+  further reviewer answers, so the exposure mixes objections the authors had a chance to answer with ones still on the page at acceptance
+  (D4).
 - **Stale answers.** A reviewer may leave "Partly" unchanged after the authors fix the problem. This adds noise and
   pulls the HR toward 1.
 - **Exposure validity where review was compromised.** 136 of the 281 first retractions or EoCs (S1's events) mention concerns
-  about the peer review itself, mostly in the unexposed arm. Where the review was not genuine, a reviewer's Yes is
+  about the peer review itself; 79% of them are in the unexposed arm, close to its 76% share of the cohort. Where the
+  review was not genuine, a reviewer's Yes is
   not a valid exposure.
 - **Short follow-up for recent articles.** Retractions can take years, and 2025 articles have had about one year.
 - **Snapshot lag.** The corpus holds no article after October 2025 and, until D3, missed notices from August to
