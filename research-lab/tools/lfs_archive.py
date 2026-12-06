@@ -175,6 +175,9 @@ def main():
     one_off("ancestral-maori-placename-orthography-propagation", [m], "inputs_20261206")
     w = ROOT / "future-health-waitlist-validation-sweeps" / "data" / "raw"   # Health NZ replaces the rolling extract
     one_off("future-health-waitlist-validation-sweeps", [w], "inputs_20261206")
+    x = ROOT / "frontier-xrd-domain-randomised-sim2real" / "data"   # D4: review without weights on a new machine
+    if (x / "eval_probs_main.npz").exists():
+        one_off("frontier-xrd-domain-randomised-sim2real", [x / "eval_probs_main.npz"], "eval_probs_main")
 
 
 if __name__ == "__main__":

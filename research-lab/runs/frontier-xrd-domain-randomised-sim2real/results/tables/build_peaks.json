@@ -1,0 +1,23 @@
+{
+ "structures": 154387,
+ "ok": 154385,
+ "status_counts": {
+  "0": 154385,
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 2
+ },
+ "status_legend": {
+  "0": "ok",
+  "1": "species not simple",
+  "2": "spglib failed or unmapped",
+  "3": "no peak in 5-90 deg",
+  "4": "exception"
+ },
+ "extinction_groups_seen": 99,
+ "peaks_median": 256.0,
+ "structures_truncated": 44625,
+ "unique_ids": 154387,
+ "seconds": 3111
+}

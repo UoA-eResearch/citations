@@ -1,0 +1,55 @@
+{
+ "stages": [
+  {
+   "stage": "OPTIMADE records downloaded",
+   "n": 154387,
+   "expected": 154387
+  },
+  {
+   "stage": "peak build: structures processed",
+   "n": 154387,
+   "dropped": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 2
+   },
+   "dropped_legend": {
+    "0": "ok",
+    "1": "species not simple",
+    "2": "spglib failed or unmapped",
+    "3": "no peak in 5-90 deg",
+    "4": "exception"
+   }
+  },
+  {
+   "stage": "usable structures (status 0)",
+   "n": 154385
+  },
+  {
+   "stage": "training split",
+   "n": 146483,
+   "extinction_groups": 99
+  },
+  {
+   "stage": "synthetic validation split (formula-grouped 5%)",
+   "n": 7902,
+   "formulas_in_both_splits": 0
+  },
+  {
+   "stage": "structures with peaks truncated at 512",
+   "n": 44625
+  }
+ ],
+ "runs_planned": 36,
+ "runs_with_results": 36,
+ "runs_capped": [],
+ "runs_missing": [],
+ "benchmarks_scored": {},
+ "benchmarks_expected": {
+  "RRUFF-325": 325,
+  "RRUFF-473": 473,
+  "opXRD-98": 98
+ },
+ "fallbacks": "none: every usable structure is in exactly one split; no pattern is dropped at scoring"
+}
