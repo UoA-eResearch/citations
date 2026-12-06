@@ -71,6 +71,8 @@ Each entry gives an NZ timestamp (from `date`) and whether it came before or aft
 - **Effect.** In two random samples of 3,000 articles from the other journals, the segments are identical to
   before. PLOS Medicine and Biology gain about 2,050 letters (6,629 reports); 2 of those reports keep a fragment of
   editor-policy text.
+- **Full re-extraction (00:22).** 2,006 letters moved from no segment to sectioned; reports rose from 174,519 to
+  179,926; structured letters were unchanged (71,571); 46,895 articles with a review history, as before.
 - **First version kept.** The first extraction's outputs are kept as `data/*_plos_v1.*`.
 
 ## D4. Estimator fixes from the synthetic check (2026-12-07 00:20, before any outcome linkage)
