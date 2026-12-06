@@ -1,0 +1,166 @@
+{
+ "cohort": 46895,
+ "exposed_050": 501,
+ "primary_cox": {
+  "HR": 3.78701845702858,
+  "lo": 1.8159592857219582,
+  "hi": 7.897483664218536,
+  "log_hr": 1.3315790226940445,
+  "se": 0.3749891133321328,
+  "se_model": 0.4005299773178293,
+  "p": 0.00038379887681568795,
+  "n": 46895,
+  "events": 105,
+  "events_exposed": 7,
+  "exposed": 501,
+  "dropped_covariates": [
+   "cty_Brazil",
+   "cty_Canada",
+   "cty_France",
+   "cty_United Kingdom"
+  ],
+  "robust_clusters": 46368
+ },
+ "primary_rule": "Cox",
+ "primary": {
+  "estimate": 3.78701845702858,
+  "lo": 1.8159592857219582,
+  "hi": 7.897483664218536
+ },
+ "H1_verdict": "Supported",
+ "secondary": {
+  "S2_t040": {
+   "HR": 3.2302959236657998,
+   "lo": 1.6071548910334243,
+   "hi": 6.492723142411086,
+   "log_hr": 1.1725737502719564,
+   "se": 0.35618423754249723,
+   "se_model": 0.3764100538577464,
+   "p": 0.0009946247799880498,
+   "n": 46895,
+   "events": 105,
+   "events_exposed": 8,
+   "exposed": 706,
+   "dropped_covariates": [
+    "cty_Brazil",
+    "cty_Canada",
+    "cty_France",
+    "cty_United Kingdom"
+   ],
+   "robust_clusters": 46368
+  },
+  "S2_t060": {
+   "HR": 3.063103428429472,
+   "lo": 1.2230952959794468,
+   "hi": 7.671195077030245,
+   "log_hr": 1.1194285943159583,
+   "se": 0.46839830772103386,
+   "se_model": 0.5174161938169909,
+   "p": 0.01685262003766875,
+   "n": 46895,
+   "events": 105,
+   "events_exposed": 4,
+   "exposed": 341,
+   "dropped_covariates": [
+    "cty_Brazil",
+    "cty_Canada",
+    "cty_France",
+    "cty_United Kingdom"
+   ],
+   "robust_clusters": 46368
+  },
+  "S5_no_self_reuse": {
+   "HR": 3.4779412048657483,
+   "lo": 1.5755224623127446,
+   "hi": 7.6775008378788305,
+   "log_hr": 1.2464405109202399,
+   "se": 0.4040143449302773,
+   "se_model": 0.4289676552135008,
+   "p": 0.0020345687662611535,
+   "n": 46895,
+   "events": 105,
+   "events_exposed": 6,
+   "exposed": 466,
+   "dropped_covariates": [
+    "cty_Brazil",
+    "cty_Canada",
+    "cty_France",
+    "cty_United Kingdom"
+   ],
+   "robust_clusters": 46368
+  },
+  "S3_all_reason_retraction": {
+   "HR": 3.6491816328972138,
+   "lo": 2.073144473193409,
+   "hi": 6.423347124169306,
+   "log_hr": 1.2945029322903965,
+   "se": 0.288493262353806,
+   "se_model": 0.2760430764766172,
+   "p": 7.219353837703239e-06,
+   "n": 46895,
+   "events": 198,
+   "events_exposed": 15,
+   "exposed": 501,
+   "dropped_covariates": [
+    "cty_Brazil",
+    "cty_Canada",
+    "cty_United Kingdom"
+   ],
+   "robust_clusters": 46368
+  },
+  "S4_eoc": {
+   "HR": 8.007896485088654,
+   "lo": 3.793714969565511,
+   "hi": 16.903327379716014,
+   "log_hr": 2.0804281154918915,
+   "se": 0.3811714773492199,
+   "se_model": 0.31685579641139655,
+   "p": 4.8156897189519515e-08,
+   "n": 46895,
+   "events": 85,
+   "events_exposed": 13,
+   "exposed": 501,
+   "dropped_covariates": [
+    "cty_Brazil",
+    "cty_Canada"
+   ],
+   "robust_clusters": 46368
+  },
+  "S8_unadjusted_stratified": {
+   "HR": 5.327270787691681,
+   "lo": 2.5162655721029745,
+   "hi": 11.278544824533226,
+   "log_hr": 1.6728390596993508,
+   "se": 0.38269232145664156,
+   "se_model": 0.39417345940616516,
+   "p": 1.2354426901197387e-05,
+   "n": 46895,
+   "events": 105,
+   "events_exposed": 7,
+   "exposed": 501,
+   "dropped_covariates": [],
+   "robust_clusters": 46368
+  },
+  "S8_km_cumulative_incidence": {
+   "0": {
+    "1": 0.0006252946620791677,
+    "2": 0.001276026232400862,
+    "3": 0.001650244833327985,
+    "5": 0.0025439660294707123
+   },
+   "1": {
+    "1": 0.0,
+    "2": 0.009238259413833383,
+    "3": 0.01496116009291737,
+    "5": 0.020859596260025648
+   }
+  },
+  "exact_rr_primary": {
+   "observed": 7,
+   "expected": 1.3070272339743303,
+   "RR": 5.355664991550955,
+   "lo": 2.3424065391747355,
+   "hi": 10.594344431300655
+  }
+ }
+}

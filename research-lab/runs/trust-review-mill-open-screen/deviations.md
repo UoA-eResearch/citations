@@ -186,3 +186,12 @@ to sample order. Nothing else in the sample, packets or labels changes.
   is concentrated at high containment. The exposure is therefore noisy in the direction of non-differential
   misclassification, which would bias the hazard ratio towards 1. S2 at 0.60 does not remove template pairs
   (precision 0.42 in the 0.90-1.00 bin), so neither the primary nor S2 is a clean exposure.
+
+## D10. Exploratory blind labels for the pairs behind the exposed events (2026-12-07 12:04 NZDT; after the H1 result; post hoc, no verdict)
+
+H1 came out at HR 3.79 (1.82 to 7.90) on 7 qualifying events among 501 exposed articles (`results/tables/h1.json`),
+with the flag's precision at 0.653 (D9). Whether the 7 events were flagged by reused reviewer text or by template
+residue decides how to read that. 12 flagged pairs touch the 7 events; 2 were in the validation sample and were
+both final A. `code/explore_event_pairs.py` sends the other 10 to two fresh blind labellers under the same brief
+(new tokens, labeller 2 with swapped sides and another order), and reports counts only. This is post hoc and
+exploratory: it cannot change the H1 verdict, and the report will label it so.

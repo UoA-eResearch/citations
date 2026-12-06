@@ -1,0 +1,17 @@
+{
+ "exposure_sha256": "ac9418f69079c5811d21680358a83499915d8aa696377b3df812ec3e273a8425",
+ "inputs_sha256": {
+  "events.csv": "cee1c2d2983a9b2cebfd916001b69ee0b6fbec3d8468dc56c8a7d3c61b7b1541",
+  "notices.jsonl": "ee6e2fa4b69de2aecdd2a22828847c9fb90c4f3c3ceaff491ab0618a634e4cab",
+  "retraction_watch.csv": "5178208e01fabf40fb2acded17ea9d021c60d698a376474a618414c31338d006"
+ },
+ "cutoff": "2026-12-05",
+ "articles": 46895,
+ "retracted": 198,
+ "first_retraction_qualifies": 105,
+ "first_retraction_peer_review": 93,
+ "decided_by_rw": 181,
+ "decided_by_notice_text": 17,
+ "eoc": 85,
+ "after_cutoff_ignored": 0
+}
