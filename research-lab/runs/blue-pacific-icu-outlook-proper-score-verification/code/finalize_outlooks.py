@@ -92,7 +92,7 @@ def main():
                         parsed_season_start=ps, parsed_season_year=psy, season_conflict=int(parsed and (ps, psy) != (m, y)),
                         p_below=round(b / tot, 6), p_normal=round(n / tot, 6), p_above=round(a / tot, 6),
                         sum_raw=tot, rescaled=int(tot != 100),
-                        climatology_label=int(bool(re.search(r"climatolog", r.get("label", "") or "", re.I))),
+                        climatology_label=int(bool(re.search(r"c[li]{1,2}matolog", r.get("label", "") or "", re.I))),  # incl. the misprint "CIIMATOLOGY" (issue 201)
                         model_era=int(model_era_issue is not None and issue >= model_era_issue),
                         label=r.get("label", ""), conf=r.get("conf", "")))
     out.sort(key=lambda x: (x["issue"], x["group"]))

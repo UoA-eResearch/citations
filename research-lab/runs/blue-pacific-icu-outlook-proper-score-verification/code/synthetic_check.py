@@ -9,11 +9,16 @@ series (data/nino34.csv). Outcomes are synthetic: a monthly latent anomaly per g
 Categories use each group's synthetic 1991-2020 terciles for that season.
 Forecasts (Gaussian, tercile probabilities from the conditional mean and sd):
   ENSO forecast: mean L_g * sum(nino over the season), sd = sd of the rest.
-  ICU-like forecast: adds rho x (the realised rest), sd shrunk accordingly, then blended toward 1/3 by `shrink`.
-Scenario A: (rho, shrink) on a grid, the pair with rho >= 0.2 whose pooled delta RPSS is closest to 0.
-Scenario B: shrink 0, the rho whose pooled delta RPSS is closest to 0.04.
+  ICU-like forecast: also sees a noisy signal of the rest, s = rho * rest/sd + sqrt(1 - rho^2) * noise/sd, where the
+  noise is built exactly like the rest (regional + group AR(1), season sums) but independently, so s has the same
+  overlap and correlation structure. corr(s, rest) = rho; conditional mean mu + rho * sd * s, sd * sqrt(1 - rho^2);
+  then blended toward 1/3 by `shrink`. (A first version added rho x the realised rest itself, which leaks the whole
+  residual; the timing run showed delta RPSS ~0.08-0.10 even at rho = 0.1. Fixed before the real run.)
+Scenarios (D1): shrink 0, and the rho on a grid of 0.05-0.60 whose pooled delta RPSS is closest to 0.005, 0.02 (the
+H1 decision boundary) and 0.04. (The first plan's scenario A, rho >= 0.2 shrunk until delta ~ 0, cannot be built:
+shrinking toward 1/3 does not lower delta here.)
 The population delta for each scenario is the pooled value over 200 extra datasets. Coverage = share of --sims
-datasets whose 95% block-bootstrap CI contains it. If coverage < 0.90 in either scenario, the widening factor
+datasets whose 95% block-bootstrap CI contains it. If coverage < 0.90 in any scenario, the widening factor
 (1.00-3.00 by 0.05) that restores 0.95 is written for code/score.py.
 """
 import csv
@@ -62,6 +67,9 @@ def simulate(rng, st, nino, months, groups, region_of):
     gi = {g: i for i, g in enumerate(groups)}
     ri = {r: i for i, r in enumerate(regs)}
     rest = np.array([math.sqrt(0.5) * R[ri[region_of[g]]] + math.sqrt(0.5) * E[gi[g]] for g in groups])
+    R2 = ar1(rng, len(regs), T)
+    E2 = ar1(rng, len(groups), T)
+    noise = np.array([math.sqrt(0.5) * R2[ri[region_of[g]]] + math.sqrt(0.5) * E2[gi[g]] for g in groups])
     ens = L[:, None] * nin[None, :]
     # season sums via cumulative sums
     def season(a, start_idx):
@@ -82,6 +90,7 @@ def simulate(rng, st, nino, months, groups, region_of):
         t0 = tix[(sy, sm)]
         mu = float(ens[gi[g], t0:t0 + 3].sum())
         rr = float(rest[gi[g], t0:t0 + 3].sum())
+        out["noise"].append(float(noise[gi[g], t0:t0 + 3].sum()))
         out["issue"].append(issue)
         out["mu"].append(mu)
         out["rest"].append(rr)
@@ -109,7 +118,8 @@ def rps_vec(P, cat):
 def scores(o, rho, shrink):
     pe = tprobs(o["mu"], o["sd"], o["lo"], o["hi"])
     sdi = o["sd"] * math.sqrt(max(1 - rho ** 2, 1e-6))
-    pi = tprobs(o["mu"] + rho * o["rest"], sdi, o["lo"], o["hi"])
+    sig = (rho * o["rest"] + math.sqrt(max(1 - rho ** 2, 0.0)) * o["noise"]) / o["sd"]
+    pi = tprobs(o["mu"] + rho * o["sd"] * sig, sdi, o["lo"], o["hi"])
     pi = (1 - shrink) * pi + shrink / 3
     clim = np.array([S.RPS_CLIM[c] for c in o["cat"]])
     return rps_vec(pi, o["cat"]), rps_vec(pe, o["cat"]), clim
@@ -143,14 +153,13 @@ def main():
             den += rc.sum()
         return num / den
 
-    grid_r = [0.2, 0.3, 0.4, 0.5]
-    grid_s = [0.0, 0.1, 0.2, 0.3, 0.4, 0.5]
-    cand = [(abs(pooled(r, s)), r, s) for r in grid_r for s in grid_s]
-    _, ra, sa = min(cand)
-    candb = [(abs(pooled(r, 0.0) - 0.04), r) for r in (0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.5)]
-    _, rb = min(candb)
+    grid = [0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.5, 0.6]
+    curve = {r: pooled(r, 0.0) for r in grid}
+    print("pooled delta by rho:", {r: round(v, 4) for r, v in curve.items()}, flush=True)
+    pick = {t: min(grid, key=lambda r: abs(curve[r] - t)) for t in (0.005, 0.02, 0.04)}
     res = {}
-    for name, (rho, shrink) in (("A_near_0", (ra, sa)), ("B_near_0.04", (rb, 0.0))):
+    for name, (rho, shrink) in (("near_0.005", (pick[0.005], 0.0)), ("boundary_0.02", (pick[0.02], 0.0)),
+                                ("near_0.04", (pick[0.04], 0.0))):
         truth = pooled(rho, shrink, n=200, seed=99)
         cover, half = [], []
         for k in range(sims):

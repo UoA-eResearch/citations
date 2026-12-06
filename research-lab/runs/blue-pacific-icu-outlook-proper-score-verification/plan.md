@@ -172,11 +172,11 @@ three-month total.
     correlation within a region is 0.5).
   - Seasons: three-month sums, so consecutive issues overlap as in the real data.
   - Forecasts: Gaussian tercile probabilities. The "ENSO" forecast knows the ENSO part. The "ICU-like" forecast also
-    knows a fraction ρ of the rest and is blended toward 1/3 by a shrink factor.
-  - Scenarios: scenario A takes the (ρ ≥ 0.2, shrink) pair whose pooled ΔRPSS is nearest 0; scenario B takes the ρ
-    whose pooled ΔRPSS is nearest 0.04. Each scenario's population ΔRPSS is pooled over 200 further datasets, and
-    coverage is the share of the 500 CIs (B = 1,000 each) that contain it.
-  - Rule: if coverage is below 0.90 in either scenario, the H1 CI is widened (on the ΔRPSS scale, around the
+    sees a noisy signal correlated ρ with the rest, built with the same dependence structure (D1).
+  - Scenarios (D1): three values of ρ (no shrink), whose pooled ΔRPSS is nearest 0.005, 0.02 (the H1 decision
+    boundary) and 0.04. Each scenario's population ΔRPSS is pooled over 200 further datasets, and coverage is the
+    share of the 500 CIs (B = 1,000 each) that contain it.
+  - Rule: if coverage is below 0.90 in any scenario, the H1 CI is widened (on the ΔRPSS scale, around the
     estimate) by the smallest factor in 1.00-3.00 (steps of 0.05) that restores 0.95. That is logged as a D-entry
     before the real analysis. `code/score.py` applies the factor.
 - **Expected precision.** The synthetic check also reports the CI half-width. If it exceeds 0.05, an Inconclusive
