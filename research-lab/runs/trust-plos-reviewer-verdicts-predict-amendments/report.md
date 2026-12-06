@@ -1,25 +1,33 @@
-# Do reviewers' standing objections at acceptance predict later amendments to PLOS papers? Not clearly: hazard ratio 1.22 (95% CI 0.97 to 1.52) across 37,199 articles
+# Do reviewer objections in the last reviewed round predict later amendments to PLOS papers? Not clearly: hazard ratio 1.22 (95% CI 0.97 to 1.52) across 37,199 articles
 
 *PLOS publishes, for tens of thousands of papers, the reviewers' answers to standard questions such as "Is the
-manuscript technically sound, and do the data support the conclusions?". This study asked whether papers accepted
-while at least one reviewer still answered No or Partly (or No to the statistics question) were later retracted,
-flagged with an expression of concern, or substantively corrected more often than papers with no such objection.
+manuscript technically sound, and do the data support the conclusions?". This study asked whether papers whose last
+reviewed round had at least one reviewer answering No or Partly (or No to the statistics question) were later
+retracted, flagged with an expression of concern, or substantively corrected more often than papers with no such
+objection. For 87% of these papers the authors then revised, and the revision drew no further reviewer answers; for 13% the objection sits in the letter that accepted the paper.
 The plan was committed before any amendment notice was harvested, and the correction classes were frozen before any notice was joined to an article (the 301 corrections added after the first results, D3, were classified the same way before the re-run).*
 
 **Verdict: H1 Inconclusive.**
-- The hypothesis was that papers accepted over a standing objection have at least 1.5 times the hazard of a later
-  substantive amendment. The adjusted hazard ratio is **1.22 (95% CI 0.97 to 1.52)**, from 480 amendments among
-  37,199 articles (122 among the 8,884 with a standing objection).
+- The hypothesis was that papers with an objection in the last reviewed round have at least 1.5 times the hazard
+  of a later substantive amendment. The adjusted hazard ratio is **1.22 (95% CI 0.97 to 1.52)**, from 480
+  amendments among 37,199 articles (122 among the 8,884 with an objection).
+- **What the exposure measures.** In 7,685 of the 8,884 (86.5%) the objecting round was followed by a revision with
+  no further reviewer answers; in a random 400 of these, the accepting letter held no reviewer text in 370. Only 1,199
+  (13.5%) have the objection in the accepting letter itself.
 - The rule needed HR ≥ 1.5 with a lower bound above 1 for Supported, and an upper bound below 1.5 for Refuted.
   The estimate is below 1.5 and its interval includes 1, but the upper bound (1.52) is above 1.5. So a
   1.5-fold association is not ruled out, but neither is no association.
 - The negative control behaves: minor corrections (author names, funding, typos) show no association (HR 1.05,
   0.89 to 1.23). So the guard against general confounding did not fire.
-- **The outcome splits** (secondary analyses, not confirmatory):
+- **Split by outcome** (secondary analyses, not confirmatory; the two intervals overlap):
   - substantive corrections alone, HR 1.50 (1.08 to 2.10);
-  - retractions and expressions of concern alone, HR 1.01 (0.74 to 1.37).
+  - retractions and expressions of concern alone, HR 1.01 (0.74 to 1.37): no association detected, with a wide
+    interval.
 
   One of 14 secondaries reaching p < 0.05 could be chance.
+- **Split by where the objection sits** (post hoc, prompted by the independent review; D4). Objection in the
+  accepting letter: HR 1.83 (1.26 to 2.65), 31 events. Objection in an earlier letter: 1.05 (0.81 to 1.36), 91
+  events. This is a hypothesis for a new preregistered test, not a finding.
 - The estimate depends on adjustment. With strata only (journal × year) it is 1.08 (0.88 to 1.33). The rise to
   1.22 comes mainly from adjusting for the number of review rounds and the time in review, which differ by
   exposure (exploratory, post hoc).
@@ -31,20 +39,23 @@ The plan was committed before any amendment notice was harvested, and the correc
 
 Before a journal accepts a paper, reviewers often read it more than once. PLOS asks each reviewer the same few
 questions, such as whether the work is technically sound and whether the statistics are right, and publishes the
-answers. Sometimes a paper is accepted even though a reviewer's last answer was still "No" or "Partly". This study
-asked whether those papers run into trouble more often later: a retraction, a formal warning from the journal (an
-"expression of concern"), or a correction that changes data, figures or results.
+answers. Sometimes a reviewer's last recorded answer is "No" or "Partly". Usually the authors then revise and the
+editor accepts the revision without asking the reviewers again; occasionally the paper is accepted with the
+objection still on the page. This study asked whether papers with such an objection run into trouble more often
+later: a retraction, a formal warning from the journal (an "expression of concern"), or a correction that changes
+data, figures or results.
 
-We looked at 37,199 PLOS papers published from mid-2019 to late 2025 with published reviews. About a quarter (8,884) were
-accepted with at least one reviewer still objecting. We then collected the corrections, retractions and warnings PLOS had published about them, up to December 2026.
+We looked at 37,199 PLOS papers published from mid-2019 to late 2025 with published reviews. About a quarter
+(8,884) had at least one reviewer objecting in the last reviewed round. We then collected the corrections,
+retractions and warnings PLOS had published about them, up to December 2026.
 
-Papers accepted over an objection had about 1.2 times the rate of later serious amendments, but the uncertainty
-runs from no difference to about 1.5 times. That is not enough to say the objections are a reliable warning sign,
-and not enough to rule it out. When the outcomes are split, which was a secondary check, any difference sits in corrections that fix data or
-figures. Retractions and warnings on their own show no difference.
-A check that should show nothing, corrections to author names or funding, shows no difference.
+Papers with an objection had about 1.2 times the rate of later serious amendments, but the uncertainty runs from no
+difference to about 1.5 times. That is not enough to say the objections are a reliable warning sign, and not
+enough to rule it out. A check that should show nothing, corrections to author names or funding, shows no
+difference.
 
-The result is a hint, not a finding: a standing objection may flag papers that later need their numbers fixed. There is no sign that it flags the papers that end up retracted.
+An extra analysis suggested by the independent reviewer hints that objections still standing in the accepting
+letter may matter more than ones the authors had a chance to answer. That needs its own test.
 
 ## What was asked
 
@@ -80,10 +91,12 @@ substantive amendment at least 1.5 times higher.
   Mental Health, Water, Sustainability and Transformation, and Complex Systems. Journals that do not use the
   questionnaire contribute no articles.
 - Questions are matched by their text, because later rounds renumber them. The final round is the last decision or
-  acceptance letter with a parsed Q1 answer.
+  acceptance letter with a parsed Q1 answer. For 86.5% of exposed articles that letter is followed by a revision
+  with no further reviewer answers (D4). For about 1,000 articles (518 exposed, 505 unexposed) a
+  later letter repeats the question with "(No Response)" answers, so the final round falls back to an earlier letter.
 - An independent re-derivation on 50 random articles matched the parser in all 50 (`results/g3_parser_check.txt`).
-- **The snapshot lags its date:** it holds no research article after October 2025 (D3 addendum), so the cohort
-  effectively ends then.
+- **The snapshot lags its date:** it holds no research article after October 2025 (D3 addendum), and the cohort
+  thins from mid-2025 (697 articles in January 2025, 455 in July, 251 in October).
 
 **Amendment notices** (`code/harvest_notices.py`). Total: 18,302 notices.
 - 16,518 come from the corpus.
@@ -127,7 +140,7 @@ primary.
 ![Cumulative incidence](results/figures/fig1_cumulative_incidence.png)
 
 *Figure 1. Share of articles retracted, flagged or substantively corrected, by years since publication and by
-exposure (unadjusted). After three years: 1.16% with a standing objection, 1.08% without.*
+exposure (unadjusted). After three years: 1.16% with an objection in the last reviewed round, 1.08% without.*
 
 ### Secondary analyses (reported, not confirmatory)
 
@@ -155,10 +168,12 @@ exposure (unadjusted). After three years: 1.16% with a standing objection, 1.08%
 Further observations:
 - **Splitting the outcome.** The point estimate is near 1.5 for substantive corrections and near 1 for retractions
   and EoCs, but the two intervals overlap.
-- **Paper mills.** Censoring the 16 retractions and EoCs whose notices name paper mills or compromised review barely
-  moves the primary (S9).
-- **Earlier rounds.** An objection in any round (S5) shows nothing: objections that were later resolved carry no
-  signal.
+- **Paper mills and compromised review.** S9 censors the 16 retractions and EoCs whose notices match its
+  preregistered keywords; the primary barely moves. Notices that mention peer review in other words are far more
+  common: 136 of the 281 first retractions or EoCs (S1's events), 107 of them in the unexposed arm. Where review itself was in
+  doubt, the reviewers' answers are not a valid exposure. Censoring all 136 (post hoc, reviewer-prompted) gives
+  1.28 (0.98 to 1.66), 345 events, still Inconclusive; S1 under the same censoring is 1.02 (0.67 to 1.56).
+- **Earlier rounds.** An objection in any round (S5) shows no association (0.97, 0.80 to 1.18).
 - **Two or more objecting reviewers** do not show a larger effect (S4), though few articles have them.
 
 ### Classifier validation (G4, G7)
@@ -183,6 +198,27 @@ pull its hazard ratio toward 1 rather than away from it.
 - **Cross-check with Retraction Watch.** For retracted window articles, PLOS's notices and Retraction Watch agree on
   680; 48 are in PLOS's notices only, and none in Retraction Watch only.
 
+### Exploratory: where the objection sits (post hoc, reviewer-prompted; D4)
+
+The independent reviewer split the exposed articles by whether the objecting round is the letter that accepted the
+paper (1,199 articles) or an earlier letter followed by a revision with no further reviewer answers (7,685). Both indicators enter the
+preregistered model together, with unexposed articles as the reference. The scripts are in
+`review/reviewer_checks/` (`rc2_cox.py`, results in `rc2_results.json`). The split was made after the results were
+known, and the first column rests on 31 events.
+
+| Outcome | Objection in the accepting letter | Objection in an earlier letter |
+|---|---|---|
+| Primary (full model) | 1.83 (1.26–2.65), 31 events | 1.05 (0.81–1.36), 91 events |
+| Primary, strata only | 2.06 (1.43–2.97) | 0.93 (0.74–1.17) |
+| S1 retraction or EoC | 2.11 (1.37–3.23) | 0.67 (0.46–1.00) |
+| S2 substantive correction | 1.07 (0.47–2.44) | 1.61 (1.12–2.31) |
+| S3 minor correction (negative control) | 1.27 (0.91–1.77) | 1.00 (0.84–1.19) |
+
+Restricting the cohort to the 18,503 articles whose final answers sit in the last decision letter gives 1.66 (1.13
+to 2.45), from 264 events (31 exposed). The negative control is not clean in the first column (1.27, 0.91 to
+1.77), so part of the difference may reflect papers that attract notices of every kind. The accepting-letter
+definition is the one closest to the lead's idea of a standing objection; a follow-up study could preregister it.
+
 ### Exploratory: why adjustment raises the estimate (post hoc)
 
 `code/exploratory_adjustment.py` adds one covariate group at a time to the strata-only model. It was written after
@@ -197,10 +233,15 @@ the primary results were known.
 | Full model without rounds and reviewers | 1.13 (0.92–1.39) |
 | Full model | 1.22 (0.97–1.52) |
 
-Articles accepted over an objection more often had a single questionnaire round (56% against 21%), and more rounds
-go with more amendments. They also spent slightly longer in review (median 160 against 151 days), and longer review
-goes with fewer amendments (HR 0.47 per unit of log days in the full model). Adjusting for both raises the exposure
-estimate.
+Exposed articles more often had a single questionnaire round (56% against 21%), and more rounds
+go with more amendments. They also spent slightly longer in review (median 160 against 151 days), and in the full model longer review goes
+with fewer amendments. Adjusting for both raises the exposure estimate.
+
+The single-round difference follows from the exposure's definition: a one-round article is exposed exactly when
+its first-round verdict was not all Yes. Rounds and review time are fixed before publication, so they are not
+mediators; they are parts of the process that defines the exposure, and conditioning on them changes which
+comparison is made. In the post hoc split above, the strata-only and adjusted estimates agree in direction for both
+groups, so the gap between 1.08 and 1.22 comes mostly from the earlier-letter group.
 
 Rounds and review time are part of the review process that produces the exposure, so they may not be confounders
 in the usual sense. The preregistered model adjusts for them. Without review time the estimate is 1.04, so
@@ -211,16 +252,19 @@ the 1.22 should be read as conditional on how long and how many rounds the revie
 **It shows:**
 - The structured answers are usable at scale: 37,199 articles with parsed per-reviewer verdicts, linked to 18,302
   amendment notices.
-- Across all substantive amendments, papers accepted over a standing objection have at most a modestly raised
-  hazard: the data are compatible with anything from no difference to about 1.5 times.
-- Minor corrections do not differ, so a general tendency of some papers to attract notices of every kind does not
-  explain the estimate.
-- Retractions and EoCs do not differ.
+- Across all substantive amendments, papers with an objection in the last reviewed round have at most a modestly
+  raised hazard: the data are compatible with anything from no difference to about 1.5 times.
+- Minor corrections show no association in the pooled analysis (1.05, 0.89 to 1.23), so a general tendency of some
+  papers to attract notices of every kind does not explain the pooled estimate.
 
 **It does not show:**
-- That objections cause problems, or that editors were wrong to accept. A standing objection may mark weaker work,
+- That objections cause problems, or that editors were wrong to accept. An objection may mark weaker work,
   or work that draws closer scrutiny after publication.
 - That the substantive-correction association (S2) is real. It is one of 14 secondary analyses.
+- That retractions and EoCs are unrelated to objections. No association was detected (1.01, 0.74 to 1.37), but the
+  interval is wide, and the post hoc split points in opposite directions for the two kinds of exposure.
+- That editors accepted papers over objections that were still standing. For most exposed papers the objection
+  predates a revision that drew no further reviewer answers.
 - Anything about articles without a published review history (about 63% of window articles), or about PLOS journals
   that do not use the questionnaire (Biology, Computational Biology, Genetics, Medicine, Pathogens, NTDs).
 
@@ -229,15 +273,26 @@ the 1.22 should be read as conditional on how long and how many rounds the revie
 - **Opt-in review histories.** Authors choose whether to publish the reviews. Retracted articles have histories less
   often (28.7% against 36.7%), so the cohort under-represents the outcome S1 measures, and selection on hostile
   reviews could bias the HR either way.
+- **When the exposure is read.** For 86.5% of exposed articles the objecting round precedes a revision that drew no
+  further reviewer answers, so the exposure mixes objections that were addressed with ones that were not (D4).
 - **Stale answers.** A reviewer may leave "Partly" unchanged after the authors fix the problem. This adds noise and
   pulls the HR toward 1.
+- **Exposure validity where review was compromised.** 136 of the 281 first retractions or EoCs (S1's events) mention concerns
+  about the peer review itself, mostly in the unexposed arm. Where the review was not genuine, a reviewer's Yes is
+  not a valid exposure.
 - **Short follow-up for recent articles.** Retractions can take years, and 2025 articles have had about one year.
 - **Snapshot lag.** The corpus holds no article after October 2025 and, until D3, missed notices from August to
   December 2025. The final harvest lists every notice from the search API. A notice the API omits would still be
   missed.
 - **Correction classes come from the notice text.** The classifier misses about a quarter of substantive
   corrections. Those misses should not differ by exposure.
-- **Country** is parsed from the corresponding (or first) author's first affiliation; 88 cohort articles have none.
+- **Country** is parsed from the corresponding (or first) author's first affiliation; 88 cohort articles have none,
+  and about 115 China-affiliated articles with unusual spellings fall in "other" (re-coding them leaves the primary
+  at 1.215).
+- **Parser edge cases.** The reviewer's independent parser finds an extra final-round reviewer in 5 articles, 4 of
+  which would become exposed; the effect on any estimate is negligible.
+- **Some "substantive" corrections** fix typesetting or publisher errors that no reviewer could have flagged. This
+  adds noise to S2.
 - **Mostly PLOS ONE.** 94% of the cohort.
 
 ## Deviations
@@ -256,6 +311,10 @@ From `deviations.md`:
   unsorted paging of the search API had dropped 10 notices; the listing is now sorted and checked. The first-version
   outputs are in `results/tables/v1/`. The primary moved from 1.23 (0.98–1.55) to 1.22 (0.97–1.52), and the verdict
   is the same in both.
+- **D4 (after the independent review).** Report wording changed to describe the exposure as measured (86.5% of
+  exposed articles take it from a round before a revision with no further reviewer answers); post hoc, reviewer-prompted analyses added
+  and labelled (the split by where the objection sits; broader censoring of peer-review-related notices); claims
+  about retractions softened; one coefficient without a stored table removed. The verdict is unchanged.
 
 ## How to reproduce
 

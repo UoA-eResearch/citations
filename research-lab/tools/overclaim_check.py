@@ -6,6 +6,9 @@
         | # | where | sentence | backing (table/figure + number) | label | fix |
         labels: Supported | Partially supported | Overstated | Not addressed | Exploratory-labelled
         Existing labels in an older overclaim_check.md are carried over for unchanged sentences.
+    python3 -I tools/overclaim_check.py RUN_DIR --extra "## What this does and does not show" --extra "Further observations:"
+        also extracts every sentence of each block that starts at a line equal to the marker and runs to the next
+        heading (any line starting with "#"); repeatable. Pass the same markers on every re-run.
     python3 -I tools/overclaim_check.py RUN_DIR --verify
         fails (exit 1) if any row lacks a label or backing, or is labelled Overstated / Not addressed / Partially
         supported without a fix recorded
@@ -21,6 +24,36 @@ def sentences(text):
     text = re.sub(r"\s+", " ", text).strip()
     parts = re.split(r"(?<=[.!?])\s+(?=[A-Z\"'(*])", text)
     return [p.strip() for p in parts if len(p.strip()) > 3]
+
+
+def bullets(block):
+    items = []                                                        # join wrapped continuation lines to their bullet
+    for l in block.split("\n"):
+        st = l.strip()
+        if not st or st.startswith("|"):
+            continue
+        if re.match(r"^([-*]\s+|\*\*)", st) or not items:
+            items.append(re.sub(r"^[-*]\s+", "", st))
+        else:
+            items[-1] += " " + st
+    return items
+
+
+def extract_extra(md, markers):
+    out, lines = [], md.split("\n")
+    for mk in markers:
+        if mk not in [l.strip() for l in lines]:
+            raise SystemExit(f"--extra marker not found in report.md: {mk!r}")
+        i = [l.strip() for l in lines].index(mk)
+        block = []
+        for l in lines[i + 1:]:
+            if l.startswith("#"):
+                break
+            block.append(l)
+        where = mk.lstrip("#").strip().rstrip(":")[:40]
+        for it in bullets("\n".join(block)):
+            out += [(where, s) for s in sentences(it)]
+    return out
 
 
 def extract(md):
@@ -69,6 +102,9 @@ def write(run):
     out = run / "review" / "overclaim_check.md"
     old = table_rows(out)
     rows = extract(rep)
+    ex = [sys.argv[i + 1] for i, x in enumerate(sys.argv) if x == "--extra"]
+    if ex:
+        rows += extract_extra(rep, ex)
     lines = ["# Overclaim check (G5)", "",
              "Fill in every row: backing = the table/figure and number that supports the sentence; label = one of "
              + ", ".join(LABELS) + ". Every Overstated / Not addressed / Partially supported row needs a fix (the "

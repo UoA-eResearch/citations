@@ -82,3 +82,41 @@ v1's listings fit on one page per type. v2's correction listing (5,404) runs to 
 sort order, so Solr's paging returned some documents twice and dropped others. The query now sorts by id, and the
 listing asserts that its unique ids equal the API's count. The harvest is re-run; fetched XML files are cached.
 The first v2 attempt is kept in data/v2a/.
+
+## D4 — 2026-12-06 20:51. Changes after the independent review (after all results; verdict unchanged)
+
+The Fable 5.2 review (`review/review.md`) found the report's description of the exposure inaccurate and two
+statements about retractions overstated. Every change below is post-result. None touches the preregistered
+statistic, its rule or the verdict (H1 Inconclusive).
+
+- **What the exposure measures.** The final round is the last letter with a parsed Q1 answer, as preregistered.
+  - For 7,685 of the 8,884 exposed articles (86.5%), a revision with no further reviewer answers follows that round.
+    In a random 400 of these, the accepting letter has no reviewer text in 370.
+  - Only 1,199 (13.5%) carry the objection in the last decision letter.
+  - The title, standfirst, verdict, "In plain terms", the method section and Limits now describe the exposure as
+    measured. "Standing objection at acceptance" is no longer used for the pooled exposure.
+  - Checked: the 7,685 / 1,199 split and the event counts (91 / 31) were recomputed from `data/analysis.csv` and the
+    reviewer's `cache/struct.csv`.
+- **Post hoc split by where the objection sits.** The reviewer's split (`review/reviewer_checks/rc2_cox.py`,
+  `rc2_results.json`) is added as an exploratory, reviewer-prompted table with its event counts and caveats. In the
+  full model: accepting letter 1.83 (1.26-2.65), earlier letter 1.05 (0.81-1.36). The negative control is not clean
+  in the first column. The report calls this a hypothesis for a new preregistered test.
+- **Retractions and EoCs.** "Retractions and EoCs do not differ" moves out of "It shows". It now reads "no
+  association detected (1.01, 0.74 to 1.37)" and is listed under "It does not show". The closing sentences of "In
+  plain terms" are replaced.
+- **S9 coverage.** S9 stays as preregistered (16 notices). The report now states that 136 of 281 first retractions
+  or EoCs mention peer review (the review wrote 283, which counts notices; S1 has 281 first events per article,
+  and 136 of each mention peer review), and adds the reviewer's broader censoring, re-run here (`rc6_more.py`):
+  1.28 (0.98-1.66), 345 events; S1 1.02 (0.67-1.56). Exposure validity where review was compromised is added to
+  Limits.
+- **Rounds and exposure.** The exploratory adjustment section explains that a one-round article is exposed exactly
+  when its first-round verdict was not all Yes. The S5 comment now reads "shows no association".
+- **Removed number.** "HR 0.47 per unit of log days" had no stored table and is removed.
+- **Limits.** These are noted:
+  - the "(No Response)" fallbacks (518 exposed, 505 unexposed);
+  - the cohort thinning from mid-2025;
+  - about 115 China-affiliated articles coded "other";
+  - 5 parser edge cases;
+  - typesetting fixes among "substantive" corrections.
+- **G5.** `tools/overclaim_check.py` gained an `--extra` option. The check now also covers "What this does and does
+  not show" and "Further observations", and its rows are re-labelled.
