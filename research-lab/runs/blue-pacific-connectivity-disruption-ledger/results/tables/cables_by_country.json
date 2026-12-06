@@ -1,0 +1,678 @@
+{
+ "AS": {
+  "name": "American Samoa",
+  "tg_record": true,
+  "international_cables": [
+   {
+    "id": "hawaiki",
+    "name": "Hawaiki",
+    "rfs": "2018 July",
+    "in_service_from": "2018-07-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "pago-pago-american-samoa"
+    ]
+   },
+   {
+    "id": "samoa-american-samoa-sas",
+    "name": "Samoa-American Samoa (SAS)",
+    "rfs": "2009 May",
+    "in_service_from": "2009-05-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "pago-pago-american-samoa"
+    ]
+   }
+  ]
+ },
+ "CK": {
+  "name": "Cook Islands",
+  "tg_record": true,
+  "international_cables": [
+   {
+    "id": "manatua",
+    "name": "Manatua",
+    "rfs": "2020 July",
+    "in_service_from": "2020-07-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "aitutaki-cook-islands",
+     "rarotonga-cook-islands"
+    ]
+   }
+  ]
+ },
+ "FM": {
+  "name": "Micronesia",
+  "tg_record": true,
+  "international_cables": [
+   {
+    "id": "east-micronesia-cable-system-emcs",
+    "name": "East Micronesia Cable System (EMCS)",
+    "rfs": "2026 Q1",
+    "in_service_from": "2027-01-01",
+    "rule": "rfs_year + 1",
+    "landings_here": [
+     "kosrae-micronesia",
+     "pohnpei-micronesia"
+    ]
+   },
+   {
+    "id": "hantru1-cable-system",
+    "name": "HANTRU1 Cable System",
+    "rfs": "2010 March",
+    "in_service_from": "2010-03-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "pohnpei-micronesia"
+    ]
+   },
+   {
+    "id": "sea-us",
+    "name": "SEA-US",
+    "rfs": "2017 August",
+    "in_service_from": "2017-08-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "magachgil-yap-micronesia"
+    ]
+   }
+  ]
+ },
+ "FJ": {
+  "name": "Fiji",
+  "tg_record": true,
+  "international_cables": [
+   {
+    "id": "gondwana-2picot-2",
+    "name": "Gondwana-2/Picot-2",
+    "rfs": "2022 August",
+    "in_service_from": "2022-08-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "suva-fiji"
+    ]
+   },
+   {
+    "id": "interchange-cable-network-1-icn1",
+    "name": "Interchange Cable Network 1 (ICN1)",
+    "rfs": "2014 January",
+    "in_service_from": "2014-01-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "suva-fiji"
+    ]
+   },
+   {
+    "id": "southern-cross-cable-network-sccn",
+    "name": "Southern Cross Cable Network (SCCN)",
+    "rfs": "2000 November",
+    "in_service_from": "2000-11-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "suva-fiji"
+    ]
+   },
+   {
+    "id": "southern-cross-next",
+    "name": "Southern Cross NEXT",
+    "rfs": "2022 July",
+    "in_service_from": "2022-07-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "savusavu-fiji",
+     "suva-fiji"
+    ]
+   },
+   {
+    "id": "tonga-cable",
+    "name": "Tonga Cable",
+    "rfs": "2013 August",
+    "in_service_from": "2013-08-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "suva-fiji"
+    ]
+   },
+   {
+    "id": "tui-samoa",
+    "name": "Tui-Samoa",
+    "rfs": "2018 February",
+    "in_service_from": "2018-02-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "savusavu-fiji",
+     "suva-fiji"
+    ]
+   }
+  ]
+ },
+ "PF": {
+  "name": "French Polynesia",
+  "tg_record": true,
+  "international_cables": [
+   {
+    "id": "honotua",
+    "name": "Honotua",
+    "rfs": "2010 September",
+    "in_service_from": "2010-09-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "huahine-french-polynesia",
+     "moorea-french-polynesia",
+     "papenoo-french-polynesia",
+     "uturoa-french-polynesia",
+     "vaitape-french-polynesia"
+    ]
+   },
+   {
+    "id": "manatua",
+    "name": "Manatua",
+    "rfs": "2020 July",
+    "in_service_from": "2020-07-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "toahotu-french-polynesia",
+     "vaitape-french-polynesia"
+    ]
+   }
+  ]
+ },
+ "GU": {
+  "name": "Guam",
+  "tg_record": true,
+  "international_cables": [
+   {
+    "id": "apricot",
+    "name": "Apricot",
+    "rfs": "2025 Q4",
+    "in_service_from": "2026-01-01",
+    "rule": "rfs_year + 1",
+    "landings_here": [
+     "agat-guam"
+    ]
+   },
+   {
+    "id": "asia-america-gateway-aag-cable-system",
+    "name": "Asia-America Gateway (AAG) Cable System",
+    "rfs": "2009 November",
+    "in_service_from": "2009-11-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "tanguisson-point-guam"
+    ]
+   },
+   {
+    "id": "atisa",
+    "name": "Atisa",
+    "rfs": "2017 June",
+    "in_service_from": "2017-06-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "piti-guam"
+    ]
+   },
+   {
+    "id": "australia-japan-cable-ajc",
+    "name": "Australia-Japan Cable (AJC)",
+    "rfs": "2001 December",
+    "in_service_from": "2001-12-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "tanguisson-point-guam",
+     "tumon-bay-guam"
+    ]
+   },
+   {
+    "id": "bifrost",
+    "name": "Bifrost",
+    "rfs": "2025 December",
+    "in_service_from": "2025-12-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "alupang-guam"
+    ]
+   },
+   {
+    "id": "echo",
+    "name": "Echo",
+    "rfs": "2025",
+    "in_service_from": "2026-01-01",
+    "rule": "rfs_year + 1",
+    "landings_here": [
+     "agat-guam",
+     "piti-guam"
+    ]
+   },
+   {
+    "id": "guam-okinawa-kyushu-incheon-goki",
+    "name": "Guam Okinawa Kyushu Incheon (GOKI)",
+    "rfs": "2013 December",
+    "in_service_from": "2013-12-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "tumon-bay-guam"
+    ]
+   },
+   {
+    "id": "hantru1-cable-system",
+    "name": "HANTRU1 Cable System",
+    "rfs": "2010 March",
+    "in_service_from": "2010-03-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "piti-guam"
+    ]
+   },
+   {
+    "id": "japan-guam-australia-north-jga-n",
+    "name": "Japan-Guam-Australia North (JGA-N)",
+    "rfs": "2020 July",
+    "in_service_from": "2020-07-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "piti-guam"
+    ]
+   },
+   {
+    "id": "japan-guam-australia-south-jga-s",
+    "name": "Japan-Guam-Australia South (JGA-S)",
+    "rfs": "2020 March",
+    "in_service_from": "2020-03-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "piti-guam"
+    ]
+   },
+   {
+    "id": "mariana-guam-cable",
+    "name": "Mariana-Guam Cable",
+    "rfs": "1997",
+    "in_service_from": "1998-01-01",
+    "rule": "rfs_year + 1",
+    "landings_here": [
+     "tanguisson-point-guam"
+    ]
+   },
+   {
+    "id": "pipe-pacific-cable-1-ppc-1",
+    "name": "PIPE Pacific Cable-1 (PPC-1)",
+    "rfs": "2009 October",
+    "in_service_from": "2009-10-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "piti-guam"
+    ]
+   },
+   {
+    "id": "sea-us",
+    "name": "SEA-US",
+    "rfs": "2017 August",
+    "in_service_from": "2017-08-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "piti-guam"
+    ]
+   },
+   {
+    "id": "tata-tgn-pacific",
+    "name": "Tata TGN-Pacific",
+    "rfs": "2002 December",
+    "in_service_from": "2002-12-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "piti-guam"
+    ]
+   },
+   {
+    "id": "tpu",
+    "name": "TPU",
+    "rfs": "2026 May",
+    "in_service_from": "2026-05-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "tanguisson-point-guam"
+    ]
+   }
+  ]
+ },
+ "KI": {
+  "name": "Kiribati",
+  "tg_record": true,
+  "international_cables": [
+   {
+    "id": "east-micronesia-cable-system-emcs",
+    "name": "East Micronesia Cable System (EMCS)",
+    "rfs": "2026 Q1",
+    "in_service_from": "2027-01-01",
+    "rule": "rfs_year + 1",
+    "landings_here": [
+     "tarawa-kiribati"
+    ]
+   },
+   {
+    "id": "southern-cross-next",
+    "name": "Southern Cross NEXT",
+    "rfs": "2022 July",
+    "in_service_from": "2022-07-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "tabwakea-kiribati"
+    ]
+   }
+  ]
+ },
+ "MH": {
+  "name": "Marshall Islands",
+  "tg_record": true,
+  "international_cables": [
+   {
+    "id": "hantru1-cable-system",
+    "name": "HANTRU1 Cable System",
+    "rfs": "2010 March",
+    "in_service_from": "2010-03-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "kwajalein-marshall-islands",
+     "majuro-marshall-islands"
+    ]
+   }
+  ]
+ },
+ "NR": {
+  "name": "Nauru",
+  "tg_record": true,
+  "international_cables": [
+   {
+    "id": "east-micronesia-cable-system-emcs",
+    "name": "East Micronesia Cable System (EMCS)",
+    "rfs": "2026 Q1",
+    "in_service_from": "2027-01-01",
+    "rule": "rfs_year + 1",
+    "landings_here": [
+     "yaren-nauru"
+    ]
+   }
+  ]
+ },
+ "NC": {
+  "name": "New Caledonia",
+  "tg_record": true,
+  "international_cables": [
+   {
+    "id": "gondwana-1",
+    "name": "Gondwana-1",
+    "rfs": "2008 September",
+    "in_service_from": "2008-09-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "noumea-new-caledonia"
+    ]
+   },
+   {
+    "id": "gondwana-2picot-2",
+    "name": "Gondwana-2/Picot-2",
+    "rfs": "2022 August",
+    "in_service_from": "2022-08-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "mont-dore-new-caledonia",
+     "noumea-new-caledonia",
+     "tadine-new-caledonia",
+     "vao-new-caledonia",
+     "we-new-caledonia",
+     "yate-new-caledonia"
+    ]
+   }
+  ]
+ },
+ "NU": {
+  "name": "Niue",
+  "tg_record": true,
+  "international_cables": [
+   {
+    "id": "manatua",
+    "name": "Manatua",
+    "rfs": "2020 July",
+    "in_service_from": "2020-07-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "alofi-niue"
+    ]
+   }
+  ]
+ },
+ "MP": {
+  "name": "Northern Mariana Islands",
+  "tg_record": true,
+  "international_cables": [
+   {
+    "id": "atisa",
+    "name": "Atisa",
+    "rfs": "2017 June",
+    "in_service_from": "2017-06-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "san-jose-northern-mariana-islands",
+     "sasanlagu-northern-mariana-islands",
+     "sugar-dock-saipan-northern-mariana-islands"
+    ]
+   },
+   {
+    "id": "mariana-guam-cable",
+    "name": "Mariana-Guam Cable",
+    "rfs": "1997",
+    "in_service_from": "1998-01-01",
+    "rule": "rfs_year + 1",
+    "landings_here": [
+     "rota-northern-mariana-islands",
+     "saipan-northern-mariana-islands",
+     "tinian-northern-mariana-islands"
+    ]
+   },
+   {
+    "id": "tpu",
+    "name": "TPU",
+    "rfs": "2026 May",
+    "in_service_from": "2026-05-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "tinian-northern-mariana-islands"
+    ]
+   }
+  ]
+ },
+ "PW": {
+  "name": "Palau",
+  "tg_record": true,
+  "international_cables": [
+   {
+    "id": "echo",
+    "name": "Echo",
+    "rfs": "2025",
+    "in_service_from": "2026-01-01",
+    "rule": "rfs_year + 1",
+    "landings_here": [
+     "ngeremlengui-palau"
+    ]
+   },
+   {
+    "id": "sea-us",
+    "name": "SEA-US",
+    "rfs": "2017 August",
+    "in_service_from": "2017-08-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "ngeremlengui-palau"
+    ]
+   }
+  ]
+ },
+ "PG": {
+  "name": "Papua New Guinea",
+  "tg_record": true,
+  "international_cables": [
+   {
+    "id": "coral-sea-cable-system-cs",
+    "name": "Coral Sea Cable System (CS\u00b2)",
+    "rfs": "2020 February",
+    "in_service_from": "2020-02-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "port-moresby-papua-new-guinea"
+    ]
+   },
+   {
+    "id": "pipe-pacific-cable-1-ppc-1",
+    "name": "PIPE Pacific Cable-1 (PPC-1)",
+    "rfs": "2009 October",
+    "in_service_from": "2009-10-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "madang-papua-new-guinea"
+    ]
+   }
+  ]
+ },
+ "PN": {
+  "name": "Pitcairn Islands",
+  "tg_record": false,
+  "international_cables": []
+ },
+ "WS": {
+  "name": "Samoa",
+  "tg_record": true,
+  "international_cables": [
+   {
+    "id": "manatua",
+    "name": "Manatua",
+    "rfs": "2020 July",
+    "in_service_from": "2020-07-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "apia-samoa"
+    ]
+   },
+   {
+    "id": "samoa-american-samoa-sas",
+    "name": "Samoa-American Samoa (SAS)",
+    "rfs": "2009 May",
+    "in_service_from": "2009-05-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "apia-samoa"
+    ]
+   },
+   {
+    "id": "tui-samoa",
+    "name": "Tui-Samoa",
+    "rfs": "2018 February",
+    "in_service_from": "2018-02-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "apia-samoa",
+     "tuasivi-samoa"
+    ]
+   }
+  ]
+ },
+ "SB": {
+  "name": "Solomon Islands",
+  "tg_record": true,
+  "international_cables": [
+   {
+    "id": "coral-sea-cable-system-cs",
+    "name": "Coral Sea Cable System (CS\u00b2)",
+    "rfs": "2020 February",
+    "in_service_from": "2020-02-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "auki-solomon-islands",
+     "honiara-solomon-islands",
+     "noro-solomon-islands",
+     "taro-solomon-islands"
+    ]
+   }
+  ]
+ },
+ "TK": {
+  "name": "Tokelau",
+  "tg_record": true,
+  "international_cables": [
+   {
+    "id": "southern-cross-next",
+    "name": "Southern Cross NEXT",
+    "rfs": "2022 July",
+    "in_service_from": "2022-07-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "nukunonu-tokelau"
+    ]
+   }
+  ]
+ },
+ "TO": {
+  "name": "Tonga",
+  "tg_record": true,
+  "international_cables": [
+   {
+    "id": "hawaiki",
+    "name": "Hawaiki",
+    "rfs": "2018 July",
+    "in_service_from": "2018-07-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "neiafu-tonga"
+    ]
+   },
+   {
+    "id": "tonga-cable",
+    "name": "Tonga Cable",
+    "rfs": "2013 August",
+    "in_service_from": "2013-08-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "nukualofa-tonga"
+    ]
+   }
+  ]
+ },
+ "TV": {
+  "name": "Tuvalu",
+  "tg_record": true,
+  "international_cables": []
+ },
+ "VU": {
+  "name": "Vanuatu",
+  "tg_record": true,
+  "international_cables": [
+   {
+    "id": "interchange-cable-network-1-icn1",
+    "name": "Interchange Cable Network 1 (ICN1)",
+    "rfs": "2014 January",
+    "in_service_from": "2014-01-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "port-vila-vanuatu"
+    ]
+   }
+  ]
+ },
+ "WF": {
+  "name": "Wallis and Futuna",
+  "tg_record": true,
+  "international_cables": [
+   {
+    "id": "tui-samoa",
+    "name": "Tui-Samoa",
+    "rfs": "2018 February",
+    "in_service_from": "2018-02-01",
+    "rule": "rfs month",
+    "landings_here": [
+     "leava-wallis-and-futuna",
+     "mata-utu-wallis-and-futuna"
+    ]
+   }
+  ]
+ }
+}
