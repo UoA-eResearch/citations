@@ -122,3 +122,18 @@ three benchmarks, plus the labels. A later bundle archives it to Git LFS.
   model weights or a GPU.
 - **No other change.** No statistic, arm average, bootstrap or rule is altered. The script has not yet run on the
   real benchmarks; it runs once, after all 36 runs finish.
+
+## D5. Post-result checks (2026-12-06 23:21, after the single real-data evaluation at 23:12)
+
+No model was retrained and no recipe or rule changed. These checks were added after the results were known.
+- **Mineral-cluster bootstrap.** RRUFF-325 holds 325 patterns of 168 minerals, with up to 5 per mineral. The
+  preregistered bootstrap resamples patterns, which treats patterns of one mineral as independent. Resampling
+  minerals instead (10,000 resamples, seed 20261206; `code/g3_checks.py`) gives H1 0.415 (0.328 to 0.500) and H2
+  0.409 (0.334 to 0.484). Both are still Supported, and the report shows these intervals beside the preregistered
+  ones.
+- **Hand traces and compound overlap.** Three RRUFF-325 minerals were traced: quartz, microcline and beryl. All
+  three exist in the Materials Project training set with their true extinction group. The report therefore frames
+  H1 as reading real patterns of mostly known compounds (plan G1 point 3), and treats H2 as the contrast that isolates
+  randomisation.
+- **Top-1 by factor.** The figures and the report also give each leave-one-factor-out arm's Top-1. These are
+  descriptive, with no intervals: H3 is defined on Top-5.

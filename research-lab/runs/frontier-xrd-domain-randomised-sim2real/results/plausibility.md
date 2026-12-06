@@ -45,7 +45,7 @@ composition is in the Materials Project training set with the same EG.
 What the traces show:
 - The scoring is right for each pattern: the true group is read from `y_test`, and the arms' top 5 are read
   directly from the ensemble probabilities.
-- **The test compounds are in the training set.** This is the expected leakage named in plan G1 point 3. It flatters
+- **The traced test compounds are in the training set.** This is the expected leakage named in plan G1 point 3. It flatters
   every arm equally. Arm B saw the same structures and still put essentially zero probability on beryl's group.
 - So the H2 contrast (A against B) isolates what randomisation adds. The H1 contrast (A against the prior) also
   includes the benefit of the compounds being familiar.
@@ -73,7 +73,8 @@ What the traces show:
 
 - **Overlap of compounds.** How many of the 168 minerals have their exact compound in the training set cannot be
   counted: the payload carries mineral names, not formulas. All three traced minerals are present. The report states
-  that the benchmark tests reading real patterns of mostly known compounds, not identifying new ones.
+  that the benchmark tests reading real patterns of compounds that can be in the training set, not identifying new
+  ones.
 - **Labels.** The labels are RRUFF's reported space groups, mapped to EGs by InformedXRD. Arms are trained on
   spglib groups of DFT-relaxed structures (symprec 0.1). A mismatch between the two labelings would lower every
   arm's score, not raise it.
