@@ -66,3 +66,34 @@ Times are NZDT, taken from `date`. Each entry says whether it came before or aft
   1,116, in scope and outside it. No check had run on any confirmatory pointer. The Europe PMC copies are kept;
   the bucket copies of that test are in `data/xml_s3cmp/`.
 - `harvest.py` uses 16 threads for the bucket.
+
+## D5 — 2026-12-06 20:48. Two checker bugs found in the running checks (after checks began; before any H1, H2 or S statistic was computed)
+
+Found by inspecting each checker's state counts and evidence for health, as the plan's G3 ranges require. No
+analysis code has run on the confirmatory checks.
+
+- **figshare API throttling recorded as FAIL_AUTH.** Every figshare public-API request from 12:56 to 13:32 NZDT
+  returned HTTP 403, and the checker mapped 403 to FAIL_AUTH.
+  - In `figshare_api.jsonl`, 3,632 of 4,324 DOI and landing targets carried `api_status` 403 with a registered handle.
+  - Re-probed at 20:50, a sample target answered 200 with its files.
+  - figshare's public API answers 404 for private or unpublished items, so 403 means the client is being throttled.
+  - **Fix:** 403 from the figshare API is now transient: retried after 60, 600 and 1,200 s, then UNVERIFIABLE.
+    The 3,632 targets are re-checked. The first-version file is kept as `data/checks/figshare_api_v1.jsonl`.
+- **figshare private links.** `check_figshare_s` used the same API call to decide whether an item on the page is
+  public (OK_PUBLIC) or reachable only by the link (OK_KEY_ONLY). It did not record the API status, so throttled
+  calls silently gave OK_KEY_ONLY or FAIL_EMPTY. In the 12:56-13:32 window, 16 of 459 targets came out OK_PUBLIC,
+  against 25% overall.
+  - **Fix:** the status of each public-item call is now recorded (`public_check_status`). When the current figshare_s
+    run ends, every figshare_s target whose page listed item IDs but which was not classified public is re-checked
+    with the patched code. This rule depends on the recorded evidence fields, not on the time window or the state.
+    The first-version file is kept.
+- **Typographic dashes in printed URLs.** 41 Dryad reviewer links have a U+2010 hyphen inside the share token. The
+  request failed to encode, and each target became UNVERIFIABLE after about 31 minutes of retries.
+  - **Fix:** `fetch()` now turns typographic dashes (U+2010-2015, U+2212) into ASCII hyphens, as a reader typing the
+    link would, and percent-encodes any other non-ASCII character. This applies to every repository. The 41 targets
+    are re-checked.
+  - No Zenodo, Mendeley or OSF target hit the error.
+  - The report will give the count, and whether those targets' states differ from the other Dryad links.
+- **Operational.** The Dryad checker was restarted on the patched code, and figshare_api re-run. Both keep the
+  original 30 h cap, which ends at 2026-12-07 18:56. OSF is slowed by the server's rate limits (HTTP 429, all resolved
+  on retry), not by a bug, and was not restarted.

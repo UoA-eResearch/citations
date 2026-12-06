@@ -45,8 +45,19 @@ def throttle(host):
         _last[host] = time.time()
 
 
+DASHES = dict.fromkeys(map(ord, "\u2010\u2011\u2012\u2013\u2014\u2015\u2212"), "-")
+
+
+def ascii_url(url):
+    """D5: typographic dashes in a printed URL become ASCII hyphens (as a reader would type them); any other
+    non-ASCII character is percent-encoded. Unchanged for ASCII URLs."""
+    u = url.translate(DASHES)
+    return u if u.isascii() else urllib.parse.quote(u, safe=":/?#[]@!$&'()*+,;=%~")
+
+
 def fetch(url, accept="application/json", method="GET", body=None, follow=True):
     """Return (status, bytes, final_url). 4xx is returned; 429/5xx/network errors raise Transient."""
+    url = ascii_url(url)
     host = urllib.parse.urlparse(url).netloc
     throttle(host)
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": accept}, method=method, data=body)
@@ -275,8 +286,8 @@ def figshare_article(aid, ev):
         return "FAIL_EMPTY"
     if s in (404, 410):
         return "FAIL_GONE"
-    if s in (401, 403):
-        return "FAIL_AUTH"
+    # D5: figshare's public API answers 403 when it throttles a client (every request 12:56-13:32 on 2026-12-06);
+    # a private or unpublished item answers 404. So 403 is transient: retried, then UNVERIFIABLE.
     raise Transient(f"figshare api {s}")
 
 
@@ -425,7 +436,9 @@ def check_figshare_s(pg, t):
     ids += [int(x) for x in re.findall(r'"articleId"\s*:\s*(\d{6,})', h)]
     ev["item_ids_on_page"] = len(set(ids))
     for aid in sorted(set(ids))[:3]:
-        st = figshare_article(aid, {})
+        e2 = {}
+        st = figshare_article(aid, e2)
+        ev.setdefault("public_check_status", []).append(e2.get("api_status"))   # D5: recorded for audit
         if st == "OK_PUBLIC":
             ev["public_item"] = True
             return ("OK_PUBLIC", ev)
