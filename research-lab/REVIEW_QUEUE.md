@@ -10,7 +10,7 @@ log below). A reviewer cut off by a limit is resumed, not relaunched, and the re
 
 ### Fable run log (start times, NZDT)
 
-**Re-planned slots after the usage-limit pause (2026-12-06 21:05; one run per 5 h from 20:45):** PLOS confirmation
+**Re-planned slots after the usage-limit pause (2026-12-06 20:54; one run per 5 h from 20:45):** PLOS confirmation
 12-07 01:45 · device review 06:45, confirmation 11:45 · Methanex 16:45, 21:45 · EDB 12-08 02:45, 07:45 · waitlist
 12:45, 17:45 · XRD 22:45, 12-09 03:45 · then CRW, place-name, solar (inputs in LFS or re-downloadable; new machine).
 The slip is about 6 h against the plan in AGENTS.md section 7, so the XRD confirmation now lands on the VM's last day.
