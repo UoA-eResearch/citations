@@ -195,3 +195,19 @@ residue decides how to read that. 12 flagged pairs touch the 7 events; 2 were in
 both final A. `code/explore_event_pairs.py` sends the other 10 to two fresh blind labellers under the same brief
 (new tokens, labeller 2 with swapped sides and another order), and reports counts only. This is post hoc and
 exploratory: it cannot change the H1 verdict, and the report will label it so.
+
+## D11. S7 positive control run; F1000 DOI matching fixed (2026-12-07 12:07 NZDT; after H1; S7 is secondary)
+
+- **Source.** The open data of Oviedo-García, Aquarius & Bishop (2026) are on OSF (project k5acw, Supplement 1.csv,
+  SHA-256 `f6e8a2f1...`, downloaded 2026-12-07). So S7 is possible. `code/positive_control.py` reads only the
+  reviewed-article DOI and publisher columns; no reviewer name is read or written.
+- **Fix (post-result, mechanical).** The first run matched 36 of the target set's articles, all PLOS: the list gives
+  F1000 *version* DOIs, while the exposure table uses article DOIs. The script now strips the version suffix with the
+  rule `extract.py` uses, which adds the 4 F1000Research articles. Nothing else changed.
+- **Result.** 170 reviewed articles (MDPI 75, PLOS 36, BMC 16, AME 16, BMJ 11, Qeios 7, F1000 4, others 5); 40 are in
+  C1-C3. Exposed at 0.50: PLOS 23 of 36, against a PLOS base rate of 1.12%; F1000 0 of 4 (base rate 0.94%). At
+  0.40: 28 of 40; at 0.60: 14 of 40.
+- **Overlap with H1 (checked privately, counts only).** None of the 7 exposed qualifying events is in the target
+  set. The 36 PLOS target-set articles carry 4 retractions, all with peer-review reasons (so they are competing
+  events under H1, not qualifying ones), and 2 expressions of concern. The H1 signal is therefore not the known mill
+  found again.

@@ -1,0 +1,35 @@
+{
+ "source_sha256": "f6e8a2f13d729af011724dfff1acaeb64946b9d16ad324b93520ffe596b52fb4",
+ "review_rows": 1041,
+ "reviewed_articles": 170,
+ "by_publisher": {
+  "MDPI": 75,
+  "PUBLIC LIBRARY SCIENCE": 36,
+  "BMC": 16,
+  "AME Publishing Company": 16,
+  "BMJ Journals": 11,
+  "Qeios": 7,
+  "F1000 Research": 4,
+  "Baishideng Publishing Group": 3,
+  "Sage": 2
+ },
+ "in_C1_C3": 40,
+ "in_C1_C3_by_corpus": {
+  "plos": 36,
+  "f1000": 4
+ },
+ "exposed": {
+  "040": 28,
+  "050": 23,
+  "060": 14
+ },
+ "exposed_050_by_corpus": {
+  "plos": 23
+ },
+ "base_rate_050_by_corpus": {
+  "plos": 0.0112,
+  "f1000": 0.0094,
+  "elife": 0.001
+ },
+ "note": "Positive control only if the target set overlaps C1-C3; otherwise reported as not possible (plan S7)."
+}
