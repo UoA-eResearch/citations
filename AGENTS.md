@@ -229,9 +229,8 @@ Notes on the collectors:
 ## 7. State on 2026-12-08
 
 - **149 leads.** 91 have reports, with verdicts: 41 Inconclusive, 31 Refuted, 15 Supported, 2 Unsupported and 2
-  Pending (the City Rail Link test and the meta-study paper). 10 were skipped. Eleven drafts await review (not yet in
-  these counts), 1 study is collecting data, and 2 are running (`trust-availability-reviewer-only-links`,
-  `ancestral-nagpra-2024-digital-withdrawal`). 34 have not been started, 29 of them within reach.
+  Pending (the City Rail Link test and the meta-study paper). 10 were skipped. Twelve drafts await review (not yet in
+  these counts), 1 study is collecting data, and 1 is running (`trust-availability-reviewer-only-links`). 34 have not been started, 29 of them within reach.
 - **leads.json schema.** Every lead has:
   - `id`, `title`, `domain`, `hypothesis`, `gap`;
   - `value_score`, `cost_score` and their rationales, `est_wall_time`, `est_data_gb`;
@@ -271,6 +270,7 @@ Notes on the collectors:
   | `blue-pacific-connectivity-disruption-ledger` | after tsunami (IODA data re-fetchable with `code/fetch_ioda.py`; coding files only on the VM) | |
   | `ancestral-plos-inclusivity-indigenous-reporting` | after connectivity (texts re-fetchable from Europe PMC; re-classifying needs a GPU, so a new-machine reviewer checks from the committed labels.tsv, validation.json and analysis.json) | |
   | `ancestral-repository-indigenous-holdings-policy-gap` | after PLOS inclusivity (per-dataset labels are never committed; a new-machine reviewer checks from repositories.tsv, policy_labels.tsv, validation.json and analysis.json, and can re-fetch policy pages from policy_pages.tsv) | |
+  | `ancestral-nagpra-2024-digital-withdrawal` | after repository holdings (per-record classes are never committed; a new-machine reviewer checks from strata.tsv, analysis.json, validation.json, met_s3.json and explore_checks.json, and can re-walk MIA and the Met from their public git repositories) | |
 
   - Publish each study after its confirmation.
   - All must be published before the VM ends on 2026-12-09, because their data (`runs/*/data`) live only on the
@@ -333,11 +333,13 @@ Notes on the collectors:
   substations 6.2% (4.4 to 7.5) against 8%. H3 Supported, only just (5.19 against 5.00; leaving out Orion or WEL tips
   it under). Review fix-first: D5 re-ran 18 Powerco rows lost to a field-name filter and re-sealed the prospective
   freeze (3,102 rows); confirmation: publish (D6). Its frozen forecasts are in section 6.
-- **Started 2026-12-08: NAGPRA digital withdrawal** (`ancestral-nagpra-2024-digital-withdrawal`; plan 948a4e70, D1-D3).
-  A triple difference on monthly DPLA exports (byte-range column fetches, D1) and the Minneapolis Institute of Art's
-  daily git history, with Met and Smithsonian arms. G7 (D3, before any outcome): B precision 0.631, so H1 is
-  Inconclusive by guard (b) whatever the estimate; exploratory E1 drops two weak B signals (0.815). Only class-by-
-  stratum aggregates are ever committed.
+- **Drafted 2026-12-08 and queued: NAGPRA digital withdrawal** (`ancestral-nagpra-2024-digital-withdrawal`, draft
+  2b93ce59). A triple difference on monthly DPLA exports and the Minneapolis Institute of Art's git history, with Met
+  and Smithsonian arms. H1 Inconclusive by guard (b): B precision 0.631, recorded in D3 before any outcome. The
+  estimate alone would meet the Refuted rule: DDD −0.14 points (−0.82 to +0.05), RR 1.09 (0.41 to 1.20), 21 strata;
+  31 of the 33 window-T events are one library removing both classes alike, which an A-versus-B contrast cannot see.
+  E1 (strict B) −0.18. S3: the Met withdrew public-domain status from 13.2% of A objects against 0.05% of B (classes
+  unvalidated). S6 +1.08, carried by one museum. Only class-by-stratum aggregates are ever committed.
 - **Reviewer-only links census, D7 (2026-12-08 08:00, before any main statistic):** `analyse.py` would have read
   the D5 first-version check files after the re-checked ones (sorted glob), undoing D5; both scripts now skip
   `*_v1.jsonl`. The successor search (10,590 article DOIs) runs in 12 threads, random order, to 15:00 at most
