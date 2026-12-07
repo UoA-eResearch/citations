@@ -24,3 +24,14 @@
 6. **Labellers (G7).** The two blind labellers are fresh Claude Sonnet 5.5 agents and the adjudicator is a fresh
    Claude Opus 5.5 agent, as in the lab's connectivity study. They see the same fields as the classifier and
    nothing about holdings or the classifier's output.
+
+## D2 (2026-12-07 21:24 NZDT; before any harvested record was read)
+
+1. **The first watchdog exited at once** (17:50, "group gone"). dash's `kill` rejects `kill -0 -- -PGID`, so its
+   liveness test failed. The harvest therefore ran with no hard cap from 17:50 to 21:22. The script now runs under
+   bash; the relaunched watchdog (PID 198137, `logs/watchdog_harvest.pid`) stops the harvest's process group at
+   23:45 NZDT.
+2. **Slow pages.** After about 19,000 records, DataCite pages slowed to about 8 minutes each. Records average about
+   14 KB, because some carry very long related-identifier lists, and 42,000 records came to 578 MB by 21:20. The
+   harvest is still progressing (the file was last written at 21:21) and is left to finish. Nothing about the query
+   changes.
