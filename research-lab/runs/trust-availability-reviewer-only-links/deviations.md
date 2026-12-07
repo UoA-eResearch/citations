@@ -105,3 +105,18 @@ keeps every first-version row.
   public item.
 - The other 1,564 rows stand: 1,371 OK_PUBLIC, 176 FAIL_GONE, 17 UNVERIFIABLE.
 - The checker was relaunched on the patched code. It keeps the original cap (2026-12-07 18:56).
+
+## D6 — 2026-12-07 17:21. OSF checks continue past the 30 h cap, to the plan's stopping time (before any H1, H2 or S statistic)
+
+- Plan section 6 sets two limits that now conflict: a 30 h cap for all checks, and a stopping rule under which the
+  analysis runs when every stage completes or at 2026-12-08 09:00 NZDT, whichever comes first.
+- Every checker except OSF has finished. OSF is slowed by the server's HTTP 429 rate limits (D5). At 17:21 it had
+  checked 11,400 of 15,859 targets, about 200 every 27 minutes. At the 30 h cap (2026-12-07 18:56) it would stop
+  near 12,000.
+- **Change.** When the first OSF process reaches its cap, `code/relaunch_osf.sh` restarts it on the same code
+  (no change to `check.py`) with a time limit ending at 2026-12-08 09:00. Targets already checked are skipped, and
+  the log goes to `logs/check_osf_2.log`.
+- The stopping rule is unchanged: OSF pointers still unchecked at 09:00 count as "not reached (random order)". The
+  80% coverage rule for H1 applies as planned.
+- Why: the stopping time is the binding rule for the analysis. Stopping OSF early would leave out about a quarter of
+  its targets for no reason tied to the data. The decision depends only on throughput, not on any check result.
