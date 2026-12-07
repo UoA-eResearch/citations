@@ -4,8 +4,9 @@
                                                   results/figures/validation/<event>_<station>.png (blind plots)
                                                   data/validation_sources.csv (epicentres, for travel.py points)
   venv/bin/python -I code/travel.py points data/validation_sources.csv data/validation_tt.csv [--res 1|2]
-  venv/bin/python -I code/validate.py score [--tt data/validation_tt.csv] [--visual data/visual_picks.json]
-                                               -> results/tables/validation.csv, results/tables/validation_summary.json
+  venv/bin/python -I code/validate.py score [--tt data/validation_tt.csv] [--picks FILE] [--visual data/visual_picks.json]
+                                            [--tag _x]
+                                               -> results/tables/validation<tag>.csv, validation_summary<tag>.json
 
 Pick rule (plan 2.4 as made precise in D3, written before any event record was opened):
   - Tide. A harmonic fit (mean, linear trend, and M2, S2, N2, K1, O1 and Q1) to the station's standard-mode rows
@@ -245,11 +246,13 @@ def score():
     args = sys.argv[2:]
     ttf = Path(args[args.index("--tt") + 1]) if "--tt" in args else DATA / "validation_tt.csv"
     tt = {(r["source_id"], r["station"]): r for r in csv.DictReader(open(ttf))}
+    pf = Path(args[args.index("--picks") + 1]) if "--picks" in args else TAB / "validation_picks.csv"
+    tag = args[args.index("--tag") + 1] if "--tag" in args else ""
     vis = {}
     if "--visual" in args:
         vis = json.loads(Path(args[args.index("--visual") + 1]).read_text())
     rows = []
-    for p in csv.DictReader(open(TAB / "validation_picks.csv")):
+    for p in csv.DictReader(open(pf)):
         if p["status"] != "picked":
             continue
         t = tt.get((p["event"], p["station"]))
@@ -270,13 +273,13 @@ def score():
     summ["picks_disagreeing_over_2_min"] = [r["plot_id"] for r in rows if r["pick_disagreement_min"] is not None
                                             and abs(r["pick_disagreement_min"]) > 2]
     summ["tt_file"] = ttf.name
-    out = TAB / ("validation.csv" if ttf.name == "validation_tt.csv" else f"validation_{ttf.stem}.csv")
+    summ["picks_file"] = pf.name
+    out = TAB / f"validation{tag}.csv"
     with open(out, "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0]))
         w.writeheader()
         w.writerows(rows)
-    (TAB / ("validation_summary.json" if ttf.name == "validation_tt.csv" else f"validation_summary_{ttf.stem}.json")
-     ).write_text(json.dumps(summ, indent=1))
+    (TAB / f"validation_summary{tag}.json").write_text(json.dumps(summ, indent=1))
     print(json.dumps(summ, indent=1))
 
 
