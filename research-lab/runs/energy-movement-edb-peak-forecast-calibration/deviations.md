@@ -131,3 +131,13 @@ seal) and `data/v1_before_D5/` (the pair files, git-ignored).
 5. **D2.1 timing.** The crashing run (DuckDB alias error) came before the code commit 57b2e323 (14:36:14); the
    committed code lacks the `AS` fix, which was made immediately after; the outputs are stamped 14:36:41. The crash
    printed nothing, so no result was seen before the fix.
+
+## D6 (2026-12-08 08:04 NZDT; after the confirmation pass; wording only, no number or verdict changes)
+
+The confirmation pass (Claude Opus 5.5, same reviewer resumed, 2026-12-08 07:58) recommended publishing. Its
+remaining points, applied:
+1. The report's review line now states the confirmation result.
+2. `results/plausibility.md`: a repeated "(258 after D5)" removed; the network entry-error count reads "0 of 258"
+   (it said 261, the pre-D5 denominator).
+3. At publication, the lead's headline and verdict note keep H3 as "Supported, only just" and the 2022-2024
+   overshoot labelled exploratory.

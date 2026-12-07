@@ -20,7 +20,7 @@
 
 | Quantity | Expected | Observed | Within? |
 |---|---|---|---|
-| 9e maximum coincident demand | 10-2,000 MW | 7.66-1,918 MW | **No, at the low end.** Buller Electricity reports 7.66 MW for 2026 against 9.7-11.5 MW in 2013-2025. Its 2026 AMP's current-year figure is 11.0 MW. It may be a real drop or an entry error; it cannot be checked from the data. It enters H1 once (vintage 2021, r = 0.36, inside the ln 3 rule) and cannot move a median of 258 pairs by more than one rank (258 after D5) |
+| 9e maximum coincident demand | 10-2,000 MW | 7.66-1,918 MW | **No, at the low end.** Buller Electricity reports 7.66 MW for 2026 against 9.7-11.5 MW in 2013-2025. Its 2026 AMP's current-year figure is 11.0 MW. It may be a real drop or an entry error; it cannot be checked from the data. It enters H1 once (vintage 2021, r = 0.36, inside the ln 3 rule) and cannot move a median of 258 pairs by more than one rank |
 | 12b peak load (realised) | 0.5-80 MVA | 0.23-100.2 MVA (1st-99th percentile 0.68-47.9) | **No, at both ends.** 12 pairs are below 0.5 MVA. 7 are above 80, for example Vector's Liverpool 22 kV at 100.2 MVA, a large CBD substation; that is plausible |
 | H1 pairs formed | 230-261 | 261 attempted, 258 used (first version 259 and 256: Powerco's 2017 and 2018 plans were dropped by a field-name filter, D5) | Yes. The expected range had built the loss in ("less Powerco's missing vintages"); the vintages were present under other field names |
 | Substation match rate | 75-95% | 96.6% (5,982 exact, 335 fuzzy) | **Slightly above.** Names are stable across vintages |
@@ -29,7 +29,7 @@
 | H1 median r | −0.10 to +0.20 | 0.0254 (first version 0.0256) | Yes |
 | H2 median r | −0.10 to +0.30 | 0.0600 | Yes |
 | Utilisation converted from percent | under 10% | 114 of 6,317 (1.8%) | Yes |
-| Entry errors (abs(r) > ln 3) | under 3% | network 0 of 261; substation 103 of 4,424 (2.3%) | Yes as a count. After the review, 61 of the 103 turned out to be made by the percent rule (D5), so the count says little about distributor errors |
+| Entry errors (abs(r) > ln 3) | under 3% | network 0 of 258; substation 103 of 4,424 (2.3%) | Yes as a count. After the review, 61 of the 103 turned out to be made by the percent rule (D5), so the count says little about distributor errors |
 | EDB centroids | ≥ 25 of 29 | 27 (Nelson Electricity and Scanpower are not in the 2026 layer) | Yes |
 
 Also observed:

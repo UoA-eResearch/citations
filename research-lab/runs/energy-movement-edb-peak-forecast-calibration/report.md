@@ -314,8 +314,9 @@ lower peak, so the base year does not explain the pattern on its own.
 - **Independent review.** Reviewed on 2026-12-08 by **Claude Opus 5.5** (`claude-opus-5-5`), a fresh agent. It is the
   same model as the agent that ran the study, so the review is independent in context only. Recommendation: fix
   first, then publish. The fixes are D5: the Powerco re-run and re-seal, the sensitivities in Table 2b, the fuzzy-match
-  audit, and wording (H3 "only just", the recent-plan finding out of the title). A confirmation pass by the same
-  reviewer follows (`review/confirmation.md`).
+  audit, and wording (H3 "only just", the recent-plan finding out of the title). The confirmation pass by the same
+  reviewer (Claude Opus 5.5, 2026-12-08 07:58) found all 11 findings resolved and every changed number matching the
+  stored tables, and recommended publishing (`review/confirmation.md`); its two remaining wording points are D6.
 
 ## How to reproduce
 

@@ -9075,7 +9075,7 @@
    "id": "energy-movement-edb-peak-forecast-calibration",
    "title": "Are New Zealand's lines companies over-forecasting peak demand? A multi-vintage calibration of distributors' network and zone-substation peak forecasts, 2013-2026",
    "domain": "energy-movement",
-   "status": "deep dive · pre-review draft, awaiting independent review",
+   "status": "deep dive · report (revised after review and a confirmation pass)",
    "hypothesis": "Across the 29 electricity distributors' asset management plan vintages 2013-2021, five-year-ahead forecasts of maximum coincident system demand (Schedule 12c) exceed the demand later disclosed as realised (Schedule 9e) by a median of at least 5% (log ratio, distributor-clustered bootstrap 95% CI excluding zero). At zone-substation level (Schedule 12b, 709-752 substations per vintage), the implied +5-year peak-load forecast (utilisation +5 years x installed firm capacity +5 years) exceeds the peak load disclosed five years later by a median of at least 8%. The over-forecast is also at least 5 percentage points larger at substations the distributor flagged as capacity-constrained within five years than at unconstrained ones.",
    "gap": "Distributors' AMP demand forecasts feed the capital-expenditure allowances in the Commerce Commission's price-quality paths. DPP4 (November 2024) allowed a large step-up justified partly by electrification-driven peak growth, and DPP5 is next. The Commission's IAEngg review of 2023 AMPs studied forecasting drivers and noted that AMPs lack the granularity to link demand forecasts to expenditure, but it did not score realised accuracy. NZIER's July 2024 report for MEUG compared EDB peak forecasts with Transpower's forecasts, not with outcomes. Australian regulators documented distributor over-forecasting in 2009-14 (Biggar 2015 for the AER), but no ex-post calibration of NZ distributors' forecasts was found. The consolidated ComCom parquet now makes every vintage machine-readable: 12b and 12c for 2013-2026, with forecast years 0-5.",
    "value_score": 5,
@@ -9142,11 +9142,16 @@
     "Write the report with plain-language summary, verdicts and limitations."
    ],
    "risks": "Definition changes, notably the 2024 TIDR revision of 12b ('installed operating capacity', new constraint fields), may break comparability for 2025-26. Substation matching errors could add noise. If the determination defines forecasts as prudent rather than expected, a Supported result would mean conservatism by design, not miscalibration, and the report must frame it that way. Disclosure entry errors are common (the lab's EDB ratchet review found corrupt ICP weights). COVID-era demand dips (2020-21) affect several target years.",
-   "plain_summary": "Lines companies forecast how high local electricity demand will peak, and those forecasts help justify the network spending that ends up on everyone's power bill. This study checks a decade of their published forecasts, for whole networks and for about 700 local substations, against what actually happened five years later. It also locks in today's forecasts so they can be scored as the future arrives.",
+   "plain_summary": "New Zealand's 29 electricity lines companies forecast their networks' peak demand every year to justify new substations and lines. Checking a decade of those forecasts against the peaks the companies later reported, five-year forecasts ran high, but only modestly: a median 2.6% for whole networks and 6.2% for substations, both below the bars set in advance. Substations flagged as near capacity were over-forecast more, by just enough to meet the rule, and the most recent plans (2022-24) look higher still; their forecasts are frozen so they can be scored as the real peaks arrive.",
    "scout_value_score": 6,
    "critic_note": "Domain is correct (network investment and affordability). Searched for an ex-post accuracy check of EDB AMP demand forecasts and found nothing. The Commission has long said EDBs have incentives to bias forecasts and that it would check accuracy against actuals, and NZIER (2024) compared forecasts with Transpower's rather than with outcomes. So the gap holds. The design copies energy-nz-gas-production-forecast-calibration and uses the same ComCom parquet as energy-nz-edb-quality-standard-ratchet; note that lead's corrupt-ICP lesson. energy-nz-embedded-solar-edb-demand already found coincident peak unaffected by solar, which is a useful covariate. Risks: whether 12c forecasts are defined as prudent or expected, and substation matching across vintages. Value lowered from 6 to 5 because it is a third audit in the same mould; the zone-substation constraint contrast is what makes it new. Cost 2 confirmed.",
    "scout_round": 3,
-   "date_scouted": "2026-12-02"
+   "date_scouted": "2026-12-02",
+   "report_url": "runs/energy-movement-edb-peak-forecast-calibration/report.html",
+   "verdict_tag": "Refuted",
+   "headline": "Lines companies' five-year peak-demand forecasts ran a median 2.6% high for networks and 6.2% for substations, both under the bars set in advance",
+   "verdict_note": "H1 Refuted: network forecasts ran 2.6% high (1.0 to 4.0) against a 5% bar; H2 Refuted: substations 6.2% (4.4 to 7.5) against 8%; H3 Supported, only just (gap 5.2 points against 5.0). Exploratory: plans of 2022-24 overshot recent peaks by 7-10%.",
+   "date_published": "2026-12-08"
   },
   {
    "id": "energy-movement-rooftop-solar-equity-cost-shift",
@@ -9465,7 +9470,7 @@
    "critic_note": "Searched for an IODA-based Pacific outage census and cause composition. Found only event-by-event coverage (Vanuatu 2025 landing-station fire, Manatua Aug 2026, ISOC Pulse warnings about fuel-driven outages, an APNIC 2026 overview, the ISOC Nov 2025 brief); no open ledger, so the gap holds. The hypothesis is well framed: on-land causes are what a second cable does not fix. Weak points: cause attribution relies on thin small-state reporting (the 40%-unknown abort is sensible); IODA signals for micro-states are noisy, and the Tonga 2022 coverage gap shows this; and with about 9-10 single-cable countries the Wilson CI will be wide. Value lowered from 6 to 5; cost 4 holds. Distinct from blue-pacific-port-cyclone-recovery.",
    "scout_round": 3,
    "date_scouted": "2026-12-02",
-   "status": "deep dive · drafted 2026-12-07, awaiting review"
+   "status": "deep dive · drafted, awaiting review"
   },
   {
    "id": "blue-pacific-tsunami-network-as-operated-detection",
@@ -9632,7 +9637,7 @@
    "critic_note": "Searched for a cross-repository census of Indigenous-data policies against holdings. Found Imperial and Cambridge CARE explainers, the 2024 Earth-science CARE paper and the Canadian archaeology piece; no census, so the gap holds. The headline will be dominated by a few hosts (ICPSR, figshare, Dryad), and public policy text is a weak proxy for practice, so the main finding risks being 'a handful of big repositories lack a public CARE statement'. The talk-vs-walk TOST is the more interesting part but may be underpowered. Shares its harvest with ancestral-tk-notice-machine-readability (reuse that code); the unit of analysis differs, so it is not a duplicate. Value lowered from 5 to 4; cost 3 confirmed.",
    "scout_round": 3,
    "date_scouted": "2026-12-02",
-   "status": "deep dive · in progress (preregistered 2026-12-07)"
+   "status": "deep dive · drafted, awaiting review"
   },
   {
    "id": "ancestral-nagpra-2024-digital-withdrawal",
@@ -11363,7 +11368,7 @@
    "date_scouted": "2026-12-02"
   }
  ],
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "critique_assessment_round2": "Coverage is broad: 10 domains and 31 leads, mostly audit-style or meta-science, with a few constructive benchmarks (PCBA-2026, the GloBI snapshot benchmark, the SWE cross-audit matrix). My web-search budget was used up, so novelty checks ran through the OpenAlex and arXiv APIs, arXiv abstract pages, and direct data or source checks (GBIF S3, the GBIF blog, tracker READMEs and issues). These checks are narrower than full web search, so there is residual risk of missed grey literature, especially econ working papers and law reviews.\n\nNo lead was killed. The one material pre-emption is arXiv 2602.16733 'Scaling Reproducibility', which automatically matches re-executed outputs at scale and invalidates the R-drift lead's gap statement; that lead should be reframed. The Boltz-2 decoy-shift hypothesis is contradicted in direction by the 2026 Pose-to-Affinity study.\n\nScouts over-scored: 10 values were lowered by 1-2 points, mostly 7s that are really audits of one preprint or folklore. Cost was well calibrated except Boltz-2 (6 to 4).\n\nLeads cluster around shared infrastructure, which affects scheduling more than it creates duplication. Pairs to schedule together: the two QuakeScope leads (same 111 GB archive), the three quantum mitigation and convergence leads (shared patch and noise code), R drift with agent repair (shared ground truth), and phantom citations with precedent erosion (same CourtListener dump). There are no true duplicates of existing leads. The SAE and transcoder seed leads are thematically close to llm-ml-science-curation-vs-seed-noise but measure different objects.\n\nStrongest picks: the 98-qubit peaked-circuit crack, the 74-qubit noisy twin, the activity-cliff noise ceiling, the NPP-vs-incompleteness-aware ETAS test, and the certified Lean contamination DiD.",
  "unscouted_angles_round1": [
   "Ecology and biodiversity informatics (GBIF, eBird, GLOBI, IUCN, TRY): sampling-effort-corrected range-shift estimation, species-distribution-model benchmark leakage and spatial-block validation, whether published climate-driven range shifts survive observer-effort nulls",

@@ -82,7 +82,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-
   <h1>Do New Zealand&#x27;s lines companies over-forecast peak demand? Five-year network forecasts ran a median 2.6% high and substation forecasts 6.2% high, both below the bars set in advance</h1>
   <p class="subtitle">New Zealand&#x27;s 29 electricity distributors (&quot;lines companies&quot;) publish forecasts of their networks&#x27; peak demand every year, in asset management plans that set out the network investment they intend. This study checks a decade of those forecasts against the peaks the same companies later disclosed as realised. It covers whole networks and their zone substations (about 480 usable substation pairs and up to 29 network pairs per plan year), all from the Commerce Commission&#x27;s open information disclosure data. The plan was committed before any demand value was read, and the analysis code before it ran.</p>
   <div class="meta">
-    <span>Report · 2026-12-07 · under independent review</span>
+    <span>Report · 2026-12-08 · under independent review</span>
     <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/energy-movement-edb-peak-forecast-calibration/plan.md">Preregistration</a>
     <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/energy-movement-edb-peak-forecast-calibration/deviations.md">Deviations log</a>
     <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/energy-movement-edb-peak-forecast-calibration/code">Code</a>
@@ -593,8 +593,9 @@ figures). For later use, a name scoring 100 against two or more candidates shoul
 <li><strong>Independent review.</strong> Reviewed on 2026-12-08 by <strong>Claude Opus 5.5</strong> (<code>claude-opus-5-5</code>), a fresh agent. It is the
   same model as the agent that ran the study, so the review is independent in context only. Recommendation: fix
   first, then publish. The fixes are D5: the Powerco re-run and re-seal, the sensitivities in Table 2b, the fuzzy-match
-  audit, and wording (H3 "only just", the recent-plan finding out of the title). A confirmation pass by the same
-  reviewer follows (<code>review/confirmation.md</code>).</li>
+  audit, and wording (H3 "only just", the recent-plan finding out of the title). The confirmation pass by the same
+  reviewer (Claude Opus 5.5, 2026-12-08 07:58) found all 11 findings resolved and every changed number matching the
+  stored tables, and recommended publishing (<code>review/confirmation.md</code>); its two remaining wording points are D6.</li>
 </ul>
 <h2>How to reproduce</h2>
 <pre><code>cd research-lab/runs/energy-movement-edb-peak-forecast-calibration
