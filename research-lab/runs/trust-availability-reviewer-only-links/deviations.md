@@ -129,7 +129,7 @@ keeps every first-version row.
   `dryad.jsonl`, so the first-version state would have overwritten the re-checked one for 41 Dryad, 3,632 figshare API
   and 454 figshare private-link targets, undoing D5. Both scripts now skip `*_v1.jsonl`. The v1 files stay on disk
   for the report's first-version comparison. Only pilot tables had been produced; no main-data statistic existed.
-- **Successor stage.** Every checker finished by 2026-12-08 07:50 (OSF's last target), but the successor search, the
+- **Successor stage.** Every checker finished by 2026-12-08 05:44 (OSF's last row, from the file time), but the successor search, the
   stage after the checks, had not started: 10,590 article DOIs (12,779 pointers in a `FAIL_*` or `OK_KEY_ONLY`
   state) need it. At the per-host rates of plan section 6 (Dryad 1 a second, Zenodo 100 a minute) one sequential
   process would need well over 10 hours. The plan's 09:00 stopping time was written for the checks; applied to this
