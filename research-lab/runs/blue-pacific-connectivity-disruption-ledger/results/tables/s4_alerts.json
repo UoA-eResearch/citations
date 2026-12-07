@@ -1,0 +1,227 @@
+{
+ "files": 110,
+ "files_at_limit_2000": 0,
+ "alerts_in_window_dedup": 4994,
+ "alerts_by_datasource": {
+  "bgp": 3502,
+  "gtr": 971,
+  "ping-slash24": 517,
+  "merit-nt": 4
+ },
+ "A_events_to_alerts": {
+  "events": 22,
+  "overlap_any_alert": 20,
+  "share": 0.9091,
+  "by_datasource": {
+   "bgp": 12,
+   "ping-slash24": 13,
+   "gtr": 2,
+   "merit-nt": 2
+  }
+ },
+ "B_alerts_to_events": {
+  "all_episodes": {
+   "episodes": 4470,
+   "overlap_event": 14,
+   "share": 0.0031
+  },
+  "episodes_ge_2h": {
+   "episodes": 1811,
+   "overlap_event": 12,
+   "share": 0.0066
+  },
+  "episodes_2h_to_7d": {
+   "episodes": 1629,
+   "overlap_event": 9,
+   "share": 0.0055
+  },
+  "episodes_2h_to_7d_two_plus_datasources": {
+   "episodes": 57,
+   "overlap_event": 3,
+   "share": 0.0526
+  }
+ },
+ "events": [
+  {
+   "event_id": "E001",
+   "iso": "VU",
+   "overlaps_alert": true,
+   "datasources": [
+    "bgp"
+   ]
+  },
+  {
+   "event_id": "E002",
+   "iso": "TV",
+   "overlaps_alert": false,
+   "datasources": []
+  },
+  {
+   "event_id": "E003",
+   "iso": "TV",
+   "overlaps_alert": true,
+   "datasources": [
+    "bgp"
+   ]
+  },
+  {
+   "event_id": "E004",
+   "iso": "VU",
+   "overlaps_alert": true,
+   "datasources": [
+    "bgp",
+    "ping-slash24"
+   ]
+  },
+  {
+   "event_id": "E005",
+   "iso": "VU",
+   "overlaps_alert": true,
+   "datasources": [
+    "bgp",
+    "ping-slash24"
+   ]
+  },
+  {
+   "event_id": "E006",
+   "iso": "GU",
+   "overlaps_alert": true,
+   "datasources": [
+    "ping-slash24"
+   ]
+  },
+  {
+   "event_id": "E007",
+   "iso": "GU",
+   "overlaps_alert": true,
+   "datasources": [
+    "ping-slash24"
+   ]
+  },
+  {
+   "event_id": "E008",
+   "iso": "PW",
+   "overlaps_alert": true,
+   "datasources": [
+    "bgp",
+    "gtr",
+    "ping-slash24"
+   ]
+  },
+  {
+   "event_id": "E009",
+   "iso": "CK",
+   "overlaps_alert": false,
+   "datasources": []
+  },
+  {
+   "event_id": "E010",
+   "iso": "MH",
+   "overlaps_alert": true,
+   "datasources": [
+    "bgp"
+   ]
+  },
+  {
+   "event_id": "E011",
+   "iso": "MH",
+   "overlaps_alert": true,
+   "datasources": [
+    "bgp"
+   ]
+  },
+  {
+   "event_id": "E012",
+   "iso": "NR",
+   "overlaps_alert": true,
+   "datasources": [
+    "bgp"
+   ]
+  },
+  {
+   "event_id": "E013",
+   "iso": "VU",
+   "overlaps_alert": true,
+   "datasources": [
+    "bgp",
+    "merit-nt",
+    "ping-slash24"
+   ]
+  },
+  {
+   "event_id": "E014",
+   "iso": "VU",
+   "overlaps_alert": true,
+   "datasources": [
+    "bgp",
+    "merit-nt",
+    "ping-slash24"
+   ]
+  },
+  {
+   "event_id": "E015",
+   "iso": "MH",
+   "overlaps_alert": true,
+   "datasources": [
+    "bgp"
+   ]
+  },
+  {
+   "event_id": "E016",
+   "iso": "MH",
+   "overlaps_alert": true,
+   "datasources": [
+    "bgp"
+   ]
+  },
+  {
+   "event_id": "E017",
+   "iso": "GU",
+   "overlaps_alert": true,
+   "datasources": [
+    "ping-slash24"
+   ]
+  },
+  {
+   "event_id": "E018",
+   "iso": "GU",
+   "overlaps_alert": true,
+   "datasources": [
+    "ping-slash24"
+   ]
+  },
+  {
+   "event_id": "E019",
+   "iso": "GU",
+   "overlaps_alert": true,
+   "datasources": [
+    "ping-slash24"
+   ]
+  },
+  {
+   "event_id": "E020",
+   "iso": "GU",
+   "overlaps_alert": true,
+   "datasources": [
+    "ping-slash24"
+   ]
+  },
+  {
+   "event_id": "E021",
+   "iso": "GU",
+   "overlaps_alert": true,
+   "datasources": [
+    "ping-slash24"
+   ]
+  },
+  {
+   "event_id": "E022",
+   "iso": "GU",
+   "overlaps_alert": true,
+   "datasources": [
+    "gtr",
+    "ping-slash24"
+   ]
+  }
+ ]
+}
