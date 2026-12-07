@@ -1,6 +1,6 @@
 """Station-day availability (plan sections 2.1 and 2.2) from the fetched records.
 
-  python3 -I code/avail.py   -> data/station_days.npz, results/tables/avail_summary.json, results/tables/coverage.json
+  python3 -I code/avail.py   -> data/station_days.npz, results/tables/avail_summary.json, results/tables/coverage_detail.json
 
 Per station (NDBC id, or GeoNet station NZx) and UTC day of 2016-01-01..2025-12-31:
   slots      number of the day's 96 15-minute slots with a real-time value. NDBC: type 1 rows with HEIGHT != 9999,
@@ -154,7 +154,7 @@ def main():
             summ[f"{c_}/{y}"] = {"installed_station_days": int(I.sum()), "reporting_station_days": int(rep.sum()),
                                  "share": round(float(rep.sum() / I.sum()), 4) if I.sum() else None}
     (TAB / "avail_summary.json").write_text(json.dumps(summ, indent=1))
-    (TAB / "coverage.json").write_text(json.dumps(cov, indent=1))
+    (TAB / "coverage_detail.json").write_text(json.dumps(cov, indent=1))
     print("stations", len(keys), "installed station-days", int(inst.sum()),
           "reporting(48)", int(((S >= 48) & inst & ~na).sum()))
 

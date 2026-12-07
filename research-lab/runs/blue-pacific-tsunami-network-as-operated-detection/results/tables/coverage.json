@@ -1,913 +1,103 @@
 {
- "ndbc": {
-  "21346": {
-   "years_with_values": [
-    2015,
-    2016
-   ],
-   "slots_2016_2025": 21543,
-   "installed_days": 245,
-   "not_archived_days": 3287
-  },
-  "21347": {
-   "years_with_values": [
-    2015,
-    2016
-   ],
-   "slots_2016_2025": 23231,
-   "installed_days": 245,
-   "not_archived_days": 3287
-  },
-  "21348": {
-   "years_with_values": [
-    2015,
-    2016
-   ],
-   "slots_2016_2025": 14151,
-   "installed_days": 243,
-   "not_archived_days": 3287
-  },
-  "21402": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017
-   ],
-   "slots_2016_2025": 31846,
-   "installed_days": 470,
-   "not_archived_days": 2922
-  },
-  "21413": {
-   "years_with_values": [
-    2015,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 126389,
-   "installed_days": 3653,
-   "not_archived_days": 0
-  },
-  "21414": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 230707,
-   "installed_days": 3653,
-   "not_archived_days": 0
-  },
-  "21415": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 280645,
-   "installed_days": 3653,
-   "not_archived_days": 0
-  },
-  "21416": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 317349,
-   "installed_days": 3653,
-   "not_archived_days": 0
-  },
-  "21418": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 195918,
-   "installed_days": 3653,
-   "not_archived_days": 0
-  },
-  "21419": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 271919,
-   "installed_days": 3653,
-   "not_archived_days": 0
-  },
-  "21420": {
-   "years_with_values": [
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 166428,
-   "installed_days": 2309,
-   "not_archived_days": 0
-  },
-  "32066": {
-   "years_with_values": [
-    2015
-   ],
-   "slots_2016_2025": 0,
-   "installed_days": 0,
-   "not_archived_days": 3653
-  },
-  "32067": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018
-   ],
-   "slots_2016_2025": 58118,
-   "installed_days": 785,
-   "not_archived_days": 2922
-  },
-  "32068": {
-   "years_with_values": [
-    2021,
-    2022,
-    2023,
-    2024
-   ],
-   "slots_2016_2025": 78713,
-   "installed_days": 1373,
-   "not_archived_days": 2192
-  },
-  "32069": {
-   "years_with_values": [
-    2021,
-    2022,
-    2023,
-    2024
-   ],
-   "slots_2016_2025": 82268,
-   "installed_days": 1380,
-   "not_archived_days": 2192
-  },
-  "32401": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 311335,
-   "installed_days": 3653,
-   "not_archived_days": 0
-  },
-  "32402": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 336326,
-   "installed_days": 3653,
-   "not_archived_days": 0
-  },
-  "32403": {
-   "years_with_values": [
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 136475,
-   "installed_days": 1745,
-   "not_archived_days": 1827
-  },
-  "32404": {
-   "years_with_values": [
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 114851,
-   "installed_days": 1745,
-   "not_archived_days": 1827
-  },
-  "32411": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 250086,
-   "installed_days": 3447,
-   "not_archived_days": 0
-  },
-  "32412": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017
-   ],
-   "slots_2016_2025": 26972,
-   "installed_days": 731,
-   "not_archived_days": 0
-  },
-  "32413": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 238892,
-   "installed_days": 3653,
-   "not_archived_days": 0
-  },
-  "32489": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019
-   ],
-   "slots_2016_2025": 67584,
-   "installed_days": 1216,
-   "not_archived_days": 2192
-  },
-  "34420": {
-   "years_with_values": [
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 99310,
-   "installed_days": 1350,
-   "not_archived_days": 2192
-  },
-  "43412": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 318086,
-   "installed_days": 3627,
-   "not_archived_days": 0
-  },
-  "43413": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 249180,
-   "installed_days": 3653,
-   "not_archived_days": 0
-  },
-  "46010": {
-   "years_with_values": [],
-   "slots_2016_2025": 0,
-   "installed_days": 0,
-   "not_archived_days": 0
-  },
-  "46402": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 298621,
-   "installed_days": 3653,
-   "not_archived_days": 0
-  },
-  "46403": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 297133,
-   "installed_days": 3653,
-   "not_archived_days": 0
-  },
-  "46404": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 270783,
-   "installed_days": 3653,
-   "not_archived_days": 0
-  },
-  "46407": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2025
-   ],
-   "slots_2016_2025": 267478,
-   "installed_days": 3653,
-   "not_archived_days": 0
-  },
-  "46408": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 236093,
-   "installed_days": 3653,
-   "not_archived_days": 0
-  },
-  "46409": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 300049,
-   "installed_days": 3653,
-   "not_archived_days": 0
-  },
-  "46410": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 243460,
-   "installed_days": 3653,
-   "not_archived_days": 0
-  },
-  "46411": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 249307,
-   "installed_days": 3653,
-   "not_archived_days": 0
-  },
-  "46412": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2019
-   ],
-   "slots_2016_2025": 72008,
-   "installed_days": 1140,
-   "not_archived_days": 0
-  },
-  "46413": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 221190,
-   "installed_days": 3653,
-   "not_archived_days": 0
-  },
-  "46414": {
-   "years_with_values": [
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 232303,
-   "installed_days": 2765,
-   "not_archived_days": 0
-  },
-  "46415": {
-   "years_with_values": [
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 237333,
-   "installed_days": 2778,
-   "not_archived_days": 0
-  },
-  "46416": {
-   "years_with_values": [
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 189739,
-   "installed_days": 2348,
-   "not_archived_days": 0
-  },
-  "46419": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 280453,
-   "installed_days": 3653,
-   "not_archived_days": 0
-  },
-  "46451": {
-   "years_with_values": [],
-   "slots_2016_2025": 0,
-   "installed_days": 0,
-   "not_archived_days": 3653
-  },
-  "46452": {
-   "years_with_values": [],
-   "slots_2016_2025": 0,
-   "installed_days": 0,
-   "not_archived_days": 3653
-  },
-  "51407": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 301510,
-   "installed_days": 3653,
-   "not_archived_days": 0
-  },
-  "51425": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 271053,
-   "installed_days": 3653,
-   "not_archived_days": 0
-  },
-  "51426": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019
-   ],
-   "slots_2016_2025": 97628,
-   "installed_days": 1283,
-   "not_archived_days": 0
-  },
-  "52401": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 311263,
-   "installed_days": 3653,
-   "not_archived_days": 0
-  },
-  "52402": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 320156,
-   "installed_days": 3653,
-   "not_archived_days": 0
-  },
-  "52403": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 243077,
-   "installed_days": 3653,
-   "not_archived_days": 0
-  },
-  "52404": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024
-   ],
-   "slots_2016_2025": 154259,
-   "installed_days": 3653,
-   "not_archived_days": 0
-  },
-  "52405": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 280588,
-   "installed_days": 3653,
-   "not_archived_days": 0
-  },
-  "52406": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 226605,
-   "installed_days": 3653,
-   "not_archived_days": 0
-  },
-  "54401": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017
-   ],
-   "slots_2016_2025": 5776,
-   "installed_days": 687,
-   "not_archived_days": 0
-  },
-  "55012": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 260451,
-   "installed_days": 3653,
-   "not_archived_days": 365
-  },
-  "55015": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 213728,
-   "installed_days": 3653,
-   "not_archived_days": 365
-  },
-  "55023": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "slots_2016_2025": 301694,
-   "installed_days": 3653,
-   "not_archived_days": 0
-  },
-  "55042": {
-   "years_with_values": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2024
-   ],
-   "slots_2016_2025": 158273,
-   "installed_days": 3031,
-   "not_archived_days": 1460
+ "inventory_ndbc": {
+  "attempted": 58,
+  "ok": 57,
+  "fallback": 0,
+  "dropped": 1,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "no NDBC station page": 1
   }
  },
- "geonet": {
-  "NZA": {
-   "deployments": 4,
-   "slots_2016_2025": 203714,
-   "installed_days": 2203
+ "ndbc_station_years": {
+  "attempted": 570,
+  "ok": 406,
+  "fallback": 0,
+  "dropped": 164,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "no file in the NDBC archive": 133,
+   "file holds only missing values": 31
+  }
+ },
+ "geonet_months": {
+  "attempted": 910,
+  "ok": 899,
+  "fallback": 0,
+  "dropped": 11,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "request error (December 2026: end date in the future; outside 2016-2025)": 11
+  }
+ },
+ "installed_span": {
+  "attempted": 69,
+  "ok": 65,
+  "fallback": 0,
+  "dropped": 4,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "no valid value in 2015-2025 (no installed span)": 4
+  }
+ },
+ "partner_years": {
+  "attempted": 93,
+  "ok": 87,
+  "fallback": 0,
+  "dropped": 6,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "not archived (no file or under 3 months with values): out of both networks; outage in S3": 6
+  }
+ },
+ "sources": {
+  "attempted": 59,
+  "ok": 59,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ },
+ "travel_times": {
+  "attempted": 6077,
+  "ok": 6018,
+  "fallback": 59,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {
+   "station cell shallower than 500 m: nearest cell at least 500 m deep": 59
   },
-  "NZB": {
-   "deployments": 4,
-   "slots_2016_2025": 178637,
-   "installed_days": 1931
+  "drop_reasons": {}
+ },
+ "capitals_s7": {
+  "attempted": 22,
+  "ok": 21,
+  "fallback": 1,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {
+   "coastal point cut off by the 20 m barrier: nearest connected water cell (D8)": 1
   },
-  "NZC": {
-   "deployments": 4,
-   "slots_2016_2025": 197185,
-   "installed_days": 2211
-  },
-  "NZD": {
-   "deployments": 3,
-   "slots_2016_2025": 155258,
-   "installed_days": 1623
-  },
-  "NZE": {
-   "deployments": 4,
-   "slots_2016_2025": 192674,
-   "installed_days": 2205
-  },
-  "NZF": {
-   "deployments": 5,
-   "slots_2016_2025": 158282,
-   "installed_days": 2207
-  },
-  "NZG": {
-   "deployments": 4,
-   "slots_2016_2025": 171953,
-   "installed_days": 1938
-  },
-  "NZH": {
-   "deployments": 4,
-   "slots_2016_2025": 128490,
-   "installed_days": 1945
-  },
-  "NZI": {
-   "deployments": 4,
-   "slots_2016_2025": 141900,
-   "installed_days": 1941
-  },
-  "NZJ": {
-   "deployments": 3,
-   "slots_2016_2025": 156500,
-   "installed_days": 1637
-  },
-  "NZK": {
-   "deployments": 3,
-   "slots_2016_2025": 122391,
-   "installed_days": 1631
-  },
-  "NZL": {
-   "deployments": 4,
-   "slots_2016_2025": 119404,
-   "installed_days": 1634
+  "drop_reasons": {}
+ },
+ "validation_picks": {
+  "attempted": 66,
+  "ok": 4,
+  "fallback": 0,
+  "dropped": 62,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "no persistent 2 cm departure from a quiet baseline": 21,
+   "no tide fit (fewer than 14 days of standard rows)": 5,
+   "no event-mode rows in the search window": 34,
+   "no rows in the 3 hours before origin": 2
   }
  }
 }
