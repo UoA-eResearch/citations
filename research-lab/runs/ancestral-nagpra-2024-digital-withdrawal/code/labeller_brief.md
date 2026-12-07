@@ -38,7 +38,17 @@ The class list in your packet is shown in a fixed order; that order means nothin
 - Do not guess from the holding institution or collection name alone unless it plainly says the collection is of
   Native American, Oceanian or pre-Columbian objects.
 
+## Scope (a second, separate judgement)
+
+For every item also say whether the record describes an **object**:
+- **Y**: a made or used thing (a basket, pot, garment, tool, carving, painting, model and so on), or a photograph,
+  scan or drawing *of such a thing*.
+- **N**: anything else: a photograph of people, places, buildings or events; a document, letter, book, newspaper,
+  map or sound recording; a natural-history specimen (a plant, an animal, a rock).
+
+Judge scope from the text alone, as for the class. Scope and class are independent: an O record can be Y.
+
 ## Output
 
-For every item, one line: the item id, a tab, and one letter (A, B, C or O). Begin the file with the header line
-`item<TAB>class`. Label every item in your packet, in any order.
+For every item, one line: the item id, a tab, the class letter (A, B, C or O), a tab, and the scope letter (Y or N).
+Begin the file with the header line `item<TAB>class<TAB>scope`. Label every item in your packet, in any order.

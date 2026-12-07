@@ -41,3 +41,16 @@ download timings. No outcome has been computed for any class.
    copies, with 160 parallel connections, length checks on every range and three ranges re-downloaded and compared
    per file. The extractor reads exactly those leaf columns. The 2025-04 export (S6, t1 only) is fetched with the
    smaller t1 column set (id, provider, dataProvider, thumbnail, type, title, identifier).
+
+## D2 (2026-12-08 07:58 NZDT; after the main-window extraction, before any outcome or t1 comparison was computed)
+
+1. **Validation sampler bug fixed before it produced output.** `validation.py sample` read whole `sourceResource`
+   structs, whose unfetched leaves are holes in the sparse files, and failed with a Thrift error. It now reads only
+   the leaf columns `fetch_dpla.py` downloaded, and reads ids first to skip row groups with no sampled record. The
+   sample itself (rule, quotas, seed) is unchanged: 500 items (160 A, 160 B, 80 C, 100 O predicted; 120 from MIA).
+2. **Scope judgement in G7 (implements D1 item 2).** The labeller brief adds a separate Y/N judgement of whether a
+   record describes an object; labeller files gain a third column; disagreements on scope are adjudicated like
+   class disagreements; `validation.json` reports scope kappa and the object share by source and predicted class.
+3. **Synthetic check sizes.** The sizes are the t0 counts of window T's DPLA strata with at least 10 A and 10 B
+   object records (Smithsonian units left out, as in H1) plus MIA: 23 strata, before the whole-collection
+   exclusions, which need the t1 state. The synthetic check reads no t1 table.

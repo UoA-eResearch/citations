@@ -12,8 +12,9 @@ Files (all in data/validation/, git-ignored):
   key.tsv               item, source, stratum, record id, predicted class   (never shown to labellers)
   packets_role1.jsonl   item, text fields; record order shuffled; class list A, B, C, O
   packets_role2.jsonl   same items, another shuffle; class list O, C, B, A (the order-swap probe)
-  labels_role1.tsv, labels_role2.tsv   item <TAB> class     (header line "item\tclass")
-  adjudication_input.jsonl, adjudicated.tsv                 (header line "item\tclass")
+  labels_role1.tsv, labels_role2.tsv   item <TAB> class <TAB> scope (Y/N)   (header line "item\tclass\tscope")
+  adjudication_input.jsonl, adjudicated.tsv   items where the two disagree on class or scope; same three columns
+Scope (D1 item 2): share of items judged to describe an object, by predicted class and source; reported, not a guard.
 """
 import json
 import os
@@ -26,6 +27,7 @@ import pyarrow.parquet as pq
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from extract_dpla import first_of, join_list  # noqa: E402
+from fetch_dpla import FULL  # noqa: E402
 import mia_walk  # noqa: E402
 
 RUN = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -88,14 +90,16 @@ def dpla_texts(ids):
     for p in sorted(x for x in os.listdir(md) if x.endswith(".parquet")):
         pf = pq.ParquetFile(os.path.join(md, p))
         for rg in range(pf.metadata.num_row_groups):
-            t = pf.read_row_group(rg, columns=["doc.id", "doc.sourceResource.subject", "doc.sourceResource.spatial",
-                                               "doc.sourceResource.title", "doc.sourceResource.description",
-                                               "doc.sourceResource.collection"])
+            ids0 = pf.read_row_group(rg, columns=["doc.id"]).column("doc").combine_chunks().field("id")
+            if not pc.any(pc.is_in(ids0, value_set=want)).as_py():
+                continue
+            # read exactly the leaf columns fetch_dpla.py downloaded (other leaves are holes in the sparse file)
+            t = pf.read_row_group(rg, columns=[c for c in FULL if c.startswith("doc.id") or
+                                               c.startswith("doc.sourceResource.") and "type" not in c
+                                               and "identifier" not in c])
             doc = t.column("doc").combine_chunks()
             f = {doc.type.field(i).name: doc.field(i) for i in range(doc.type.num_fields)}
             mask = pc.is_in(f["id"], value_set=want)
-            if not pc.any(mask).as_py():
-                continue
             idx = pc.indices_nonzero(mask)
             sr = f["sourceResource"]
             srf = {sr.type.field(i).name: sr.field(i) for i in range(sr.type.num_fields)}
@@ -134,15 +138,19 @@ def mia_texts(oids):
     return out
 
 
-def read_tsv(path):
+def read_tsv(path, with_scope=False):
     rows = open(path, encoding="utf-8").read().splitlines()
     assert rows and rows[0].replace(" ", "").lower().startswith("item\tclass"), f"{path}: header 'item\\tclass' missing"
-    out = {}
+    out, sc = {}, {}
     for r in rows[1:]:
         if r.strip():
-            i, c = r.split("\t")[:2]
-            out[i.strip()] = c.strip().upper()
-    return out
+            f = r.split("\t")
+            out[f[0].strip()] = f[1].strip().upper()
+            if len(f) > 2:
+                sc[f[0].strip()] = f[2].strip().upper()
+    assert set(out.values()) <= {"A", "B", "C", "O"}, f"{path}: class outside A/B/C/O"
+    assert set(sc.values()) <= {"Y", "N"}, f"{path}: scope outside Y/N"
+    return (out, sc) if with_scope else out
 
 
 def kappa(a, b, cats=("A", "B", "C", "O")):
@@ -158,17 +166,23 @@ def score():
     for r in open(os.path.join(V, "key.tsv")).read().splitlines()[1:]:
         it, src, st, rid, pred = r.split("\t")
         key[it] = {"source": src, "pred": pred}
-    l1 = read_tsv(os.path.join(V, "labels_role1.tsv"))
-    l2 = read_tsv(os.path.join(V, "labels_role2.tsv"))
-    assert set(l1) == set(key) == set(l2), "labeller files do not cover the sample exactly"
-    adj = read_tsv(os.path.join(V, "adjudicated.tsv")) if os.path.exists(os.path.join(V, "adjudicated.tsv")) else {}
-    final = {}
+    l1, s1 = read_tsv(os.path.join(V, "labels_role1.tsv"), True)
+    l2, s2 = read_tsv(os.path.join(V, "labels_role2.tsv"), True)
+    assert set(l1) == set(key) == set(l2) == set(s1) == set(s2), "labeller files do not cover the sample exactly"
+    ap = os.path.join(V, "adjudicated.tsv")
+    adj, adjs = read_tsv(ap, True) if os.path.exists(ap) else ({}, {})
+    final, fscope = {}, {}
     for i in key:
         if l1[i] == l2[i]:
             final[i] = l1[i]
         else:
-            assert i in adj, f"disagreement {i} not adjudicated"
+            assert i in adj, f"class disagreement {i} not adjudicated"
             final[i] = adj[i]
+        if s1[i] == s2[i]:
+            fscope[i] = s1[i]
+        else:
+            assert i in adjs, f"scope disagreement {i} not adjudicated"
+            fscope[i] = adjs[i]
     k, n, po = kappa(l1, l2)
     cats = ("A", "B", "C", "O")
     conf = {p: {f: sum(1 for i in key if key[i]["pred"] == p and final[i] == f) for f in cats} for p in cats}
@@ -186,7 +200,12 @@ def score():
     out = {"n": n, "kappa": k, "raw_agreement": po, "order_swap_agreement": po,
            "disagreements": sum(1 for i in key if l1[i] != l2[i]), "precision": prec, "recall_weighted": rec,
            "confusion_pred_by_final": conf,
-           "by_source": {s: sum(1 for i in key if key[i]["source"] == s) for s in ("DPLA", "MIA")}}
+           "by_source": {s: sum(1 for i in key if key[i]["source"] == s) for s in ("DPLA", "MIA")},
+           "scope_kappa": kappa(s1, s2, ("Y", "N"))[0],
+           "scope_object_share": {f"{src}:{p}": (sum(fscope[i] == "Y" for i in key if key[i]["source"] == src
+                                                     and key[i]["pred"] == p),
+                                                 sum(1 for i in key if key[i]["source"] == src and key[i]["pred"] == p))
+                                  for src in ("DPLA", "MIA") for p in cats}}
     json.dump(out, open(os.path.join(RUN, "results", "tables", "validation.json"), "w"), indent=1)
     print(json.dumps(out, indent=1))
 
