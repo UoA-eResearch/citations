@@ -54,3 +54,22 @@ download timings. No outcome has been computed for any class.
 3. **Synthetic check sizes.** The sizes are the t0 counts of window T's DPLA strata with at least 10 A and 10 B
    object records (Smithsonian units left out, as in H1) plus MIA: 23 strata, before the whole-collection
    exclusions, which need the t1 state. The synthetic check reads no t1 table.
+
+## D3 (2026-12-08 08:03 NZDT; after G7 validation, before any outcome was computed)
+
+1. **G7 result: guard (b) fires.** 500 items, two blind Sonnet 5.5 labellers with opposite class orders, Opus 5.5
+   adjudicating 10 disagreements: class kappa 0.978, scope kappa 0.988. Precision A 0.938 (150 of 160), **B 0.631
+   (101 of 160)**, C 0.912, O 0.990. B is below 0.80, so under the plan H1 is **Inconclusive by guard (b)**, whatever
+   the estimate. This was fixed before any outcome was computed, and the estimate will be reported beside it.
+2. **Where the B errors are** (validation sample only): the regional signal alone ("Oceania", "Polynesia",
+   "Melanesia" without a named people) was right on 0 of 25 DPLA records, and a Latin American place alone on 0 of
+   11 (DPLA 7, MIA 4). Named-people signals were right on 45 of 66 in DPLA and 34 of 36 in MIA, Library of Congress
+   headings 3 of 3, and the context-only names (Maya etc.) 19 of 19. 34 of the 59 B errors are in one stratum,
+   National Archives Still Pictures.
+3. **Exploratory E1, fixed now, before any outcome:** the same analysis with B limited to records whose signal is
+   not "B:region" or "B:latam-place" (`analyse.py`, `WEAK_B`). Its precision in the same sample is 0.815 (101 of
+   124). The sample was not drawn for E1 and the rule was chosen after seeing the validation errors, so E1 is
+   reported as exploratory, never as a verdict.
+4. **The mechanical pilot window (2022-01 to 2022-04) was not run.** Only part 0 of the 2022-01 export was fetched
+   (D1). Pipeline mechanics were checked instead by the extraction row-count assertions and the join assertion in
+   `analyse.py`, and are checked again by the G3 hand traces.

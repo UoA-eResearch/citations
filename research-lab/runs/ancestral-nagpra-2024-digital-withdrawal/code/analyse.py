@@ -24,10 +24,14 @@ WHOLE = 0.5
 WINDOWS = {"T": ("2023-10", "2024-04"), "P1": ("2022-10", "2023-04"), "P2": ("2023-04", "2023-10"),
            "L": ("2024-04", "2025-04"), "LP": ("2022-04", "2023-04")}
 EXCLUDE_DP = ("minneapolis institute of art", "metropolitan museum of art")
+# D3 (exploratory E1, fixed after validation and before any outcome): B without the two signals that validation
+# found unreliable (regional Oceania terms alone; a Latin American place alone)
+WEAK_B = ("B:region", "B:latam-place")
+BSTRICT_SQL = "AND NOT (cls = 'B' AND sig IN ('B:region', 'B:latam-place'))"
 
 
 def dpla_counts(con, w, scope="objrec", c_as_a=False, whole=WHOLE, smithsonian=False, reid=False,
-                outcome="Y"):
+                outcome="Y", bstrict=False):
     """Per-stratum counts for one window. Returns list of dicts and an exclusion log."""
     t0, t1 = WINDOWS[w] if w in WINDOWS else w
     d0 = os.path.join(SLIM, f"dpla_{t0}", "*.parquet")
@@ -57,7 +61,8 @@ def dpla_counts(con, w, scope="objrec", c_as_a=False, whole=WHOLE, smithsonian=F
     ycol = {"Y": f"({gone_sql} OR (NOT gone AND has_obj AND NOT obj1))", "W": gone_sql,
             "L": "(NOT gone AND has_obj AND NOT obj1)"}[outcome]
     rows = con.execute(f"""SELECT hub, dp, {cls_expr} AS k, count(*) AS n, sum(({ycol})::INT) AS y
-        FROM j WHERE {scope_sql} AND {cls_expr} IN ('A','B') GROUP BY hub, dp, k""").fetchall()
+        FROM j WHERE {scope_sql} AND {cls_expr} IN ('A','B') {BSTRICT_SQL if bstrict else ""}
+        GROUP BY hub, dp, k""").fetchall()
     strata, excl = {}, []
     for hub, dp, k, n, y in rows:
         strata.setdefault((hub, dp), {"hub": hub, "dp": dp, "nA": 0, "yA": 0, "nB": 0, "yB": 0})
@@ -84,7 +89,7 @@ def dpla_counts(con, w, scope="objrec", c_as_a=False, whole=WHOLE, smithsonian=F
     return out, meta
 
 
-def mia_counts(w, c_as_a=False, outcome="Y", scope="in_scope"):
+def mia_counts(w, c_as_a=False, outcome="Y", scope="in_scope", bstrict=False):
     t0, t1 = WINDOWS[w]
     import pyarrow.parquet as pq
     a = pq.read_table(os.path.join(SLIM, "mia", f"mia_{t0}-01.parquet")).to_pylist()
@@ -98,6 +103,8 @@ def mia_counts(w, c_as_a=False, outcome="Y", scope="in_scope"):
             continue
         k = "A" if (r["cls"] == "A" or (c_as_a and r["cls"] == "C")) else r["cls"]
         if k not in ("A", "B"):
+            continue
+        if bstrict and k == "B" and r["sig"] in WEAK_B:
             continue
         r1 = b.get(r["oid"])
         gone = not (r1 and r1["present"])
@@ -197,9 +204,9 @@ def collect(con, windows, **kw):
     meta = {}
     for w in windows:
         d, m = dpla_counts(con, w, **{k: v for k, v in kw.items() if k in (
-            "scope", "c_as_a", "whole", "smithsonian", "reid", "outcome")})
+            "scope", "c_as_a", "whole", "smithsonian", "reid", "outcome", "bstrict")})
         meta[w] = m
-        mia_kw = {k: v for k, v in kw.items() if k in ("c_as_a", "outcome")}
+        mia_kw = {k: v for k, v in kw.items() if k in ("c_as_a", "outcome", "bstrict")}
         if kw.get("scope", "objrec") == "all":
             mia_kw["scope"] = "all"
         by[w] = d + ([] if kw.get("smithsonian") or kw.get("no_mia") else mia_counts(w, **mia_kw))
@@ -273,6 +280,12 @@ def main():
     sec["S11_reid"] = estimate(b2)
     sec["S12_mia_alone"] = mia_alone()
     sec["S13_record_bootstrap"] = record_bootstrap(by)
+    b2, _ = collect(con, ("T", "P1", "P2"), bstrict=True)
+    e1 = estimate(b2)
+    e1["note"] = "exploratory (D3): B without B:region / B:latam-place signals; fixed after validation, before outcomes"
+    res["E1_strict_B"] = e1
+    for w in ("T", "P1", "P2"):
+        rows += [dict(s, window=w + " (E1)") for s in b2[w]]
     res["secondary"] = sec
     json.dump(res, open(os.path.join(OUT, "analysis.json"), "w"), indent=1, default=float)
     cols = ["window", "source", "hub", "dp", "nA", "yA", "nB", "yB", "eligible", "excluded"]
