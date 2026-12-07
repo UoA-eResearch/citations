@@ -20,7 +20,7 @@ RUN = Path(__file__).resolve().parents[1]
 DATA, TAB = RUN / "data", RUN / "results" / "tables"
 MODEL = "qwen3-32b-awq"
 SEED = 20261207
-PROMPT_VERSION = 1
+PROMPT_VERSION = 2   # v2 (D4): who counts as Indigenous; subject headings alone are not enough; breeds and landraces
 
 SYSTEM = ("You are a careful research assistant classifying the metadata of research datasets for a study of how "
           "repositories govern data about Indigenous peoples. Answer only from the text given. Return JSON only.")
@@ -31,11 +31,21 @@ USER = """Classify this dataset by how much it is about Indigenous peoples.
   or by an Indigenous community, nation, tribe, iwi or organisation counts. Archaeological or ethnographic data
   about the ancestors or heritage of present-day Indigenous peoples counts. Data whose main subject is a place
   (e.g. a reserve, reservation, tribal land or Māori land) counts only if it is presented as Indigenous land.
+  Who counts as Indigenous: peoples who identify or are recognised as Indigenous, for example Native Americans and
+  Alaska Natives, First Nations, Inuit and Métis, Native Hawaiians, Māori and other Pacific Islander peoples in their
+  homelands, Aboriginal and Torres Strait Islander peoples, Sámi, Indigenous peoples of Latin America, Adivasi and
+  hill tribes, Ainu, Taiwanese Indigenous peoples, and African peoples such as the San, Batwa or Maasai. The general
+  population of a country or former colony, or a large ethnic group within it, is not an Indigenous people for this
+  study just because an old record calls them "natives" or "indigenous".
+  A subject heading alone is not enough: a heading such as "Indigenous populations" or "Indigenous peoples" on a
+  photograph or document of local people in general (common in mission and colonial archives) counts only if the
+  record itself shows that the people are Indigenous in this sense.
 - "variable_only": the dataset is about something else (e.g. a general population survey, a health register, a
   school census) but includes Indigenous people as a category or group, such as a race or ethnicity variable
   ("American Indian or Alaska Native", "Aboriginal and Torres Strait Islander", "Māori") or a subgroup analysis.
 - "not": no Indigenous peoples are involved. Examples: a taxonomic "tribe" of plants or animals; "native" species;
-  "indigenous" meaning native to a place (indigenous plants, indigenous bacteria, indigenous technology);
+  "indigenous" meaning native or local (indigenous plants, animals, breeds, livestock, landraces or crop
+  varieties, indigenous bacteria, indigenous technology, the "indigenisation" of a discipline);
   SAMI as an instrument or survey name; Cree, Hopi or similar as a personal name, a place or a software name;
   "tribal" in an unrelated sense.
 

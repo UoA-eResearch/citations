@@ -165,3 +165,6 @@ research-lab/runs/*/review/reviewer_checks/
 # collector logs copied into a run archive are provenance (failed polls, failed downloads): keep them
 !research-lab/runs/*/archive/**/*.log
 research-lab/runs/*/archive/nightly.log
+# Repository holdings study: per-dataset labels would list individual Indigenous datasets (plan section 8; D4)
+research-lab/runs/ancestral-repository-indigenous-holdings-policy-gap/results/tables/focus_*.tsv
+research-lab/runs/ancestral-repository-indigenous-holdings-policy-gap/results/tables/datasets_*.tsv

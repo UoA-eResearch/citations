@@ -53,3 +53,37 @@ UC Santa Barbara arcticdata.io (the Arctic Data Center it runs), USC digitallibr
 No outcome was seen: no policy page had been fetched and no dataset classified. Matching to re3data stays as planned
 (through the client's re3data DOI only), so repositories such as the Australian Data Archive, whose client record has no
 re3data link, are crawled from their homepage, not from re3data policyURLs. Guard (a) applies as planned.
+
+## D4 (2026-12-07 22:08 NZDT; focus prompt revision 1 of the 2 the plan allows, on the pilot only; before any main-run label)
+
+Pilot v1 (prompt sha 4c02b11bffb4; 100 records, seed 20261207): 55 focus, 44 not, 1 variable_only. Read by the
+analyst record by record. Findings:
+1. **Colonial-archive subject headings.** About 20 of the 55 focus labels are mission or colonial photographs of local
+   people in general (Africans in Cameroon, Gabon, Malawi, Tanzania, Nigeria and the Congo; Malagasy students; Indian
+   Christians; an elderly Chinese couple; a Mexican boy). Each carries a cataloguer's heading such as "Indigenous
+   populations" or "Indigenous peoples", and the model's reason rests on that heading alone. Those records are not
+   about Indigenous peoples in the sense of the study, which is Indigenous data governance (CARE and related
+   commitments). The USC Digital Library, which holds such an archive, has 15,031 of the 39,760 datasets, so this
+   error would dominate H1.
+2. **"Indigenous" meaning native or local** was labelled focus three times: indigenous river buffalo breeds,
+   indigenous rice landraces, and "indigenous social sciences" (home-grown methodology).
+3. Correct as intended: Curtis's *The North American Indian* volumes; Pueblo, Hopi, Navajo and Acoma photographs; Inuit
+   knowledge and health; Native Hawaiian health; Pacific leaders; taxonomic "tribes"; GBIF downloads.
+
+**Prompt v2** (in `code/classify_focus.py`, PROMPT_VERSION 2, and the same words in
+`code/labeller_brief_focus.md`, so labellers and classifier share one definition):
+- adds who counts as Indigenous: peoples who identify or are recognised as Indigenous, with examples from each
+  region. The general population of a country or former colony, or a large ethnic group within it, is not an
+  Indigenous people just because an old record calls them "natives" or "indigenous";
+- a subject heading alone is not enough: "Indigenous populations" on a record of local people in general counts only
+  if the record itself shows the people are Indigenous in this sense;
+- adds breeds, livestock, landraces, crop varieties and the "indigenisation" of a discipline to the "not" examples.
+
+This narrows the construct to Indigenous peoples in the sense used by Indigenous data governance. The report will say
+so: colonial-era photographs of colonised peoples raise their own heritage questions, which this study does not
+measure. Pilot v2 runs on the same 100 records. A third version is allowed only once more (plan 2.3).
+
+**Labels stay on the machine (D4, same time).** Plan section 7 says committed labels let a later machine finish the
+study, but section 8 rules out any list of individual Indigenous datasets. Section 8 wins: per-dataset focus tables
+(`results/tables/focus_*.tsv`) are git-ignored. A later machine re-creates them by re-running the frozen prompt at
+temperature 0. Only repository-level counts are committed.
