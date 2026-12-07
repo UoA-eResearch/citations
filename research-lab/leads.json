@@ -9721,7 +9721,7 @@
    "critic_note": "Searched for any study of online-collection withdrawals after the Jan 2024 NAGPRA rules. Found physical-display coverage (Art Newspaper, Harvard Peabody, AAM duty-of-care pieces, Advances in Archaeological Practice), but nothing measuring digital records, so the gap holds. The design is strong: non-US Indigenous objects as an internal placebo and the Smithsonian as an arm not bound by NAGPRA. Coverage problems: art museums hold few NAGPRA items; the Met's snapshots around the rule are coarse (2023-06 to 2026-03); DPLA has a gap from Nov 2023 to Mar 2024 and suffers harvest churn. Check that the MIA git history actually spans Jan 2024 before committing. About 50 GB of DPLA column reads from S3 is fine. Value lowered from 6 to 5 because a null from art museums is weakly informative; cost 5 holds.",
    "scout_round": 3,
    "date_scouted": "2026-12-02",
-   "status": "deep dive · in progress (preregistered 2026-12-08)"
+   "status": "deep dive · drafted, awaiting review"
   },
   {
    "id": "ancestral-maori-placename-orthography-propagation",

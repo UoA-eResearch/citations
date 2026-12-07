@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NAGPRA 2024 and Online Museum Records</title>
+<meta name="description" content="The revised regulations under the Native American Graves Protection and Repatriation Act (NAGPRA) took effect on 12 January 2024. Among other things they ask museums to obtain consent before allowing access to Native American cultural items. This study asks whether online catalogue records of US">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>%E2%97%8E</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root {
+  --ground: #fbfbf9; --surface: #ffffff; --ink: #141413; --ink-2: #4f4e4a; --muted: #85847e;
+  --rule: #e4e3dd; --accent: #2a78d6; --accent-ink: #1c5cab; --observed: #d95926; --tile: #f3f2ee;
+  --code-bg: #f1f0eb; --shadow: 0 1px 2px rgba(20,20,19,.05);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ground: #121312; --surface: #1a1b1a; --ink: #ecebe6; --ink-2: #bcbbb3; --muted: #8a8983;
+    --rule: #2c2d2b; --accent: #5598e7; --accent-ink: #86b6ef; --observed: #eb6834; --tile: #1f201f;
+    --code-bg: #232422; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --ground: #121312; --surface: #1a1b1a; --ink: #ecebe6; --ink-2: #bcbbb3; --muted: #8a8983;
+  --rule: #2c2d2b; --accent: #5598e7; --accent-ink: #86b6ef; --observed: #eb6834; --tile: #1f201f;
+  --code-bg: #232422; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--ground); color: var(--ink);
+  font: 17px/1.62 "IBM Plex Serif", Georgia, "Times New Roman", serif; }
+.page { max-width: 1040px; margin: 0 auto; padding: 40px 24px 96px; }
+header.masthead { max-width: 760px; margin: 0 auto 28px; }
+.eyebrow { font: 600 12px/1.4 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: .09em; text-transform: uppercase;
+  color: var(--accent-ink); margin-bottom: 10px; }
+h1 { font: 700 38px/1.15 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: -.02em; margin: 0 0 10px; text-wrap: balance; }
+.subtitle { font-style: italic; color: var(--ink-2); margin: 0 0 16px; font-size: 18px; }
+.meta { font: 13px/1.6 "IBM Plex Sans", system-ui, sans-serif; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.meta a { color: var(--accent-ink); text-decoration: none; } .meta a:hover { text-decoration: underline; }
+.tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 26px auto 34px; max-width: 880px; }
+@media (max-width: 720px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 440px) { .tiles { grid-template-columns: 1fr; } }
+.tile { background: var(--tile); border-radius: 10px; padding: 14px 16px; }
+.tile-label { font: 600 12.5px/1.3 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: .01em; color: var(--muted); }
+.tile-value { font: 600 26px/1.25 "IBM Plex Sans", system-ui, sans-serif; margin: 6px 0 4px; letter-spacing: -.01em; }
+.tile-value.text { font-size: 20px; line-height: 1.3; padding-top: 3px; }
+.tile-note { font: 12.5px/1.4 "IBM Plex Sans", system-ui, sans-serif; color: var(--ink-2); }
+main > * { max-width: 760px; margin-left: auto; margin-right: auto; }
+main h2 { font: 650 24px/1.25 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: -.01em; margin: 44px auto 10px;
+  padding-top: 18px; border-top: 1px solid var(--rule); text-wrap: balance; }
+main h3 { font: 600 18.5px/1.3 "IBM Plex Sans", system-ui, sans-serif; margin: 30px auto 6px; text-wrap: balance; }
+main p, main li { color: var(--ink); }
+main p { margin-top: 0; margin-bottom: 14px; }
+main strong { font-weight: 600; }
+main a { color: var(--accent-ink); }
+main code { font: 14px "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace; background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }
+main pre { background: var(--code-bg); padding: 14px 16px; border-radius: 8px; overflow-x: auto; }
+main pre code { background: none; padding: 0; font-size: 13.5px; }
+.table-wrap { max-width: 860px; margin: 8px auto 20px; overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font: 14.5px/1.45 "IBM Plex Sans", system-ui, sans-serif; }
+th, td { text-align: left; padding: 7px 12px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font-weight: 600; font-size: 13.5px; color: var(--ink-2); border-bottom: 1.5px solid var(--rule); }
+td { font-variant-numeric: tabular-nums; }
+figure { max-width: 1000px !important; margin: 22px auto 30px; }
+figure img { display: block; max-width: 100%; width: auto; height: auto; margin: 0 auto; border-radius: 6px; background: #ffffff; box-shadow: var(--shadow); }
+figure a { display: block; }
+figcaption { max-width: 760px; margin: 10px auto 0; font: 13.5px/1.55 "IBM Plex Sans", system-ui, sans-serif; color: var(--ink-2); }
+footer { max-width: 760px; margin: 60px auto 0; padding-top: 16px; border-top: 1px solid var(--rule);
+  font: 13px/1.6 "IBM Plex Sans", system-ui, sans-serif; color: var(--muted); }
+footer a { color: var(--accent-ink); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+@media (max-width: 640px) { body { font-size: 16px; } h1 { font-size: 30px; } .tile-value { font-size: 22px; } }
+</style>
+</head>
+<body>
+<div class="page">
+<header class="masthead">
+  <div class="eyebrow">Research Lab · Deep dive · Metascience</div>
+  <h1>Did US museums take Native American objects offline after the 2024 NAGPRA rules? In the national DPLA aggregator almost nothing was withdrawn around the rule, but the verdict is Inconclusive because the comparison class failed validation</h1>
+  <p class="subtitle">The revised regulations under the Native American Graves Protection and Repatriation Act (NAGPRA) took effect on 12 January 2024. Among other things they ask museums to obtain consent before allowing access to Native American cultural items. This study asks whether online catalogue records of US Native American objects were withdrawn, or lost their images, more often than records of Indigenous objects from Oceania and Latin America that the rule does not cover, held by the same institutions. It uses six monthly exports of the Digital Public Library of America (DPLA, about 49 million records each), the Minneapolis Institute of Art&#x27;s public collection repository and the Metropolitan Museum of Art&#x27;s open-access file. The plan was committed before any main-window record was read.</p>
+  <div class="meta">
+    <span>Report · 2026-12-08 · pre-review draft</span>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/ancestral-nagpra-2024-digital-withdrawal/plan.md">Preregistration</a>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/ancestral-nagpra-2024-digital-withdrawal/deviations.md">Deviations log</a>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/ancestral-nagpra-2024-digital-withdrawal/code">Code</a>
+    <a href="../../index.html">All research leads</a>
+  </div>
+</header>
+<section class="tiles" aria-label="Key results"></section>
+<main>
+<p><strong>Verdict: H1 Inconclusive (guard b).</strong></p>
+<ul>
+<li><strong>The hypothesis.</strong> Over the six months around the rule (October 2023 to April 2024, window T), object records of
+  US Native American, Alaska Native and Native Hawaiian peoples (class A) were withdrawn or lost their image at least
+  3 times as often as records of Indigenous objects from Oceania and Latin America (class B) at the same institutions,
+  with an excess of at least 2 percentage points net of the same contrast in two earlier placebo windows.</li>
+<li><strong>The result.</strong> The net excess (DDD) is <strong>−0.14 points</strong> (95% interval −0.82 to +0.05) across 21 institutions
+  (strata), and the risk ratio in window T is <strong>1.09</strong> (0.41 to 1.20). In window T, 22 of 12,374 A records and 11 of
+  3,403 B records were withdrawn; none of them lost only its image.</li>
+<li><strong>Why Inconclusive.</strong> The plan made H1 Inconclusive if the precision of either class fell below 0.80 in blind
+  validation. Class B's precision is <strong>0.631</strong> (101 of 160 sampled records): a regional word alone ("Oceania",
+  "Polynesia") or a Latin American place alone almost never marked an Indigenous object. This was settled before any
+  outcome was computed (D3).</li>
+<li><strong>What the numbers alone say.</strong> Both upper bounds lie far below the bars (2 points and a ratio of 3), so without the
+  guard the rule set in advance would have said Refuted. With B restricted to its reliable signals (E1, exploratory,
+  sample precision 0.815) the picture is the same: DDD −0.18 points (−1.14 to +0.03), risk ratio 1.04 (0.37 to 1.15).</li>
+</ul>
+<p><strong>Secondary findings (no verdicts).</strong></p>
+<ul>
+<li><strong>The Met (S3, level evidence over about 40 months).</strong> Between the June 2023 and October 2026 versions of its
+  open-access file, public-domain status was withdrawn from <strong>13.2%</strong> of A objects that had it (65 of 494), against
+  0.05% of B objects (3 of 5,665); in the placebo pair of 2019-2022 versions the shares were 0.24% and 0.05%. Gallery
+  numbers were cleared for 52% of A objects that had one (55 of 105), against 10% of B (7 of 71). Class precision was
+  not validated for the Met.</li>
+<li><strong>One year later (S6, April 2024 to April 2025).</strong> The net excess is 1.08 points (−0.06 to +4.36). It is carried by
+  one institution, the Children's Museum of Indianapolis, which withdrew 24 of 47 A object records and none of its
+  32 B records that year; without it the excess is 0.42 points (−0.10 to +0.73, exploratory, D4).</li>
+<li><strong>A removal that hit both classes.</strong> In window T, the University of Illinois Urbana-Champaign Library removed 20 of
+  its 22 A and 11 of its 12 B object records, while 92% of all its records (18,471 of 20,013) kept their ids. A design that compares A
+  with B reads this as no difference.</li>
+<li><strong>The Smithsonian (S4)</strong>, which NAGPRA's museum provisions do not bind: 2 of 35,530 A records and none of 13,358 B
+  records were withdrawn or lost their image in window T. <strong>MIA</strong> withdrew one A record in window T and none of its B records.</li>
+</ul>
+<figure><a href="results/figures/fig1_rd_by_window.png"><img src="results/figures/fig1_rd_by_window.png" alt="Risk difference by window"></a><figcaption>Figure 1. Mantel-Haenszel risk difference between US Native American (A) and Indigenous Oceanian or Latin American (B) object records in the share withdrawn or losing their image, for each six- or twelve-month window (DPLA strata with at least 10 of each class, plus MIA; Smithsonian units excluded). Bar: 95% stratum-cluster bootstrap interval for window T. Hollow point: the later window without the Children&#x27;s Museum of Indianapolis (exploratory, D4). Dotted line: the 2-point excess the plan set for H1. Source: results/tables/analysis.json, explore_checks.json.</figcaption></figure>
+<h2>In plain terms</h2>
+<p>In January 2024, new US rules under the law that governs the return of Native American remains and sacred objects
+began asking museums to get consent from tribes before showing such items or letting people study them. At least one museum
+removed the images of such objects from its online catalogue. We asked how widely the objects' records or
+photographs were taken off the internet.</p>
+<p>We compared records of Native American objects with records of Indigenous objects from the Pacific and Latin
+America, which the rule does not cover, held by the same institutions. If the rule drove online removals, the Native American records should have disappeared much more often than
+the others in the months around January 2024, and by more than in earlier months.</p>
+<p>In the national library aggregator (DPLA), almost nothing disappeared in either group: 2 or 3 in 1,000 records.
+The Native American records did not vanish noticeably more often than the others at the same institutions. But our automatic sorting of records into
+the comparison group was wrong too often (about a third of its records were not Indigenous objects at all), and we
+had promised in advance to call the result unsettled if that happened. So the main answer is "Inconclusive",
+although the numbers point towards no large effect.</p>
+<p>Two other observations stand out, although neither was part of the main test. At the Metropolitan Museum of Art, about 1 in 8 Native American objects that had been
+free to reuse lost that status between 2023 and 2026, against almost none of the others. A year after the rule,
+one children's museum removed half of its Native American object records from the aggregator. Removing records can be a respectful response
+that tribes asked for; this study counts what happened and does not judge it.</p>
+<h2>Data and definitions</h2>
+<ul>
+<li><strong>DPLA.</strong> Monthly bulk exports from the open bucket <code>s3://dpla-provider-export/</code> for 2022-04, 2022-10, 2023-04,
+  2023-10, 2024-04 and 2025-04: 44,601,080 to 52,955,265 records each, 290,937,036 in all. Only the needed column
+  chunks were downloaded (D1). A stratum is a contributing institution (DPLA <code>dataProvider</code> within its hub).</li>
+<li><strong>MIA.</strong> The Minneapolis Institute of Art's public collection repository (<code>github.com/artsmia/collection</code>): the
+  state of every object file at the last commit on or before each month start, 2022-01 to 2025-12. MIA is one
+  stratum, and its DPLA copy is left out.</li>
+<li><strong>The Met.</strong> Four versions of <code>MetObjects.csv</code> from <code>github.com/metmuseum/openaccess</code> (each checked against its Git
+  LFS hash): test pair 2023-06-17 to 2026-10-14, placebo pair 2019-05-13 to 2022-09-07 (D1). The file had no
+  versions between June 2023 and October 2026, so the Met gives level evidence only (S3).</li>
+<li><strong>Classes.</strong> A frozen lexicon (<code>code/lexicon.py</code>, sha256 1ce154a1…) reads subject headings, culture fields, people
+  names, places and departments: <strong>A</strong> US Native American, Alaska Native and Native Hawaiian; <strong>C</strong> First Nations,
+  Métis and Inuit placed only in Canada (left out of H1, added to A in S9); <strong>B</strong> Indigenous peoples of Oceania
+  (not Hawaiʻi) and of Mexico, Central and South America and the Caribbean; <strong>O</strong> everything else.</li>
+<li><strong>Scope.</strong> Object records only: in DPLA, records typed "physical object" or whose first title names an object
+  (basket, bowl, mask and so on) and is not a photograph of people or places, a specimen or a text (D1); at MIA and
+  the Met, departments other than photographs and prints.</li>
+<li><strong>Outcome Y.</strong> Withdrawn (the record id is gone at the end of the window) or image lost (DPLA thumbnail gone; at
+  MIA, image no longer "valid" or newly restricted). A stratum or hub that lost more than half of all its records in a
+  window is left out (a re-ingest, not a withdrawal).</li>
+<li><strong>Windows.</strong> T: 2023-10 to 2024-04 (the rule was published 13 December 2023 and took effect 12 January 2024);
+  placebos P1: 2022-10 to 2023-04 and P2: 2023-04 to 2023-10; S6: 2024-04 to 2025-04 against 2022-04 to 2023-04.</li>
+<li><strong>Statistics.</strong> Mantel-Haenszel risk difference (A minus B) and risk ratio within strata, in each window; DDD = RD
+  in T minus the mean of the two placebo RDs. 95% intervals resample strata (2,000 draws, seed 20261208). Strata
+  need at least 10 A and 10 B object records at the start of the window. Smithsonian units form their own arm (S4).</li>
+</ul>
+<h2>Key results</h2>
+<p><strong>Table 1. H1: records withdrawn or losing their image, by window (eligible strata, Smithsonian units excluded).</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>window</th>
+<th>strata</th>
+<th>A: events / records</th>
+<th>B: events / records</th>
+<th>risk difference, A − B (points)</th>
+<th>risk ratio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P1: 2022-10 to 2023-04</td>
+<td>18</td>
+<td>1 / 7,536</td>
+<td>0 / 3,171</td>
+<td>+0.01</td>
+<td>0.63</td>
+</tr>
+<tr>
+<td>P2: 2023-04 to 2023-10</td>
+<td>23</td>
+<td>27 / 12,359</td>
+<td>0 / 3,427</td>
+<td>+0.34</td>
+<td>1.34</td>
+</tr>
+<tr>
+<td>T: 2023-10 to 2024-04</td>
+<td>21</td>
+<td>22 / 12,374</td>
+<td>11 / 3,403</td>
+<td>+0.03</td>
+<td><strong>1.09</strong> (0.41 to 1.20)</td>
+</tr>
+<tr>
+<td><strong>DDD</strong> (T minus the placebo mean)</td>
+<td></td>
+<td></td>
+<td></td>
+<td><strong>−0.14</strong> (−0.82 to +0.05)</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>Risk ratios add 0.5 to empty cells where a window has no B event (plan section 1). In window T, 31 of the 33 events
+are one stratum (the University of Illinois library, 20 A and 11 B); in P2, 15 of the 27 A events are History
+Colorado.</p>
+<p><strong>Table 2. Secondary analyses (no verdicts).</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>analysis</th>
+<th>DDD, points (95% interval)</th>
+<th>risk ratio in the test window</th>
+<th>strata in the test window</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S1, withdrawn only</td>
+<td>−0.14 (−0.82 to +0.05)</td>
+<td>1.09 (0.41 to 1.20)</td>
+<td>21</td>
+</tr>
+<tr>
+<td>S1, image lost only</td>
+<td>no event in any window</td>
+<td></td>
+<td>21</td>
+</tr>
+<tr>
+<td>S2, all record types (photographs and documents included)</td>
+<td>−0.04 (−0.28 to +0.20)</td>
+<td>0.76 (0.25 to 1.34)</td>
+<td>225</td>
+</tr>
+<tr>
+<td>S14, "physical object" type only (D1)</td>
+<td>−0.26 (−6.64 to +0.23)</td>
+<td>0.92 (0.23 to 1.76)</td>
+<td>4</td>
+</tr>
+<tr>
+<td>S4, Smithsonian units (not bound by NAGPRA's museum provisions)</td>
+<td>−0.02 (−0.41 to 0.00)</td>
+<td>0.74 (0.35 to 1.20)</td>
+<td>5</td>
+</tr>
+<tr>
+<td>S6, later window (2024-04 to 2025-04)</td>
+<td>+1.08 (−0.06 to +4.36)</td>
+<td>12.46 (0.56 to 44.48)</td>
+<td>20</td>
+</tr>
+<tr>
+<td>S6 without the Children's Museum of Indianapolis (D4, exploratory)</td>
+<td>+0.42 (−0.10 to +0.73)</td>
+<td>5.55 (0.47 to 12.08)</td>
+<td>19</td>
+</tr>
+<tr>
+<td>S8, leaving out the largest stratum (History Colorado)</td>
+<td>−0.14</td>
+<td></td>
+<td>20</td>
+</tr>
+<tr>
+<td>S9, Canada-only records counted as A</td>
+<td>−0.14 (−0.81 to +0.05)</td>
+<td>1.09 (0.40 to 1.20)</td>
+<td>21</td>
+</tr>
+<tr>
+<td>S10, whole-collection rule at 20% instead of 50%</td>
+<td>−0.14 (−0.82 to +0.05)</td>
+<td>1.09 (0.41 to 1.20)</td>
+<td>21</td>
+</tr>
+<tr>
+<td>S11, a withdrawn record that reappears under a new id counts as kept</td>
+<td>−0.14 (−0.82 to +0.05)</td>
+<td>1.09 (0.41 to 1.20)</td>
+<td>21</td>
+</tr>
+<tr>
+<td>S12, MIA alone</td>
+<td>+0.06 (0 to +0.17)</td>
+<td>(1 A event, 0 B)</td>
+<td>1</td>
+</tr>
+<tr>
+<td>S13, record-level bootstrap</td>
+<td>interval −0.24 to −0.02</td>
+<td>0.86 to 1.42</td>
+<td>21</td>
+</tr>
+<tr>
+<td>E1, B without its two weak signals (D3, exploratory)</td>
+<td>−0.18 (−1.14 to +0.03)</td>
+<td>1.04 (0.37 to 1.15)</td>
+<td>19</td>
+</tr>
+</tbody>
+</table></div>
+<p>S8: no stratum had an excess of 2 points or more in window T. S11 matches within the same stratum, so it cannot
+catch a record that moved to a renamed provider. Of the 31 University of Illinois withdrawals in window T, none
+reappears in its hub under a new id with the same title and identifier, and 1 with the same title alone (hand trace
+T6, added after the results).</p>
+<p><strong>Table 3. The Met (S3, level evidence; Photographs and Drawings and Prints left out).</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>measure</th>
+<th>A, test (Jun 2023 - Oct 2026)</th>
+<th>B, test</th>
+<th>A, placebo (May 2019 - Sep 2022)</th>
+<th>B, placebo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>record removed from the file</td>
+<td>40 of 1,123 (3.6%)</td>
+<td>8 of 7,917 (0.1%)</td>
+<td>209 of 1,240 (16.9%)</td>
+<td>319 of 8,201 (3.9%)</td>
+</tr>
+<tr>
+<td>public-domain status withdrawn</td>
+<td><strong>65 of 494 (13.2%)</strong></td>
+<td>3 of 5,665 (0.05%)</td>
+<td>1 of 423 (0.24%)</td>
+<td>3 of 5,570 (0.05%)</td>
+</tr>
+<tr>
+<td>gallery number cleared (S5, positive control)</td>
+<td>55 of 105 (52%)</td>
+<td>7 of 71 (10%)</td>
+<td>no gallery numbers in these files</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>Net of the placebo, the A-minus-B difference is +12.9 points for public-domain withdrawal and −9.5 points for
+record removal (the placebo pair removed more records of both classes).</p>
+<figure><a href="results/figures/fig3_met.png"><img src="results/figures/fig3_met.png" alt="The Met"></a><figcaption>Figure 3. The Metropolitan Museum of Art&#x27;s open-access file (S3, level evidence): share of A and B objects removed from the file, losing public-domain status (of those public domain at the start), or losing their gallery number (of those with one; the placebo-period file has no gallery numbers), between the June 2023 and October 2026 versions, and over the placebo pair of 2019-2022 versions. Photographs and Drawings and Prints are left out. Class precision was not validated for the Met. Source: results/tables/met_s3.json.</figcaption></figure>
+<p><strong>MIA month by month (S7).</strong> Outside two events, MIA withdrew or changed the image status of 0 to 4 A objects a
+month and no B objects. In March 2025, 18 A objects and 1 B object lost their image; in April 2025, 191 A
+(10%) and 168 B (13%) did, a change across the whole collection. The positive control (S5) shows no A-specific
+change in what MIA had on view in window T (A 9 of 83 taken off view, B 4 of 52); the larger A share is in the
+placebo window P2 (26 of 81 against 5 of 38).</p>
+<figure><a href="results/figures/fig2_mia_monthly.png"><img src="results/figures/fig2_mia_monthly.png" alt="MIA monthly"></a><figcaption>Figure 2. Minneapolis Institute of Art (S7): objects in scope withdrawn from the public collection data or losing their image (image no longer valid, or newly restricted) each month, per 1,000 objects of each class, from month-start states of the museum&#x27;s public git repository, 2022-01 to 2025-12. Source: results/tables/explore_checks.json (E3).</figcaption></figure>
+<p><strong>Table 4. Validation (G7): 500 records from window T's start, 374 from DPLA and 126 from MIA.</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>predicted class</th>
+<th>sampled</th>
+<th>final label A</th>
+<th>B</th>
+<th>C</th>
+<th>O</th>
+<th>precision</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>160</td>
+<td>150</td>
+<td>0</td>
+<td>1</td>
+<td>9</td>
+<td>0.938</td>
+</tr>
+<tr>
+<td>B</td>
+<td>160</td>
+<td>2</td>
+<td>101</td>
+<td>1</td>
+<td>56</td>
+<td><strong>0.631</strong></td>
+</tr>
+<tr>
+<td>C</td>
+<td>80</td>
+<td>6</td>
+<td>0</td>
+<td>73</td>
+<td>1</td>
+<td>0.912</td>
+</tr>
+<tr>
+<td>O</td>
+<td>100</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>99</td>
+<td>0.990</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two blind Claude Sonnet 5.5 labellers saw the class list in opposite orders (kappa 0.978; they disagreed on 8 class
+and 2 scope judgements) and a Claude Opus 5.5 adjudicator settled the 10 items. Among predicted-B records, the
+regional signal alone was right on 0 of 25 DPLA records and a Latin American place alone on 0 of 11; named peoples
+were right on 45 of 66 in DPLA and 34 of 36 at MIA. Scope: 90% of sampled DPLA records predicted A (123 of 136) and 56% of those predicted
+B (57 of 101) were judged to describe an object (scope kappa 0.988).</p>
+<h2>What this does and does not show</h2>
+<ul>
+<li><strong>It does not show that no institution withdrew records.</strong> The Met withdrew open-access status from about 1 in 8 A
+  objects that had it, and one children's museum removed 24 of its 47 A object records from DPLA a year after the rule. What the DPLA
+  data show is that, across the 20 DPLA institutions with enough records of both classes, A-specific withdrawals in
+  the six months around the rule were rare.</li>
+<li><strong>The main estimate is precise in one direction only.</strong> Its upper bound (+0.05 points) rules out the 2-point
+  excess the plan named, but the verdict stays Inconclusive because the comparison class was too noisy (guard b). A noisy B class mostly adds non-Indigenous records; unless those
+  were themselves withdrawn often, they would not hide a large A excess, and E1, with a cleaner B, agrees. This is an argument, not a test.</li>
+<li><strong>A comparison of A with B misses removals that cover both.</strong> The University of Illinois library removed almost all
+  its Indigenous objects of both classes in window T; a policy of withdrawing whole ethnographic collections would
+  read as zero here.</li>
+<li><strong>The aggregator is not the museum.</strong> DPLA copies records from contributing institutions on its own schedule. A
+  museum can hide images on its own website without the change reaching DPLA, or DPLA can lag. The DPLA thumbnail
+  measure found no image losses at all in the H1 windows.</li>
+<li><strong>Most A and B object records in DPLA are outside the main comparison.</strong> Strata need 10 records of each
+  class, and the Smithsonian units form a separate arm (S4) that also shows nothing. Its eligible strata hold 35,530
+  A and 13,358 B object records at window T's start, against 12,374 and 3,403 in the main comparison.</li>
+<li><strong>The Met results are levels, not timing.</strong> The file had no versions between June 2023 and October 2026, so the
+  change cannot be dated within those 40 months, and its classes were not validated.</li>
+<li><strong>Cause is not shown.</strong> The windows bracket the rule, but nothing here ties a given withdrawal to it.</li>
+<li><strong>Withdrawal is not judged.</strong> Removing images or records can follow a tribe's request and can be the respectful
+  course. The study counts changes; it does not rank institutions.</li>
+</ul>
+<h2>Deviations (full list in <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/ancestral-nagpra-2024-digital-withdrawal/deviations.md">deviations.md</a>)</h2>
+<ul>
+<li><strong>D1 (before any main-window record was read):</strong> object-record scope instead of "physical object" only, because
+  the pilot found too few eligible strata; "physical object" only became S14. Lexicon tuning on the pilot, frozen.
+  Column-chunk downloads.</li>
+<li><strong>D2 (before any outcome):</strong> a sampler bug fixed before it produced output; labellers also judged scope.</li>
+<li><strong>D3 (after validation, before any outcome):</strong> guard (b) holds, B precision 0.631. Exploratory E1 fixed.</li>
+<li><strong>D4 (after the results, exploratory):</strong> S6 by stratum; MIA monthly series; cumulative losses with the
+  whole-collection rule (the first version without it was wrong and is not reported).</li>
+<li><strong>D5 (after the results, documentation):</strong> pilot sample sizes; S7 used month-start states; a hand-trace correction.</li>
+</ul>
+<h2>Gates</h2>
+<ul>
+<li><strong>G1, preregistration.</strong> <code>plan.md</code> committed at 948a4e70 before any main-window record was read; code and the frozen
+  lexicon at 8f199c95 (04:45 on 2026-12-08) before the main extraction started (04:46). The validation sample was
+  drawn and labelled, and D3 committed (aa81be4a), before <code>analyse.py</code> computed any outcome. The classifier saw only
+  each record's starting text, never its later state.</li>
+<li><strong>G2, coverage.</strong> <code>results/tables/coverage.json</code>: 27 of 27 part files complete; 290,937,036 records extracted with
+  none dropped; 48 of 48 MIA month states; strata in T 21 of 423 eligible (364 with fewer than 10 of a class, 14
+  re-ingested strata and 5 re-ingested hubs, 17 Smithsonian, 2 counted elsewhere); 500 of 500 validation items.</li>
+<li><strong>G3, plausibility.</strong> <code>results/plausibility.md</code>: expected values, six hand traces by independent code (all agree
+  after one trace was corrected, D5), and invariants.</li>
+<li><strong>G4, error audit.</strong> G7 is the audit of the classifier. The synthetic check (<code>results/tables/synthetic_check.json</code>,
+  23 strata at window T's sizes) puts the 95% interval's coverage at 0.89 to 0.93, slightly below nominal, with no
+  material bias.</li>
+<li><strong>G5, overclaim check.</strong> <code>review/overclaim_check.md</code>.</li>
+<li><strong>G6, attributions.</strong> <code>results/attribution_ledger.csv</code>: 6 claims; sources kept in the git-ignored
+  <code>data/attribution_quotes/</code>.</li>
+<li><strong>G7, blind labelling.</strong> Table 4.</li>
+<li><strong>Independent review.</strong> Not yet reviewed. The review will be by Claude Opus 5.5 (<code>claude-opus-5-5</code>).</li>
+</ul>
+<h2>How to reproduce</h2>
+<pre><code>cd research-lab/runs/ancestral-nagpra-2024-digital-withdrawal
+uv venv venv &amp;&amp; uv pip install -p venv -r code/requirements.txt
+venv/bin/python -I code/fetch_dpla.py data/dpla 2023/10 2024/04 2023/04 2022/10 2022/04 --set full --workers 160
+bash code/run_pipeline.sh &lt;PID of that fetch&gt;   # extracts each month, then fetches and extracts 2025-04 (t1 set)
+git clone --mirror https://github.com/artsmia/collection.git data/mia/collection.git
+venv/bin/python -I code/mia_walk.py data/mia/collection.git data/slim/mia --monthly 2022-01 2025-12
+GIT_LFS_SKIP_SMUDGE=1 git clone --bare --filter=blob:none https://github.com/metmuseum/openaccess.git data/met/openaccess.git
+venv/bin/python -I code/met.py fetch data/met/openaccess.git data/met   # the four versions in met_s3.json
+venv/bin/python -I code/validation.py sample    # then two labellers and an adjudicator (code/labeller_brief.md)
+venv/bin/python -I code/validation.py score
+venv/bin/python -I code/analyse.py &amp;&amp; venv/bin/python -I code/met.py analyse data/met
+venv/bin/python -I code/synthetic_check.py data/synthetic_sizes_T_t0.json --reps 300 --boot 500   # window T's t0 stratum sizes (D2)
+venv/bin/python -I code/explore.py &amp;&amp; venv/bin/python -I code/hand_traces.py &amp;&amp; venv/bin/python -I code/coverage_build.py
+</code></pre>
+<p>The DPLA exports are monthly snapshots that the bucket may not keep for ever; the ETag and size of every part file
+are in each <code>data/dpla/*/manifest.json</code> (git-ignored). The committed tables hold counts by class and stratum only:
+no list of objects, object identifiers or titles is committed (plan section 8).</p>
+<h2>References</h2>
+<ul>
+<li>[A1] Department of the Interior. 43 CFR 10.1, Purpose and applicability (duty of care, 10.1(d)), as of 2024-06-01.
+  https://www.ecfr.gov/current/title-43/subtitle-A/part-10/subpart-A/section-10.1</li>
+<li>[A2] Native American Graves Protection and Repatriation Act Systematic Processes for Disposition or Repatriation of
+  Native American Human Remains, Funerary Objects, Sacred Objects, and Objects of Cultural Patrimony. Federal
+  Register 88 FR 86452, 13 December 2023 (effective 12 January 2024). https://www.federalregister.gov/d/2023-27040</li>
+<li>[A3] 25 U.S.C. 3001(8), definition of "museum". https://www.law.cornell.edu/uscode/text/25/3001</li>
+<li>[A4] Mount Holyoke College Art Museum. Native American Graves Protection and Repatriation (NAGPRA).
+  https://artmuseum.mtholyoke.edu/collections/collecting-policies/native-american-graves-protection-and-repatriation-nagpra/</li>
+<li>[A5] Sanger MC. 2024. Following community guidelines in publishing Native American archaeological collections
+  online. Museum Management and Curatorship 40(3):345-364. https://doi.org/10.1080/09647775.2024.2375980</li>
+<li>[A6] Domeischel J, Lofaro E, Hebert K. 2025. Considering NAGPRA When Crafting a Digitization Policy or Protocol.
+  Advances in Archaeological Practice 13(3):441-450. https://doi.org/10.1017/aap.2025.10108</li>
+</ul>
+</main>
+<footer>Produced by an AI-agent research workflow (scouting, preregistration, pipeline, calibration, independent review) on one
+A100 machine. Data: the open public sources named in the preregistration. Every departure from the preregistration is recorded in the
+<a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/ancestral-nagpra-2024-digital-withdrawal/deviations.md">deviations log</a>.</footer>
+</div>
+</body>
+</html>

@@ -47,7 +47,7 @@ download timings. No outcome has been computed for any class.
 1. **Validation sampler bug fixed before it produced output.** `validation.py sample` read whole `sourceResource`
    structs, whose unfetched leaves are holes in the sparse files, and failed with a Thrift error. It now reads only
    the leaf columns `fetch_dpla.py` downloaded, and reads ids first to skip row groups with no sampled record. The
-   sample itself (rule, quotas, seed) is unchanged: 500 items (160 A, 160 B, 80 C, 100 O predicted; 120 from MIA).
+   sample itself (rule, quotas, seed) is unchanged: 500 items (160 A, 160 B, 80 C, 100 O predicted; 126 from MIA; this count read "120" until it was checked against `validation.json` on 2026-12-08).
 2. **Scope judgement in G7 (implements D1 item 2).** The labeller brief adds a separate Y/N judgement of whether a
    record describes an object; labeller files gain a third column; disagreements on scope are adjudicated like
    class disagreements; `validation.json` reports scope kappa and the object share by source and predicted class.
@@ -74,7 +74,7 @@ download timings. No outcome has been computed for any class.
    (D1). Pipeline mechanics were checked instead by the extraction row-count assertions and the join assertion in
    `analyse.py`, and are checked again by the G3 hand traces.
 
-## D4 (2026-12-08 08:16 NZDT; AFTER the confirmatory results; exploratory, no verdict changes)
+## D4 (2026-12-08 08:13 NZDT; AFTER the confirmatory results; exploratory, no verdict changes)
 
 `code/explore.py` (written after `analyse.py` and `met.py` ran) -> `results/tables/explore_checks.json`:
 - **E2, S6 by stratum.** One of the 20 eligible strata carries the later-window excess: the Children's Museum of
@@ -87,3 +87,21 @@ download timings. No outcome has been computed for any class.
   whole-collection rule, gave 47% of A against 20% of B, all of it four strata that re-ingested (99.5 to 100% of all
   their records changed id). With the plan's rule applied over the longer interval: A 0.11%, B 0.06%. Only the
   version with the rule is reported.
+
+## D5 (2026-12-08 08:21 NZDT; after the results; documentation of earlier differences from the plan, no number or verdict changes)
+
+1. **Pilot reading samples.** Plan section 2.3 says the pilot draws 100 records per predicted class to read. The
+   pilot drew 80 per class in its first passes and 40 per class in the last (`code/pilot.py`), from the pilot third
+   of the 2022-01 export; no analysis uses them.
+2. **S7 resolution.** Plan section 7 says MIA is walked over "every daily commit" for S7; S7 itself (section 3) is a
+   monthly rate. The walk used the last commit on or before each month start (D1 item 6), which gives the monthly
+   rates S7 describes; daily states were not read.
+3. **G3 hand trace correction.** A first version of hand trace T1 looked up t1 states only inside the same stratum
+   and disagreed with `strata.tsv` (22 and 12 events against 20 and 11). The difference is three records whose
+   dataProvider was renamed between the exports and which kept their thumbnails; `analyse.py` joins by record id
+   across all strata, as the plan specifies, so the stored counts stand. The trace now joins the same way and agrees.
+4. **G3 trace T6 (added after the results; this item 08:29 NZDT).** `code/hand_traces.py` gained T6, which counts how many of the University
+   of Illinois library's records kept their ids between 2023-10 and 2024-04 (18,471 of 20,013) and whether any of its
+   31 withdrawn A or B object records reappears in the hub under a new id (1 on title alone, 0 on title and
+   identifier). It backs statements in `results/plausibility.md` and the report that were first made from an
+   unrecorded check; no statistic changes.

@@ -1,0 +1,110 @@
+{
+ "T1_uiuc_recount": {
+  "recount": {
+   "nA": 22,
+   "yA": 20,
+   "nB": 12,
+   "yB": 11
+  },
+  "stored": {
+   "nA": 22,
+   "yA": 20,
+   "nB": 12,
+   "yB": 11
+  },
+  "match": true,
+  "t0_records_present_at_t1_under_another_dataProvider": 18471
+ },
+ "T2_raw_presence": [
+  {
+   "id_sha12": "27ef1814bd5a",
+   "in_raw_2023_10": true,
+   "in_raw_2024_04": false
+  },
+  {
+   "id_sha12": "f57b91fac6bd",
+   "in_raw_2023_10": true,
+   "in_raw_2024_04": false
+  },
+  {
+   "id_sha12": "d0bf2b0748d9",
+   "in_raw_2023_10": true,
+   "in_raw_2024_04": false
+  }
+ ],
+ "T3_mh_by_hand": {
+  "RD_by_hand": {
+   "T": 0.00034878608638192827,
+   "P1": 0.00014487022691967135,
+   "P2": 0.0033978261846576013
+  },
+  "DDD_by_hand": -0.001422562119406708,
+  "RD_stored": {
+   "T": 0.00034878608638192827,
+   "P1": 0.00014487022691967135,
+   "P2": 0.003397826184657601
+  },
+  "DDD_stored": -0.0014225621194067079,
+  "match": true
+ },
+ "T4_mia_event": {
+  "events": [
+   {
+    "oid_sha12": "5f83911a31e8",
+    "cls": "A",
+    "kind": "W",
+    "raw_fields": {
+     "2023-10-01": {
+      "file_present": true,
+      "bytes": 2427,
+      "parses_as_json": true,
+      "image": "valid",
+      "rights_type": "Public Domain",
+      "restricted": 0,
+      "image_copyright_present": false
+     },
+     "2024-04-01": {
+      "file_present": true,
+      "bytes": 0,
+      "parses_as_json": false
+     }
+    }
+   }
+  ],
+  "n_events": 1
+ },
+ "T5_met": {
+  "A_pd_flips_independent_read": 65,
+  "stored": 65,
+  "sample": [
+   {
+    "oid_sha12": "d72398d740a3",
+    "pd_t0": "True",
+    "pd_t1": "False",
+    "gallery_t0_present": false,
+    "gallery_t1_present": false
+   },
+   {
+    "oid_sha12": "6164e224b11c",
+    "pd_t0": "True",
+    "pd_t1": "False",
+    "gallery_t0_present": false,
+    "gallery_t1_present": false
+   },
+   {
+    "oid_sha12": "ac0cc97dc4a9",
+    "pd_t0": "True",
+    "pd_t1": "False",
+    "gallery_t0_present": false,
+    "gallery_t1_present": false
+   }
+  ]
+ },
+ "T6_uiuc_continuity": {
+  "t0_records_all_types": 20013,
+  "t0_records_with_id_present_at_t1": 18471,
+  "withdrawn_A_B_object_records": 31,
+  "of_which_new_id_in_hub_same_title": 1,
+  "of_which_same_title_and_identifier": 0
+ }
+}

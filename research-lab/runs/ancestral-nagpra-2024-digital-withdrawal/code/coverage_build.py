@@ -18,13 +18,15 @@ MONTHS = ["2022-04", "2022-10", "2023-04", "2023-10", "2024-04", "2025-04"]
 cov = Coverage("dpla_part_files", OUT)
 for m in MONTHS:
     man = os.path.join(RUN, "data", "dpla", m, "manifest.json")
-    for i in range(3):
-        u = f"{m}/part-{i:05d}"
+    if not os.path.exists(man):
+        cov.attempt(m)
+        cov.drop(m, "no manifest")
+        continue
+    mj = json.load(open(man))
+    for p in mj["parts"]:  # 3 parts a month in 2022-2024, 12 in 2025-04
+        u = f"{m}/{p['local']}"
         cov.attempt(u)
-        if os.path.exists(man) and json.load(open(man)).get("complete") and len(json.load(open(man))["parts"]) == 3:
-            cov.ok(u)
-        else:
-            cov.drop(u, "fetch incomplete")
+        cov.ok(u) if mj.get("complete") else cov.drop(u, "fetch incomplete")
 cov.save()
 
 cov = Coverage("dpla_records_extracted", OUT)

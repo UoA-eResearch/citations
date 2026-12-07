@@ -1,0 +1,83 @@
+{
+ "dpla_part_files": {
+  "attempted": 27,
+  "ok": 27,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ },
+ "dpla_records_extracted": {
+  "attempted": 290937036,
+  "ok": 290937036,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ },
+ "mia_boundaries": {
+  "attempted": 48,
+  "ok": 48,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ },
+ "strata_T": {
+  "attempted": 423,
+  "ok": 21,
+  "fallback": 0,
+  "dropped": 402,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "fewer than 10 A or 10 B records": 364,
+   "hub vanished": 5,
+   "stratum vanished": 14,
+   "counted elsewhere": 2,
+   "smithsonian": 17
+  }
+ },
+ "strata_P1": {
+  "attempted": 403,
+  "ok": 18,
+  "fallback": 0,
+  "dropped": 385,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "fewer than 10 A or 10 B records": 333,
+   "stratum vanished": 10,
+   "counted elsewhere": 2,
+   "hub vanished": 23,
+   "smithsonian": 17
+  }
+ },
+ "strata_P2": {
+  "attempted": 417,
+  "ok": 23,
+  "fallback": 0,
+  "dropped": 394,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "fewer than 10 A or 10 B records": 357,
+   "hub vanished": 14,
+   "counted elsewhere": 2,
+   "stratum vanished": 4,
+   "smithsonian": 17
+  }
+ },
+ "validation_items": {
+  "attempted": 500,
+  "ok": 500,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ }
+}
