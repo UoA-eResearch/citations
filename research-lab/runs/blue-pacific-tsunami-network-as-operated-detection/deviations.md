@@ -99,3 +99,38 @@ A station whose block starts mid-wave, or whose record is never quiet, gets no p
 - The blind visual picks (G7) have not been made. They are made from the same plots, which do not depend on the
   pick rule, and remain the independent check on both rule versions.
 - The report gives the validation under both v1 and v2.
+
+## D5. Provenance pilot decision (2026-12-07 13:17 NZDT; before the main run)
+
+The plan's NOAA check needs a recovered high-rate record to compare against. NCEI's archive holds such records only for
+deployments from 2002 to 2010, none after. So the pilot tests how the NDBC archive is assembled, on 2009.
+
+**Deployments compared.**
+- NOAA: the three deployments with the longest overlap with their NDBC 2009 file: 21413, 32412 and 52401.
+- GeoNet: the two with the longest `15m` span, NZB sensor 42 and NZC sensor 41, over six months each.
+
+**Results** (`results/tables/provenance.json`):
+
+| Deployment | Slots in window | Recovered | Archived | Recovered, not archived | Median abs. difference |
+|---|---|---|---|---|---|
+| 21413 | 35,040 | 34,570 | 34,848 | 188 | 29 mm |
+| 32412 | 27,264 | 27,050 | 27,148 | 89 | 1.1 mm |
+| 52401 | 21,120 | 20,570 | 20,979 | 73 | 10 mm |
+| NZB/42 (6 months) | 17,664 | 17,664 | 14,668 | 2,996 | |
+| NZC/41 (6 months) | 17,664 | 17,664 | 17,142 | 522 | |
+
+How the NOAA rows were computed:
+- NCEI's values are on another scale. They are multiplied by the median NDBC/NCEI ratio before differencing, and only
+  1.8 to 43% of slots agree to 1 mm.
+- Gaps that NCEI filled by copying the previous value (runs of 40 or more identical samples) are not counted as
+  recovered.
+
+**Decision.**
+- **NOAA:** every deployment has slots present in the recovered record but missing from the archive. Those are
+  transmission gaps, and the archived values are not copies of the recovered record. So the plan's fallback (NOAA
+  availability as an upper bound) is **not** triggered. The archive was as complete as 99.5% of 2009 slots for
+  21413, so its gaps are short.
+- **GeoNet:** `15m` has transmission gaps (17% and 3% of slots) where `raw` is complete. `15m` is real-time,
+  as assumed.
+- **Limit (stated in the report):** the NOAA check is on 2009. The archive process in 2016-2025 is assumed
+  unchanged.

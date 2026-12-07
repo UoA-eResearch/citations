@@ -1,0 +1,285 @@
+{
+ "noaa": {
+  "21413": {
+   "window": [
+    "2009-01-01T00:00:00+00:00",
+    "2010-01-01T00:00:00+00:00"
+   ],
+   "slots_in_window": 35040,
+   "slots_recovered": 34570,
+   "slots_archived": 34848,
+   "recovered_not_archived": 188,
+   "archived_not_recovered": 466,
+   "both": 34382,
+   "median_abs_diff_m": 0.0292,
+   "p99_abs_diff_m": 0.0758,
+   "share_identical_to_1mm": 0.0177,
+   "scale_applied": 0.669972,
+   "ncei_file": "21413_20080423to20100615-ed.dat.zip",
+   "ncei_member": "21413_from_20080423_02_27_00_15sec.txt",
+   "recovered_samples_kept": 4418833,
+   "unparsed_lines": 0,
+   "dropped_zero": 14661,
+   "dropped_copied_runs": 76246
+  },
+  "32412": {
+   "window": [
+    "2009-01-01T00:00:00+00:00",
+    "2009-10-12T00:00:00+00:00"
+   ],
+   "slots_in_window": 27264,
+   "slots_recovered": 27050,
+   "slots_archived": 27148,
+   "recovered_not_archived": 89,
+   "archived_not_recovered": 187,
+   "both": 26961,
+   "median_abs_diff_m": 0.0011,
+   "p99_abs_diff_m": 0.0051,
+   "share_identical_to_1mm": 0.4298,
+   "scale_applied": 0.67,
+   "ncei_file": "32412_20071101to20091012-ed.dat.zip",
+   "ncei_member": "32412_20071101to20091012.processed.psi/32412_from_20071101_17_36_00_15sec.txt",
+   "recovered_samples_kept": 4078250,
+   "unparsed_lines": 0,
+   "dropped_zero": 0,
+   "dropped_copied_runs": 0
+  },
+  "52401": {
+   "window": [
+    "2009-01-01T00:00:00+00:00",
+    "2009-08-09T00:00:00+00:00"
+   ],
+   "slots_in_window": 21120,
+   "slots_recovered": 20570,
+   "slots_archived": 20979,
+   "recovered_not_archived": 73,
+   "archived_not_recovered": 482,
+   "both": 20497,
+   "median_abs_diff_m": 0.0101,
+   "p99_abs_diff_m": 0.0362,
+   "share_identical_to_1mm": 0.0428,
+   "scale_applied": 0.670056,
+   "ncei_file": "52401_20070714to20090809-ed.dat.zip",
+   "ncei_member": "52401/52401_from_20070714_23_50_00_15sec.Ortho.txt",
+   "recovered_samples_kept": 4258813,
+   "unparsed_lines": 0,
+   "dropped_zero": 6257,
+   "dropped_copied_runs": 77919
+  }
+ },
+ "geonet": {
+  "NZB/42/2024-01": {
+   "window": [
+    "2024-01-01T00:00:00+00:00",
+    "2024-02-01T00:00:00+00:00"
+   ],
+   "slots_in_window": 2976,
+   "slots_recovered": 2976,
+   "slots_archived": 2976,
+   "recovered_not_archived": 0,
+   "archived_not_recovered": 0,
+   "both": 2976,
+   "median_abs_diff_m": 0.0695,
+   "p99_abs_diff_m": 0.2528,
+   "share_identical_to_1mm": 0.0077,
+   "scale_applied": 1.0
+  },
+  "NZB/42/2024-05": {
+   "window": [
+    "2024-05-01T00:00:00+00:00",
+    "2024-06-01T00:00:00+00:00"
+   ],
+   "slots_in_window": 2976,
+   "slots_recovered": 2976,
+   "slots_archived": 2976,
+   "recovered_not_archived": 0,
+   "archived_not_recovered": 0,
+   "both": 2976,
+   "median_abs_diff_m": 0.0728,
+   "p99_abs_diff_m": 0.2222,
+   "share_identical_to_1mm": 0.0104,
+   "scale_applied": 1.0
+  },
+  "NZB/42/2024-09": {
+   "window": [
+    "2024-09-01T00:00:00+00:00",
+    "2024-10-01T00:00:00+00:00"
+   ],
+   "slots_in_window": 2880,
+   "slots_recovered": 2880,
+   "slots_archived": 2880,
+   "recovered_not_archived": 0,
+   "archived_not_recovered": 0,
+   "both": 2880,
+   "median_abs_diff_m": 0.0695,
+   "p99_abs_diff_m": 0.2233,
+   "share_identical_to_1mm": 0.008,
+   "scale_applied": 1.0
+  },
+  "NZB/42/2025-01": {
+   "window": [
+    "2025-01-01T00:00:00+00:00",
+    "2025-02-01T00:00:00+00:00"
+   ],
+   "slots_in_window": 2976,
+   "slots_recovered": 2976,
+   "slots_archived": 2976,
+   "recovered_not_archived": 0,
+   "archived_not_recovered": 0,
+   "both": 2976,
+   "median_abs_diff_m": 0.0663,
+   "p99_abs_diff_m": 0.2286,
+   "share_identical_to_1mm": 0.0081,
+   "scale_applied": 1.0
+  },
+  "NZB/42/2025-05": {
+   "window": [
+    "2025-05-01T00:00:00+00:00",
+    "2025-06-01T00:00:00+00:00"
+   ],
+   "slots_in_window": 2976,
+   "slots_recovered": 2976,
+   "slots_archived": 0,
+   "recovered_not_archived": 2976,
+   "archived_not_recovered": 0,
+   "both": 0,
+   "median_abs_diff_m": null,
+   "p99_abs_diff_m": null,
+   "share_identical_to_1mm": null,
+   "scale_applied": 1.0
+  },
+  "NZB/42/2025-09": {
+   "window": [
+    "2025-09-01T00:00:00+00:00",
+    "2025-10-01T00:00:00+00:00"
+   ],
+   "slots_in_window": 2880,
+   "slots_recovered": 2880,
+   "slots_archived": 2860,
+   "recovered_not_archived": 20,
+   "archived_not_recovered": 0,
+   "both": 2860,
+   "median_abs_diff_m": 0.0681,
+   "p99_abs_diff_m": 0.2165,
+   "share_identical_to_1mm": 0.0073,
+   "scale_applied": 1.0
+  },
+  "NZB/42/total": {
+   "slots_in_window": 17664,
+   "slots_recovered": 17664,
+   "slots_archived": 14668,
+   "recovered_not_archived": 2996,
+   "archived_not_recovered": 0,
+   "both": 14668
+  },
+  "NZC/41/2022-01": {
+   "window": [
+    "2022-01-01T00:00:00+00:00",
+    "2022-02-01T00:00:00+00:00"
+   ],
+   "slots_in_window": 2976,
+   "slots_recovered": 2976,
+   "slots_archived": 2974,
+   "recovered_not_archived": 2,
+   "archived_not_recovered": 0,
+   "both": 2974,
+   "median_abs_diff_m": 0.0034,
+   "p99_abs_diff_m": 0.0095,
+   "share_identical_to_1mm": 0.1352,
+   "scale_applied": 1.0
+  },
+  "NZC/41/2022-05": {
+   "window": [
+    "2022-05-01T00:00:00+00:00",
+    "2022-06-01T00:00:00+00:00"
+   ],
+   "slots_in_window": 2976,
+   "slots_recovered": 2976,
+   "slots_archived": 2976,
+   "recovered_not_archived": 0,
+   "archived_not_recovered": 0,
+   "both": 2976,
+   "median_abs_diff_m": 0.003,
+   "p99_abs_diff_m": 0.009,
+   "share_identical_to_1mm": 0.1559,
+   "scale_applied": 1.0
+  },
+  "NZC/41/2022-09": {
+   "window": [
+    "2022-09-01T00:00:00+00:00",
+    "2022-10-01T00:00:00+00:00"
+   ],
+   "slots_in_window": 2880,
+   "slots_recovered": 2880,
+   "slots_archived": 2880,
+   "recovered_not_archived": 0,
+   "archived_not_recovered": 0,
+   "both": 2880,
+   "median_abs_diff_m": 0.0032,
+   "p99_abs_diff_m": 0.0085,
+   "share_identical_to_1mm": 0.1448,
+   "scale_applied": 1.0
+  },
+  "NZC/41/2023-01": {
+   "window": [
+    "2023-01-01T00:00:00+00:00",
+    "2023-02-01T00:00:00+00:00"
+   ],
+   "slots_in_window": 2976,
+   "slots_recovered": 2976,
+   "slots_archived": 2976,
+   "recovered_not_archived": 0,
+   "archived_not_recovered": 0,
+   "both": 2976,
+   "median_abs_diff_m": 0.0031,
+   "p99_abs_diff_m": 0.0083,
+   "share_identical_to_1mm": 0.1398,
+   "scale_applied": 1.0
+  },
+  "NZC/41/2023-05": {
+   "window": [
+    "2023-05-01T00:00:00+00:00",
+    "2023-06-01T00:00:00+00:00"
+   ],
+   "slots_in_window": 2976,
+   "slots_recovered": 2976,
+   "slots_archived": 2944,
+   "recovered_not_archived": 32,
+   "archived_not_recovered": 0,
+   "both": 2944,
+   "median_abs_diff_m": 0.003,
+   "p99_abs_diff_m": 0.0083,
+   "share_identical_to_1mm": 0.1549,
+   "scale_applied": 1.0
+  },
+  "NZC/41/2023-09": {
+   "window": [
+    "2023-09-01T00:00:00+00:00",
+    "2023-10-01T00:00:00+00:00"
+   ],
+   "slots_in_window": 2880,
+   "slots_recovered": 2880,
+   "slots_archived": 2392,
+   "recovered_not_archived": 488,
+   "archived_not_recovered": 0,
+   "both": 2392,
+   "median_abs_diff_m": 0.0032,
+   "p99_abs_diff_m": 0.0085,
+   "share_identical_to_1mm": 0.1551,
+   "scale_applied": 1.0
+  },
+  "NZC/41/total": {
+   "slots_in_window": 17664,
+   "slots_recovered": 17664,
+   "slots_archived": 17142,
+   "recovered_not_archived": 522,
+   "archived_not_recovered": 0,
+   "both": 17142
+  }
+ },
+ "decision": {
+  "noaa_deployments_with_transmission_gaps": 3,
+  "noaa_upper_bound_fallback": false,
+  "geonet_deployments_with_transmission_gaps": 2
+ }
+}
