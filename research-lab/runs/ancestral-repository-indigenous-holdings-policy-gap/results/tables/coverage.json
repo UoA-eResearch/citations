@@ -1,0 +1,77 @@
+{
+ "datacite_records": {
+  "attempted": 48355,
+  "ok": 48355,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "not returned by the cursor": 0
+  }
+ },
+ "clients": {
+  "attempted": 363,
+  "ok": 363,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ },
+ "re3data_records": {
+  "attempted": 117,
+  "ok": 117,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ },
+ "datasets_focus_label": {
+  "attempted": 39760,
+  "ok": 39760,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "classifier failed twice": 0
+  }
+ },
+ "repos_with_focus": {
+  "attempted": 215,
+  "ok": 116,
+  "fallback": 32,
+  "dropped": 67,
+  "unresolved": 0,
+  "fallback_reasons": {
+   "no policy found: counts as no public commitment": 32
+  },
+  "drop_reasons": {
+   "policy pages could not be fetched": 67
+  }
+ },
+ "policy_quotes": {
+  "attempted": 196,
+  "ok": 195,
+  "fallback": 1,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {
+   "downgraded: commitment quote not verified": 1
+  },
+  "drop_reasons": {}
+ },
+ "focus_to_h1": {
+  "attempted": 10369,
+  "ok": 9633,
+  "fallback": 0,
+  "dropped": 736,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "held by a repository with missing policy status": 736
+  }
+ }
+}

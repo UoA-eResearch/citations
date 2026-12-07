@@ -1,0 +1,94 @@
+{
+ "focus": {
+  "n": 240,
+  "disagreements": 18,
+  "kappa_labellers": 0.8813838550247117,
+  "kappa_classifier_vs_final": 0.65,
+  "per_predicted_class": {
+   "focus": {
+    "n": 80,
+    "true_focus": 53,
+    "true_variable_only": 1,
+    "true_not": 26,
+    "stratum_size": 10369
+   },
+   "variable_only": {
+    "n": 80,
+    "true_focus": 9,
+    "true_variable_only": 60,
+    "true_not": 11,
+    "stratum_size": 1080
+   },
+   "not": {
+    "n": 80,
+    "true_focus": 8,
+    "true_variable_only": 1,
+    "true_not": 71,
+    "stratum_size": 28311
+   }
+  },
+  "precision_focus": 0.6625,
+  "precision_focus_wilson": [
+   0.553565233101727,
+   0.7565438745750751
+  ],
+  "recall_focus_weighted": 0.6993910393056448,
+  "estimated_true_focus_in_full_set": 9822.0625
+ },
+ "policy": {
+  "n": 40,
+  "disagreements": 4,
+  "kappa_labellers_3class": 0.7849462365591399,
+  "kappa_classifier_vs_final_binary": 0.6595744680851064,
+  "kappa_classifier_vs_final_3class": 0.6200814111261872,
+  "confusion": {
+   "none->none": 27,
+   "commitment->mention": 4,
+   "commitment->commitment": 5,
+   "none->mention": 3,
+   "mention->mention": 1
+  },
+  "final_labels": {
+   "client:doe.osti": "none",
+   "r3d100012440": "none",
+   "r3d100012162": "none",
+   "client:sml.talkbank": "none",
+   "client:pdc.cpdn": "mention",
+   "client:wbg.microdata": "none",
+   "client:gesis.hsrc": "none",
+   "client:pdc.arcnet": "mention",
+   "client:rpak.nhdmpx": "none",
+   "client:europ.data": "none",
+   "r3d100012601": "none",
+   "client:cul.r2r": "none",
+   "r3d100000005": "commitment",
+   "r3d100010620": "none",
+   "client:ethz.marvel": "none",
+   "r3d100012569": "none",
+   "r3d100012705": "none",
+   "r3d100013155": "mention",
+   "r3d100011638": "commitment",
+   "client:dcqw.isoarch": "commitment",
+   "client:uutah.marriott": "mention",
+   "client:wdgcf.datastream": "mention",
+   "r3d100010255": "none",
+   "client:pitt.whg": "mention",
+   "client:ardcx.wsu": "mention",
+   "client:pdc.ccin": "mention",
+   "r3d100010101": "none",
+   "r3d100011868": "none",
+   "r3d100012316": "none",
+   "client:otn.otndc": "commitment",
+   "client:cen.nordicana": "none",
+   "client:nyu.frityn": "none",
+   "client:cern.opendata": "none",
+   "client:uniwa.repo3": "none",
+   "r3d100012110": "commitment",
+   "r3d100013559": "none",
+   "client:upenn.repo": "none",
+   "client:nrct.db1": "none",
+   "client:ardcx.bond": "none",
+   "r3d100012185": "none"
+  }
+ }
+}

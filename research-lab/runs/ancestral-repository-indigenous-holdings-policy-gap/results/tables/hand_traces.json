@@ -1,0 +1,96 @@
+{
+ "seed": 20261208,
+ "traces": [
+  {
+   "key": "r3d100012407",
+   "focus": 4,
+   "variable_only": 0,
+   "not_": 0,
+   "fetch_state": "classified",
+   "policy_class": "none",
+   "status": "not commitment",
+   "tsv": {
+    "focus": 4,
+    "variable_only": 0,
+    "not_": 0,
+    "fetch_state": "classified",
+    "policy_class": "none"
+   },
+   "match": true
+  },
+  {
+   "key": "client:nihnhlbi.bdc",
+   "focus": 1,
+   "variable_only": 5,
+   "not_": 2,
+   "fetch_state": "no_policy_found",
+   "policy_class": "",
+   "status": "not commitment",
+   "tsv": {
+    "focus": 1,
+    "variable_only": 5,
+    "not_": 2,
+    "fetch_state": "no_policy_found",
+    "policy_class": ""
+   },
+   "match": true
+  },
+  {
+   "key": "client:ardcx.une",
+   "focus": 14,
+   "variable_only": 0,
+   "not_": 19,
+   "fetch_state": "no_policy_found",
+   "policy_class": "",
+   "status": "not commitment",
+   "tsv": {
+    "focus": 14,
+    "variable_only": 0,
+    "not_": 19,
+    "fetch_state": "no_policy_found",
+    "policy_class": ""
+   },
+   "match": true
+  },
+  {
+   "key": "r3d100000005",
+   "focus": 5,
+   "variable_only": 6,
+   "not_": 12,
+   "fetch_state": "classified",
+   "policy_class": "commitment",
+   "status": "commitment",
+   "tsv": {
+    "focus": 5,
+    "variable_only": 6,
+    "not_": 12,
+    "fetch_state": "classified",
+    "policy_class": "commitment"
+   },
+   "match": true
+  }
+ ],
+ "h1": {
+  "numerator": 110,
+  "denominator": 9633,
+  "share": 0.011419080244991177,
+  "missing": 736,
+  "missing_share": 0.07098080817822355,
+  "analyse": {
+   "n_in_commitment": 110,
+   "n_datasets": 9633,
+   "share": 0.011419080244991177,
+   "missing_datasets": 736
+  },
+  "match": true
+ },
+ "invariants": {
+  "datasets": 39760,
+  "labelled": 39760,
+  "unlabelled": 0,
+  "unmapped_client": 0,
+  "labels_add_up": true,
+  "repos_in_tsv": 363,
+  "focus_total": 10369
+ }
+}

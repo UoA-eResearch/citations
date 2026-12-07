@@ -1,0 +1,124 @@
+{
+ "E1_validated_policy_labels": {
+  "relabelled": [
+   {
+    "repository": "ArcticNet",
+    "classifier": "commitment",
+    "validated": "mention"
+   },
+   {
+    "repository": "Canadian Cryospheric Information Network",
+    "classifier": "commitment",
+    "validated": "mention"
+   },
+   {
+    "repository": "Canadian Polar Data Network",
+    "classifier": "commitment",
+    "validated": "mention"
+   },
+   {
+    "repository": "World Historical Gazetteer",
+    "classifier": "none",
+    "validated": "mention"
+   },
+   {
+    "repository": "J. Willard Marriott Library",
+    "classifier": "none",
+    "validated": "mention"
+   },
+   {
+    "repository": "DataStream",
+    "classifier": "commitment",
+    "validated": "mention"
+   },
+   {
+    "repository": "ROSA P",
+    "classifier": "none",
+    "validated": "mention"
+   }
+  ],
+  "H1": {
+   "share": 0.004048582995951417,
+   "ci95": [
+    0.0,
+    0.023804595321879528
+   ],
+   "n_in_commitment": 39,
+   "n_datasets": 9633,
+   "n_commitment_repositories": 3,
+   "commitment_repositories": [
+    "UNC Dataverse",
+    "University of Auckland Data Repository",
+    "University of Southern Queensland research data collection"
+   ]
+  },
+  "H2": {
+   "share_commit": 0.0,
+   "share_not": 0.014696685428392746,
+   "diff_pp": -1.4696685428392746,
+   "ci90": [
+    -4.7749391727493915,
+    -0.5269814502529512
+   ],
+   "n_commit_repos": 3,
+   "n_commit_datasets": 39,
+   "rule_note": "fewer than 5 commitment repositories -> Inconclusive (plan section 1)"
+  },
+  "H1_classifier": {
+   "share": 0.011419080244991177,
+   "ci95": [
+    0.0014488935721812435,
+    0.05563618771165941
+   ],
+   "n_in_commitment": 110,
+   "n_datasets": 9633,
+   "n_commitment_repositories": 7,
+   "commitment_repositories": [
+    "ArcticNet",
+    "Canadian Cryospheric Information Network",
+    "Canadian Polar Data Network",
+    "DataStream",
+    "UNC Dataverse",
+    "University of Auckland Data Repository",
+    "University of Southern Queensland research data collection"
+   ]
+  },
+  "H2_classifier": {
+   "share_commit": 0.0,
+   "share_not": 0.014806258531975218,
+   "diff_pp": -1.4806258531975218,
+   "ci90": [
+    -4.847605224963716,
+    -0.5258126195028681
+   ],
+   "n_commit_repos": 7,
+   "n_commit_datasets": 110,
+   "rule_note": ""
+  }
+ },
+ "E2_concentration": {
+  "repository": "University of Southern California Digital Library",
+  "focus_datasets": 4638,
+  "share_of_focus": 0.4472948211013598,
+  "share_of_h1_denominator": 0.4814699470569916,
+  "with_image_words": 2083,
+  "years": {
+   "2012": 2188,
+   "2013": 42,
+   "2014": 246,
+   "2015": 344,
+   "2021": 1774
+  }
+ },
+ "E3_precision_by_holder": {
+  "repository": "University of Southern California Digital Library",
+  "largest repository": {
+   "predicted_focus": 41,
+   "true_focus": 19
+  },
+  "all other repositories": {
+   "predicted_focus": 39,
+   "true_focus": 34
+  }
+ }
+}

@@ -118,3 +118,33 @@ Kikuyu, Efik), "indigenous social sciences", an African food-systems database an
 tribes. New false negatives: 5 of the 11 records for Curtis's *The North American Indian* volumes are now "not", their
 whole text being the title plus a stock collection line. This is the final prompt, and these are pilot figures from one
 reader. G7 measures precision and recall on 240 other datasets, and guard (b) applies.
+
+## D6 (2026-12-08 03:29 NZDT; after the results; procedure notes, gate scripts and exploratory checks, no verdict changes)
+
+1. **Validation procedure (before any result).** Each labeller role was split across parallel agents by batch (focus:
+   4 per role over 8 batches of 30; policy: 4 per role over 7 batches of up to 6), all Claude Sonnet 5.5, each blind
+   to the other role, the classifier and the holdings; the adjudicators were Claude Opus 5.5. The policy
+   adjudicator wrote its file without the header line that `validation.py` skips; the header was added before
+   scoring, with the labels unchanged. Focus: 18 disagreements of 240 (labeller kappa 0.88). Policy: 4 of 40 (kappa
+   0.78), all adjudicated "mention".
+2. **G3 hand traces** (`code/hand_traces.py`, written after the results, independent of `analyse.py`): four
+   repositories and the H1 share re-derived from the raw files, all exact (`results/plausibility.md`).
+3. **Exploratory checks** (`code/explore_checks.py` -> `results/tables/explore_checks.json`):
+   - **E1, validated policy labels.** Every predicted commitment was in the policy validation sample. Four of the
+     seven commitment repositories that hold focus datasets were judged "mention" (ArcticNet, the Canadian
+     Cryospheric Information Network and the Canadian Polar Data Network, which share the Polar Data Catalogue's
+     pages, and DataStream). With the validated labels in place of the classifier's for the 40 validated
+     repositories, H1 is 0.4% (0.0% to 2.4%; 39 of 9,633), and H2's commitment group falls to 3 repositories, below
+     the 5 the plan requires, so H2 would be Inconclusive. The confirmatory verdicts use the classifier's labels, as
+     preregistered.
+   - **E2, concentration.** The University of Southern California Digital Library holds 4,638 focus datasets, 48% of
+     the H1 denominator; 2,083 of them mention photographs, images, negatives, prints or postcards in their title or
+     description. S2 (preregistered) leaves out the top three repositories.
+   - **E3, precision by holder.** In the focus validation sample, 19 of the 41 predicted-focus datasets held by the
+     USC library are focus on the final labels, against 34 of the 39 held elsewhere (0.87).
+4. **Focus false positives (analyst's reading, after the results).** Of the 26 validation datasets the classifier
+   called focus and the final labels did not, about 19 describe named African or Malagasy peoples (colonial-era
+   photographs, mission publications, a Nigerian medicinal-plant checklist), which the labelling brief excludes
+   because large ethnic groups and colonial-archive headings alone do not count (D4, D5). The rest are records that
+   use "Indian" or "tribe" loosely, or carry a lexicon word with no people named. 22 of the 26 are held by the USC
+   library (E3). The per-dataset list is not committed (plan section 8).

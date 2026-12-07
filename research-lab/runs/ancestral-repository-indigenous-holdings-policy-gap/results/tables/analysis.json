@@ -1,0 +1,260 @@
+{
+ "counts": {
+  "datasets": 39760,
+  "focus_class": {
+   "not": 28311,
+   "focus": 10369,
+   "variable_only": 1080
+  },
+  "repositories": 363,
+  "fetch_state": {
+   "no_policy_found": 53,
+   "fetch_failed": 114,
+   "classified": 196
+  },
+  "policy_class": {
+   "none": 179,
+   "mention": 8,
+   "commitment": 9
+  }
+ },
+ "H1": {
+  "share": 0.011419080244991177,
+  "ci95": [
+   0.0014488935721812435,
+   0.05563618771165941
+  ],
+  "n_datasets": 9633,
+  "n_in_commitment": 110,
+  "n_repositories": 148,
+  "n_commitment_repositories": 7,
+  "missing_share": 0.07098080817822355,
+  "missing_datasets": 736,
+  "guards": {
+   "a_missing_share_gt_0.15": false,
+   "b_focus_precision_lt_0.70": true,
+   "c_policy_kappa_lt_0.50": false
+  },
+  "focus_precision": 0.6625,
+  "policy_kappa": 0.6595744680851064,
+  "verdict": "Inconclusive"
+ },
+ "H2": {
+  "share_commit": 0.0,
+  "share_not": 0.014806258531975218,
+  "diff_pp": -1.4806258531975218,
+  "ci90": [
+   -4.847605224963716,
+   -0.5258126195028681
+  ],
+  "ci95": [
+   -5.779716466739368,
+   -0.4135983052557248
+  ],
+  "n_commit_repos": 7,
+  "n_not_repos": 141,
+  "n_commit_datasets": 110,
+  "n_not_datasets": 9523,
+  "verdict": "Supported"
+ },
+ "secondary": {
+  "S1_repository_weighted": {
+   "share": 0.0472972972972973,
+   "wilson95": [
+    0.023096998366517914,
+    0.0944035776470713
+   ],
+   "n_repositories": 148,
+   "n_commitment": 7
+  },
+  "S2_leave_top3_out": {
+   "share": 0.04030780505679736,
+   "ci95": [
+    0.004530477759472817,
+    0.10798362333674513
+   ],
+   "n_datasets": 2729,
+   "n_in_commitment": 110,
+   "n_repositories": 145,
+   "n_commitment_repositories": 7,
+   "missing_share": 0.2124098124098124,
+   "missing_datasets": 736,
+   "top3": [
+    {
+     "key": "client:usc.dl",
+     "name": "University of Southern California Digital Library",
+     "focus_datasets": 4638,
+     "status": "not"
+    },
+    {
+     "key": "r3d100010066",
+     "name": "figshare",
+     "focus_datasets": 1351,
+     "status": "not"
+    },
+    {
+     "key": "r3d100010051",
+     "name": "Harvard Dataverse",
+     "focus_datasets": 915,
+     "status": "not"
+    }
+   ]
+  },
+  "S3_variable_only": {
+   "share": 0.015730337078651686,
+   "ci95": [
+    0.0,
+    0.06493506493506493
+   ],
+   "n_datasets": 890,
+   "n_in_commitment": 14,
+   "n_repositories": 50,
+   "n_commitment_repositories": 3,
+   "missing_share": 0.17592592592592593,
+   "missing_datasets": 190
+  },
+  "S4_mention_counts": {
+   "share": 0.029170559534932004,
+   "ci95": [
+    0.004230617866981503,
+    0.1362117707530198
+   ],
+   "n_datasets": 9633,
+   "n_in_commitment": 281,
+   "n_repositories": 148,
+   "n_commitment_repositories": 13,
+   "missing_share": 0.07098080817822355,
+   "missing_datasets": 736
+  },
+  "S5_exclude_no_policy_found": {
+   "share": 0.01176596427425393,
+   "ci95": [
+    0.0014776869273963155,
+    0.06046630796822957
+   ],
+   "n_datasets": 9349,
+   "n_in_commitment": 110,
+   "n_repositories": 116,
+   "n_commitment_repositories": 7,
+   "missing_share": 0.07098080817822355,
+   "missing_datasets": 736
+  },
+  "S6_doi_level": {
+   "share": 0.010377527285739846,
+   "ci95": [
+    0.001287001287001287,
+    0.0471395881006865
+   ],
+   "n_datasets": 11178,
+   "n_in_commitment": 116,
+   "n_repositories": 148,
+   "n_commitment_repositories": 7,
+   "missing_share": 0.06748978059564528,
+   "missing_datasets": 809
+  },
+  "S7_without_tribal_only": {
+   "share": 0.014093870495944688,
+   "ci95": [
+    0.0014234875444839859,
+    0.06082289803220036
+   ],
+   "n_datasets": 7521,
+   "n_in_commitment": 106,
+   "n_repositories": 141,
+   "n_commitment_repositories": 7,
+   "missing_share": 0.07966226138032305,
+   "missing_datasets": 651
+  },
+  "S8_validation_weighted": {
+   "share": 0.00895997903332236,
+   "ci95": [
+    0.001035690297837995,
+    0.03826599844402964
+   ],
+   "n_datasets": 9157.387499999084,
+   "n_in_commitment": 82.05000000000005,
+   "n_repositories": 249,
+   "n_commitment_repositories": 9,
+   "missing_share": 0.06767163210370335,
+   "missing_datasets": 664.675000000035,
+   "p_true_focus": {
+    "focus": 0.6625,
+    "variable_only": 0.1125,
+    "not": 0.1
+   }
+  },
+  "S9_by_signal": {
+   "nonopen": {
+    "share_commit": 0.0,
+    "share_not": 0.011025937204662396,
+    "diff_pp": -1.1025937204662395,
+    "ci90": [
+     -3.6408364083640836,
+     -0.37260696389567005
+    ],
+    "ci95": [
+     -4.320388349514563,
+     -0.2904054506869206
+    ],
+    "n_commit_repos": 7,
+    "n_not_repos": 141,
+    "n_commit_datasets": 110,
+    "n_not_datasets": 9523
+   },
+   "rights_terms": {
+    "share_commit": 0.0,
+    "share_not": 0.00021001785151737897,
+    "diff_pp": -0.021001785151737895,
+    "ci90": [
+     -0.08528784648187633,
+     0.0
+    ],
+    "ci95": [
+     -0.10162601626016261,
+     0.0
+    ],
+    "n_commit_repos": 7,
+    "n_not_repos": 141,
+    "n_commit_datasets": 110,
+    "n_not_datasets": 9523
+   },
+   "local_contexts": {
+    "share_commit": 0.0,
+    "share_not": 0.003675312401554132,
+    "diff_pp": -0.3675312401554132,
+    "ci90": [
+     -1.6795521194348173,
+     -0.030928290549198073
+    ],
+    "ci95": [
+     -2.3236044205157267,
+     -0.016929640414437598
+    ],
+    "n_commit_repos": 7,
+    "n_not_repos": 141,
+    "n_commit_datasets": 110,
+    "n_not_datasets": 9523
+   }
+  }
+ },
+ "mechanisms_among_commitment_repos_with_focus": {
+  "consent": 4,
+  "protocol review": 3,
+  "governance policy": 6,
+  "CARE": 4
+ },
+ "focus_by_group": {
+  "aboriginal": 479,
+  "tribal": 3996,
+  "metis_inuit": 366,
+  "native_american": 1910,
+  "indigenous": 4564,
+  "first_nations": 220,
+  "sami": 107,
+  "named_nations": 948,
+  "maori": 177,
+  "torres_strait": 194,
+  "iwi_hapu": 16,
+  "pacific": 60
+ }
+}

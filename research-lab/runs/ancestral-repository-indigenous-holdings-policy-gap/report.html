@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indigenous Research Data: Repository Holdings and Governance Policies</title>
+<meta name="description" content="This study harvested every DataCite dataset record matching a lexicon of Indigenous terms (48,355 DOIs, merged into 39,760 datasets held by 363 repositories). A local language model sorted the datasets into those mainly about Indigenous peoples, lands or knowledge, and read each repository&#x27;s public">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>%E2%97%8E</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root {
+  --ground: #fbfbf9; --surface: #ffffff; --ink: #141413; --ink-2: #4f4e4a; --muted: #85847e;
+  --rule: #e4e3dd; --accent: #2a78d6; --accent-ink: #1c5cab; --observed: #d95926; --tile: #f3f2ee;
+  --code-bg: #f1f0eb; --shadow: 0 1px 2px rgba(20,20,19,.05);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ground: #121312; --surface: #1a1b1a; --ink: #ecebe6; --ink-2: #bcbbb3; --muted: #8a8983;
+    --rule: #2c2d2b; --accent: #5598e7; --accent-ink: #86b6ef; --observed: #eb6834; --tile: #1f201f;
+    --code-bg: #232422; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --ground: #121312; --surface: #1a1b1a; --ink: #ecebe6; --ink-2: #bcbbb3; --muted: #8a8983;
+  --rule: #2c2d2b; --accent: #5598e7; --accent-ink: #86b6ef; --observed: #eb6834; --tile: #1f201f;
+  --code-bg: #232422; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--ground); color: var(--ink);
+  font: 17px/1.62 "IBM Plex Serif", Georgia, "Times New Roman", serif; }
+.page { max-width: 1040px; margin: 0 auto; padding: 40px 24px 96px; }
+header.masthead { max-width: 760px; margin: 0 auto 28px; }
+.eyebrow { font: 600 12px/1.4 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: .09em; text-transform: uppercase;
+  color: var(--accent-ink); margin-bottom: 10px; }
+h1 { font: 700 38px/1.15 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: -.02em; margin: 0 0 10px; text-wrap: balance; }
+.subtitle { font-style: italic; color: var(--ink-2); margin: 0 0 16px; font-size: 18px; }
+.meta { font: 13px/1.6 "IBM Plex Sans", system-ui, sans-serif; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.meta a { color: var(--accent-ink); text-decoration: none; } .meta a:hover { text-decoration: underline; }
+.tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 26px auto 34px; max-width: 880px; }
+@media (max-width: 720px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 440px) { .tiles { grid-template-columns: 1fr; } }
+.tile { background: var(--tile); border-radius: 10px; padding: 14px 16px; }
+.tile-label { font: 600 12.5px/1.3 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: .01em; color: var(--muted); }
+.tile-value { font: 600 26px/1.25 "IBM Plex Sans", system-ui, sans-serif; margin: 6px 0 4px; letter-spacing: -.01em; }
+.tile-value.text { font-size: 20px; line-height: 1.3; padding-top: 3px; }
+.tile-note { font: 12.5px/1.4 "IBM Plex Sans", system-ui, sans-serif; color: var(--ink-2); }
+main > * { max-width: 760px; margin-left: auto; margin-right: auto; }
+main h2 { font: 650 24px/1.25 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: -.01em; margin: 44px auto 10px;
+  padding-top: 18px; border-top: 1px solid var(--rule); text-wrap: balance; }
+main h3 { font: 600 18.5px/1.3 "IBM Plex Sans", system-ui, sans-serif; margin: 30px auto 6px; text-wrap: balance; }
+main p, main li { color: var(--ink); }
+main p { margin-top: 0; margin-bottom: 14px; }
+main strong { font-weight: 600; }
+main a { color: var(--accent-ink); }
+main code { font: 14px "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace; background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }
+main pre { background: var(--code-bg); padding: 14px 16px; border-radius: 8px; overflow-x: auto; }
+main pre code { background: none; padding: 0; font-size: 13.5px; }
+.table-wrap { max-width: 860px; margin: 8px auto 20px; overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font: 14.5px/1.45 "IBM Plex Sans", system-ui, sans-serif; }
+th, td { text-align: left; padding: 7px 12px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font-weight: 600; font-size: 13.5px; color: var(--ink-2); border-bottom: 1.5px solid var(--rule); }
+td { font-variant-numeric: tabular-nums; }
+figure { max-width: 1000px !important; margin: 22px auto 30px; }
+figure img { display: block; max-width: 100%; width: auto; height: auto; margin: 0 auto; border-radius: 6px; background: #ffffff; box-shadow: var(--shadow); }
+figure a { display: block; }
+figcaption { max-width: 760px; margin: 10px auto 0; font: 13.5px/1.55 "IBM Plex Sans", system-ui, sans-serif; color: var(--ink-2); }
+footer { max-width: 760px; margin: 60px auto 0; padding-top: 16px; border-top: 1px solid var(--rule);
+  font: 13px/1.6 "IBM Plex Sans", system-ui, sans-serif; color: var(--muted); }
+footer a { color: var(--accent-ink); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+@media (max-width: 640px) { body { font-size: 16px; } h1 { font-size: 30px; } .tile-value { font-size: 22px; } }
+</style>
+</head>
+<body>
+<div class="page">
+<header class="masthead">
+  <div class="eyebrow">Research Lab · Deep dive · Metascience</div>
+  <h1>Do the repositories that hold Indigenous research data say how they govern it? About 1% of Indigenous-focused datasets sit in repositories with a public governance commitment, but the verdict is Inconclusive because the dataset classifier missed its precision bar</h1>
+  <p class="subtitle">This study harvested every DataCite dataset record matching a lexicon of Indigenous terms (48,355 DOIs, merged into 39,760 datasets held by 363 repositories). A local language model sorted the datasets into those mainly about Indigenous peoples, lands or knowledge, and read each repository&#x27;s public policy pages for a stated Indigenous data-governance mechanism. Two blind labellers and an adjudicator checked samples of both. The plan and the code were committed before any record was read; both label sets were frozen before they were joined.</p>
+  <div class="meta">
+    <span>Report · 2026-12-08 · pre-review draft</span>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/ancestral-repository-indigenous-holdings-policy-gap/plan.md">Preregistration</a>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/ancestral-repository-indigenous-holdings-policy-gap/deviations.md">Deviations log</a>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/ancestral-repository-indigenous-holdings-policy-gap/code">Code</a>
+    <a href="../../index.html">All research leads</a>
+  </div>
+</header>
+<section class="tiles" aria-label="Key results"></section>
+<main>
+<p><strong>Verdict: H1 Inconclusive, H2 Supported (weakly).</strong></p>
+<p><strong>H1 Inconclusive.</strong></p>
+<ul>
+<li><strong>The hypothesis.</strong> Fewer than 25% of Indigenous-focus datasets are held by repositories whose public pages state a
+  governance commitment: CARE adherence, community consent for access or deposit, cultural-protocol review, Local
+  Contexts labels or notices, or an Indigenous data governance policy.</li>
+<li><strong>The result.</strong> <strong>1.1%</strong> (95% interval 0.1% to 5.6%): 110 of the 9,633 Indigenous-focus datasets whose repository's
+  pages could be read sit in the 7 commitment repositories, out of 148 repositories holding such datasets.</li>
+<li><strong>Why Inconclusive.</strong> The plan makes H1 Inconclusive whatever the share if the dataset classifier's precision for
+  "Indigenous-focus" is below 0.70 against the validation labels. It is <strong>0.66</strong> (53 of 80; Wilson interval 0.55 to
+  0.76). Without that guard the interval lies wholly below 25%, which the plan would call Supported.</li>
+<li><strong>Every estimate is far below the bar.</strong> Correcting for the classifier's error rates gives 0.9% (0.1% to 3.8%; S8).
+  Counting repositories instead of datasets gives 4.7% (S1), leaving out the three largest holders gives 4.0% (S2),
+  and counting a mere mention as a commitment gives 2.9% (S4). With the validated policy labels in place of the
+  classifier's, the share is 0.4% (exploratory, D6).</li>
+<li><strong>Most classifier errors sit on a definitional boundary, in one library.</strong> By the analyst's reading, about 19 of
+  the 26 false positives describe named African or Malagasy peoples, mostly colonial-era photographs and mission
+  publications. The labelling brief excluded these: large ethnic groups and colonial-archive headings alone did not
+  count. 22 of the 26 come from the University of Southern California Digital Library, where precision is 19 of 41;
+  elsewhere it is 34 of 39 (0.87; exploratory, D6).</li>
+</ul>
+<p><strong>H2 Supported, weakly.</strong></p>
+<ul>
+<li><strong>The hypothesis.</strong> Record-level governance signals (a non-open access right, a rights statement naming community,
+  cultural, Indigenous, CARE or Local Contexts terms, or a Local Contexts element) are about equally common in
+  commitment and non-commitment repositories, within ±5 percentage points.</li>
+<li><strong>The result.</strong> None of the 110 datasets in commitment repositories carries a signal, against 1.5% of the 9,523 in
+  the others: a difference of −1.5 points (90% interval −4.8 to −0.5). The interval lies inside ±5, so the plan says
+  Supported.</li>
+<li><strong>Why weakly.</strong> Signals are rare everywhere, so the ±5-point margin is wide next to them. And validation judged 4
+  of the 7 commitment repositories holding focus datasets to be "mention" (ArcticNet, the Canadian Cryospheric
+  Information Network and the Canadian Polar Data Network, which share one set of policy pages, and DataStream).
+  With the validated labels only 3 commitment repositories remain, fewer than the 5 the plan requires, so H2 would be
+  Inconclusive (exploratory, D6).</li>
+</ul>
+<h2>In plain terms</h2>
+<p>Research data about Indigenous peoples is held in hundreds of online archives. Indigenous groups have set out
+principles for how such data should be governed, known as the CARE Principles: the data should benefit the
+communities, and the communities should have a say in its use [A1]. We asked how much of this data sits in archives
+that publicly say how they put such principles into practice. Examples are asking a community's consent before
+granting access, or attaching labels a community has chosen.</p>
+<p>We found about 40,000 datasets in the global DataCite registry that use Indigenous terms. About 10,000 are mainly
+about Indigenous peoples, lands or knowledge. We then read the public policy pages of the archives that hold them.
+Only about 1 in 100 of those datasets sits in an archive whose pages describe such a practice. A few archives do, for
+example the University of Auckland's data repository and the University of North Carolina's Dataverse.</p>
+<p>We set out to show that the share was below 1 in 4. It is far below, but we cannot formally say so. The computer
+model that sorted the datasets was wrong about a third of the time when it called a dataset Indigenous-focused,
+mostly on records about African peoples that our rules left out, and the plan set a minimum accuracy in advance.</p>
+<p>Two cautions. An archive may govern data well without saying so on its website, so this measures public commitments,
+not practice. And one university library, much of it digitised historical photographs, holds almost half of the
+datasets. We publish counts by archive only, not a list of the datasets, so the study cannot serve as a finding aid.</p>
+<h2>Data and definitions</h2>
+<p><strong>Harvest.</strong> DataCite's REST API, queried on 2026-12-07 with the plan's lexicon (indigenous, First Nations,
+Aboriginal, Māori, iwi and hapū, Torres Strait, Métis and Inuit, Sámi, Native American terms, Pacific peoples,
+tribal, and ten named North American nations), resource type dataset. DataCite reported 48,349 hits when the harvest began, and
+48,355 records were harvested [A4]. Each dataset's client was linked to its re3data record where the client gives one
+(117 repositories) [A5].</p>
+<p><strong>Datasets.</strong> DOIs linked as versions of one another, and ICPSR study versions, were merged: 39,760 datasets, 4,860 of
+them with more than one DOI. A dataset's repository is its DOIs' client, grouped by re3data identity.</p>
+<p><strong>Focus classifier.</strong> Qwen3-32B-AWQ, run locally (temperature 0), saw each dataset's titles, up to 400 words of
+description and its subjects, but not its publisher or repository. It first named the Indigenous people concerned,
+then chose "focus" (mainly about Indigenous peoples, lands or knowledge), "variable only" (Indigenous identity as one
+variable among many, as in a census) or "not". The prompt was revised twice on a 100-record pilot, the limit the plan
+allowed (D4, D5). Result: 10,369 focus, 1,080 variable only, 28,311 not.</p>
+<p><strong>Policy pages.</strong> For each repository: its re3data policy URLs, otherwise its homepage (from the client record or,
+where that was empty, its DOIs' landing-page host; D3), plus up to 15 same-site links one hop away whose address or text
+suggested policy, terms, deposit, governance or access. robots.txt was honoured, and blocks were not worked around.
+Of 363 repositories, 196 had policy-like pages, 53 had pages with no policy content ("no policy found", counted as no
+public commitment), and 114 could not be fetched.</p>
+<p><strong>Policy classifier.</strong> The same model read each repository's pages, with paragraphs naming Indigenous, CARE, First
+Nations, Māori, Local Contexts, sovereignty, cultural or consent terms placed first (capped at 12,000 words). It chose
+"commitment" (a mechanism stated as the repository's own policy [A2]), "mention" (Indigenous data or CARE mentioned,
+no mechanism) or "none", and had to quote its evidence; a commitment whose quotes could not be found in the pages was
+downgraded (1 case). Result: 9 commitment, 8 mention, 179 none.</p>
+<p><strong>Statistic.</strong> H1 is the dataset-weighted share of focus datasets in commitment repositories, among datasets whose
+repository's pages could be read. Intervals come from a bootstrap that resamples repositories with all their datasets
+(2,000 resamples, seed 20261207). Repositories whose pages failed to fetch hold 736 focus datasets (7.1%), under the
+15% the plan allowed (guard a).</p>
+<h2>Key results</h2>
+<figure><a href="results/figures/fig1_status.png"><img src="results/figures/fig1_status.png" alt="Figure 1"></a><figcaption>Figure 1. Where the 10,369 Indigenous-focus datasets sit, by what the holding repository&#x27;s public pages say about Indigenous data governance (policy classifier labels, December 2026). 110 datasets (1.1% of those whose repository&#x27;s pages could be read) are held by the 7 repositories whose pages state a governance mechanism. One library holds 4,638 of the datasets in the &#x27;nothing on Indigenous data&#x27; bar. Validation judged 4 of the 7 commitment repositories here to be &#x27;mention&#x27; (E1). Source: DataCite, re3data and the repositories&#x27; own pages.</figcaption></figure>
+<p><em>Figure 1. Where the 10,369 Indigenous-focus datasets sit, by what the holding repository's public pages say about
+Indigenous data governance (classifier labels). One library holds 4,638 of the datasets in the third bar.</em></p>
+<p><strong>Table 1. Confirmatory results.</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>Estimate</th>
+<th>Interval</th>
+<th>Units</th>
+<th>Rule</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>H1 share of focus datasets in commitment repositories</td>
+<td>1.1%</td>
+<td>0.1% to 5.6% (95%)</td>
+<td>110 of 9,633 datasets; 7 of 148 repositories</td>
+<td>&lt; 25%, if guards pass</td>
+<td>Inconclusive (guard b)</td>
+</tr>
+<tr>
+<td>Guard (a): focus datasets in repositories whose pages failed to fetch</td>
+<td>7.1%</td>
+<td></td>
+<td>736 datasets</td>
+<td>≤ 15%</td>
+<td>passes</td>
+</tr>
+<tr>
+<td>Guard (b): focus precision against validation labels</td>
+<td>0.66</td>
+<td>0.55 to 0.76 (Wilson)</td>
+<td>53 of 80</td>
+<td>≥ 0.70</td>
+<td><strong>fails</strong></td>
+</tr>
+<tr>
+<td>Guard (c): policy classifier kappa, commitment against not</td>
+<td>0.66</td>
+<td></td>
+<td>40 repositories</td>
+<td>≥ 0.50</td>
+<td>passes</td>
+</tr>
+<tr>
+<td>H2 difference in signal share, commitment minus other (points)</td>
+<td>−1.5</td>
+<td>−4.8 to −0.5 (90%)</td>
+<td>7 against 141 repositories</td>
+<td>inside ±5</td>
+<td>Supported</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Table 2. Secondary analyses (preregistered; no verdicts).</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>Share in commitment repositories</th>
+<th>95% interval</th>
+<th>Datasets</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S1 repositories instead of datasets</td>
+<td>4.7% (7 of 148)</td>
+<td>2.3% to 9.4% (Wilson)</td>
+<td></td>
+</tr>
+<tr>
+<td>S2 leaving out the three largest holders</td>
+<td>4.0%</td>
+<td>0.5% to 10.8%</td>
+<td>2,729</td>
+</tr>
+<tr>
+<td>S3 variable-only datasets</td>
+<td>1.6%</td>
+<td>0.0% to 6.5%</td>
+<td>890</td>
+</tr>
+<tr>
+<td>S4 counting "mention" as commitment</td>
+<td>2.9%</td>
+<td>0.4% to 13.6%</td>
+<td>9,633</td>
+</tr>
+<tr>
+<td>S5 leaving out "no policy found" repositories</td>
+<td>1.2%</td>
+<td>0.1% to 6.0%</td>
+<td>9,349</td>
+</tr>
+<tr>
+<td>S6 DOIs instead of version-merged datasets</td>
+<td>1.0%</td>
+<td>0.1% to 4.7%</td>
+<td>11,178 DOIs</td>
+</tr>
+<tr>
+<td>S7 without records matched only by tribal, tribe or tribes</td>
+<td>1.4%</td>
+<td>0.1% to 6.1%</td>
+<td>7,521</td>
+</tr>
+<tr>
+<td>S8 focus class replaced by the validation error rates</td>
+<td>0.9%</td>
+<td>0.1% to 3.8%</td>
+<td>9,157 (expected)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Notes on the secondaries:
+- <strong>S2.</strong> The three largest holders are the University of Southern California Digital Library (4,638 focus
+  datasets), figshare (1,351) and Harvard Dataverse (915), none with a commitment. Without them the share of datasets
+  whose repository could not be fetched rises to 21%, above guard (a)'s 15%.
+- <strong>S3.</strong> Repositories that failed to fetch hold 17.6% of variable-only datasets.
+- <strong>S8.</strong> It counts every dataset by its chance of being truly focus given its predicted class (0.66 for predicted
+  focus, 0.11 for variable only and 0.10 for not), so it also counts the focus datasets the classifier missed.
+- <strong>S9, by signal.</strong> Non-open access rights: 0% against 1.1% (difference −1.1 points, 90% interval −3.6 to −0.4).
+  Rights statements with community or cultural terms: 0% against 0.02%. Local Contexts elements: 0% against 0.4%.</p>
+<p><strong>What the commitments say.</strong> Among the 7 commitment repositories holding focus datasets, the classifier recorded an
+Indigenous data governance policy at 6, CARE at 4, community consent at 4 and protocol review at 3.</p>
+<p><strong>Validation (G7).</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>Focus classifier (240 datasets, 80 per predicted class)</th>
+<th>Policy classifier (40 repositories)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Labeller agreement (kappa)</td>
+<td>0.88 (18 disagreements)</td>
+<td>0.78 (4 disagreements)</td>
+</tr>
+<tr>
+<td>Classifier against final labels (kappa)</td>
+<td>0.65</td>
+<td>0.66 (commitment against not); 0.62 (three classes)</td>
+</tr>
+<tr>
+<td>Precision of the key class</td>
+<td>focus 0.66 (53 of 80)</td>
+<td>commitment 5 of 9</td>
+</tr>
+<tr>
+<td>Recall of the key class</td>
+<td>focus 0.70 (weighted by stratum size)</td>
+<td>5 of 5 final commitments found</td>
+</tr>
+<tr>
+<td>Main confusion</td>
+<td>predicted focus, final "not": 26 of 80</td>
+<td>predicted commitment, final "mention": 4 of 9</td>
+</tr>
+</tbody>
+</table></div>
+<p>All 9 predicted commitments were in the policy sample, plus 31 others drawn at random. The predicted "not" stratum
+held 8 true focus datasets in 80, so about 2,800 focus datasets may sit among the 28,311 "not" labels. S8 counts them.</p>
+<p><strong>Exploratory checks (D6, after the results; no verdict depends on them).</strong>
+- <strong>E1, validated policy labels.</strong> Using the adjudicated labels for the 40 validated repositories, 3 commitment
+  repositories hold focus datasets (UNC Dataverse, the University of Auckland Data Repository and the University of
+  Southern Queensland's research data collection). H1 becomes 0.4% (0.0% to 2.4%; 39 of 9,633), and H2's difference
+  is unchanged (−1.5 points) but rests on 3 repositories.
+- <strong>E2, concentration.</strong> The University of Southern California Digital Library holds 48% of the H1 denominator.
+  2,083 of its 4,638 focus records mention photographs, images, negatives, prints or postcards in their title or
+  description.
+- <strong>E3, precision by holder.</strong> In the validation sample, 19 of the 41 predicted-focus datasets from the USC library
+  are focus on the final labels, against 34 of the 39 from all other repositories.</p>
+<h2>What this does and does not show</h2>
+<ul>
+<li><strong>It measures public, machine-findable commitments, not practice.</strong> A repository may govern Indigenous data through
+  deposit agreements, curators' judgement or community partnerships it does not describe on its website. "No
+  commitment" means only that none was found on the pages a careful crawler could read in December 2026. It is not
+  evidence that any data are mishandled.</li>
+<li><strong>The precision failure is mostly about where the line is drawn.</strong> Records about named African or Malagasy peoples
+  were excluded by the labelling brief, and the classifier often included them. Whether such records count as
+  Indigenous data is itself contested. Most of these errors sit in the USC library, which has no commitment, so they
+  inflate the denominator, not the commitment count. Correcting for the classifier's errors in both directions gives
+  0.9% (S8), still far from 25%.</li>
+<li><strong>One library shapes the headline.</strong> Almost half of the H1 denominator is one university library's digitised
+  collections, many of them historical photographs registered as datasets. The repository-weighted share (S1, 4.7%) and the
+  share without the three largest holders (S2, 4.0%) say the same thing at a different scale: commitments are rare
+  wherever one looks.</li>
+<li><strong>The commitment label is noisy at the margin.</strong> Four of the classifier's nine commitments were judged mentions on
+  validation. By the adjudicator's account, the shared Polar Data Catalogue pages name Inuit partners and protect
+  traditional knowledge, and DataStream's governance policy says it is informed by CARE and similar principles, but
+  neither states a mechanism of the repository's own as the brief defines one. The H1 share falls further with the validated labels (E1).</li>
+<li><strong>H2 says little.</strong> Record-level signals are almost absent in every repository. The equivalence it finds is
+  between two near-zero rates, and with validated labels the commitment group is too small for the plan's test.</li>
+<li><strong>Coverage.</strong> 114 repositories could not be fetched: 44 returned empty pages (often pages built by scripts), 23
+  were disallowed by robots.txt, 20 refused with HTTP 403, and 27 failed for other reasons. They hold 7.1% of focus
+  datasets. The lexicon misses datasets that name only a nation not on the list.</li>
+<li><strong>Care.</strong> Results are published by repository only. No list of individual Indigenous datasets is committed, because
+  an index of holdings could serve as a finding aid. Indigenous data governance bodies such as the Global Indigenous
+  Data Alliance, Te Mana Raraunga and the Maiam nayri Wingara collective may find the repository counts useful. The
+  lab contacted no one.</li>
+</ul>
+<h2>Deviations (full list in <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/ancestral-repository-indigenous-holdings-policy-gap/deviations.md">deviations.md</a>)</h2>
+<ul>
+<li><strong>D1, before any record was read.</strong> Harvest cap replaced by a watchdog; a sparse-fields fix; crawler details (robots.txt
+  honoured, Indigenous-named links first, size caps); the downgrade rule for unverified "mention" quotes; the Local
+  Contexts terms; the labellers' models.</li>
+<li><strong>D2, before any record was read.</strong> The first watchdog failed, so the harvest ran without a cap for about 3.5 hours;
+  slow DataCite pages.</li>
+<li><strong>D3, before any policy page was fetched.</strong> 169 repositories had no homepage in their client record; their DOIs'
+  landing-page host was used instead. Without it, guard (a) would have made H1 Inconclusive by construction.</li>
+<li><strong>D4 and D5, on the pilot only, before any main-run label.</strong> The two prompt revisions the plan allowed: colonial
+  subject headings alone no longer make a record Indigenous-focus, and the model names the people before choosing a
+  class. Per-dataset label tables stay on the machine (plan section 8).</li>
+<li><strong>D6, after the results.</strong> The validation procedure, the hand traces, the exploratory checks E1 and E2, and the
+  analyst's reading of the focus false positives.</li>
+</ul>
+<h2>Gates</h2>
+<ul>
+<li><strong>G1, preregistration.</strong> <code>plan.md</code> was committed at cd952dbc before any harvest, and the code at 6a31ebf8 before any
+  record was read; <code>analyse.py</code>, <code>classify_policy.py</code> and <code>validation.py</code> are unchanged since. The focus classifier
+  never saw the repository, and the policy classifier never saw holdings. The two label sets were joined only in
+  <code>analyse.py</code>, after both were final: the focus labels were written by 00:02 on 2026-12-08 (<code>focus_labels.tsv</code>,
+  sha256 9c3b72fe…), the policy labels at 03:15 (<code>policy_labels.tsv</code>, sha256 b85db831…), the validation scores at
+  03:19:38 and <code>analysis.json</code> at 03:19:49. These are file times, not commits: the per-dataset focus labels are never
+  committed (plan section 8).</li>
+<li><strong>G2, coverage.</strong> <code>results/tables/coverage.json</code> accounts for every stage: 48,355 records harvested, 39,760 datasets
+  labelled, 215 repositories with focus datasets (116 classified, 32 no policy found, 67 fetch failed), and 10,369 focus
+  datasets (9,633 in H1, 736 held by repositories that failed to fetch).</li>
+<li><strong>G3, plausibility.</strong> <code>results/plausibility.md</code>: reference points (no ranges were set in advance), four repositories
+  and the H1 share re-derived with independent code, all exact, and invariants.</li>
+<li><strong>G4, error audit.</strong> The validation in G7 is the audit of both classifiers.</li>
+<li><strong>G5, overclaim check.</strong> <code>review/overclaim_check.md</code>.</li>
+<li><strong>G6, attributions.</strong> <code>results/attribution_ledger.csv</code>: 5 claims; quotes in the git-ignored <code>data/attribution_quotes/</code>.</li>
+<li><strong>G7, blind labelling.</strong> Two blind Claude Sonnet 5.5 labellers and a Claude Opus 5.5 adjudicator for both samples
+  (table above).</li>
+</ul>
+<h2>How to reproduce</h2>
+<pre><code>cd research-lab/runs/ancestral-repository-indigenous-holdings-policy-gap
+python3 -I code/harvest.py datacite &amp;&amp; python3 -I code/harvest.py clients &amp;&amp; python3 -I code/harvest.py re3data   # about 4 h, one request at a time
+python3 -I code/merge.py                   # version merging -&gt; data/datasets.jsonl
+python3 -I code/crawl.py repos &amp;&amp; python3 -I code/crawl.py crawl   # policy pages (12 h cap)
+code/gpu_window.sh &quot;python3 -I code/classify_focus.py main&quot; 600     # needs a GPU and the Qwen3-32B-AWQ weights
+python3 -I code/classify_policy.py packets
+code/gpu_window.sh &quot;python3 -I code/classify_policy.py run&quot; 90
+python3 -I code/validation.py focus_sample &amp;&amp; python3 -I code/validation.py policy_sample   # then labellers
+python3 -I code/validation.py score
+python3 -I code/analyse.py &amp;&amp; python3 -I code/coverage_build.py
+python3 -I code/hand_traces.py &amp;&amp; python3 -I code/explore_checks.py
+</code></pre>
+<p>The committed tables are <code>repositories.tsv</code> (one row per repository: counts by focus class, fetch state, policy class,
+mechanisms), <code>policy_labels.tsv</code>, <code>policy_pages.tsv</code> (URLs and SHA-256 hashes, no page text), <code>repo_fetch_state.tsv</code>,
+<code>validation.json</code>, <code>analysis.json</code>, <code>explore_checks.json</code> and <code>hand_traces.json</code>. The per-dataset focus labels are not
+committed (plan section 8); a later machine regenerates them from the frozen prompt (sha256 e97ed1a2…) and can check
+the result against the label table's sha256, 9c3b72fe04d1e8f7cda054fa1779caf825f527f961eeff152546ea0c589854a3.</p>
+<h2>References</h2>
+<ul>
+<li>[A1] Carroll SR, Garba I, Figueroa-Rodríguez OL, et al. 2020. The CARE Principles for Indigenous Data Governance.
+  Data Science Journal 19:43. https://doi.org/10.5334/dsj-2020-043</li>
+<li>[A2], [A3] O'Brien M, Duerr R, Taitingfong R, et al. 2024. Earth Science Data Repositories: Implementing the CARE
+  Principles. Data Science Journal 23:37. https://doi.org/10.5334/dsj-2024-037</li>
+<li>[A4] DataCite REST API. https://api.datacite.org/dois</li>
+<li>[A5] re3data.org API v1. https://www.re3data.org/api/v1/repositories</li>
+</ul>
+</main>
+<footer>Produced by an AI-agent research workflow (scouting, preregistration, pipeline, calibration, independent review) on one
+A100 machine. Data: the open public sources named in the preregistration. Every departure from the preregistration is recorded in the
+<a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/ancestral-repository-indigenous-holdings-policy-gap/deviations.md">deviations log</a>.</footer>
+</div>
+</body>
+</html>
