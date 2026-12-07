@@ -79,10 +79,10 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-
 <div class="page">
 <header class="masthead">
   <div class="eyebrow">Research Lab · Deep dive · Energy Movement</div>
-  <h1>How big was New Zealand&#x27;s gas &quot;circuit breaker&quot;? Methanex released 6.6 PJ in the 2024 dry winter, just under the 7 PJ mark, and across dry spells power stations took up about a quarter of each day&#x27;s change</h1>
-  <p class="subtitle">When hydro lakes run low, New Zealand leans on gas-fired power stations. In the dry winter of 2024 the methanol maker Methanex, the country&#x27;s largest gas user, stopped production and sold its gas to two electricity generators. This study measured that release from Gas Industry Co&#x27;s daily metering data. It covers every dry episode from 2018 to 2025, defined by national hydro storage, plus the winter of 2024. Each release is compared with 7 PJ, the driest-year liquefied natural gas (LNG) need in the most stressed 2028 scenario of Concept Consulting&#x27;s modelling for MBIE. The plan was committed before any daily gas value was read, and the analysis code before it ran.</p>
+  <h1>How big was New Zealand&#x27;s gas &quot;circuit breaker&quot;? Methanex used 6.6 PJ less gas over July-October 2024, just under the 7 PJ mark, most of it after hydro storage had recovered; across dry spells power stations took up about a quarter of each day&#x27;s change</h1>
+  <p class="subtitle">When hydro lakes run low, New Zealand leans on gas-fired power stations. In the dry winter of 2024 the methanol maker Methanex, the country&#x27;s largest gas user, stopped production and sold its gas to two electricity generators. This study measured that release from Gas Industry Co&#x27;s daily metering data. It covers every dry episode from 2018 to 2025, defined by national hydro storage, plus July to October 2024. Each release is compared with 7 PJ, the driest-year liquefied natural gas (LNG) need in the most stressed 2028 scenario of Concept Consulting&#x27;s modelling for MBIE. The plan was committed before any daily gas value was read, and the analysis code before it ran.</p>
   <div class="meta">
-    <span>Report · 2026-12-05 · pre-review draft</span>
+    <span>Report · 2026-12-07 · under independent review</span>
     <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/energy-movement-methanex-gas-circuit-breaker/plan.md">Preregistration</a>
     <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/energy-movement-methanex-gas-circuit-breaker/deviations.md">Deviations log</a>
     <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/energy-movement-methanex-gas-circuit-breaker/code">Code</a>
@@ -94,27 +94,40 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-
 <p><strong>Verdict: H1 Refuted.</strong></p>
 <ul>
 <li><strong>The hypothesis.</strong> Between 1 July and 31 October 2024, Methanex's gas use fell below its baseline by at least
-  7 PJ, and power stations took up at least 75% of each day's change.</li>
+  7 PJ, and power stations (the five gas-fired stations the workbook meters) took up at least 75% of each day's
+  change.</li>
 <li><strong>The volume arm fails, narrowly.</strong> Methanex used <strong>6.61 PJ</strong> less than its baseline, the median of the 90 days
-  before 1 July (78.0 TJ/day). That is below 7 PJ, so H1 is Refuted under its preregistered rule.</li>
-<li><strong>The result is sensitive to the baseline.</strong> The three preregistered alternative baselines give 3.8, 11.1 and
-  12.8 PJ. With two of the three, the release exceeds 7 PJ.</li>
+  before 1 July (78.0 TJ/day). That is below 7 PJ, so H1 is Refuted under its preregistered rule. Nearby versions of
+  this baseline (30-, 60- and 120-day medians, and the 90-day mean) give 6.50 to 6.74 PJ; reaching 7 PJ would need a
+  baseline of 81.2 TJ/day (exploratory, D5).</li>
+<li><strong>Most of it came after the dry spell (exploratory, D5).</strong> 1.87 PJ was released on the 53 days when national
+  storage was below its 10th percentile for the date (to 30 August), and 4.74 PJ (72%) on the 70 days above it, in effect all
+  from 31 August, after storage had recovered (1-8 July contributed −0.003 PJ).</li>
+<li><strong>The kind of baseline matters.</strong> The three preregistered alternative baselines give 3.8, 11.1 and 12.8 PJ. The two
+  above 7 PJ use Methanex's level before its 2024 cutback, which Methanex attributed to gas supply issues, so they
+  count supply-driven cuts as release.</li>
 <li><strong>The pass-through arm is uninformative on its own.</strong> The estimate is 0.67, with a 95% CI of −0.79 to 1.15. It is
   so wide because four days carry 93% of the window's day-to-day variation in Methanex's offtake: 14-15 August, as
-  the plant shut down, and 30-31 October, as it restarted (exploratory, D3).</li>
+  the plant shut down, and 30-31 October, as it restarted (exploratory, D3). Without those four days the estimate is
+  −0.37 (D5). The level comparison around the deal (S2: 0.25, −0.24 to 0.74) answers the hypothesis's wording more
+  directly.</li>
 </ul>
 <p><strong>H2 Supported.</strong></p>
 <ul>
-<li>No other storage-defined dry episode with a computable baseline released more than 7 PJ. The largest, February to
-  June 2021, released 2.8 PJ.</li>
+<li>In no other storage-defined dry episode with a computable baseline did Methanex use more than 7 PJ less than its
+  baseline. The largest shortfall, February to June 2021, was 2.8 PJ.</li>
 <li>The January 2018 episode begins on the first day of the data and has no baseline (D2).</li>
 </ul>
-<p><strong>H3 Refuted.</strong></p>
+<p><strong>H3 Refuted (fragile: it rests on the 2021 episode).</strong></p>
 <ul>
 <li>Pooled over all five dry episodes, the same-day pass-through is <strong>0.26 (95% CI 0.09 to 0.46)</strong>, below the
   hypothesised 0.5.</li>
-<li>In other words, on average a one-unit fall in Methanex's daily gas use came with about a quarter of a unit more
-  gas burned at power stations that day.</li>
+<li>In other words, with that day's change in field production held fixed, a one-unit fall in Methanex's daily gas use
+  came on average with about a quarter of a unit more gas burned at the five metered power stations that day.</li>
+<li><strong>Leaving out one episode at a time gives 0.18 to 0.42 (exploratory, D5).</strong> Without the February to June 2021
+  episode, which supplies 104 of the 248 days, the estimate is 0.42 (0.06 to 0.73), which would be Inconclusive.
+  Without the field-production control the pooled slope is −0.08 (−0.26 to 0.12): when field output falls, Methanex
+  and the power stations both use less.</li>
 </ul>
 <h2>In plain terms</h2>
 <p>New Zealand's electricity relies on hydro lakes. In dry years, gas-fired power stations make up the shortfall, but by
@@ -124,16 +137,15 @@ power companies. Modelling for the Government on a liquefied gas import terminal
 scenario, the driest year would need 7 petajoules (PJ) of imported gas. We asked how much gas Methanex freed up in dry
 spells since 2018, and how much power stations used.</p>
 <p>We compared Methanex's daily metered gas use with its usual level over the previous three months. From July to October
-2024, Methanex used 6.6 PJ less than that level, just under 7 PJ. But the answer depends on what counts as "usual":
-three other reasonable choices give 3.8, 11.1 and 12.8 PJ. In three earlier dry spells, in 2018, 2020 and 2021,
-Methanex released at most 2.8 PJ.</p>
-<p>Power stations did not burn the freed gas one for one. Across the five dry spells, when Methanex's use fell on a given
-day, power stations' use rose on average by only about a quarter as much. Over July to October 2024, Methanex used 55
-terajoules (TJ) a day less than in the three months before, and power stations only 5 TJ a day more. Falling field
-production absorbed about 20 TJ a day. The rest went to other users, gas storage or pipeline stock, which these data
-do not separate.</p>
-<p>So the 2024 release was about the size of the modelled import need, but most of it did not turn straight into
-electricity.</p>
+2024, Methanex used 6.6 PJ less than that level, just under 7 PJ. Only 1.9 PJ of that came while the hydro lakes were
+low; most came in September and October, after they had recovered. Other preregistered ways of defining "usual" give
+3.8, 11.1 and 12.8 PJ, but the two larger ones count Methanex's earlier cutbacks, which it put down to gas shortages.
+In three earlier dry spells, in 2018, 2020 and 2021, Methanex cut its use by at most 2.8 PJ.</p>
+<p>Power stations did not burn the freed gas one for one. Across the five dry spells, allowing for changes in gas-field
+output, when Methanex's use fell on a given day, power stations' use rose on average by about a quarter as
+much. That figure leans heavily on the 2021 dry spell.</p>
+<p>So the 2024 release was a little below the modelled import need and came mostly after the dry spell, and power stations used
+only slightly more gas than in the three months before.</p>
 <h2>Key results</h2>
 <p><strong>Table 1. Release and pass-through by window.</strong> Baseline = median Methanex offtake over the 90 days before the
 window. Release = Σ(baseline − offtake) over the window, net. Pass-through = same-day β with 95% week-block bootstrap
@@ -231,9 +243,11 @@ when Methanex stopped production and sold its contracted gas to Genesis and Cont
 winter 2024). Source: Gas Industry Co daily workbook.</figcaption></figure>
 <p><em>Figure 2. Daily gas use, 2 April to 31 October 2024, with the preregistered baseline (dashed). The H1 release is
 the area between the dashed line and the blue curve. Vertical line: 13 August 2024.</em></p>
-<p><strong>Table 2. Where the gas went: mean daily change in the window against the 90 days before (TJ/day, S6).</strong> The
-residual is field production minus Methanex minus power stations. It includes other industrial and retail users and
-net injection into the Ahuroa gas store, which the workbook does not separate.</p>
+<p><strong>Table 2. Change in mean daily flows: each window against the 90 days before (TJ/day, S6).</strong> Descriptive: the
+changes include seasonal effects (Table 3). The residual is field production minus Methanex minus the five metered
+power stations. It includes other industrial users, retail users and net injection into the Ahuroa gas store. The
+workbook's major-users sheet shows its five other large users up 5.7 TJ/day over the H1 window, mostly Fonterra
+(+7.2) (exploratory, D5).</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -289,6 +303,79 @@ net injection into the Ahuroa gas store, which the workbook does not separate.</
 </tr>
 </tbody>
 </table></div>
+<p><strong>Table 3. The same comparison in every year: 1 July - 31 October against the 90 days before 1 July (TJ/day;
+exploratory, D5).</strong> In 2023, with no deal, Methanex fell by 64.4 TJ/day and power stations rose by 41.7. The residual
+ranges from −3.3 to +43.4 TJ/day. These flows change between the seasons in every year, so
+Table 2's 2024 row cannot on its own say where the released gas went.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Year</th>
+<th>Field production</th>
+<th>Methanex</th>
+<th>Power stations</th>
+<th>Residual</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2018</td>
+<td>+68.7</td>
+<td>+68.8</td>
+<td>−9.3</td>
+<td>+9.3</td>
+</tr>
+<tr>
+<td>2019</td>
+<td>+51.3</td>
+<td>+10.8</td>
+<td>+17.6</td>
+<td>+22.9</td>
+</tr>
+<tr>
+<td>2020</td>
+<td>−10.7</td>
+<td>−31.2</td>
+<td>+4.8</td>
+<td>+15.6</td>
+</tr>
+<tr>
+<td>2021</td>
+<td>+3.3</td>
+<td>−2.9</td>
+<td>−6.2</td>
+<td>+12.4</td>
+</tr>
+<tr>
+<td>2022</td>
+<td>+31.2</td>
+<td>+2.7</td>
+<td>−15.0</td>
+<td>+43.4</td>
+</tr>
+<tr>
+<td>2023</td>
+<td>−19.3</td>
+<td>−64.4</td>
+<td>+41.7</td>
+<td>+3.4</td>
+</tr>
+<tr>
+<td>2024</td>
+<td>−20.4</td>
+<td>−54.8</td>
+<td>+4.9</td>
+<td>+29.5</td>
+</tr>
+<tr>
+<td>2025</td>
+<td>−2.0</td>
+<td>+35.9</td>
+<td>−34.6</td>
+<td>−3.3</td>
+</tr>
+</tbody>
+</table></div>
 <p><strong>The 2024 release in more detail.</strong>
 - <strong>Around the deal (S2).</strong> Over the 28 days before 13 August 2024, Methanex averaged 59.1 TJ/day and power stations
   95.2 TJ/day. Over the 28 days from 13 August, the figures were 2.9 and 109.1 TJ/day. The ratio of the power-station
@@ -297,8 +384,8 @@ net injection into the Ahuroa gas store, which the workbook does not separate.</
     - Huntly's gas use rose from 40-50 TJ/day to about 60 TJ/day after the deal.
     - Kupe outages on 27 August and 17-20 September cut it again.
     - Contact began injecting gas into Ahuroa storage after 13 August, and Nova by the end of August.
-- <strong>Lags do not change the picture (S3).</strong> Adding Methanex's changes on the two previous days gives a summed
-  pass-through of 0.29 (−0.93 to 1.15).
+- <strong>Adding lags leaves the estimate uninformative (S3).</strong> Adding Methanex's changes on the two previous days gives a
+  summed pass-through of 0.29 (−0.93 to 1.15), against 0.67 without them.
 - <strong>In electricity terms (S5).</strong> At an assumed 7 to 11 GJ of gas per MWh, the 6.61 PJ would generate about 600 to
   940 GWh. This range is an assumption, not an estimate. It is not a measured contribution to supply, because most of
   the gas was not burned on the day it was released.</p>
@@ -314,8 +401,8 @@ Consulting&#x27;s most stressed 2028 scenario (MBIE document 32086).</figcaption
 coefficient on the day-to-day change in Methanex&#x27;s offtake, in a regression of the day-to-day change in power-station
 gas use on that change, the change in field production and day-of-week effects. The pooled estimate (black) adds
 episode fixed effects and resamples weeks within episodes. Dashed lines: the preregistered thresholds (0.75 for H1,
-0.5 for H3). The intervals for single windows are wide because a few days carry most of the variation in Methanex&#x27;s
-offtake: in July-October 2024, four days carry 93%. May-June 2026 is omitted: Methanex was idle almost throughout, so
+0.5 for H3). Most single-window intervals are wide; the 2020 and 2021 intervals exclude 1. In July-October 2024, four
+days carry 93% of the variation in Methanex&#x27;s offtake. May-June 2026 is omitted: Methanex was idle almost throughout, so
 the estimate is not identified.</figcaption></figure>
 <p><em>Figure 4. Same-day pass-through with 95% week-block bootstrap intervals, and the preregistered thresholds.</em></p>
 <p><strong>Timing (S7, descriptive).</strong> The search starts 30 days before each episode. In each of the four episodes with a
@@ -332,18 +419,30 @@ before the episodes of October 2018, August 2020, February 2021 and July 2024.
 below its January to March level by then.</li>
 <li>A baseline from before the cutback (January to March 2024, 128.1 TJ/day) gives 12.8 PJ. The same months of 2023
 give 11.1 PJ. Counting only use below a 50 TJ/day floor gives 3.8 PJ.</li>
+<li>Nearby recent-level baselines all give 6.5 to 6.7 PJ (D5). The two pre-cutback baselines count as release a
+cutback that Methanex attributed to gas supply issues (Electricity Authority review, paragraph 4.4).</li>
 <li>"Refuted" is therefore a statement about the preregistered baseline. It does not mean the release was clearly
 smaller than the modelled need.</li>
 </ul>
 </li>
+<li><strong>Most of the 2024 release came after the storage shortage.</strong> The window was preregistered as July to October.
+  National storage was back above its 10th percentile from 31 August, and the Electricity Authority reports higher
+  hydro inflows towards the end of August. About 4.7 of the 6.61 PJ came after that (D5).</li>
 <li><strong>The same-day pass-through answers a narrower question than "where did the gas go".</strong><ul>
 <li>A pass-through well below 1 is consistent with the gas being stored, sold to other users, or offsetting falling
 field production. The Electricity Authority reports storage injections from mid-August 2024.</li>
 <li>It does not show that the released gas was wasted, nor that it failed to help electricity supply later.</li>
+<li>The H1 slope is set by the four shutdown and restart days. It cannot see any uptake during the two months when
+Methanex sat at zero (62 days below 1 TJ/day, 16 August to 16 October).</li>
 <li>Most single-window intervals are too wide to separate 0.2 from 1, including the
 2024 winter's. The 2020 and 2021 episodes' intervals exclude 1, and the pooled estimate is the most informative.</li>
 </ul>
 </li>
+<li><strong>Flow changes are not a gas ledger.</strong> Table 2 compares four months with the three before. The same comparison in
+  other years swings widely (Table 3), so it cannot show where the released gas went.</li>
+<li><strong>Earlier "releases" may be supply shocks.</strong> In the October 2018 episode, field production fell 81.8 TJ/day and
+  power stations' use fell 31.0 (Table 2). H2 is an upper bound, so its verdict is unaffected, but for the earlier
+  episodes the measured quantity is how much Methanex cut its use, not gas offered to generators.</li>
 <li><strong>Storage-defined episodes miss releases made outside a dry spell.</strong><ul>
 <li>Methanex was idle from 14 May to 26 June 2025, and from 5 May to 22 June 2026.</li>
 <li>In May and June 2025, national storage stayed above its 10th percentile for the date. So H2's episode rule, fixed
@@ -370,8 +469,8 @@ renewables only, two Rankine units and no Tariki storage.</li>
 <li>The study compares magnitudes. It does not test the model.</li>
 </ul>
 </li>
-<li><strong>No causal claim.</strong> The study measures what Methanex gave up and what power stations took up. It does not
-  estimate what would have happened without the 2024 deal.</li>
+<li><strong>No causal claim.</strong> The study measures how much less gas Methanex used and how power stations' use changed at the
+  same time. It does not estimate what would have happened without the 2024 deal.</li>
 <li><strong>Out of scope.</strong> Concept's scenarios assume Methanex leaves New Zealand in 2027 or 2028. Whether the circuit
   breaker exists after that is outside the data.</li>
 </ul>
@@ -395,12 +494,22 @@ first output is kept as <code>results/tables/analysis_v1.json</code>, and every 
 <li>Descriptive facts read after the results: the 2025 and 2026 idle spells, and storage in 2025.</li>
 </ul>
 </li>
+<li><strong>D4, after the results, before the independent review; wording only.</strong> Two factual corrections (the June 2024 dip
+  lasted two days, not five; the 2020 and 2021 single-window intervals exclude 1) and one unsupported heading removed.</li>
+<li><strong>D5, after the independent review; no verdict changes.</strong> Exploratory checks the reviewer raised, computed in the
+  study's own code (<code>code/review_checks.py</code>, <code>results/tables/review_checks.json</code>): the H1 release by storage state,
+  nearby baselines, the Table 2 comparison in every year, the major-users sheet, H3 leaving out each episode and
+  without the field control, and H1 without the four largest days. The headline, H1 and H3 wording and the Table 2
+  reading were rewritten accordingly; H3 is now labelled fragile. The synthetic check's departure from the plan is
+  recorded (G4 below).</li>
 </ul>
 <h2>Gates</h2>
 <ul>
 <li><strong>G1 (leakage and analyst freedom).</strong> No model is trained. Windows, baselines, the episode rule, the regression,
   blocks and seed were fixed in <code>plan.md</code> before any value was read. The 2026 window came from a GIC report and is
-  labelled descriptive.</li>
+  labelled descriptive. One exposure was not recorded in the plan: the Electricity Authority's winter 2024 review,
+  read before the plan, charts daily gas use by Methanex, generators and other large users for 2018-2024 (its
+  Figure 15). The window, the baseline and the episode rule had already been fixed in the lead (D5).</li>
 <li><strong>G2 (coverage).</strong> Every stage is fully covered, apart from the one episode excluded by D2 and one regression day
   lost at the data's left edge (<code>results/tables/coverage.json</code>):<ul>
 <li>all 3,259 workbook days;</li>
@@ -418,7 +527,12 @@ HMD's nominal scheme capacity).</li>
 </ul>
 </li>
 <li><strong>G4 and G7.</strong> These do not apply: there is no classifier and no labelled sample. The synthetic check in D1
-  stands in for G4.</li>
+  stands in for G4. It used assumed noise, not the real data's variance and autocorrelation as <code>plan.md</code> section 3
+  asked; the departure was not recorded until D5. The reviewer's own simulation on the real design, with real
+  residuals, found 92% coverage for the H1 and H3 intervals (<code>review/review.md</code>, finding 9).</li>
+<li><strong>Independent review.</strong> Reviewed on 2026-12-07 by <strong>Claude Opus 5.5</strong> (<code>claude-opus-5-5</code>), a fresh agent. It is the
+  same model as the agent that ran the study, so the review is independent in context only. Recommendation: publish
+  with edits; the edits are D5. The confirmation pass by the same reviewer is in <code>review/confirmation.md</code>.</li>
 <li><strong>G5 and G6.</strong> Overclaim check in <code>review/overclaim_check.md</code>; attribution ledger in
   <code>results/attribution_ledger.csv</code>.</li>
 </ul>

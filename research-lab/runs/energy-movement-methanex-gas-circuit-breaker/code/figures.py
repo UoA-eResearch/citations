@@ -145,8 +145,8 @@ Figure 4. Same-day pass-through with 95% week-block bootstrap intervals (2,000 r
 coefficient on the day-to-day change in Methanex's offtake, in a regression of the day-to-day change in power-station
 gas use on that change, the change in field production and day-of-week effects. The pooled estimate (black) adds
 episode fixed effects and resamples weeks within episodes. Dashed lines: the preregistered thresholds (0.75 for H1,
-0.5 for H3). The intervals for single windows are wide because a few days carry most of the variation in Methanex's
-offtake: in July-October 2024, four days carry 93%. May-June 2026 is omitted: Methanex was idle almost throughout, so
+0.5 for H3). Most single-window intervals are wide; the 2020 and 2021 intervals exclude 1. In July-October 2024, four
+days carry 93% of the variation in Methanex's offtake. May-June 2026 is omitted: Methanex was idle almost throughout, so
 the estimate is not identified.
 """)
 print("figures written")

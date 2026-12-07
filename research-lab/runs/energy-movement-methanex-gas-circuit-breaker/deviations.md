@@ -76,3 +76,41 @@ Confirmed in the same pass: the idle spells (Methanex below 1 TJ/day from 14 May
 5 May to 22 June 2026, 49 days), and no day below the 10th percentile in May-June 2025 (0 of 61).
 3. **"Pre-arranged releases."** The scope bullet's heading called the 2025 and 2026 idle spells "pre-arranged
    releases", which no attribution-ledger entry supports. It now reads "releases made outside a dry spell".
+
+## D5 (2026-12-07 17:15 NZDT; after the independent review; no verdict changes)
+
+The review (`review/review.md`; reviewer **Claude Opus 5.5**, `claude-opus-5-5`, fresh agent, started 2026-12-07
+16:58) recommended publishing with edits. Its numbers were checked against its own outputs and then recomputed in
+the study's code (`code/review_checks.py`, `results/tables/review_checks.json`; exploratory, after the results).
+
+1. **Headline framing.** 1.87 PJ of the 6.61 PJ came on the 53 days when storage was below its 10th percentile (to
+   30 August 2024), and 4.74 PJ on the 70 days above it, in effect all from 31 August, after it had recovered
+   (1-8 July: −0.003 PJ); 4.67 PJ came in September and October. The
+   title, standfirst, H1 bullets and "In plain terms" now say "July-October 2024" and give this split. The window is
+   still the preregistered one; the H1 test is unchanged.
+2. **Table 2.** Retitled "Change in mean daily flows". The claim that the workbook does not separate other users was
+   wrong: its `Rep Major Users` sheet shows the five other large users up 5.73 TJ/day over the H1 window (Fonterra
+   +7.25). New Table 3 gives the same Jul-Oct comparison for 2018-2025: the residual runs from −3.3 to +43.4 TJ/day,
+   and in 2023, with no deal, Methanex fell 64.4 and power stations rose 41.7. "Pipeline stock" and the causal
+   phrasing ("where the gas went", "the rest went to") are gone.
+3. **H3 fragility.** Leaving out one episode gives 0.18 to 0.42. Without the 2021 episode (104 of 248 days) the
+   estimate is 0.42 (0.059 to 0.725), which would be Inconclusive. Without the field-production control it is −0.08
+   (−0.26 to 0.12). H3 is now labelled "Refuted (fragile: it rests on the 2021 episode)". The plain-language
+   sentences say the estimate holds field production fixed.
+4. **Baseline candour.** Nearby recent baselines give 6.50 to 6.74 PJ, and 7 PJ needs 81.19 TJ/day. The two
+   pre-cutback baselines count a cutback that Methanex attributed to gas supply issues (EA paragraph 4.4, ledger
+   A11). "Reasonable choices" now reads "preregistered ways".
+5. **Figure 4 caption** now matches D4: most single-window intervals are wide; the 2020 and 2021 ones exclude 1.
+6. **Causal wording.** "No causal claim" is now backed by neutral wording.
+7. **H1 pass-through.** Without the four largest days the estimate is −0.37 (share of ΣΔM² 0.927). S2 is named as
+   the more direct answer to the hypothesis's wording. The lag sentence now reads "leaves the estimate uninformative".
+8. **G1.** The EA review's Figure 15 (daily gas use by Methanex, generators and other large users, 2018-2024) was seen
+   before the plan. That exposure is now recorded (ledger A12).
+9. **G4 stand-in.** `synthetic_checks.py` used assumed noise, not the real data's variance and autocorrelation as
+   plan section 3 asked. The departure was not recorded until now. The reviewer's real-design simulation gave 92%
+   coverage for the H1 and H3 intervals (`review/review.md`, finding 9; not reproduced here).
+10. **Earlier episodes.** For the earlier episodes the measured quantity is a cut in Methanex's use, which may be a
+    supply shock (October 2018: field production −81.8 and power stations −31.0 TJ/day). "Power stations" is now
+    defined as the five metered gas-fired stations.
+
+First versions are in git (`report.md` at 3d3f3556).
