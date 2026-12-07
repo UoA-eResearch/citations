@@ -258,6 +258,7 @@ Notes on the collectors:
   | `ancestral-maori-placename-orthography-propagation` | after CRW (inputs in LFS; new machine) | |
   | `energy-movement-rooftop-solar-equity-cost-shift` | after place-name (inputs in LFS; new machine) | |
   | `blue-pacific-icu-outlook-proper-score-verification` | after solar (frozen table committed; bulletins and rainfall data re-downloadable) | |
+  | `blue-pacific-tsunami-network-as-operated-detection` | after ICU (inputs in LFS, `archive/inputs_20261207.tar.zst`; travel times committed) | |
 
   - Publish each study after its confirmation.
   - All must be published before the VM ends on 2026-12-09, because their data (`runs/*/data`) live only on the
@@ -272,6 +273,12 @@ Notes on the collectors:
 - **Skipped 2026-12-07: `frontier-slopsquatting-registration-audit`** (novelty: Renu, George and Sundar 2026 ran
   the design). **Started 2026-12-07: `blue-pacific-connectivity-disruption-ledger`**, scoping in its SCOPING.md
   (IODA works; Tonga 2022 has no active-probing series, so Google traffic is the planned third signal).
+- **Drafted 2026-12-07 and queued: DART outages and tsunami detection** (`blue-pacific-tsunami-network-as-operated-detection`,
+  draft cef84532). H1 Refuted: outages lengthened the median first-detection time for 59 Southwest Pacific sources
+  by R 1.080 (1.058 to 1.141) over 2016-2025, against a 1.25 bar; synthetic coverage 0.89, widened 1.053 to 1.154.
+  H2 Supported: 17.6% of source-days with a designed buoy within 30 minutes had none reporting. DART-only (IOC gauges
+  need an API account). At publication, mark the NRC "30% of DARTs inoperable" claim unverified in the lead's `gap`
+  and `lit_for` (ledger A3).
 - **Drafted 2026-12-07 and queued: Island Climate Update outlooks** (`blue-pacific-icu-outlook-proper-score-verification`).
   H1 Refuted: the outlooks beat an ENSO-only baseline by ΔRPSS 0.083 (0.045 to 0.121) over 5,245 island-group
   forecasts, 2001-2022, against a 0.02 bar; not robust to expanding-window terciles (S7: 0.046, 0.0197 to 0.071).
