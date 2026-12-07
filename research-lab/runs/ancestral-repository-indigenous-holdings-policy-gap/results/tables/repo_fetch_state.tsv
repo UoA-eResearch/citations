@@ -1,0 +1,364 @@
+key	state	n_pages_ok	reason
+client:ada.repo	no_policy_found	1	
+client:adelaide.repo	fetch_failed	0	empty
+client:aip.figshare	fetch_failed	0	empty
+client:ala.repo	classified	3	
+client:amured.amu	fetch_failed	0	robots
+client:anu.repo	no_policy_found	1	
+client:ardcx.abares	classified	15	
+client:ardcx.aims2	no_policy_found	1	
+client:ardcx.bond	classified	2	
+client:ardcx.cqu	fetch_failed	0	empty
+client:ardcx.csu	classified	2	
+client:ardcx.deakin	fetch_failed	0	empty
+client:ardcx.federation	fetch_failed	0	empty
+client:ardcx.ga	classified	6	
+r3d100010864	fetch_failed	0	error;http_403
+client:ardcx.mqu	fetch_failed	0	empty
+client:ardcx.qut1	classified	2	
+client:ardcx.scu	no_policy_found	1	
+client:ardcx.une	no_policy_found	1	
+client:ardcx.unisa	fetch_failed	0	no URL known
+client:ardcx.usc	no_policy_found	1	
+r3d100011638	classified	18	
+client:ardcx.usyd	fetch_failed	0	http_403
+client:ardcx.utas	fetch_failed	0	http_403
+client:ardcx.uts	fetch_failed	0	robots
+client:ardcx.victoria	fetch_failed	0	http_403
+client:ardcx.wsu	classified	3	
+client:asu.tdar	fetch_failed	0	error
+client:au.ir	fetch_failed	0	empty
+r3d100012296	fetch_failed	0	error
+client:bbwx.rrtjge	classified	6	
+client:bibsys.nsd	fetch_failed	0	http_403
+r3d100011394	classified	11	
+r3d100000006	classified	19	
+r3d100011947	classified	14	
+client:bl.bathspa	fetch_failed	0	empty
+client:bl.bham	classified	2	
+r3d100012185	classified	3	
+client:bl.brighton	classified	6	
+r3d100010620	classified	16	
+client:bl.cardiff	fetch_failed	0	empty
+client:bl.cefas	no_policy_found	1	
+r3d100000047	classified	16	
+client:bl.glasgow	classified	3	
+r3d100011909	classified	12	
+r3d100012883	classified	1	
+r3d100011965	classified	9	
+client:bl.kcl	fetch_failed	0	empty
+r3d100012143	classified	11	
+r3d100011945	classified	17	
+r3d100012407	classified	12	
+client:bl.ljmu	classified	3	
+r3d100011800	classified	2	
+client:bl.mba	classified	3	
+r3d100011868	classified	17	
+client:bl.nerc	classified	7	
+r3d100011675	classified	12	
+client:bl.open	fetch_failed	0	empty
+r3d100011230	classified	7	
+client:bl.rhul	fetch_failed	0	empty
+r3d100012124	classified	17	
+r3d100011245	classified	17	
+r3d100012411	classified	17	
+client:bl.stfc	no_policy_found	1	
+r3d100012412	classified	19	
+r3d100012232	classified	15	
+r3d100012417	classified	17	
+r3d100010215	classified	20	
+client:bl.wcmc	fetch_failed	0	robots
+client:borq.00001-2020	fetch_failed	0	empty
+client:brandeis.repo	no_policy_found	1	
+r3d100011654	classified	17	
+client:buzq.pas	fetch_failed	0	error
+client:buzq.zbmyto	no_policy_found	1	
+client:bxbq.udhdyc	classified	2	
+r3d100012646	classified	14	
+r3d100010927	classified	2	
+r3d100010197	classified	17	
+client:cctg.allg	classified	3	
+client:cctg.bct	no_policy_found	1	
+client:cctg.trog	classified	8	
+client:cdl.ucb	classified	2	
+client:cdl.ucr	no_policy_found	1	
+client:cdl.ucsb	classified	4	
+client:cdl.ucsd	no_policy_found	1	
+client:cdu.repo	classified	2	
+client:cen.nordicana	classified	2	
+client:cern.opendata	classified	4	
+r3d100010468	classified	8	
+client:ckco.daxvbr	classified	2	
+client:climsc.csc	no_policy_found	1	
+r3d100012917	classified	2	
+r3d100010478	classified	1	
+client:cnic.casdc	fetch_failed	0	empty
+r3d100013177	classified	3	
+r3d100011056	classified	17	
+r3d100011036	classified	8	
+r3d100011137	classified	14	
+client:crui.ethernet	fetch_failed	0	error
+client:crui.inaf	classified	2	
+r3d100012604	classified	4	
+client:crui.unile	no_policy_found	1	
+client:crui.unimi	fetch_failed	0	robots
+client:crui.unito	fetch_failed	0	http_503
+client:csc.csceudat	classified	3	
+r3d100012157	classified	12	
+r3d100011076	classified	3	
+client:csic.gbif	no_policy_found	1	
+client:csiro.repo	no_policy_found	1	
+client:csu.rep1	classified	3	
+client:cub.libraries	fetch_failed	0	http_403
+client:cul.r2r	classified	3	
+r3d100010214	classified	13	
+r3d100011201	classified	5	
+client:dartlib.tdi	fetch_failed	0	error
+client:dcqw.isoarch	classified	7	
+r3d100010216	fetch_failed	0	robots
+client:delft.ioc	no_policy_found	1	
+client:delft.rbins	fetch_failed	0	error
+r3d100013607	classified	17	
+r3d100010661	classified	14	
+client:dk.ku	classified	4	
+client:dk.sa	no_policy_found	1	
+client:doe.lbnl	classified	4	
+client:doe.netl	classified	4	
+client:doe.nrel	classified	4	
+client:doe.ornl	classified	4	
+client:doe.osti	classified	4	
+client:doe.pnnl	classified	4	
+r3d100013155	classified	12	
+r3d100000044	classified	5	
+client:eapc.mmltem	classified	4	
+client:eccc.datacat	no_policy_found	1	
+client:edi.edi	fetch_failed	0	robots
+client:ejiy.kbtdec	fetch_failed	0	robots
+client:emhz.rodbukuj	fetch_failed	0	robots
+client:epa.epa	classified	4	
+client:eqnn.ceres	fetch_failed	0	http_403
+r3d100011941	classified	1	
+r3d100012333	classified	3	
+client:ethz.marvel	classified	4	
+client:ethz.zora	no_policy_found	1	
+client:europ.data	classified	3	
+r3d100011867	classified	6	
+r3d100013444	classified	4	
+r3d100013343	classified	10	
+r3d100010066	classified	6	
+client:figshare.arts	fetch_failed	0	error
+client:figshare.asha	fetch_failed	0	empty
+client:figshare.bm	fetch_failed	0	empty
+client:figshare.caryies	fetch_failed	0	empty
+client:figshare.cput	fetch_failed	0	empty
+client:figshare.flinders	fetch_failed	0	empty
+client:figshare.fsg	fetch_failed	0	empty
+client:figshare.hku	fetch_failed	0	empty
+client:figshare.lincoln	fetch_failed	0	empty
+client:figshare.nmu	fetch_failed	0	empty
+client:figshare.northumb	fetch_failed	0	empty
+client:figshare.oxford	fetch_failed	0	empty
+client:figshare.plus	fetch_failed	0	empty
+client:figshare.sun	fetch_failed	0	empty
+client:figshare.sussex	fetch_failed	0	empty
+r3d100012633	classified	19	
+client:figshare.uj	fetch_failed	0	empty
+client:figshare.unisa	fetch_failed	0	empty
+client:figshare.up	fetch_failed	0	empty
+client:fiocruz.gvqdwx	fetch_failed	0	error
+client:gbif.co	classified	2	
+client:gbif.col	fetch_failed	0	robots
+r3d100000039	classified	5	
+r3d100012316	classified	2	
+r3d100013559	classified	6	
+r3d100010051	classified	9	
+r3d100011319	classified	17	
+r3d100011836	fetch_failed	0	http_403
+r3d100012440	classified	17	
+r3d100000005	classified	15	
+r3d100011038	classified	16	
+client:gdcc.unicamp	fetch_failed	0	http_429
+client:geo.ygvfws	no_policy_found	1	
+r3d100010487	classified	15	
+r3d100010484	classified	11	
+r3d100012496	fetch_failed	0	http_403
+client:gesis.hsrc	classified	7	
+r3d100010255	classified	17	
+r3d100011392	fetch_failed	0	error
+r3d100010491	classified	6	
+r3d100013086	classified	11	
+client:gesis.ubhd	classified	10	
+client:gmu.ulibry	fetch_failed	0	robots
+client:hakai.dfukgl	classified	3	
+client:harvardu.crisis	fetch_failed	0	robots
+r3d100012569	classified	4	
+r3d100012001	fetch_failed	0	http_403
+r3d100010584	fetch_failed	0	error
+client:inist.cirad	classified	9	
+client:inist.esrf	fetch_failed	0	empty
+r3d100012102	classified	4	
+r3d100012965	classified	3	
+client:inist.ird	fetch_failed	0	robots
+client:inist.sim	classified	3	
+r3d100010268	classified	9	
+client:ivuw.ipma	no_policy_found	1	
+client:jams.rurlqc	fetch_failed	0	error
+client:jbru.ortolang	classified	3	
+client:jcu.repo	classified	2	
+r3d100012705	classified	1	
+client:kmot.obis	no_policy_found	1	
+r3d100013154	fetch_failed	0	empty
+client:kodh.etyapm	fetch_failed	0	empty
+r3d100011662	classified	9	
+client:latrobe.repo	fetch_failed	0	empty
+r3d100011940	classified	3	
+client:llc.cbwaterhub	classified	4	
+client:lnav.mr	classified	2	
+r3d100010976	classified	2	
+client:mit.rapids	fetch_failed	0	http_404
+client:monash.repo	fetch_failed	0	empty
+client:mpbiomas.mapbiomas	fetch_failed	0	robots
+client:nihnhlbi.bdc	no_policy_found	1	
+client:nihnimhh.dar	no_policy_found	1	
+client:nihod.radx	no_policy_found	1	
+client:nioz.das	no_policy_found	1	
+client:nist.admin	classified	5	
+r3d100011587	fetch_failed	0	error
+client:nkn.uilib	classified	6	
+r3d100011801	classified	4	
+client:nrc.ir	classified	11	
+client:nrct.db1	classified	3	
+client:nrf.saeon	no_policy_found	1	
+r3d100010110	classified	4	
+client:nyu.frityn	classified	2	
+client:nyu.ymbexv	no_policy_found	1	
+r3d100012110	classified	15	
+r3d100010691	classified	9	
+client:ogsl.gsbam	no_policy_found	1	
+client:oncs.onc	no_policy_found	1	
+client:otn.otndc	classified	4	
+r3d100010134	classified	5	
+client:pdc.arcnet	classified	5	
+client:pdc.ccin	classified	5	
+client:pdc.cpdn	classified	5	
+r3d100010101	classified	1	
+client:pitt.whg	classified	4	
+client:psc.hubmap	no_policy_found	1	
+client:psc.sennet	no_policy_found	1	
+client:psf.sgdc	no_policy_found	1	
+client:psnc.mw	classified	3	
+client:psnc.uwr	classified	7	
+r3d100010701	classified	5	
+r3d100012513	fetch_failed	0	http_401
+client:puc.dataverse	fetch_failed	0	http_403
+r3d100010951	classified	9	
+client:pvre.aqmlok	classified	3	
+client:qcif.repo	classified	6	
+client:qpcj.ebas	fetch_failed	0	skip_application/json
+r3d100013931	classified	3	
+r3d100014255	classified	1	
+r3d100013569	fetch_failed	0	robots
+client:rewo.axiom	no_policy_found	1	
+r3d100012227	fetch_failed	0	http_403
+client:rpak.inrgie	no_policy_found	1	
+client:rpak.nhdmpx	classified	1	
+client:ryng.eocfuh	classified	15	
+client:sage.journals	fetch_failed	0	empty
+client:sbn.archive	fetch_failed	0	empty
+client:sfu.summit	classified	6	
+client:si.figshare	fetch_failed	0	empty
+client:sml.cip	fetch_failed	0	robots
+client:sml.talkbank	classified	3	
+client:snd.bils	fetch_failed	0	empty
+r3d100012203	classified	15	
+r3d100010146	classified	17	
+client:spbpu.scienlib	no_policy_found	1	
+client:statscan.diss	fetch_failed	0	http_403
+r3d100011345	classified	8	
+client:subgoe.gro	fetch_failed	0	error
+r3d100010924	classified	6	
+r3d100010710	classified	8	
+client:sul.swbvyu	no_policy_found	1	
+client:tbfa.epnizr	fetch_failed	0	empty
+client:tcd.tara	fetch_failed	0	http_403
+client:tdl.griidc	classified	3	
+client:tdl.tacc	classified	5	
+client:tdl.tdl	fetch_failed	0	http_403
+client:telu.telu	classified	1	
+client:tib.aip	fetch_failed	0	http_502
+client:tib.apeiron	no_policy_found	1	
+client:tib.fdmuh	classified	4	
+r3d100012335	classified	2	
+r3d100013068	classified	1	
+r3d100013466	fetch_failed	0	http_302
+r3d100012547	classified	15	
+r3d100012825	classified	13	
+client:tib.mpdl	fetch_failed	0	robots
+r3d100011903	classified	6	
+client:tib.snsd	fetch_failed	0	http_404
+client:tib.ubgi	classified	4	
+client:tib.ubs	fetch_failed	0	robots
+client:tib.ubtum	classified	2	
+r3d100010469	classified	7	
+client:tind.uchicago	classified	2	
+client:tug.openlib	fetch_failed	0	error
+client:tul.lawatlas	classified	9	
+client:tuw.tudata	classified	4	
+client:ubc.oc	classified	3	
+client:ucar.eol	no_policy_found	1	
+client:ucdco.jjl	fetch_failed	0	error
+r3d100013108	classified	2	
+client:udea.datos	no_policy_found	1	
+client:udvg.csai	fetch_failed	0	error
+client:ufgbr.dados	fetch_failed	0	robots
+client:uman.ceos	classified	4	
+client:umass.uma	classified	1	
+client:umbc.canadensys	no_policy_found	1	
+client:umich.library	fetch_failed	0	http_403
+client:uml.richter	classified	16	
+r3d100011393	fetch_failed	0	http_403
+r3d100010794	fetch_failed	0	http_403
+client:und.library	fetch_failed	0	empty
+client:unibe.boris-portal	fetch_failed	0	robots
+client:unifesp.scielo	fetch_failed	0	http_403
+r3d100012145	classified	14	
+client:uniwa.repo	classified	2	
+client:uniwa.repo3	classified	7	
+client:unsw.repo	classified	3	
+client:uott.library	classified	3	
+client:upenn.repo	classified	4	
+client:uq.repo	fetch_failed	0	http_403
+client:usc.dl	classified	2	
+r3d100011890	classified	16	
+r3d100010054	classified	18	
+client:usnps.usnps	no_policy_found	1	
+client:uutah.marriott	classified	4	
+r3d100012162	classified	15	
+client:uwa.lib	classified	3	
+r3d100012823	classified	5	
+client:vjhc.dataverseno	fetch_failed	0	robots
+client:vjhc.usn	classified	2	
+r3d100012601	classified	5	
+client:vzek.archive	fetch_failed	0	http_403
+client:warwick.figshare	fetch_failed	0	empty
+client:wbg.microdata	classified	5	
+client:wdgcf.datastream	classified	4	
+client:wisc.bmrb	no_policy_found	1	
+client:wisc.neotoma	no_policy_found	1	
+client:wits.figshare	fetch_failed	0	empty
+client:wklx.uftoeh	fetch_failed	0	robots
+client:wsu.wsu	no_policy_found	1	
+client:wuua.wqayci	classified	5	
+client:wuua.yklooh	classified	3	
+client:wyoming.rep1	fetch_failed	0	robots
+client:xaqp.jamqzm	fetch_failed	0	http_404
+client:yale.xutdzp	fetch_failed	0	robots
+client:ydsr.ljyzzf	no_policy_found	1	
+client:ylqb.ybhfwy	no_policy_found	1	
+client:ylyl.fair	no_policy_found	1	
+r3d100013060	classified	3	
+client:zbmed.mri	no_policy_found	1	
+client:zbmed.snsb	no_policy_found	1	
+client:zbmed.unikoeln	classified	2	
+client:zbw.rwi	classified	3	
+client:zypi.vnulkh	no_policy_found	1	
