@@ -1,0 +1,28 @@
+{
+ "dois": 48355,
+ "datasets": 39760,
+ "multi_doi_datasets": 4860,
+ "datasets_spanning_clients": 170,
+ "version_links": {
+  "IsNewVersionOf": 2016,
+  "icpsr": 1433,
+  "IsPreviousVersionOf": 1851,
+  "HasVersion": 5187,
+  "IsVersionOf": 6848
+ },
+ "lexicon_groups_matched_locally": {
+  "indigenous": 17049,
+  "aboriginal": 827,
+  "tribal": 9645,
+  "named_nations": 2765,
+  "metis_inuit": 1411,
+  "native_american": 4314,
+  "first_nations": 287,
+  "sami": 737,
+  "torres_strait": 433,
+  "maori": 623,
+  "pacific": 643,
+  "iwi_hapu": 54
+ },
+ "datasets_with_no_local_group_match": 4902
+}

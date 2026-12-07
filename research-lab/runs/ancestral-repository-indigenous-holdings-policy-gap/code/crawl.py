@@ -68,6 +68,9 @@ def re3_fields(xml):
             "policies": [{"name": html.unescape(n.strip()), "url": html.unescape(u.strip())} for n, u in pols]}
 
 
+RESOLVERS = {"doi.org", "dx.doi.org", "hdl.handle.net", "n2t.net", "purl.org", "identifiers.org", "w3id.org"}
+
+
 def repos():
     lst = (DATA / "probe" / "re3data_list.xml").read_text()
     by_doi = {norm_doi(m.group(2)): m.group(1)
@@ -94,18 +97,38 @@ def repos():
             if f.exists():
                 x = re3_fields(f.read_text())
                 r.update(policies=x["policies"], repositoryURL=x["repositoryURL"] or None, name=x["name"] or r["name"])
+    # D3: when neither re3data nor the DataCite client gives a homepage, the repository's own site is the
+    # scheme and host of its DOIs' most common landing page (resolver hosts excluded).
+    landing = {}
+    for l in open(DATA / "datacite" / "records.jsonl"):
+        d = json.loads(l)
+        u = d.get("url") or ""
+        m = re.match(r"(https?)://([^/?#:]+)", u)
+        if d.get("client") and m and m.group(2).lower() not in RESOLVERS:
+            c = landing.setdefault(d["client"], {})
+            k = f"{m.group(1)}://{m.group(2).lower()}/"
+            c[k] = c.get(k, 0) + 1
     for r in out.values():
         seeds = [(p["url"], "policyURL") for p in r["policies"] if p["url"].startswith("http")]
         if not seeds:
             home = r["repositoryURL"] or next((u for u in r["client_urls"] if u.startswith("http")), None)
             if home:
                 seeds = [(home, "homepage")]
+        if not seeds:
+            tally = {}
+            for cid in r["clients"]:
+                for k, n in landing.get(cid, {}).items():
+                    tally[k] = tally.get(k, 0) + n
+            if tally:
+                r["landing_host"] = max(sorted(tally), key=tally.get)
+                seeds = [(r["landing_host"], "landing_host")]
         r["seeds"] = list(dict.fromkeys(seeds))
     with open(DATA / "repos.jsonl", "w") as fh:
         for r in out.values():
             fh.write(json.dumps(r, ensure_ascii=False) + "\n")
     print(f"repos: {len(out)} from {len(held)} clients; with re3data {sum(1 for r in out.values() if r['re3data'])}; "
-          f"with policyURL {sum(1 for r in out.values() if r['policies'])}; no seed "
+          f"with policyURL {sum(1 for r in out.values() if r['policies'])}; landing-host seeds "
+          f"{sum(1 for r in out.values() if r.get('landing_host'))}; no seed "
           f"{sum(1 for r in out.values() if not r['seeds'])}", flush=True)
 
 

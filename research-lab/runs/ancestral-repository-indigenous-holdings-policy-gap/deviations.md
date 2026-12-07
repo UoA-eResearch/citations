@@ -35,3 +35,21 @@
    14 KB, because some carry very long related-identifier lists, and 42,000 records came to 578 MB by 21:20. The
    harvest is still progressing (the file was last written at 21:21) and is left to finish. Nothing about the query
    changes.
+
+## D3 (2026-12-07 22:02 NZDT; before any policy page is fetched and before any focus label exists)
+
+**Seed pages for repositories without a homepage.** Plan 2.4 seeds a repository with no re3data policyURL from "the
+client or repository homepage". The DataCite client records leave `url` empty for most clients, so 169 of the 363
+in-scope repositories had no seed. They hold 18,559 of the 39,760 version-merged datasets (46.7%; mostly the University
+of Southern California Digital Library, 15,031). Left unseeded, they would all be "fetch failed", and guard (a) (missing
+share over 15%) would make H1 Inconclusive by construction.
+
+Change (in `code/crawl.py repos`): when neither re3data nor the client gives a homepage, the repository's homepage is
+the scheme and host of its DOIs' most common landing-page URL (the DOI record's `url`). Resolver hosts are excluded
+(doi.org, hdl.handle.net, n2t.net, purl.org, identifiers.org, w3id.org). This seeds 168 repositories. One (ardcx.unisa)
+still has none. Spot checks: Australian Data Archive gives dataverse.ada.edu.au, British Museum drs.britishmuseum.org,
+UC Santa Barbara arcticdata.io (the Arctic Data Center it runs), USC digitallibrary.usc.edu.
+
+No outcome was seen: no policy page had been fetched and no dataset classified. Matching to re3data stays as planned
+(through the client's re3data DOI only), so repositories such as the Australian Data Archive, whose client record has no
+re3data link, are crawled from their homepage, not from re3data policyURLs. Guard (a) applies as planned.
