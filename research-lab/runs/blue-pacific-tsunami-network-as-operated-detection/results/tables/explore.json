@@ -1,0 +1,583 @@
+{
+ "E1_H2_month_block_ci": [
+  0.1416,
+  0.2129
+ ],
+ "E2_H2_by_region": {
+  "Hunga Tonga-Hunga Ha'apai": {
+   "eligible": 0,
+   "blind": 0,
+   "share": null
+  },
+  "New Hebrides": {
+   "eligible": 19596,
+   "blind": 4333,
+   "share": 0.2211
+  },
+  "Solomon-Bougainville": {
+   "eligible": 0,
+   "blind": 0,
+   "share": null
+  },
+  "Tonga-Kermadec": {
+   "eligible": 58230,
+   "blind": 9356,
+   "share": 0.1607
+  }
+ },
+ "E3_minutes_lost_by_year": {
+  "2016": {
+   "mean_lost": 80.47,
+   "mean_lost_operated_within_60": 0.29,
+   "mean_lost_operated_beyond_60": 90.38,
+   "share_source_days_operated_beyond_60": 0.89,
+   "share_of_minutes_lost_from_top5pct": 0.1534
+  },
+  "2017": {
+   "mean_lost": 9.32,
+   "mean_lost_operated_within_60": 0.25,
+   "mean_lost_operated_beyond_60": 13.8,
+   "share_source_days_operated_beyond_60": 0.6691,
+   "share_of_minutes_lost_from_top5pct": 0.3972
+  },
+  "2018": {
+   "mean_lost": 22.94,
+   "mean_lost_operated_within_60": 0.0,
+   "mean_lost_operated_beyond_60": 31.02,
+   "share_source_days_operated_beyond_60": 0.7396,
+   "share_of_minutes_lost_from_top5pct": 0.3485
+  },
+  "2019": {
+   "mean_lost": 0.86,
+   "mean_lost_operated_within_60": 0.0,
+   "mean_lost_operated_beyond_60": 1.09,
+   "share_source_days_operated_beyond_60": 0.7932,
+   "share_of_minutes_lost_from_top5pct": 0.9262
+  },
+  "2020": {
+   "mean_lost": 7.56,
+   "mean_lost_operated_within_60": 5.09,
+   "mean_lost_operated_beyond_60": 9.27,
+   "share_source_days_operated_beyond_60": 0.591,
+   "share_of_minutes_lost_from_top5pct": 0.3717
+  },
+  "2021": {
+   "mean_lost": 5.82,
+   "mean_lost_operated_within_60": 6.15,
+   "mean_lost_operated_beyond_60": 5.18,
+   "share_source_days_operated_beyond_60": 0.3403,
+   "share_of_minutes_lost_from_top5pct": 0.5033
+  },
+  "2022": {
+   "mean_lost": 8.97,
+   "mean_lost_operated_within_60": 3.92,
+   "mean_lost_operated_beyond_60": 18.13,
+   "share_source_days_operated_beyond_60": 0.3556,
+   "share_of_minutes_lost_from_top5pct": 0.4277
+  },
+  "2023": {
+   "mean_lost": 7.15,
+   "mean_lost_operated_within_60": 0.03,
+   "mean_lost_operated_beyond_60": 22.74,
+   "share_source_days_operated_beyond_60": 0.3138,
+   "share_of_minutes_lost_from_top5pct": 0.5485
+  },
+  "2024": {
+   "mean_lost": 0.34,
+   "mean_lost_operated_within_60": 0.02,
+   "mean_lost_operated_beyond_60": 1.6,
+   "share_source_days_operated_beyond_60": 0.2016,
+   "share_of_minutes_lost_from_top5pct": 1.0
+  },
+  "2025": {
+   "mean_lost": 4.51,
+   "mean_lost_operated_within_60": 3.05,
+   "mean_lost_operated_beyond_60": 9.03,
+   "share_source_days_operated_beyond_60": 0.2445,
+   "share_of_minutes_lost_from_top5pct": 0.5276
+  }
+ },
+ "E4_blind_by_nearest_designed_station": {
+  "blind_source_days": 13689,
+  "stations_involved": 9,
+  "top3": [
+   {
+    "station": "NZF",
+    "class": "GeoNet",
+    "blind_source_days": 3628,
+    "share": 0.265
+   },
+   {
+    "station": "NZL",
+    "class": "GeoNet",
+    "blind_source_days": 2933,
+    "share": 0.2143
+   },
+   {
+    "station": "NZI",
+    "class": "GeoNet",
+    "blind_source_days": 2276,
+    "share": 0.1663
+   }
+  ],
+  "top3_share": 0.6456
+ },
+ "E5_H1_by_era": {
+  "before_2019-12-13": {
+   "R": 1.1267,
+   "median_designed": 80.97,
+   "median_operated": 91.23,
+   "mean_lost": 28.8
+  },
+  "from_2020": {
+   "R": 1.3108,
+   "median_designed": 37.48,
+   "median_operated": 49.13,
+   "mean_lost": 5.72
+  }
+ },
+ "E6_nearest_stations_reporting": {
+  "55012": {
+   "class": "partner",
+   "share_of_source_days_as_nearest": 0.22,
+   "by_year": {
+    "2016": {
+     "designed_days": 366,
+     "reporting_days": 126
+    },
+    "2017": {
+     "designed_days": 365,
+     "reporting_days": 365
+    },
+    "2018": {
+     "designed_days": 365,
+     "reporting_days": 234
+    },
+    "2019": {
+     "designed_days": 365,
+     "reporting_days": 364
+    },
+    "2020": {
+     "designed_days": 366,
+     "reporting_days": 365
+    },
+    "2021": {
+     "designed_days": 365,
+     "reporting_days": 262
+    },
+    "2022": {
+     "designed_days": 0,
+     "reporting_days": 0
+    },
+    "2023": {
+     "designed_days": 365,
+     "reporting_days": 262
+    },
+    "2024": {
+     "designed_days": 366,
+     "reporting_days": 366
+    },
+    "2025": {
+     "designed_days": 365,
+     "reporting_days": 365
+    }
+   }
+  },
+  "51426": {
+   "class": "NOAA",
+   "share_of_source_days_as_nearest": 0.1133,
+   "by_year": {
+    "2016": {
+     "designed_days": 366,
+     "reporting_days": 110
+    },
+    "2017": {
+     "designed_days": 365,
+     "reporting_days": 365
+    },
+    "2018": {
+     "designed_days": 365,
+     "reporting_days": 364
+    },
+    "2019": {
+     "designed_days": 187,
+     "reporting_days": 186
+    },
+    "2020": {
+     "designed_days": 0,
+     "reporting_days": 0
+    },
+    "2021": {
+     "designed_days": 0,
+     "reporting_days": 0
+    },
+    "2022": {
+     "designed_days": 0,
+     "reporting_days": 0
+    },
+    "2023": {
+     "designed_days": 0,
+     "reporting_days": 0
+    },
+    "2024": {
+     "designed_days": 0,
+     "reporting_days": 0
+    },
+    "2025": {
+     "designed_days": 0,
+     "reporting_days": 0
+    }
+   }
+  },
+  "55023": {
+   "class": "partner",
+   "share_of_source_days_as_nearest": 0.1051,
+   "by_year": {
+    "2016": {
+     "designed_days": 366,
+     "reporting_days": 366
+    },
+    "2017": {
+     "designed_days": 365,
+     "reporting_days": 162
+    },
+    "2018": {
+     "designed_days": 365,
+     "reporting_days": 73
+    },
+    "2019": {
+     "designed_days": 365,
+     "reporting_days": 364
+    },
+    "2020": {
+     "designed_days": 366,
+     "reporting_days": 365
+    },
+    "2021": {
+     "designed_days": 365,
+     "reporting_days": 359
+    },
+    "2022": {
+     "designed_days": 365,
+     "reporting_days": 365
+    },
+    "2023": {
+     "designed_days": 365,
+     "reporting_days": 365
+    },
+    "2024": {
+     "designed_days": 366,
+     "reporting_days": 366
+    },
+    "2025": {
+     "designed_days": 365,
+     "reporting_days": 365
+    }
+   }
+  },
+  "NZL": {
+   "class": "GeoNet",
+   "share_of_source_days_as_nearest": 0.091,
+   "by_year": {
+    "2016": {
+     "designed_days": 0,
+     "reporting_days": 0
+    },
+    "2017": {
+     "designed_days": 0,
+     "reporting_days": 0
+    },
+    "2018": {
+     "designed_days": 0,
+     "reporting_days": 0
+    },
+    "2019": {
+     "designed_days": 0,
+     "reporting_days": 0
+    },
+    "2020": {
+     "designed_days": 0,
+     "reporting_days": 0
+    },
+    "2021": {
+     "designed_days": 173,
+     "reporting_days": 172
+    },
+    "2022": {
+     "designed_days": 365,
+     "reporting_days": 291
+    },
+    "2023": {
+     "designed_days": 365,
+     "reporting_days": 211
+    },
+    "2024": {
+     "designed_days": 366,
+     "reporting_days": 366
+    },
+    "2025": {
+     "designed_days": 365,
+     "reporting_days": 208
+    }
+   }
+  },
+  "NZF": {
+   "class": "GeoNet",
+   "share_of_source_days_as_nearest": 0.0878,
+   "by_year": {
+    "2016": {
+     "designed_days": 0,
+     "reporting_days": 0
+    },
+    "2017": {
+     "designed_days": 0,
+     "reporting_days": 0
+    },
+    "2018": {
+     "designed_days": 0,
+     "reporting_days": 0
+    },
+    "2019": {
+     "designed_days": 15,
+     "reporting_days": 15
+    },
+    "2020": {
+     "designed_days": 366,
+     "reporting_days": 108
+    },
+    "2021": {
+     "designed_days": 365,
+     "reporting_days": 164
+    },
+    "2022": {
+     "designed_days": 365,
+     "reporting_days": 364
+    },
+    "2023": {
+     "designed_days": 365,
+     "reporting_days": 365
+    },
+    "2024": {
+     "designed_days": 366,
+     "reporting_days": 365
+    },
+    "2025": {
+     "designed_days": 365,
+     "reporting_days": 275
+    }
+   }
+  },
+  "52406": {
+   "class": "NOAA",
+   "share_of_source_days_as_nearest": 0.0764,
+   "by_year": {
+    "2016": {
+     "designed_days": 366,
+     "reporting_days": 365
+    },
+    "2017": {
+     "designed_days": 365,
+     "reporting_days": 284
+    },
+    "2018": {
+     "designed_days": 365,
+     "reporting_days": 33
+    },
+    "2019": {
+     "designed_days": 365,
+     "reporting_days": 84
+    },
+    "2020": {
+     "designed_days": 366,
+     "reporting_days": 365
+    },
+    "2021": {
+     "designed_days": 365,
+     "reporting_days": 359
+    },
+    "2022": {
+     "designed_days": 365,
+     "reporting_days": 365
+    },
+    "2023": {
+     "designed_days": 365,
+     "reporting_days": 344
+    },
+    "2024": {
+     "designed_days": 366,
+     "reporting_days": 39
+    },
+    "2025": {
+     "designed_days": 365,
+     "reporting_days": 129
+    }
+   }
+  },
+  "NZG": {
+   "class": "GeoNet",
+   "share_of_source_days_as_nearest": 0.0629,
+   "by_year": {
+    "2016": {
+     "designed_days": 0,
+     "reporting_days": 0
+    },
+    "2017": {
+     "designed_days": 0,
+     "reporting_days": 0
+    },
+    "2018": {
+     "designed_days": 0,
+     "reporting_days": 0
+    },
+    "2019": {
+     "designed_days": 0,
+     "reporting_days": 0
+    },
+    "2020": {
+     "designed_days": 112,
+     "reporting_days": 112
+    },
+    "2021": {
+     "designed_days": 365,
+     "reporting_days": 365
+    },
+    "2022": {
+     "designed_days": 365,
+     "reporting_days": 231
+    },
+    "2023": {
+     "designed_days": 365,
+     "reporting_days": 365
+    },
+    "2024": {
+     "designed_days": 366,
+     "reporting_days": 365
+    },
+    "2025": {
+     "designed_days": 365,
+     "reporting_days": 363
+    }
+   }
+  },
+  "NZE": {
+   "class": "GeoNet",
+   "share_of_source_days_as_nearest": 0.0512,
+   "by_year": {
+    "2016": {
+     "designed_days": 0,
+     "reporting_days": 0
+    },
+    "2017": {
+     "designed_days": 0,
+     "reporting_days": 0
+    },
+    "2018": {
+     "designed_days": 0,
+     "reporting_days": 0
+    },
+    "2019": {
+     "designed_days": 13,
+     "reporting_days": 13
+    },
+    "2020": {
+     "designed_days": 366,
+     "reporting_days": 366
+    },
+    "2021": {
+     "designed_days": 365,
+     "reporting_days": 348
+    },
+    "2022": {
+     "designed_days": 365,
+     "reporting_days": 365
+    },
+    "2023": {
+     "designed_days": 365,
+     "reporting_days": 363
+    },
+    "2024": {
+     "designed_days": 366,
+     "reporting_days": 366
+    },
+    "2025": {
+     "designed_days": 365,
+     "reporting_days": 195
+    }
+   }
+  }
+ },
+ "E7_geonet_down_inside_vs_between": {
+  "NZA": {
+   "designed_days": 2203,
+   "down_days": 63,
+   "down_inside_deployment": 58,
+   "down_between_deployments": 5
+  },
+  "NZB": {
+   "designed_days": 1931,
+   "down_days": 65,
+   "down_inside_deployment": 65,
+   "down_between_deployments": 0
+  },
+  "NZC": {
+   "designed_days": 2211,
+   "down_days": 148,
+   "down_inside_deployment": 145,
+   "down_between_deployments": 3
+  },
+  "NZD": {
+   "designed_days": 1623,
+   "down_days": 5,
+   "down_inside_deployment": 5,
+   "down_between_deployments": 0
+  },
+  "NZE": {
+   "designed_days": 2205,
+   "down_days": 189,
+   "down_inside_deployment": 97,
+   "down_between_deployments": 92
+  },
+  "NZF": {
+   "designed_days": 2207,
+   "down_days": 551,
+   "down_inside_deployment": 304,
+   "down_between_deployments": 247
+  },
+  "NZG": {
+   "designed_days": 1938,
+   "down_days": 137,
+   "down_inside_deployment": 136,
+   "down_between_deployments": 1
+  },
+  "NZH": {
+   "designed_days": 1945,
+   "down_days": 597,
+   "down_inside_deployment": 596,
+   "down_between_deployments": 1
+  },
+  "NZI": {
+   "designed_days": 1941,
+   "down_days": 457,
+   "down_inside_deployment": 456,
+   "down_between_deployments": 1
+  },
+  "NZJ": {
+   "designed_days": 1637,
+   "down_days": 5,
+   "down_inside_deployment": 4,
+   "down_between_deployments": 1
+  },
+  "NZK": {
+   "designed_days": 1631,
+   "down_days": 350,
+   "down_inside_deployment": 350,
+   "down_between_deployments": 0
+  },
+  "NZL": {
+   "designed_days": 1634,
+   "down_days": 386,
+   "down_inside_deployment": 231,
+   "down_between_deployments": 155
+  }
+ }
+}

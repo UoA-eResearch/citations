@@ -1,0 +1,13 @@
+{
+ "median_designed_min": 70.82,
+ "median_operated_min": 76.73,
+ "R": 1.0834,
+ "ci95": [
+  1.0561,
+  1.1334
+ ],
+ "verdict_rule": "Refuted",
+ "mean_minutes_lost": 14.61,
+ "share_operated_infinite": 0.0,
+ "source_days": 215527
+}

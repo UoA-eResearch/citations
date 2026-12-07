@@ -1,0 +1,258 @@
+{
+ "H1": {
+  "median_designed_min": 69.53,
+  "median_operated_min": 75.1,
+  "R": 1.0802,
+  "ci95": [
+   1.058,
+   1.1406
+  ],
+  "verdict_rule": "Refuted",
+  "mean_minutes_lost": 14.81,
+  "share_operated_infinite": 0.0,
+  "source_days": 215527
+ },
+ "H2": {
+  "eligible_source_days": 77826,
+  "blind": 13689,
+  "share": 0.1759,
+  "ci95_wilson": [
+   0.1732,
+   0.1786
+  ],
+  "verdict_rule": "Supported"
+ },
+ "S1_by_region": {
+  "Hunga Tonga-Hunga Ha'apai": {
+   "median_designed_min": 55.42,
+   "median_operated_min": 83.49,
+   "R": 1.5064,
+   "ci95": [
+    1.0,
+    1.5064
+   ],
+   "verdict_rule": "Inconclusive",
+   "mean_minutes_lost": 16.59,
+   "share_operated_infinite": 0.0,
+   "source_days": 3653
+  },
+  "New Hebrides": {
+   "median_designed_min": 85.62,
+   "median_operated_min": 89.37,
+   "R": 1.0438,
+   "ci95": [
+    1.0181,
+    1.464
+   ],
+   "verdict_rule": "Inconclusive",
+   "mean_minutes_lost": 11.33,
+   "share_operated_infinite": 0.0,
+   "source_days": 51142
+  },
+  "Solomon-Bougainville": {
+   "median_designed_min": 79.11,
+   "median_operated_min": 82.16,
+   "R": 1.0386,
+   "ci95": [
+    1.0278,
+    1.0881
+   ],
+   "verdict_rule": "Refuted",
+   "mean_minutes_lost": 6.71,
+   "share_operated_infinite": 0.0,
+   "source_days": 62101
+  },
+  "Tonga-Kermadec": {
+   "median_designed_min": 35.05,
+   "median_operated_min": 45.21,
+   "R": 1.2899,
+   "ci95": [
+    1.0772,
+    1.4936
+   ],
+   "verdict_rule": "Inconclusive",
+   "mean_minutes_lost": 21.64,
+   "share_operated_infinite": 0.0,
+   "source_days": 98631
+  }
+ },
+ "S2_by_year": {
+  "2016": {
+   "R": 1.623,
+   "mean_minutes_lost": 80.47
+  },
+  "2017": {
+   "R": 1.1131,
+   "mean_minutes_lost": 9.32
+  },
+  "2018": {
+   "R": 1.1042,
+   "mean_minutes_lost": 22.94
+  },
+  "2019": {
+   "R": 1.0136,
+   "mean_minutes_lost": 0.86
+  },
+  "2020": {
+   "R": 1.0781,
+   "mean_minutes_lost": 7.56
+  },
+  "2021": {
+   "R": 1.4788,
+   "mean_minutes_lost": 5.82
+  },
+  "2022": {
+   "R": 1.3803,
+   "mean_minutes_lost": 8.97
+  },
+  "2023": {
+   "R": 1.0649,
+   "mean_minutes_lost": 7.15
+  },
+  "2024": {
+   "R": 1.0,
+   "mean_minutes_lost": 0.34
+  },
+  "2025": {
+   "R": 1.1469,
+   "mean_minutes_lost": 4.51
+  }
+ },
+ "S3_partner_not_archived_as_outage": {
+  "median_designed_min": 68.91,
+  "median_operated_min": 75.1,
+  "R": 1.0898,
+  "ci95": [
+   1.058,
+   1.1396
+  ],
+  "verdict_rule": "Refuted",
+  "mean_minutes_lost": 14.93,
+  "share_operated_infinite": 0.0,
+  "source_days": 215527
+ },
+ "S4_reporting_90_of_96": {
+  "median_designed_min": 69.53,
+  "median_operated_min": 75.1,
+  "R": 1.0802,
+  "ci95": [
+   1.0609,
+   1.1451
+  ],
+  "verdict_rule": "Refuted",
+  "mean_minutes_lost": 16.27,
+  "share_operated_infinite": 0.00055,
+  "source_days": 215527
+ },
+ "S5_offset_0": {
+  "median_designed_min": 54.53,
+  "median_operated_min": 60.1,
+  "R": 1.1022,
+  "ci95": [
+   1.0735,
+   1.1836
+  ],
+  "verdict_rule": "Refuted",
+  "mean_minutes_lost": 14.81,
+  "share_operated_infinite": 0.0,
+  "source_days": 215527
+ },
+ "S7_capitals": {
+  "Alofi": {
+   "sources_within_3h": 30,
+   "mean_minutes_lost": 20.66,
+   "share_detected_after_arrival_designed": 0.3543,
+   "share_detected_after_arrival_operated": 0.4739
+  },
+  "Apia": {
+   "sources_within_3h": 28,
+   "mean_minutes_lost": 21.46,
+   "share_detected_after_arrival_designed": 0.1956,
+   "share_detected_after_arrival_operated": 0.2751
+  },
+  "Avarua": {
+   "sources_within_3h": 26,
+   "mean_minutes_lost": 21.34,
+   "share_detected_after_arrival_designed": 0.0337,
+   "share_detected_after_arrival_operated": 0.1201
+  },
+  "Fakaofo": {
+   "sources_within_3h": 24,
+   "mean_minutes_lost": 21.12,
+   "share_detected_after_arrival_designed": 0.106,
+   "share_detected_after_arrival_operated": 0.1938
+  },
+  "Funafuti": {
+   "sources_within_3h": 41,
+   "mean_minutes_lost": 13.69,
+   "share_detected_after_arrival_designed": 0.0,
+   "share_detected_after_arrival_operated": 0.0611
+  },
+  "Honiara": {
+   "sources_within_3h": 31,
+   "mean_minutes_lost": 8.79,
+   "share_detected_after_arrival_designed": 0.5195,
+   "share_detected_after_arrival_operated": 0.5796
+  },
+  "Mata-Utu": {
+   "sources_within_3h": 29,
+   "mean_minutes_lost": 20.59,
+   "share_detected_after_arrival_designed": 0.1423,
+   "share_detected_after_arrival_operated": 0.2283
+  },
+  "Noumea": {
+   "sources_within_3h": 26,
+   "mean_minutes_lost": 9.39,
+   "share_detected_after_arrival_designed": 0.1701,
+   "share_detected_after_arrival_operated": 0.2271
+  },
+  "Nuku'alofa": {
+   "sources_within_3h": 36,
+   "mean_minutes_lost": 19.14,
+   "share_detected_after_arrival_designed": 0.3034,
+   "share_detected_after_arrival_operated": 0.3928
+  },
+  "Pago Pago": {
+   "sources_within_3h": 28,
+   "mean_minutes_lost": 21.46,
+   "share_detected_after_arrival_designed": 0.2423,
+   "share_detected_after_arrival_operated": 0.3152
+  },
+  "Palikir (Kolonia harbour)": {
+   "sources_within_3h": 4,
+   "mean_minutes_lost": 5.63,
+   "share_detected_after_arrival_designed": 0.0,
+   "share_detected_after_arrival_operated": 0.0375
+  },
+  "Port Moresby": {
+   "sources_within_3h": 13,
+   "mean_minutes_lost": 6.46,
+   "share_detected_after_arrival_designed": 0.0,
+   "share_detected_after_arrival_operated": 0.0376
+  },
+  "Port Vila": {
+   "sources_within_3h": 31,
+   "mean_minutes_lost": 8.79,
+   "share_detected_after_arrival_designed": 0.4908,
+   "share_detected_after_arrival_operated": 0.5303
+  },
+  "South Tarawa": {
+   "sources_within_3h": 11,
+   "mean_minutes_lost": 7.52,
+   "share_detected_after_arrival_designed": 0.0,
+   "share_detected_after_arrival_operated": 0.0375
+  },
+  "Suva": {
+   "sources_within_3h": 44,
+   "mean_minutes_lost": 16.9,
+   "share_detected_after_arrival_designed": 0.0949,
+   "share_detected_after_arrival_operated": 0.1668
+  },
+  "Yaren": {
+   "sources_within_3h": 24,
+   "mean_minutes_lost": 8.29,
+   "share_detected_after_arrival_designed": 0.0,
+   "share_detected_after_arrival_operated": 0.0376
+  }
+ }
+}
