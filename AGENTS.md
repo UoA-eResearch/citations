@@ -229,8 +229,8 @@ Notes on the collectors:
 
 - **149 leads.** 90 have reports, with verdicts: 41 Inconclusive, 30 Refuted, 15 Supported, 2 Unsupported and 2
   Pending (the City Rail Link test and the meta-study paper). 10 were skipped. Eleven drafts await review (not yet in
-  these counts), 1 study is collecting data, and 2 are running (`trust-availability-reviewer-only-links` and
-  `ancestral-repository-indigenous-holdings-policy-gap`). 35 have not been started, 30 of them within reach.
+  these counts; twelve from 2026-12-08), 1 study is collecting data, and 1 is running
+  (`trust-availability-reviewer-only-links`). 35 have not been started, 30 of them within reach.
 - **leads.json schema.** Every lead has:
   - `id`, `title`, `domain`, `hypothesis`, `gap`;
   - `value_score`, `cost_score` and their rationales, `est_wall_time`, `est_data_gb`;
@@ -269,6 +269,7 @@ Notes on the collectors:
   | `blue-pacific-tsunami-network-as-operated-detection` | after ICU (inputs in LFS, `archive/inputs_20261207.tar.zst`; travel times committed) | |
   | `blue-pacific-connectivity-disruption-ledger` | after tsunami (IODA data re-fetchable with `code/fetch_ioda.py`; coding files only on the VM) | |
   | `ancestral-plos-inclusivity-indigenous-reporting` | after connectivity (texts re-fetchable from Europe PMC; re-classifying needs a GPU, so a new-machine reviewer checks from the committed labels.tsv, validation.json and analysis.json) | |
+  | `ancestral-repository-indigenous-holdings-policy-gap` | after PLOS inclusivity (per-dataset labels are never committed; a new-machine reviewer checks from repositories.tsv, policy_labels.tsv, validation.json and analysis.json, and can re-fetch policy pages from policy_pages.tsv) | |
 
   - Publish each study after its confirmation.
   - All must be published before the VM ends on 2026-12-09, because their data (`runs/*/data`) live only on the
@@ -319,13 +320,18 @@ Notes on the collectors:
   (9.1 to 15.9%). The classifier's approval recall is 0.53 in PLOS against 0.83 in the comparators (stated beside
   H1); S10 corrects for it (+1.6, −10.0 to +14.2), implemented after the result (D6). At publication, the lead's
   `lit_for` should cite the PLOS best-practices page (ledger A1), not the unread 2021 blog post (403).
-- **Started 2026-12-07: Indigenous holdings and repository policies** (`ancestral-repository-indigenous-holdings-policy-gap`,
-  plan cd952dbc). DataCite harvest complete (48,355 DOIs, 39,760 version-merged datasets, 363 repositories). D3 seeds
-  168 repositories without a homepage from their DOIs' landing-page host, before any page was fetched. Policy crawl
-  running (`logs/crawl.pid`, 12 h cap); focus pilot in a GPU window (`code/gpu_window.sh`, container `repo-cls`, which
-  stops and restores the owner's vllm). Then the main focus run, policy packets and classifier, G7 (Sonnet 5.5
-  labellers, Opus 5.5 adjudicator), `analyse.py`, report. Publish by repository only: no list of individual
-  Indigenous datasets is committed.
+- **Drafted 2026-12-08 and queued: Indigenous holdings and repository policies** (`ancestral-repository-indigenous-holdings-policy-gap`,
+  draft c3ca21d3). H1 Inconclusive by guard (b): 1.1% (0.1 to 5.6%) of 9,633 Indigenous-focus datasets sit in the 7
+  repositories whose public pages state a governance mechanism, but focus precision is 0.66, below 0.70; corrected
+  for error rates (S8) 0.9%. H2 Supported, weakly (0% against 1.5%). E1 (D6): validation keeps only 3 of the 7
+  commitment repositories (UNC Dataverse, University of Auckland, USQ), so H1 is 0.4% and H2 would be Inconclusive.
+  One library (USC Digital Library) is 48% of the denominator and holds 22 of the 26 focus false positives. Published
+  by repository only: per-dataset labels are git-ignored and never committed (plan section 8). At publication set the
+  lead's status; its `gap` cites Zuniga 2025 and the ANU catalogue, which the report does not rely on (unchecked in G6).
+- **EDB review (2026-12-08 02:58, Opus 5.5): fix first, verdicts hold.** D5 (2b1f02aa): Powerco's 2017, 2018 and 2024
+  12c rows were dropped by a field-name filter; re-run (H1 n 258, still 2.6%) and the prospective freeze re-sealed
+  (3,102 rows, sha256 f8528236...); H3 now "Supported, only just" (5.19 against 5.00; leaving out Orion or WEL tips
+  it under); Table 2b sensitivities. Confirmation 07:58.
 - **Published 2026-12-06: hydro inflow stationarity backtest** (H1 Refuted, fragile: −4.1%, −15.1 to +4.6, against
   a 5% bar; H3 Refuted, fragile; H2 Supported: winter's share of South Island inflow +3.4 points).
 - **Published 2026-12-06: bowel screening and colonoscopy crowd-out** (H1 Inconclusive: −2.1 points, −12.1 to
