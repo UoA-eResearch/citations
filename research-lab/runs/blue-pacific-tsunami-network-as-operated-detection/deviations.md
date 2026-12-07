@@ -187,3 +187,13 @@ Excluding it is not done, and would not change any conclusion here.
 - The code-pick validation failed for reasons traced to the records (block starts, then glitches), not to the model.
 - H1 is a ratio of two medians computed with the same travel times, so a common bias in travel times largely
   cancels.
+
+## D8. S7 coastal point for Nuku'alofa (2026-12-07 14:04 NZDT; after the capitals run, before any S7 statistic)
+
+Nuku'alofa's coastal point, snapped to the nearest cell at least 20 m deep, lies in the lagoon north of Tongatapu.
+On the 2 arc-minute grid, reef cells shallower than 20 m cut that lagoon off from the open ocean, so no source
+reached it.
+
+For the capitals run only: when a target's cell is cut off, it takes the travel time of the nearest water cell
+connected to the ocean, and the move is logged in `station_snap_cells` as "n+r". Station travel times (H1, H2) are
+unchanged: every station already had a finite time.

@@ -139,6 +139,18 @@ def solve(srcs, res, out_path, targets=None, target_depth=STATION_DEPTH):
         tt = skfmm.travel_time(np.ma.MaskedArray(phi, mask), speed, dx=dx, order=2)
         for key, ti, tj, smoved in st:
             v = tt[ti, tj]
+            if np.ma.is_masked(v) and targets is not None:
+                # D8 (capitals only): a coastal point cut off from the ocean by the 20 m barrier (a lagoon behind
+                # reefs) takes the travel time of the nearest connected water cell
+                for r in range(1, 61):
+                    win = tt[max(0, ti - r):ti + r + 1, max(0, tj - r):tj + r + 1]
+                    if win.count():
+                        ii, jj = np.nonzero(~np.ma.getmaskarray(win))
+                        a0, c0 = max(0, ti - r), max(0, tj - r)
+                        k = int(np.argmin((ii + a0 - ti) ** 2 + (jj + c0 - tj) ** 2))
+                        v = tt[ii[k] + a0, jj[k] + c0]
+                        smoved = f"{smoved}+{r}"
+                        break
             minutes = None if np.ma.is_masked(v) else round(float(v) / 60.0, 3)
             rows.append({"source_id": sid, "station": key, "minutes": minutes, "source_snap_cells": moved,
                          "station_snap_cells": smoved})
