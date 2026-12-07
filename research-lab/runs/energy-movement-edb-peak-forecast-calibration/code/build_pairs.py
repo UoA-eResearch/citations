@@ -26,7 +26,9 @@ cov = {}
 # ---------------- network level ---------------------------------------------------------------------------------------
 fc = con.execute("""SELECT edb, CAST(disc_yr AS INT) v, CAST(fcast_yr AS INT) y, value FROM d
   WHERE schedule ILIKE 'SCHEDULE 12c%' AND section ILIKE '12c(ii)%' AND category ILIKE 'Maximum coincident system demand%'
-    AND description = 'Maximum coincident system demand'""").df()
+    AND description IN ('Maximum coincident system demand',            -- D5: Powerco stores its 2017, 2018 and 2024
+                        'Maximum coincident system demand [MW]',        -- plans under these two variants
+                        'Sch 12c Maximum coincident system demand [MW]')""").df()
 assert not fc.duplicated(["edb", "v", "y"]).any()
 fc["h"] = fc["y"] - fc["v"]
 re9 = con.execute("""SELECT edb, CAST(disc_yr AS INT) y, network, value FROM d
@@ -143,8 +145,10 @@ for e in sorted(num["edb"].unique()):
         matched = []
         for n in list(a_left):
             if n in t_left:
-                matched.append((a_left.pop(n), t_left.pop(n), "exact", 100.0))
+                matched.append((a_left.pop(n), t_left.pop(n), "exact", 100.0, False))
         cand = sorted(((fuzz.token_set_ratio(na, nt), na, nt) for na in a_left for nt in t_left), reverse=True)
+        # D5 (flag only; matches unchanged): a fuzzy match is "tied" when its name had another candidate at the same score
+        n_sa, n_st = Counter((sc, na) for sc, na, nt in cand), Counter((sc, nt) for sc, na, nt in cand)
         used_a, used_t = set(), set()
         for sc, na, nt in cand:
             if sc < 90:
@@ -152,15 +156,18 @@ for e in sorted(num["edb"].unique()):
             if na in used_a or nt in used_t:
                 continue
             used_a.add(na); used_t.add(nt)
-            matched.append((a_left[na], t_left[nt], "fuzzy", float(sc)))
-            fuzzy_rows.append(dict(edb=e, vintage=v, name_vintage=num.at[a_left[na], "name"], name_target=num.at[t_left[nt], "name"], score=sc))
+            tied = n_sa[(sc, na)] > 1 or n_st[(sc, nt)] > 1
+            matched.append((a_left[na], t_left[nt], "fuzzy", float(sc), tied))
+            fuzzy_rows.append(dict(edb=e, vintage=v, name_vintage=num.at[a_left[na], "name"], name_target=num.at[t_left[nt], "name"], score=sc,
+                                   tied=tied))
         mcov["matched exact"] += sum(m[2] == "exact" for m in matched)
         mcov["matched fuzzy"] += sum(m[2] == "fuzzy" for m in matched)
         mcov["unmatched"] += len(a_left) - len(used_a)
         new_unmatched[(e, v)] = len(t_left) - len(used_t)
-        for ia, it, how, sc in matched:
+        for ia, it, how, sc, tied in matched:
             ra, rt = num.loc[ia], num.loc[it]
-            pairs.append(dict(edb=e, v=v, t=t, name_v=ra["name"], name_t=rt["name"], match=how, score=sc,
+            pairs.append(dict(edb=e, v=v, t=t, name_v=ra["name"], name_t=rt["name"], match=how, score=sc, fuzzy_tied=tied,
+                              peak_v=ra["peak_now"],
                               util5=ra.get("Utilisation of Installed Firm Capacity +5 years %"),
                               cap5=ra.get("Installed Firm Capacity +5 years (MVA)"),
                               cap_now=ra.get("Installed Firm Capacity (MVA)"), constraint=ra["constraint"],

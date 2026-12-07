@@ -9,8 +9,8 @@
   "drop_reasons": {}
  },
  "H1 network pairs (h = 5, vintages 2013-2021)": {
-  "attempted": 259,
-  "ok": 256,
+  "attempted": 261,
+  "ok": 258,
   "fallback": 0,
   "dropped": 3,
   "unresolved": 0,
@@ -20,8 +20,8 @@
   }
  },
  "all realised network pairs (h = 0-5)": {
-  "attempted": 1985,
-  "ok": 1970,
+  "attempted": 2000,
+  "ok": 1985,
   "fallback": 0,
   "dropped": 15,
   "unresolved": 0,

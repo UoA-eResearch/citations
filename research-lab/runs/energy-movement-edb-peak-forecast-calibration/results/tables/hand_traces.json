@@ -17,17 +17,17 @@
   },
   {
    "level": "network",
-   "edb": "Firstlight Network",
+   "edb": "Electra",
    "vintage": 2014,
    "target": 2019,
    "raw_forecast": [
-    66.0
+    103.0
    ],
    "raw_realised": [
-    58.6308
+    101.922
    ],
-   "pipeline_r": 0.1183945862516987,
-   "hand_r": 0.11839458625169877,
+   "pipeline_r": 0.0105211733644066,
+   "hand_r": 0.010521173364406684,
    "match": 1.0
   },
   {
@@ -109,7 +109,7 @@
   "substation_pairs_one_to_one": true,
   "r_recomputed_network": true,
   "r_recomputed_substation": true,
-  "h0_median_abs": 0.0098683522315251,
+  "h0_median_abs": 0.0097466594338348,
   "realised_9e_range_mw": [
    7.66,
    1918.0

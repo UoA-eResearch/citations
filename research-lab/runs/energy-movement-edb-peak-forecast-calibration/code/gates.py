@@ -12,6 +12,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+import pyarrow as pa
 import pyarrow.compute as pc
 import pyarrow.parquet as pq
 
@@ -49,7 +50,7 @@ ok_np = NP[(NP["h"] == 5) & NP["v"].between(2013, 2021) & (NP["status"] == "ok")
 for i in rnd.sample(list(ok_np.index), 3):
     r = ok_np.loc[i]
     m_f = AND(pc.equal(t["edb"], r["edb"]), pc.equal(t["disc_yr"], float(r["v"])), pc.equal(t["fcast_yr"], float(r["y"])),
-              pc.equal(t["description"], "Maximum coincident system demand"), pc.starts_with(t["schedule"], "SCHEDULE 12c"))
+              pc.is_in(t["description"], value_set=pa.array(["Maximum coincident system demand", "Maximum coincident system demand [MW]", "Sch 12c Maximum coincident system demand [MW]"])), pc.starts_with(t["schedule"], "SCHEDULE 12c"))
     m_a = AND(pc.equal(t["edb"], r["edb"]), pc.equal(t["disc_yr"], float(r["y"])), pc.equal(t["network"], "All"),
               pc.equal(t["description"], "Maximum coincident system demand"), pc.starts_with(t["schedule"], "SCHEDULE 9e"))
     f = t.filter(m_f)["value"].to_pylist(); a = t.filter(m_a)["value"].to_pylist()

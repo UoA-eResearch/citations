@@ -1,0 +1,126 @@
+{
+ "hand_traces": [
+  {
+   "level": "network",
+   "edb": "Electricity Invercargill",
+   "vintage": 2021,
+   "target": 2026,
+   "raw_forecast": [
+    62.68600000000001
+   ],
+   "raw_realised": [
+    61.686
+   ],
+   "pipeline_r": 0.0160811364318797,
+   "hand_r": 0.016081136431879715,
+   "match": 1.0
+  },
+  {
+   "level": "network",
+   "edb": "Firstlight Network",
+   "vintage": 2014,
+   "target": 2019,
+   "raw_forecast": [
+    66.0
+   ],
+   "raw_realised": [
+    58.6308
+   ],
+   "pipeline_r": 0.1183945862516987,
+   "hand_r": 0.11839458625169877,
+   "match": 1.0
+  },
+  {
+   "level": "network",
+   "edb": "Marlborough Lines",
+   "vintage": 2021,
+   "target": 2026,
+   "raw_forecast": [
+    82.554551706878
+   ],
+   "raw_realised": [
+    77.771
+   ],
+   "pipeline_r": 0.0596906965803019,
+   "hand_r": 0.059690696580301954,
+   "match": 1.0
+  },
+  {
+   "level": "substation",
+   "edb": "Aurora Energy",
+   "vintage": 2015,
+   "name_v": "Dalefield",
+   "name_t": "Dalefield",
+   "raw_util5": [
+    0.946165729415112
+   ],
+   "raw_cap5": [
+    3.6
+   ],
+   "raw_peak_target": [
+    1.8
+   ],
+   "pipeline_r": 0.6378096449423373,
+   "hand_r": 0.6378096449423373,
+   "match": 1.0
+  },
+  {
+   "level": "substation",
+   "edb": "Vector Lines",
+   "vintage": 2016,
+   "name_v": "Sandringham",
+   "name_t": "Sandringham",
+   "raw_util5": [
+    0.8632831807925768
+   ],
+   "raw_cap5": [
+    24.0
+   ],
+   "raw_peak_target": [
+    23.6
+   ],
+   "pipeline_r": -0.130205388073723,
+   "hand_r": -0.130205388073723,
+   "match": 1.0
+  },
+  {
+   "level": "substation",
+   "edb": "Vector Lines",
+   "vintage": 2021,
+   "name_v": "Henderson Valley",
+   "name_t": "Henderson Valley",
+   "raw_util5": [
+    1.055184647167998
+   ],
+   "raw_cap5": [
+    16.0
+   ],
+   "raw_peak_target": [
+    17.064
+   ],
+   "pipeline_r": -0.0106664863033085,
+   "hand_r": -0.010666486303308532,
+   "match": 1.0
+  }
+ ],
+ "invariants": {
+  "network_targets_le_2026": true,
+  "network_pairs_unique": true,
+  "substation_pairs_one_to_one": true,
+  "r_recomputed_network": true,
+  "r_recomputed_substation": true,
+  "h0_median_abs": 0.0098683522315251,
+  "realised_9e_range_mw": [
+   7.66,
+   1918.0
+  ],
+  "substation_peak_range_mva": [
+   0.2301602999122648,
+   100.2
+  ],
+  "substation_peak_p1_p99": [
+   0.6792000000000001,
+   47.858000000000004
+  ]
+ }
+}

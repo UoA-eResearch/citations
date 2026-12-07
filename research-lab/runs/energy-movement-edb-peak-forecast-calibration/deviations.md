@@ -73,3 +73,61 @@ Confirmed in the same pass:
    claimed more than the study measured. The verdict block says the size of the mechanical part was not estimated,
    and below 100% utilisation the gap is still 4.7 points (1.7 to 8.0). It now reads "The H3 gap cannot be told
    apart from mechanics". Also "exactly this pattern" became "this kind of pattern".
+
+## D5 (2026-12-08 03:19 NZDT; after the results and after the independent review; a re-run and new sensitivities, no verdict changes)
+
+The independent review (Claude Opus 5.5, `review/review.md`, 2026-12-08) asked for one re-run and several
+sensitivities. The first-version outputs are kept in `results/v1_before_D5/` (tables, coverage, the freeze and its
+seal) and `data/v1_before_D5/` (the pair files, git-ignored).
+
+1. **Powerco's 12c forecasts for plan years 2017, 2018 and 2024 were dropped (fixed; re-run).** `build_pairs.py`
+   kept only rows described exactly as "Maximum coincident system demand". Powerco stores its 2017 plan as
+   "Maximum coincident system demand [MW]" and its 2018 and 2024 plans as "Sch 12c Maximum coincident system demand
+   [MW]" (6 rows each; no standard row exists for those plan years). The plan's note that Powerco "has 11 vintages"
+   missing misread this: the vintages are present under other names. The filter now accepts all three descriptions
+   (`build_pairs.py` and the hand-trace reader in `gates.py`), and every script downstream was re-run.
+   - **Coverage.** H1 now attempts 261 pairs (29 × 9), not 259; 258 are usable.
+   - **H1.** n 258, median log ratio 0.0254 (95% interval 0.0104 to 0.0391), still 2.6%; Refuted, unchanged.
+   - **H2 and H3** are unchanged (12b is unaffected).
+   - **Secondaries and exploratory results** that use 12c moved slightly (S2, S3, S5, E4, E5, E7); the report quotes
+     the new values. S5's slope moved from 0.6 to 1.4 log points per 100 heating degree days (interval −0.9 to 4.8).
+   - **The prospective freeze was re-sealed.** It now includes Powerco's 2024 plan: 3,102 rows, sha256
+     f852823610d5ae4429ca627d22ad0c2629d31d6087390e43dfe96bc6e2a9a550 (first version 3,096 rows, dcf43ff4...e34e59c,
+     kept in `results/v1_before_D5/`). Re-freezing is harmless: no target year from 2027 on has been disclosed, and
+     the forecasts are already public.
+   - **G3.** The hand-trace sample is drawn at random from the H1 rows, so one of the three network traces changed
+     (Firstlight Network became Electra); it was re-read from the raw file and matches exactly.
+2. **New checks** (`code/review_checks.py` -> `results/tables/review_checks.json`; exploratory, computed with the
+   study's own code, no verdict depends on them):
+   - H3 leaving out one distributor at a time: 0.0496 to 0.0537. Leaving out Orion NZ (0.0499) or WEL Networks
+     (0.0496) puts the point estimate below the 0.05 bar.
+   - The "utilisation +5 above 3 is a percentage" rule (plan section 4): 114 values were converted. 62 of them (Powerco
+     60, Vector 2; 56 at flagged substations) give an implied forecast closer to the substation's own current peak if
+     read as proportions; the comparison uses no realised value. Read that way, H2 is 0.0606 (0.0431 to 0.0739; n
+     4,382) and H3 0.0528 (0.0303 to 0.0708). 61 of the 103 "entry errors" disappear, so most entry errors were made
+     by the rule, not by the distributors. S1 including entry errors becomes 0.0606 (H2) and 0.0527 (H3).
+   - Fuzzy matches decided by a tied score (a name with another candidate at the same score; flagged mechanically in
+     `build_pairs.py`, matches unchanged): 25 of the 335 fuzzy rows, 14 of them in H2. Without them, H2 is 0.0594
+     and H3 0.0507.
+   - Realised peaks that repeat the same substation's figure in the previous year's disclosure: 591 of the 4,321 H2
+     pairs (13.7%; 24.7% for target year 2023). Without them, H2 is 0.0576 and H3 0.0535.
+   - The utilisation +5 denominator: for 443 pairs where firm capacity +5 exceeds current firm capacity by more than
+     20%, the implied five-year growth in peak is +0.080 (log) with firm capacity +5 as denominator, and −0.395 with
+     current capacity, against +0.053 where capacity is unchanged. The +5 reading is closer for 18 of 23
+     distributors. With current capacity everywhere, H2 would be 0.036.
+   - Base-year network peaks: the sum of the 29 distributors' 9e peaks is 6,733 MW (2021), 7,004 (2022), 6,808
+     (2023), 7,069 (2024), 6,902 (2025) and 6,928 (2026). Plans of 2022 and 2024 were written after the two highest
+     peaks in the series.
+3. **The reviewer's fuzzy-match audit (G4).** The reviewer judged all 335 fuzzy rows by hand: 33 wrong (9.9%; mostly
+   a whole substation matched to part of it after a split, because token-set ratio scores a subset name 100 against
+   every superset) and 9 doubtful. 23 of the wrong rows are in H2; without them the reviewer finds H2 0.0600 and H3
+   0.0512. This is the reviewer's judgement, reported as such; the mechanical tie flag in item 2 is the study's own.
+4. **Wording.** H3 is now described as Supported by the preregistered rule but only just (0.0519 against 0.05); "the
+   narrowest call in the study" (said of H2) is removed; the exploratory recent-plan finding leaves the title; Table 3
+   gains the 2024 target row; "rules out a single cold or warm year" now covers the target year only; the Figure 3 and
+   Figure 4 captions were aligned with D4 and with the 2024 row; S1 is relabelled; S7's interval reaching the 8% bar is
+   stated; the stale-repeat and denominator results are added; "about 480 usable pairs per plan year" now says
+   substation pairs; `norm_name` also drops "zs" (not listed in the plan; harmless).
+5. **D2.1 timing.** The crashing run (DuckDB alias error) came before the code commit 57b2e323 (14:36:14); the
+   committed code lacks the `AS` fix, which was made immediately after; the outputs are stamped 14:36:41. The crash
+   printed nothing, so no result was seen before the fix.

@@ -1,0 +1,19 @@
+{
+ "pooled_median": {
+  "true_median": 0.05103698197870019,
+  "coverage": 0.9266666666666666,
+  "median_width": 0.05184195536158839,
+  "reps": 300
+ },
+ "diff_of_medians": {
+  "true_diff": 0.05047075064480308,
+  "coverage": 0.93,
+  "reps": 200
+ },
+ "norm_name_examples": {
+  "8 Ira St": "8 ira street",
+  "8 Ira Street": "8 ira street",
+  "Mt Albert Zone Substation": "mount albert",
+  "Nth Rd (ZS)": "north road"
+ }
+}

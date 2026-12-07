@@ -55,7 +55,7 @@ save(fig, "fig1_horizon_profile", """
 Figure 1. How far network peak-demand forecasts overshot, by years ahead. Each point is the median, over all
 distributors and plan years, of forecast maximum coincident system demand (Schedule 12c) divided by the demand later
 disclosed as realised (Schedule 9e), shown as a percentage over (positive) or under (negative). Bars are 95%
-intervals from a bootstrap that resamples distributors. Blue: plans of 2013-2021 (at five years ahead this is H1, 256
+intervals from a bootstrap that resamples distributors. Blue: plans of 2013-2021 (at five years ahead this is H1, 258
 pairs from 29 distributors). Orange: plans of 2022-2025, scored only where the target year has been disclosed (to
 2026); these are exploratory, cover target years 2023-2026 only, and include few pairs at three and four years ahead
 (58 and 29). Dashed line: the 5% bar H1 set. Source: Commerce Commission EDB information disclosure data.
@@ -79,7 +79,7 @@ save(fig, "fig2_per_edb", f"""
 Figure 2. Each distributor's median over-forecast of its network peak, five years ahead, across its plans of 2013-2021
 (up to 9 per distributor). Orange bars: forecasts above what happened; blue: below. {A['S4']['n_over']} distributors
 over-forecast on median and {A['S4']['n_under']} under-forecast (two-sided sign test p = {A['S4']['sign_test_p']:.2f}).
-Dotted line: the pooled median of all 256 pairs. Each distributor has only a handful of pairs, so single values are
+Dotted line: the pooled median of all 258 pairs. Each distributor has only a handful of pairs, so single values are
 noisy. Source: Commerce Commission EDB information disclosure data (Schedules 12c and 9e).
 """)
 
@@ -103,9 +103,10 @@ save(fig, "fig3_util5_band", """
 Figure 3. Zone-substation forecasts overshot more where the forecast itself was higher. Bars: median over-forecast of
 the implied five-year peak (utilisation +5 × firm capacity +5, plans of 2013-2021) against the peak reported five years
 later, grouped by the forecast utilisation. Under each bar: the number of substation pairs and the share the distributor
-flagged as capacity-constrained within five years. The constraint flag sits mostly in the two right-hand bands, which is
-why the H3 gap between flagged and unflagged substations is expected even if every forecast were equally noisy
-(regression to the mean). Exploratory (D3). Source: Commerce Commission EDB information disclosure data (Schedule 12b).
+flagged as capacity-constrained within five years. The constraint flag sits mostly in the two right-hand bands, so
+some of the H3 gap between flagged and unflagged substations is expected even if forecasts were merely noisy
+(regression to the mean); the size of that part was not estimated, and below 100% utilisation the gap is still 4.7
+points (1.7 to 8.0). Exploratory (D3). Source: Commerce Commission EDB information disclosure data (Schedule 12b).
 """)
 
 # ---- fig 4: the same target year, forecast by successive plans ----------------------------------------------------
@@ -125,7 +126,9 @@ Figure 4. The same year's peak, as forecast by successive plans. Each line follo
 2024, 2025 and 2026); each point is the median over-forecast across about 29 distributors made by the plan of the year
 on the horizontal axis (one to five years earlier). Plans written in 2022-2024 overshot the 2025 and 2026 peaks by
 about 7-10%, while plans written in 2020-2021 overshot the same peaks by 1-3%: the later plans raised their forecasts
-and the higher forecasts did not materialise by 2026. Exploratory (D3); three target years only. Source: Commerce
+and the higher forecasts did not materialise by 2026. For the 2024 peak the gap is smaller (3-5% against −0.5%).
+Fixing the target year rules out target-year weather, not plans building on the high peaks of 2022 and 2024.
+Exploratory (D3); three target years only. Source: Commerce
 Commission EDB information disclosure data (Schedules 12c and 9e).
 """)
 print("ok")
