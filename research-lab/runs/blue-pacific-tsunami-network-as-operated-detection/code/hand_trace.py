@@ -4,7 +4,8 @@ vectorised pipeline (avail.py + analysis.detection).
   venv/bin/python -I code/hand_trace.py   -> results/tables/hand_trace_summary.json (no raw values; ids and minutes)
 
 Cases (seed 20261207):
-  A. a source-day on which every designed station is reporting;
+  A. a source-day on which the designed network's nearest station is reporting (no day has every designed station
+     reporting; the count is recorded);
   B. a source-day on which the designed network's nearest station (in travel time) is not reporting;
   C. a day inside a partner station-year that is not archived, for the source nearest that station.
 The trace re-reads that day's rows from the raw NDBC and GeoNet files, counts the 15-minute slots by hand, applies
@@ -61,16 +62,16 @@ def main():
     rng = np.random.default_rng(A.SEED)
     nday = slots.shape[1]
     cases = {}
-    # A: all designed stations reporting
-    full = [(s, d) for s in range(len(src)) for d in range(nday) if des[:, d].any() and np.all(op[des[:, d], d])]
+    # A: every designed station reporting never occurs (some buoy is always down), so A is a source-day on which
+    #    the designed network's nearest station is reporting (T_operated = T_designed)
     # B: nearest designed station not reporting
-    near_down = []
+    full, near_down = [], []
     for s in range(len(src)):
         M = np.where(des, TT[s], np.inf)
         k = M.argmin(axis=0)
         for d in np.flatnonzero(des.any(axis=0)):
-            if not op[k[d], d]:
-                near_down.append((s, int(d)))
+            (full if op[k[d], d] else near_down).append((s, int(d)))
+    cases["A_all_reporting_days"] = int(sum(np.all(op[des[:, d], d]) for d in range(nday) if des[:, d].any()))
     # C: partner not-archived day
     na_days = [(k, d) for k in range(len(keys)) for d in np.flatnonzero(na[k] & inst[k])]
     picks = {"A": full[rng.integers(len(full))] if full else None,

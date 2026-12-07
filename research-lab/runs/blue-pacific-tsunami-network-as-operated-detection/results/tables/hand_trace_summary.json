@@ -1,0 +1,145 @@
+{
+ "A_all_reporting_days": 0,
+ "C_station": "55015",
+ "A": {
+  "source": "TON22",
+  "day": "2018-03-06",
+  "T_designed_by_hand": 109.771,
+  "T_designed_pipeline": 109.771,
+  "T_operated_by_hand": 109.771,
+  "T_operated_pipeline": 109.771,
+  "nearest_five": [
+   {
+    "station": "51426",
+    "class": "NOAA",
+    "slots_by_hand": 96,
+    "slots_pipeline": 96,
+    "travel_min": 94.771
+   },
+   {
+    "station": "51425",
+    "class": "NOAA",
+    "slots_by_hand": 96,
+    "slots_pipeline": 96,
+    "travel_min": 175.075
+   },
+   {
+    "station": "55012",
+    "class": "partner",
+    "slots_by_hand": 0,
+    "slots_pipeline": 0,
+    "travel_min": 257.686
+   },
+   {
+    "station": "55042",
+    "class": "partner",
+    "slots_by_hand": 96,
+    "slots_pipeline": 96,
+    "travel_min": 262.89
+   },
+   {
+    "station": "55015",
+    "class": "partner",
+    "slots_by_hand": 0,
+    "slots_pipeline": 0,
+    "travel_min": 282.941
+   }
+  ],
+  "slot_mismatches": 0,
+  "match": true
+ },
+ "B": {
+  "source": "SOL13",
+  "day": "2019-07-13",
+  "T_designed_by_hand": 75.506,
+  "T_designed_pipeline": 75.506,
+  "T_operated_by_hand": 77.538,
+  "T_operated_pipeline": 77.538,
+  "nearest_five": [
+   {
+    "station": "52406",
+    "class": "NOAA",
+    "slots_by_hand": 0,
+    "slots_pipeline": 0,
+    "travel_min": 60.506
+   },
+   {
+    "station": "55012",
+    "class": "partner",
+    "slots_by_hand": 96,
+    "slots_pipeline": 96,
+    "travel_min": 62.538
+   },
+   {
+    "station": "55023",
+    "class": "partner",
+    "slots_by_hand": 96,
+    "slots_pipeline": 96,
+    "travel_min": 100.788
+   },
+   {
+    "station": "51425",
+    "class": "NOAA",
+    "slots_by_hand": 96,
+    "slots_pipeline": 96,
+    "travel_min": 179.894
+   },
+   {
+    "station": "52403",
+    "class": "NOAA",
+    "slots_by_hand": 92,
+    "slots_pipeline": 92,
+    "travel_min": 214.501
+   }
+  ],
+  "slot_mismatches": 0,
+  "match": true
+ },
+ "C": {
+  "source": "NEW13",
+  "day": "2022-04-05",
+  "T_designed_by_hand": 37.146,
+  "T_designed_pipeline": 37.146,
+  "T_operated_by_hand": 37.146,
+  "T_operated_pipeline": 37.146,
+  "nearest_five": [
+   {
+    "station": "NZK",
+    "class": "GeoNet",
+    "slots_by_hand": 96,
+    "slots_pipeline": 96,
+    "travel_min": 22.146
+   },
+   {
+    "station": "NZL",
+    "class": "GeoNet",
+    "slots_by_hand": 96,
+    "slots_pipeline": 96,
+    "travel_min": 46.233
+   },
+   {
+    "station": "NZJ",
+    "class": "GeoNet",
+    "slots_by_hand": 96,
+    "slots_pipeline": 96,
+    "travel_min": 88.997
+   },
+   {
+    "station": "NZF",
+    "class": "GeoNet",
+    "slots_by_hand": 96,
+    "slots_pipeline": 96,
+    "travel_min": 135.093
+   },
+   {
+    "station": "NZD",
+    "class": "GeoNet",
+    "slots_by_hand": 96,
+    "slots_pipeline": 96,
+    "travel_min": 139.187
+   }
+  ],
+  "slot_mismatches": 0,
+  "match": true
+ }
+}
