@@ -11,7 +11,10 @@ import json
 import re
 import sys
 import time
+import random
+import threading
 import urllib.parse
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -21,6 +24,7 @@ RUN = Path(__file__).resolve().parent.parent
 D = RUN / "data"
 PREFIX = {"10.5281": "zenodo", "10.6084": "figshare", "10.5061": "dryad", "10.17605": "osf", "10.17632": "mendeley"}
 C.RATE["api.datacite.org"] = 5.0
+DEADLINE = 1796695200  # D7: 2026-12-08 15:00 NZDT (UTC+13)
 
 
 def cand_from_doi(doi):
@@ -80,7 +84,9 @@ def main(mode="main"):
     sfx = "_pilot" if mode == "pilot" else ""
     arts = {r["pmcid"]: r for r in csv.DictReader(open(D / f"articles{sfx}.tsv", encoding="utf-8"), delimiter="\t")}
     states = {}
-    for f in (D / f"checks{sfx}").glob("*.jsonl"):
+    for f in sorted((D / f"checks{sfx}").glob("*.jsonl")):
+        if f.name.endswith("_v1.jsonl"):  # D7: first-version rows kept under D5 are never read
+            continue
         for l in open(f):
             r = json.loads(l)
             states[(r["repo"], r["form"], r["target"], r["key_sha"])] = r["state"]
@@ -94,9 +100,14 @@ def main(mode="main"):
     out = D / f"successors{sfx}.jsonl"
     done = {json.loads(l)["article_doi"] for l in open(out)} if out.exists() else set()
     todo = sorted(need - done)
+    random.Random(20261208).shuffle(todo)  # D7: random order, so a stop at the deadline leaves a random remainder
     print(f"successor {mode}: {len(todo)} article DOIs to search ({len(done)} done)", flush=True)
     t0 = time.time()
-    for i, d in enumerate(todo, 1):
+    wlock, count = threading.Lock(), [0]
+
+    def one(d):
+        if time.time() > DEADLINE:
+            return
         def run(_t):
             cands, ev = search(d)
             res = []
@@ -108,11 +119,18 @@ def main(mode="main"):
             return ("FOUND" if any(x["state"] == "OK_PUBLIC" for x in res) else "NONE"), ev
         rec = C.attempt(run, dict(repo="successor", form="", target=d, key_sha="", key=""))
         rec["article_doi"] = d
-        with open(out, "a", encoding="utf-8") as fh:
-            fh.write(json.dumps(rec) + "\n")
-        if i % 100 == 0:
-            print(f"successor {i}/{len(todo)} {time.time() - t0:.0f}s", flush=True)
-    print(f"successor DONE {len(todo)}", flush=True)
+        with wlock:
+            with open(out, "a", encoding="utf-8") as fh:
+                fh.write(json.dumps(rec) + "\n")
+            count[0] += 1
+            if count[0] % 200 == 0:
+                print(f"successor {count[0]}/{len(todo)} {time.time() - t0:.0f}s", flush=True)
+
+    # D7: 12 threads; per-host rate limits are global (check.throttle holds one lock per host), so rates are unchanged
+    with ThreadPoolExecutor(12) as ex:
+        list(ex.map(one, todo))
+    left = len(todo) - count[0]
+    print(f"successor {'DONE' if left == 0 else 'STOPPED AT DEADLINE'} {count[0]} searched, {left} not reached", flush=True)
 
 
 if __name__ == "__main__":

@@ -120,3 +120,26 @@ keeps every first-version row.
   80% coverage rule for H1 applies as planned.
 - Why: the stopping time is the binding rule for the analysis. Stopping OSF early would leave out about a quarter of
   its targets for no reason tied to the data. The decision depends only on throughput, not on any check result.
+
+## D7 — 2026-12-08 08:00. First-version check files never read; successor search in parallel, random order, to 15:00 (before any H1, H2 or S statistic on the main data)
+
+- **Bug (found before any main statistic).** `analyse.py` and `successor.py` read every `*.jsonl` in `data/checks/`.
+  Since D5 that folder also holds the first-version rows (`dryad_v1.jsonl`, `figshare_api_v1.jsonl`,
+  `figshare_s_v1.jsonl`). `analyse.py` reads the files in sorted order, and `dryad_v1.jsonl` sorts after
+  `dryad.jsonl`, so the first-version state would have overwritten the re-checked one for 41 Dryad, 3,632 figshare API
+  and 454 figshare private-link targets, undoing D5. Both scripts now skip `*_v1.jsonl`. The v1 files stay on disk
+  for the report's first-version comparison. Only pilot tables had been produced; no main-data statistic existed.
+- **Successor stage.** Every checker finished by 2026-12-08 07:50 (OSF's last target), but the successor search, the
+  stage after the checks, had not started: 10,590 article DOIs (12,779 pointers in a `FAIL_*` or `OK_KEY_ONLY`
+  state) need it. At the per-host rates of plan section 6 (Dryad 1 a second, Zenodo 100 a minute) one sequential
+  process would need well over 10 hours. The plan's 09:00 stopping time was written for the checks; applied to this
+  stage, it would leave almost every failing pointer unsearched and count it as having no successor, which inflates
+  F1 (4 of the 24 pilot articles had a successor).
+- **Change.** `successor.py` runs 12 threads. The per-host rate limits are unchanged and global (one lock per host in
+  `check.throttle`). Articles are searched in a random order (seed 20261208), until done or until
+  **2026-12-08 15:00 NZDT**.
+- **Rule if the search is not complete at 15:00 (fixed now).** Within each stratum and group, F1 is estimated as
+  (pointers in a `FAIL_*` state / checked pointers) × (share of those whose article was searched that have no
+  successor); F2 likewise, with `FAIL_*` or `OK_KEY_ONLY`. Because the search order is random, this is unbiased
+  for the full-search value. The bootstrap resamples articles as planned. The report gives the searched share.
+- Why: the decision depends only on throughput and on the bug, not on any check, successor or failure statistic.

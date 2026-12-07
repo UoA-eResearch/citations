@@ -48,6 +48,8 @@ def load(mode):
     arts = {r["pmcid"]: r for r in csv.DictReader(open(D / f"articles{sfx}.tsv", encoding="utf-8"), delimiter="\t")}
     st = {}
     for f in sorted((D / f"checks{sfx}").glob("*.jsonl")):
+        if f.name.endswith("_v1.jsonl"):  # D7: first-version rows kept under D5 are never read
+            continue
         for l in open(f):
             r = json.loads(l)
             st[(r["repo"], r["form"], r["target"], r["key_sha"])] = r
