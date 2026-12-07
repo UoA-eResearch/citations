@@ -73,3 +73,17 @@ download timings. No outcome has been computed for any class.
 4. **The mechanical pilot window (2022-01 to 2022-04) was not run.** Only part 0 of the 2022-01 export was fetched
    (D1). Pipeline mechanics were checked instead by the extraction row-count assertions and the join assertion in
    `analyse.py`, and are checked again by the G3 hand traces.
+
+## D4 (2026-12-08 08:16 NZDT; AFTER the confirmatory results; exploratory, no verdict changes)
+
+`code/explore.py` (written after `analyse.py` and `met.py` ran) -> `results/tables/explore_checks.json`:
+- **E2, S6 by stratum.** One of the 20 eligible strata carries the later-window excess: the Children's Museum of
+  Indianapolis, where 24 of 47 A object records and 0 of 32 B were withdrawn or lost their image between 2024-04 and
+  2025-04 (none of either in the placebo year). The same stratum was excluded from window T by the whole-collection
+  rule (92% of all its records changed id, a re-ingest). Leaving it out, S6's DDD is 0.42 points (−0.10 to +0.73).
+- **E3, MIA month by month** (the data behind S7): withdrawals and image losses by class for each month 2022-01 to
+  2025-12.
+- **E4, cumulative losses 2023-10 to 2025-04** in the strata eligible in T. The first version, written without the
+  whole-collection rule, gave 47% of A against 20% of B, all of it four strata that re-ingested (99.5 to 100% of all
+  their records changed id). With the plan's rule applied over the longer interval: A 0.11%, B 0.06%. Only the
+  version with the rule is reported.

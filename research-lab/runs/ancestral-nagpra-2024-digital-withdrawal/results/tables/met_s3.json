@@ -1,0 +1,96 @@
+{
+ "versions": {
+  "test": [
+   [
+    "2023-06-17",
+    "8d9720c6e3be411e579a5eacfb9dec3f83d9da2b"
+   ],
+   [
+    "2026-10-14",
+    "892ecb885014bbb96e9edfb16bdf8fb751e07a45"
+   ]
+  ],
+  "test_days": 1215,
+  "placebo": [
+   [
+    "2019-05-13",
+    "1dee5fc84c7c69e77314ae1d5c3efff9e08e758d"
+   ],
+   [
+    "2022-09-07",
+    "22221b4dfad4fbe18379d1453c16e0facf967fb3"
+   ]
+  ],
+  "placebo_days": 1213,
+  "n_versions": 297
+ },
+ "counts": {
+  "T": {
+   "A": {
+    "n": 1123,
+    "removed": 40,
+    "pd_flip_n": 494,
+    "pd_flip": 65,
+    "gal_n": 105,
+    "gal_cleared": 55
+   },
+   "B": {
+    "n": 7917,
+    "removed": 8,
+    "pd_flip_n": 5665,
+    "pd_flip": 3,
+    "gal_n": 71,
+    "gal_cleared": 7
+   }
+  },
+  "P": {
+   "A": {
+    "n": 1240,
+    "removed": 209,
+    "pd_flip_n": 423,
+    "pd_flip": 1,
+    "gal_n": 0,
+    "gal_cleared": 0
+   },
+   "B": {
+    "n": 8201,
+    "removed": 319,
+    "pd_flip_n": 5570,
+    "pd_flip": 3,
+    "gal_n": 0,
+    "gal_cleared": 0
+   }
+  }
+ },
+ "rates": {
+  "T": {
+   "A": {
+    "removed": 0.03561887800534283,
+    "pd_flip": 0.13157894736842105,
+    "gallery_cleared": 0.5238095238095238
+   },
+   "B": {
+    "removed": 0.0010104837691044587,
+    "pd_flip": 0.000529567519858782,
+    "gallery_cleared": 0.09859154929577464
+   }
+  },
+  "P": {
+   "A": {
+    "removed": 0.1685483870967742,
+    "pd_flip": 0.002364066193853428,
+    "gallery_cleared": null
+   },
+   "B": {
+    "removed": 0.03889769540299964,
+    "pd_flip": 0.0005385996409335727,
+    "gallery_cleared": null
+   }
+  }
+ },
+ "DD_A_minus_B_net_of_placebo": {
+  "removed": -0.09504229745753617,
+  "pd_flip": 0.12922391329564242,
+  "gallery_cleared": null
+ }
+}
