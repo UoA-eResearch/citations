@@ -68,3 +68,44 @@ its rates are not accuracy estimates; G7 (plan 2.5) is the validation.
 **Frozen.** Prompt SHA-256 (system prompt, prompts 1 and 2, both schemas) 633dd4a2f000c56632b7f64fdf129d786f07f203700048d7bbac1a43aa797bdf; `code/classify.py`
 SHA-256 591ba7ae86f116acff7e37e74a10c5a626a9ae6efb1d02a421042b2153493354. These run unchanged on the analysis journals. The G7 labellers get `code/labeller_brief.md`,
 which states the same definitions without any classifier output.
+
+## D3. What was seen before classification (2026-12-07 15:44 NZDT; before any analysis-journal label existed)
+
+1. **Extraction outcome.** Of 8,097 candidates (all full texts retrieved; no fallbacks), 7,095 are research articles
+   (status ok). The rest are protocols (532), reviews, brief reports, corrections and other types, excluded under
+   plan 2.2. Research articles: PLOS 971 (2018-20) and 1,507 (2022-25); comparators 958 and 2,256; Scientific
+   Reports 301 and 954; PLOS Global Public Health 148 (2022-25). The 6,000-word outcome-text cap was reached by
+   361 comparator, 64 PLOS, 24 Scientific Reports and 7 PLOS GPH articles. These are reported by group as planned.
+   Since D1, the cap drops methods detail and other keyword paragraphs, not ethics sections, declarations or
+   approval-word paragraphs.
+2. **Questionnaire counts seen early.** The extraction summary printed the deterministic questionnaire flag (H2's
+   numerator) by group and year, across all research articles, before focus was classified: PLOS 12, 17, 15 and 19
+   articles in 2022-2025, none before 2022; PLOS GPH 26 in 2022-2025. H2's denominator is the indigenous_focus PLOS
+   articles of 2022-25, which no one has seen. H2's rule (plan section 1) was fixed before this and is unchanged.
+3. **Order of runs.** The synthetic check (plan section 4) uses only the design structure (`articles.tsv`). It runs
+   at the same time as the main classification and is committed before any label is read.
+
+## D4. Synthetic check on the eligible panel (2026-12-07 16:11 NZDT; before any analysis-journal label was read)
+
+The plan (section 4) has the synthetic check simulate on "the real eligible panel (journals, years, regions)" and
+run "before any outcome is classified". Before classification the eligible panel is unknown, so
+`synthetic_check.py` ran first on a stand-in: all 5,692 PLOS and comparator research articles of 2018-20 and
+2022-25, thinned at random to 60% in each replicate, without region effects. Over 1,000 replicates per β
+(`results/tables/synthetic_check.json`):
+
+| β | primary 95% CI coverage | primary 90% | wild cluster bootstrap by journal, 95% (200 replicates) |
+|---|---|---|---|
+| 0 | 0.832 | 0.755 | 0.74 |
+| 0.05 | 0.809 | 0.731 | 0.805 |
+| 0.10 | 0.844 | 0.761 | 0.825 |
+
+The primary interval under-covers. There are only four treated journals, two of them (PLOS Biology, PLOS Medicine)
+with very few articles, so the journal-year clusters are few and unbalanced. Under the pre-committed rule the stand-in
+gives a widening factor of 1.499: z(0.975) divided by the normal quantile at the lowest 95% coverage.
+
+**Decision, made now, before any label is read:** the factor applied to H1 comes from the plan's panel. The check
+is re-run with `--eligible` once classification ends. That run reads only the pmcid, status, focus and region
+columns of `labels.tsv`, never an outcome column, and uses the indigenous_focus articles without thinning, with
+region fixed effects in the fit (`results/tables/synthetic_check_eligible.json`). It runs before
+`analyse.py`, which takes its factor. The stand-in result is kept and reported as the first version. The
+wild-bootstrap coverage is also below 0.95, so S7 is reported with that caveat and is not used for a verdict.

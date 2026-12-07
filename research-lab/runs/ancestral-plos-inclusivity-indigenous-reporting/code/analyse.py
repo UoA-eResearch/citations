@@ -82,7 +82,9 @@ def main():
     allrows = load()
     main_rows = [r for r in allrows if r["group"] in ("plos", "comparator")]
     focus = [r for r in main_rows if r["focus"] == "indigenous_focus"]
-    synth = json.loads((TAB / "synthetic_check.json").read_text()) if (TAB / "synthetic_check.json").exists() else {}
+    # D4: the widening factor comes from the eligible-panel check; the stand-in check is the first version
+    sfile = TAB / "synthetic_check_eligible.json"
+    synth = json.loads(sfile.read_text())
     widen = synth.get("widen_factor", 1.0)
     out = {"counts": {"analysed_research_articles": len(allrows),
                       "focus_by_group_period": dict(Counter(f"{r['group']}/{'post' if r['post'] else 'pre'}/{r['focus']}" for r in allrows)),

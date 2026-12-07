@@ -1,6 +1,9 @@
 """Estimator check before any outcome is classified (plan section 4).
 
   data/venv-stats/bin/python -I code/synthetic_check.py [REPS] [WCB_DRAWS]   -> results/tables/synthetic_check.json
+  data/venv-stats/bin/python -I code/synthetic_check.py [REPS] [WCB_DRAWS] --eligible
+      -> results/tables/synthetic_check_eligible.json (D4: the plan's "real eligible panel"; reads only the focus and
+         region columns of labels.tsv, never an outcome column; no thinning; region fixed effects in the fit)
 
 Uses only the design structure: research-article counts per journal and year (results/tables/articles.tsv, status
 ok, PLOS and comparator journals, 2021 excluded), thinned at random to 60% to stand in for eligibility. Outcomes are
@@ -27,8 +30,22 @@ TAB = RUN / "results" / "tables"
 def main():
     reps = int(sys.argv[1]) if len(sys.argv) > 1 else 1000
     wcb = int(sys.argv[2]) if len(sys.argv) > 2 else 499
+    eligible = "--eligible" in sys.argv
+    sys.argv = [a for a in sys.argv if a != "--eligible"]
     rows = [r for r in csv.DictReader(open(TAB / "articles.tsv", encoding="utf-8"), delimiter="\t")
             if r["status"] == "ok" and r["group"] in ("plos", "comparator") and r["year"] != "2021"]
+    keep = 0.6
+    if eligible:
+        foc = {}
+        with open(TAB / "labels.tsv", encoding="utf-8") as fh:
+            rd = csv.reader(fh, delimiter="\t")
+            head = next(rd)
+            ip, ist, ifo, ire = head.index("pmcid"), head.index("status"), head.index("focus"), head.index("region")
+            for line in rd:                      # only these four columns are read
+                if line[ist] == "ok" and line[ifo] == "indigenous_focus":
+                    foc[line[ip]] = line[ire]
+        rows = [dict(r, region=foc[r["pmcid"]]) for r in rows if r["pmcid"] in foc]
+        keep = 1.0
     rng = np.random.default_rng(20261207)
     journals = sorted({r["journal"] for r in rows})
     out = {"reps": reps, "wcb_draws": wcb, "n_research_articles": len(rows),
@@ -38,7 +55,7 @@ def main():
         verdicts = Counter()
         widths = []
         for i in range(reps):
-            sub = [r for r in rows if rng.random() < 0.6]
+            sub = [r for r in rows if rng.random() < keep]
             je = {j: rng.normal(0, 0.05) for j in journals}
             jye = {}
             data = []
@@ -49,8 +66,8 @@ def main():
                 treat = int(r["group"] == "plos" and int(r["year"]) >= 2022)
                 p = min(0.99, max(0.01, 0.25 + je[r["journal"]] + jye[k] + beta * treat))
                 data.append({"treat": treat, "journal": r["journal"], "year": r["year"], "y": float(rng.random() < p),
-                             "jy": f"{r['journal']}/{r['year']}"})
-            X, _ = did.design(data, ["journal", "year"])
+                             "jy": f"{r['journal']}/{r['year']}", "region": r.get("region", "")})
+            X, _ = did.design(data, ["journal", "year", "region"] if eligible else ["journal", "year"])
             y = np.array([d["y"] for d in data])
             f = did.fit(X, y, [d["jy"] for d in data])
             cov90 += f["ci90"][0] <= beta <= f["ci90"][1]
@@ -68,7 +85,8 @@ def main():
     c = min(out["by_beta"][b]["coverage_primary_95"] for b in out["by_beta"])
     from scipy import stats
     out["widen_factor"] = 1.0 if c >= 0.90 else float(stats.norm.ppf(0.975) / stats.norm.ppf(0.5 + c / 2))
-    (TAB / "synthetic_check.json").write_text(json.dumps(out, indent=1))
+    out["panel"] = "eligible (indigenous_focus, region fixed effects)" if eligible else "all research articles thinned to 60%"
+    (TAB / ("synthetic_check_eligible.json" if eligible else "synthetic_check.json")).write_text(json.dumps(out, indent=1))
     print("widen factor", out["widen_factor"])
 
 
