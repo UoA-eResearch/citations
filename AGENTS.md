@@ -227,11 +227,10 @@ Notes on the collectors:
 
 ## 7. State on 2026-12-07
 
-- **149 leads.** 89 have reports, with verdicts: 41 Inconclusive, 29 Refuted, 15 Supported, 2 Unsupported and 2
-  Pending (the City Rail Link test and the meta-study paper). 10 were skipped. Nine drafts await review (not yet in
+- **149 leads.** 90 have reports, with verdicts: 41 Inconclusive, 30 Refuted, 15 Supported, 2 Unsupported and 2
+  Pending (the City Rail Link test and the meta-study paper). 10 were skipped. Eleven drafts await review (not yet in
   these counts), 1 study is collecting data, and 2 are running (`trust-availability-reviewer-only-links` and
-  `blue-pacific-connectivity-disruption-ledger`). 38 have
-  not been started, 33 of them within reach.
+  `ancestral-repository-indigenous-holdings-policy-gap`). 35 have not been started, 30 of them within reach.
 - **leads.json schema.** Every lead has:
   - `id`, `title`, `domain`, `hypothesis`, `gap`;
   - `value_score`, `cost_score` and their rationales, `est_wall_time`, `est_data_gb`;
@@ -249,7 +248,8 @@ Notes on the collectors:
   the first commit giving it a `report_url`; today's date if not yet committed) and never overwrites a value.
   `--check` exits non-zero if any is missing.
 - **Review queue (REVIEW_QUEUE.md), one review run per 5 h** (Opus 5.5 reviewer from 2026-12-07). Planned slots, NZ time. They were re-planned at
-  2026-12-06 20:54, after a usage-limit pause; the slip is about 6 h:
+  2026-12-06 20:54, after a usage-limit pause (a slip of about 6 h), and moved 13 minutes later on 12-07 when the
+  Opus review started at 16:58:
 
   | Study | Review | Confirmation |
   |---|---|---|
@@ -257,20 +257,22 @@ Notes on the collectors:
   | `energy-movement-hydro-inflow-stationarity-backtest` | 12-05 21:51 (done) | 12-06 07:51 (done; published 12-06) |
   | `trust-plos-reviewer-verdicts-predict-amendments` | 12-06 12:51, cut off by the usage limit; resumed 20:45 (done; D4) | 12-07 01:45 (done; D5; published 12-07) |
   | `future-health-nz-device-recall-reliance-lag` | 12-07 06:45 (done; D5) | 12-07 11:45 (done; D6; published 12-07) |
-  | `energy-movement-methanex-gas-circuit-breaker` | 12-07 16:45 | 12-07 21:45 |
-  | `energy-movement-edb-peak-forecast-calibration` | 12-08 02:45 | 12-08 07:45 |
-  | `future-health-waitlist-validation-sweeps` | 12-08 12:45 (inputs in LFS since 12-06) | 12-08 17:45 |
-  | `frontier-xrd-domain-randomised-sim2real` | 12-08 22:45 | 12-09 03:45 (D4: per-seed probabilities saved for an LFS bundle, so it can be reviewed without the weights) |
-  | `trust-review-mill-open-screen` | 12-09 08:45, ahead of CRW: its corpora take about 18 h to re-fetch and its flagged-DOI table can never be archived | 12-09 13:45 if the VM is still up |
+  | `energy-movement-methanex-gas-circuit-breaker` | 12-07 16:58, Opus 5.5 (done; D5) | 12-07 21:58 (done; D6; published 12-07) |
+  | `energy-movement-edb-peak-forecast-calibration` | 12-08 02:58 | 12-08 07:58 |
+  | `future-health-waitlist-validation-sweeps` | 12-08 12:58 (inputs in LFS since 12-06) | 12-08 17:58 |
+  | `frontier-xrd-domain-randomised-sim2real` | 12-08 22:58 | 12-09 03:58 (D4: per-seed probabilities saved for an LFS bundle, so it can be reviewed without the weights) |
+  | `trust-review-mill-open-screen` | 12-09 08:58, ahead of CRW: its corpora take about 18 h to re-fetch and its flagged-DOI table can never be archived | 12-09 13:58 if the VM is still up |
   | `blue-pacific-crw-bleaching-outlook-vs-persistence` | after the review-mill study (inputs re-downloadable; can wait for a new machine) | |
   | `ancestral-maori-placename-orthography-propagation` | after CRW (inputs in LFS; new machine) | |
   | `energy-movement-rooftop-solar-equity-cost-shift` | after place-name (inputs in LFS; new machine) | |
   | `blue-pacific-icu-outlook-proper-score-verification` | after solar (frozen table committed; bulletins and rainfall data re-downloadable) | |
   | `blue-pacific-tsunami-network-as-operated-detection` | after ICU (inputs in LFS, `archive/inputs_20261207.tar.zst`; travel times committed) | |
+  | `blue-pacific-connectivity-disruption-ledger` | after tsunami (IODA data re-fetchable with `code/fetch_ioda.py`; coding files only on the VM) | |
+  | `ancestral-plos-inclusivity-indigenous-reporting` | after connectivity (texts re-fetchable from Europe PMC; re-classifying needs a GPU, so a new-machine reviewer checks from the committed labels.tsv, validation.json and analysis.json) | |
 
   - Publish each study after its confirmation.
   - All must be published before the VM ends on 2026-12-09, because their data (`runs/*/data`) live only on the
-    VM. After the slip, only the XRD confirmation (12-09 03:45) is at risk. Its evaluation probabilities go to LFS,
+    VM. After the slip, only the XRD confirmation (12-09 03:58) is at risk. Its evaluation probabilities go to LFS,
     so a reviewer on a new machine can finish it.
   - The device study adds H4 (scored after 2028-05-01) to section 6 when published.
   - The EDB study's frozen forecasts (`prospective_frozen.csv`, S8) can be scored each August from 2027 to 2031.
@@ -303,12 +305,27 @@ Notes on the collectors:
   pairs behind the events are reused reviewer text. S7: 23 of 36 PLOS articles of a known review mill are flagged.
   HRB Open Research and MDPI refused access. No flagged-DOI list, reviewer name or report text is ever committed;
   the corpora cannot go to LFS, so a later reviewer re-fetches them (allofplos SHA-256 in plan.md section 0).
-- **Connectivity disruption ledger** (`blue-pacific-connectivity-disruption-ledger`): plan 9dbce1a9, cable panel
-  frozen (D1), detector with unit tests, synthetic recall, coding and analysis code and D2 all committed before
-  detection. IODA signal fetch running on 12-07 (`logs/fetch_signals.log`, PID in `logs/fetch_signals.pid`); then
-  the alerts fetch, `detect.py coverage`, `synthetic_recall.py recall`, `detect.py run` (record the events.csv
-  SHA-256 in a D-entry), `coding.py select` and `packets`, two blind coder roles plus an adjudicator,
-  `analyse.py`. Raw IODA data are never committed; a later machine re-fetches with `code/fetch_ioda.py`.
+- **Published 2026-12-07: Methanex gas circuit-breaker** (`energy-movement-methanex-gas-circuit-breaker`, first
+  study reviewed by Opus 5.5). H1 Refuted: 6.61 PJ released over Jul-Oct 2024, against a 7 PJ bar; exploratory, 72%
+  of it after hydro storage had recovered. H2 Supported (no other dry spell over 2.8 PJ). H3 Refuted, fragile (0.26,
+  0.09 to 0.46; leaving out 2021 or 2020 makes it Inconclusive, D6).
+- **Drafted 2026-12-07 and queued: connectivity disruption ledger** (`blue-pacific-connectivity-disruption-ledger`,
+  draft 5817c918). H1 Inconclusive: 5 of 11 single-cable blackouts have no attributable cause; of the 6 that do, 5
+  started on land (0.83, 0.44 to 0.97). H2 Inconclusive (rate ratio 1.59, 0.16 to infinity). Raw IODA data are never
+  committed; a later machine re-fetches with `code/fetch_ioda.py`.
+- **Drafted 2026-12-07 and queued: PLOS inclusivity questionnaire** (`ancestral-plos-inclusivity-indigenous-reporting`,
+  draft 12d5aada). H1 Inconclusive: DiD +3.2 points (widened 90% CI −3.0 to +9.3) across 1,906 eligible articles;
+  low power was known in advance. H2 Supported: 12.1% of 355 eligible PLOS 2022-25 articles carry the questionnaire
+  (9.1 to 15.9%). The classifier's approval recall is 0.53 in PLOS against 0.83 in the comparators (stated beside
+  H1); S10 corrects for it (+1.6, −10.0 to +14.2), implemented after the result (D6). At publication, the lead's
+  `lit_for` should cite the PLOS best-practices page (ledger A1), not the unread 2021 blog post (403).
+- **Started 2026-12-07: Indigenous holdings and repository policies** (`ancestral-repository-indigenous-holdings-policy-gap`,
+  plan cd952dbc). DataCite harvest complete (48,355 DOIs, 39,760 version-merged datasets, 363 repositories). D3 seeds
+  168 repositories without a homepage from their DOIs' landing-page host, before any page was fetched. Policy crawl
+  running (`logs/crawl.pid`, 12 h cap); focus pilot in a GPU window (`code/gpu_window.sh`, container `repo-cls`, which
+  stops and restores the owner's vllm). Then the main focus run, policy packets and classifier, G7 (Sonnet 5.5
+  labellers, Opus 5.5 adjudicator), `analyse.py`, report. Publish by repository only: no list of individual
+  Indigenous datasets is committed.
 - **Published 2026-12-06: hydro inflow stationarity backtest** (H1 Refuted, fragile: −4.1%, −15.1 to +4.6, against
   a 5% bar; H3 Refuted, fragile; H2 Supported: winter's share of South Island inflow +3.4 points).
 - **Published 2026-12-06: bowel screening and colonoscopy crowd-out** (H1 Inconclusive: −2.1 points, −12.1 to
@@ -334,7 +351,6 @@ Notes on the collectors:
 - **Drafted 2026-12-06 and queued: CRW coral heat-stress outlook against persistence** (H1 Inconclusive: Brier
   skill −0.18, −0.64 to +0.17; the outlook overforecasts). H2 is prospective (section 6).
 - **Drafted 2026-12-05 and queued:**
-  - **Methanex gas circuit-breaker.** H1 Refuted: 6.6 PJ released in Jul-Oct 2024, against a 7 PJ bar.
   - **EDB peak-forecast calibration.**
     - H1 Refuted: network forecasts ran 2.6% high, against a 5% bar.
     - H2 Refuted: substation forecasts ran 6.2% high, against an 8% bar.
