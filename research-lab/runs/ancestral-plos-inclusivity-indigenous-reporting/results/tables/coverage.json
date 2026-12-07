@@ -16,5 +16,82 @@
   "unresolved": 0,
   "fallback_reasons": {},
   "drop_reasons": {}
+ },
+ "article_type": {
+  "attempted": 8097,
+  "ok": 7095,
+  "fallback": 0,
+  "dropped": 1002,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "excluded: type:review-article": 218,
+   "excluded: type:correction": 30,
+   "excluded: protocol": 532,
+   "excluded: type:retraction": 1,
+   "excluded: type:other": 28,
+   "excluded: type:meeting-report": 2,
+   "excluded: type:discussion": 11,
+   "excluded: type:brief-report": 75,
+   "excluded: type:systematic-review": 36,
+   "excluded: type:protocol": 2,
+   "excluded: type:case-report": 2,
+   "excluded: type:methods-article": 47,
+   "excluded: type:editorial": 6,
+   "excluded: type:article-commentary": 1,
+   "excluded: type:letter": 11
+  }
+ },
+ "classification_prompt1": {
+  "attempted": 7095,
+  "ok": 7095,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ },
+ "classification_prompt2": {
+  "attempted": 3883,
+  "ok": 3881,
+  "fallback": 0,
+  "dropped": 2,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "drop: prompt2 error TimeoutError": 2
+  }
+ },
+ "quote_verification_community_approval": {
+  "attempted": 734,
+  "ok": 515,
+  "fallback": 219,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {
+   "no approval word in quote": 189,
+   "quote not found": 30
+  },
+  "drop_reasons": {}
+ },
+ "quote_verification_data_sovereignty": {
+  "attempted": 172,
+  "ok": 172,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ },
+ "quote_verification_engagement": {
+  "attempted": 1127,
+  "ok": 1050,
+  "fallback": 77,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {
+   "quote not found": 77
+  },
+  "drop_reasons": {}
  }
 }
