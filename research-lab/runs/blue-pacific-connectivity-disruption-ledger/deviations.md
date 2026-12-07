@@ -36,3 +36,26 @@
    - Reason: countries whose signals are too thin for the detector still contribute country-months to H2's
      denominators, which pulls their group's rate towards zero.
    - Written before the coverage table or any event exists.
+
+## D3. Detection output frozen, and coder logistics (2026-12-07 17:24 NZDT; after detection, before any cause search)
+
+- **Detection.** `code/detect.py run` on the full window found **22 events**: 11 in single-cable, 8 in multi-cable
+  and 3 in no-cable country-months, with no platform artefacts. Median duration is 5.9 h and the longest is 83 h.
+  `results/tables/events.csv` has SHA-256
+  `61c2b6a8071683da39946b8fefebc17bb24bd6dfaefe5bc86148e1f85b686325`. No detector setting was changed after the run.
+- **Coverage (G2), before detection.** `results/tables/coverage_signals.csv` (1,276 country-months). Mean share of
+  slots with at least two usable signals is 0.97 to 1.00 in 19 countries. It is 0.80 in Wallis and Futuna, 0.70 in
+  Pitcairn and 0.55 in Tokelau.
+- **Synthetic recall.** Recall is 0.95 at 2 h (628 of 660), 0.95 at 4 h (630) and 0.95 at 8 h (627). It is 0.94 to
+  1.00 in every country except Tokelau (0.13), whose signals are too thin for the detector
+  (`results/tables/synthetic_recall.json`).
+- **Known event.** The Vanuatu December 2024 event is detected: E013, from 2024-12-17 02:10 UTC, 30.2 h, single-cable
+  (`results/tables/known_event_vanuatu.json`).
+- **Selection.** All 22 events are coded (11 single-cable, 11 others; below the 200 cap). `code/coding.py select`,
+  then `packets 11`, gives two batches per role.
+- **Consequence, stated before coding.** H1's rule (b) makes it Inconclusive if fewer than 10 single-cable events are
+  coded 1-5. With 11 single-cable events, H1 can be decided only if at most one of them is coded 6, 7 or 8.
+- **Coder and adjudicator models** (the plan names none). The coders are **Claude Sonnet 5.5**, one fresh agent per
+  batch: 2 batches for each of roles L1 and L2. This saves the owner's shared quota (Pro plan from 2026-12-07). The
+  adjudicator is **Claude Opus 5.5**. Each coder is told to read only the codebook and its own packet, and to write
+  only its own codes file.

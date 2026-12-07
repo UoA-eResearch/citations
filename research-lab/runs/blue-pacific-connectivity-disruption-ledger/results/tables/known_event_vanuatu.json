@@ -1,0 +1,22 @@
+{
+ "window_utc": "2024-12-16..2024-12-30",
+ "detected": true,
+ "events": [
+  {
+   "event_id": "E013",
+   "start_utc": "2024-12-17T02:10Z",
+   "end_utc": "2024-12-18T08:20Z",
+   "duration_h": "30.17",
+   "artefact": "0",
+   "status": "single"
+  },
+  {
+   "event_id": "E014",
+   "start_utc": "2024-12-18T09:50Z",
+   "end_utc": "2024-12-18T13:00Z",
+   "duration_h": "3.17",
+   "artefact": "0",
+   "status": "single"
+  }
+ ]
+}
