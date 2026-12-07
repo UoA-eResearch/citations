@@ -20,15 +20,18 @@ Give each dataset one class:
   hill tribes, Ainu, Taiwanese Indigenous peoples, and African peoples such as the San, Batwa or Maasai. The general
   population of a country or former colony, or a large ethnic group within it, is not an Indigenous people for this
   study just because an old record calls them "natives" or "indigenous".
-  A subject heading alone is not enough: a heading such as "Indigenous populations" or "Indigenous peoples" on a
-  photograph or document of local people in general (common in mission and colonial archives) counts only if the
-  record itself shows that the people are Indigenous in this sense.
+  Old photographs and documents from missions and colonies often call the local population "natives" or
+  "indigenous", and catalogues often give them a subject heading such as "Indigenous populations" or "Indigenous
+  peoples". That alone does not make a record `focus`: it needs to name a people that counts under this rule, or use
+  a general modern term for Indigenous peoples (such as "Indigenous children in North America"). The general
+  population of a country or former colony, or one of its large ethnic groups, is not an Indigenous people for this
+  study unless the record presents it as one.
 - `variable_only`: the dataset is about something else (e.g. a general population survey, a health register, a
   school census) but includes Indigenous people as a category or group, such as a race or ethnicity variable
   ("American Indian or Alaska Native", "Aboriginal and Torres Strait Islander", "Māori") or a subgroup analysis.
 - `not`: no Indigenous peoples are involved. Examples: a taxonomic "tribe" of plants or animals; "native" species;
   "indigenous" meaning native or local (indigenous plants, animals, breeds, livestock, landraces or crop
-  varieties, indigenous bacteria, indigenous technology, the "indigenisation" of a discipline); SAMI as an
+  varieties, indigenous bacteria, indigenous technology, home-grown ("indigenised") science or methods); SAMI as an
   instrument or survey name; Cree, Hopi or similar as a personal name, a place or a software name; "tribal" in an
   unrelated sense.
 

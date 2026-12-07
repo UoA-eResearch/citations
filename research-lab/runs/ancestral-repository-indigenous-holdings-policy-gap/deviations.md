@@ -87,3 +87,25 @@ measure. Pilot v2 runs on the same 100 records. A third version is allowed only 
 study, but section 8 rules out any list of individual Indigenous datasets. Section 8 wins: per-dataset focus tables
 (`results/tables/focus_*.tsv`) are git-ignored. A later machine re-creates them by re-running the frozen prompt at
 temperature 0. Only repository-level counts are committed.
+
+## D5 (2026-12-07 22:13 NZDT; focus prompt revision 2 of 2, the last the plan allows; before any main-run label)
+
+Pilot v2 (prompt sha 1a11cbe42dbf) gave exactly the v1 labels: 55 focus, 44 not, 1 variable_only, with the same
+records in each class. The model read the new text (its reasons changed wording) but did not apply it. Even
+rice landraces and buffalo breeds, named in v2's "not" list, stayed focus. Rules appended to a definition list
+evidently do not change Qwen3-32B-AWQ's decision when thinking is off.
+
+**Prompt v3** (PROMPT_VERSION 3, prompt sha recorded with each label): the same definitions, rearranged as two steps.
+1. The model first writes `indigenous_people`: the specific Indigenous people, nation, tribe or community the record
+   names, or a general modern term for Indigenous peoples, or "none". The rules for "none" (native or local senses;
+   who counts as Indigenous; colonial-archive headings alone do not name a people) sit under this step.
+2. It then chooses the class: focus or variable_only only if step 1 named a people.
+
+**Schema change.** The JSON schema gains `indigenous_people`, placed before `class` and `reason` (plan 2.3 had
+class and reason only). Guided decoding writes fields in schema order, so the model has to name a people before it
+picks a class. `max_tokens` goes from 160 to 220 for the extra field. Downstream code reads `class` only.
+`code/labeller_brief_focus.md` carries the same rule in v3's words. Labellers give the class only.
+
+This is the last revision. Whatever pilot v3 shows, v3 runs on the main set. The validation sample (G7, 240
+datasets excluding the pilot) measures its precision, and guard (b) makes H1 Inconclusive if focus precision is below
+0.70.

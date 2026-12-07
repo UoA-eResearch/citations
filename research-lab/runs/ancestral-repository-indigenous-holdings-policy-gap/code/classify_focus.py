@@ -20,44 +20,54 @@ RUN = Path(__file__).resolve().parents[1]
 DATA, TAB = RUN / "data", RUN / "results" / "tables"
 MODEL = "qwen3-32b-awq"
 SEED = 20261207
-PROMPT_VERSION = 2   # v2 (D4): who counts as Indigenous; subject headings alone are not enough; breeds and landraces
+PROMPT_VERSION = 3   # v3 (D5): two steps, the people named first (schema field order); v2 (D4) wording kept
 
 SYSTEM = ("You are a careful research assistant classifying the metadata of research datasets for a study of how "
           "repositories govern data about Indigenous peoples. Answer only from the text given. Return JSON only.")
-USER = """Classify this dataset by how much it is about Indigenous peoples.
+USER = """Decide whether this dataset is about Indigenous peoples. Work through the steps in order.
 
-- "focus": the dataset's main subject is Indigenous peoples or communities (anywhere in the world), or their lands,
-  territories, languages, knowledge, cultural heritage, health, education, governance or rights. Data collected with
-  or by an Indigenous community, nation, tribe, iwi or organisation counts. Archaeological or ethnographic data
-  about the ancestors or heritage of present-day Indigenous peoples counts. Data whose main subject is a place
-  (e.g. a reserve, reservation, tribal land or Māori land) counts only if it is presented as Indigenous land.
-  Who counts as Indigenous: peoples who identify or are recognised as Indigenous, for example Native Americans and
+Step 1. Name the people. In "indigenous_people", write the specific Indigenous people, nation, tribe or community the
+record is about, in the record's own words (for example "Navajo", "Hopi", "Inuit", "Māori", "Samoan", "Aboriginal and
+Torres Strait Islander", "Native Hawaiian", "First Nations", "Sámi", "Indigenous peoples of Taiwan"). If the record
+uses a general modern term for Indigenous peoples (such as "Indigenous children in North America" or "a survey of
+Indigenous peoples"), write that term. Otherwise write "none". Rules:
+- Write "none" when "indigenous", "native" or "tribe" is about plants, animals, breeds, livestock, landraces, crop
+  varieties, microbes, technology, a taxonomic tribe, or home-grown ("indigenised") science or methods.
+- Who counts as Indigenous: peoples who identify or are recognised as Indigenous, for example Native Americans and
   Alaska Natives, First Nations, Inuit and Métis, Native Hawaiians, Māori and other Pacific Islander peoples in their
   homelands, Aboriginal and Torres Strait Islander peoples, Sámi, Indigenous peoples of Latin America, Adivasi and
-  hill tribes, Ainu, Taiwanese Indigenous peoples, and African peoples such as the San, Batwa or Maasai. The general
-  population of a country or former colony, or a large ethnic group within it, is not an Indigenous people for this
-  study just because an old record calls them "natives" or "indigenous".
-  A subject heading alone is not enough: a heading such as "Indigenous populations" or "Indigenous peoples" on a
-  photograph or document of local people in general (common in mission and colonial archives) counts only if the
-  record itself shows that the people are Indigenous in this sense.
-- "variable_only": the dataset is about something else (e.g. a general population survey, a health register, a
-  school census) but includes Indigenous people as a category or group, such as a race or ethnicity variable
-  ("American Indian or Alaska Native", "Aboriginal and Torres Strait Islander", "Māori") or a subgroup analysis.
-- "not": no Indigenous peoples are involved. Examples: a taxonomic "tribe" of plants or animals; "native" species;
-  "indigenous" meaning native or local (indigenous plants, animals, breeds, livestock, landraces or crop
-  varieties, indigenous bacteria, indigenous technology, the "indigenisation" of a discipline);
-  SAMI as an instrument or survey name; Cree, Hopi or similar as a personal name, a place or a software name;
-  "tribal" in an unrelated sense.
+  hill tribes, Ainu, Taiwanese Indigenous peoples, and African peoples such as the San, Batwa or Maasai.
+- Old photographs and documents from missions and colonies often call the local population "natives" or
+  "indigenous", and catalogues often give them a subject heading such as "Indigenous populations" or "Indigenous
+  peoples". That alone does not name an Indigenous people: write "none" unless the record names a people that
+  counts under the rule above. The general population of a country or former colony, or one of its large ethnic
+  groups, is not an Indigenous people for this study unless the record presents it as one.
+
+Step 2. Choose the class.
+- "focus": step 1 named a people, and they are the main subject: the people or communities themselves, or their
+  lands, territories, languages, knowledge, cultural heritage, health, education, governance or rights. Data
+  collected with or by an Indigenous community, nation, tribe, iwi or organisation counts. Archaeological or
+  ethnographic data about their ancestors or heritage counts. A place (a reserve, reservation, tribal land or Māori
+  land) counts only if it is presented as Indigenous land.
+- "variable_only": step 1 named a people, but the dataset is about something else (a general population survey, a
+  health register, a school census) and includes them only as a category or group, such as a race or ethnicity
+  variable ("American Indian or Alaska Native", "Aboriginal and Torres Strait Islander", "Māori") or a subgroup.
+- "not": step 1 wrote "none". Also "not" for SAMI as an instrument or survey name, or Cree, Hopi or similar as a
+  personal name, a place or a software name.
 
 Dataset:
 TITLE: {title}
 DESCRIPTION: {description}
 SUBJECTS: {subjects}
 
-Return {{"class": "focus" | "variable_only" | "not", "reason": "<at most 25 words>"}}."""
-SCHEMA = {"type": "object", "properties": {"class": {"type": "string", "enum": ["focus", "variable_only", "not"]},
-                                           "reason": {"type": "string", "maxLength": 220}},
-          "required": ["class", "reason"]}
+Return {{"indigenous_people": "<people or none>", "class": "focus" | "variable_only" | "not", "reason": "<at most 25 words>"}}."""
+
+SCHEMA = {"type": "object",
+          "properties": {"indigenous_people": {"type": "string", "maxLength": 120},
+                         "class": {"type": "string", "enum": ["focus", "variable_only", "not"]},
+                         "reason": {"type": "string", "maxLength": 220}},
+          "required": ["indigenous_people", "class", "reason"]}
+
 
 
 def prompt_sha():
@@ -75,7 +85,7 @@ def user_text(d):
 
 
 def call(port, user):
-    body = {"model": MODEL, "temperature": 0, "max_tokens": 160,
+    body = {"model": MODEL, "temperature": 0, "max_tokens": 220,
             "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": user}],
             "response_format": {"type": "json_schema", "json_schema": {"name": "out", "schema": SCHEMA}},
             "chat_template_kwargs": {"enable_thinking": False}}
@@ -117,6 +127,7 @@ def run(items, outdir, port):
             return json.loads(f.read_text())
         j, err = ask(port, user_text(d))
         rec = {"dataset": d["dataset"], "class": j["class"] if j else None, "reason": j["reason"] if j else None,
+               "indigenous_people": j.get("indigenous_people") if j else None,
                "error": err, "prompt_version": PROMPT_VERSION, "prompt_sha": prompt_sha()}
         f.write_text(json.dumps(rec, ensure_ascii=False))
         return rec
