@@ -109,3 +109,21 @@ columns of `labels.tsv`, never an outcome column, and uses the indigenous_focus 
 region fixed effects in the fit (`results/tables/synthetic_check_eligible.json`). It runs before
 `analyse.py`, which takes its factor. The stand-in result is kept and reported as the first version. The
 wild-bootstrap coverage is also below 0.95, so S7 is reported with that caveat and is not used for a verdict.
+
+## D5. G7 labelling logistics (2026-12-07 17:18 NZDT; before any analysis-journal label was read and before the sample is drawn)
+
+1. **Reading protocol.** Plan 2.5 has each labeller read the full masked eligibility and outcome texts. Twenty
+   outcome texts of up to 6,000 words each would not fit one labeller's context, and the owner's plan (Pro, from
+   2026-12-07) has tighter usage limits. Each article is therefore one packet file. Labellers read:
+   - the eligibility text in full;
+   - the first 2,000 words of the outcome text in full (ethics-type sections and back matter come first, D1);
+   - every other outcome-text paragraph containing an approval-type word, found by search.
+
+   The word list is in `code/labeller_brief.md`. It is broader than the classifier's `APPROVAL_RE` (it adds
+   support, consent, council, tribal, Nation, iwi, elder and community controlled), so the labellers are not
+   steered by the classifier's rule.
+2. **Agents.** Each labeller role (A and B) is 8 fresh subagents, one per batch of 20 shuffled articles
+   (`data/validation/batches/`). Role A and role B are separate agents and never see each other's output or the
+   classifier's labels. Labellers run on **Claude Sonnet 5.5** to save the shared quota. The adjudicator, which sees
+   both labels and the packet but not the classifier, runs on **Claude Opus 5.5**. The models are recorded here and
+   in the report.

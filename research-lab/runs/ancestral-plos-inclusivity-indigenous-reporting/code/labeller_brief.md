@@ -13,6 +13,12 @@ Some words are replaced by `[MASKED]` (journal and publisher names, DOIs, URLs, 
 to work out which journal an article is from. Judge only from the text given. You do not see any classifier output
 or the other labeller's work, and you must not look for the articles anywhere else.
 
+**How to read (to keep within budget).** Each article is one file, `data/validation/packets/<PMCID>.md`. For each:
+read the eligibility text in full; read the first 2,000 words of the outcome text in full (ethics-type sections and
+back matter come first); then search the rest of the outcome text for approval-type words (approv, permission,
+permit, licen, endors, support, consent, council, resolution, agreement, review, tribal, Nation, iwi, elder,
+community controlled) and read every paragraph that contains one. Use only the packet file.
+
 For every article, code two things.
 
 ## 1. focus (from the eligibility text; use the outcome text only if the eligibility text is unclear)

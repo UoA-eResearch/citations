@@ -1,7 +1,8 @@
 """G7 validation (plan 2.5).
 
-  python3 -I code/validation.py sample      -> data/validation/sample.tsv, data/validation/packets/batch_NN.md
-                                              (masked eligibility and outcome texts; no classifier output)
+  python3 -I code/validation.py sample      -> data/validation/sample.tsv, data/validation/packets/<PMCID>.md
+                                              (masked eligibility and outcome texts; no classifier output) and
+                                              data/validation/batches/batch_NN.txt (20 PMCIDs each, shuffled)
   python3 -I code/validation.py score       -> results/tables/validation.json
       (needs data/validation/labeller_A.jsonl, labeller_B.jsonl and adjudicated.jsonl: one JSON object per line,
        {"pmcid", "focus", "community_approval", "quote"})
@@ -61,13 +62,14 @@ def sample():
         fh.write("pmcid\tstratum\tgroup\n")
         for s, r in pick:
             fh.write(f"{r['pmcid']}\t{s}\t{r['group']}\n")
-    for i in range(0, len(pick), 20):
-        parts = []
-        for s, r in pick[i:i + 20]:
-            x = json.loads((DATA / "extract" / f"{r['pmcid']}.json").read_text())
-            parts.append(f"## ARTICLE {r['pmcid']}\n\n### Eligibility text\n\n{x['eligibility_text']}\n\n"
-                         f"### Outcome text\n\n{x['outcome_text']}\n")
-        (V / "packets" / f"batch_{i // 20:02d}.md").write_text("\n\n".join(parts))
+    (V / "batches").mkdir(exist_ok=True)
+    for s_, r in pick:                                   # one packet per article, so labellers can read and search it
+        x = json.loads((DATA / "extract" / f"{r['pmcid']}.json").read_text())
+        (V / "packets" / f"{r['pmcid']}.md").write_text(
+            f"# ARTICLE {r['pmcid']}\n\n## Eligibility text\n\n{x['eligibility_text']}\n\n"
+            f"## Outcome text\n\n{x['outcome_text']}\n")
+    for i in range(0, len(pick), 20):                    # shuffled order across strata and groups
+        (V / "batches" / f"batch_{i // 20:02d}.txt").write_text("\n".join(r["pmcid"] for _, r in pick[i:i + 20]) + "\n")
     print(Counter((s, r["group"]) for s, r in pick), len(pick))
 
 
