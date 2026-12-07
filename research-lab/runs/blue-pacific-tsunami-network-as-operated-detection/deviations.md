@@ -134,3 +134,20 @@ How the NOAA rows were computed:
   as assumed.
 - **Limit (stated in the report):** the NOAA check is on 2009. The archive process in 2016-2025 is assumed
   unchanged.
+
+## D6. Validation scored on three pick sets (2026-12-07 13:31 NZDT; after the v2 picks were counted, before any pick was compared with a modelled time)
+
+The v2 rule (D4) picks only 4 primary arrivals: 3 for Samoa 2009 and 1 for Kermadec 2021. The GeoNet set gets 0
+of 6. Many event-mode records are shorter than the quiet 20-minute baseline needs, or too noisy for it. The rule is
+not changed again.
+
+The validation (median absolute error as a share of observed travel time; 10% target) will be reported for:
+1. **v2 code picks** (primary, as D4 set out): n = 4, which is thin, and the report says so.
+2. **v1 code picks** (D3 rule, kept for the record): known to fire on block starts.
+3. **Blind visual picks** (G7, supplementary): every plot where the blind picker gives a time. The picker sees no
+   rule output, threshold, station, event or modelled time.
+
+The plan's fallback (try the 1 arc-minute grid if the target is missed) is applied on set 1. If set 1 and set 3
+disagree on whether the target is met, both are reported and the 1 arc-minute grid is tried as well.
+
+The pick-agreement list (G7: picks over 2 minutes apart) compares sets 1 and 3 where both exist.
