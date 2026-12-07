@@ -1,0 +1,48 @@
+{
+ "n_primary": 2379,
+ "invariants": {
+  "agree": 2373,
+  "F_exact_any_diff=True": 2104,
+  "U_exact_any_diff=False": 213,
+  "U_exact_any_diff=True": 56,
+  "F_no_diff": 6,
+  "F_exact_any_diff=False": 6
+ },
+ "violations": {
+  "F_but_no_difference": [
+   [
+    "LINK_ADD",
+    "e91519b578"
+   ],
+   [
+    "TABLE_ADD",
+    "17f40d5353"
+   ],
+   [
+    "LINK_ADD",
+    "2697dbdcb3"
+   ],
+   [
+    "FIG_ADD",
+    "c03b115d65"
+   ],
+   [
+    "LINK_ADD",
+    "7218ab28fc"
+   ],
+   [
+    "FIG_ADD",
+    "dfb38ffda9"
+   ]
+  ],
+  "U_but_count_in_direction": []
+ },
+ "violations_by_type": {
+  "F_but_no_difference": {
+   "LINK_ADD": 3,
+   "TABLE_ADD": 1,
+   "FIG_ADD": 2
+  },
+  "U_but_count_in_direction": {}
+ }
+}

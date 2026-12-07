@@ -1,0 +1,476 @@
+{
+ "sims_per_scenario": 400,
+ "boot_draws": 1000,
+ "scenarios": [
+  {
+   "ppv": 0.2,
+   "f_not": 0.005,
+   "g_u": 0.6,
+   "g_f": 0.85,
+   "percentile": {
+    "lower_cov": 0.985,
+    "upper_cov": 0.89
+   },
+   "jeffreys": {
+    "lower_cov": 0.915,
+    "upper_cov": 0.9925
+   },
+   "union": {
+    "lower_cov": 0.985,
+    "upper_cov": 0.9925
+   },
+   "true_theta": 0.03289930027380591
+  },
+  {
+   "ppv": 0.2,
+   "f_not": 0.005,
+   "g_u": 0.45,
+   "g_f": 0.75,
+   "percentile": {
+    "lower_cov": 0.9875,
+    "upper_cov": 0.865
+   },
+   "jeffreys": {
+    "lower_cov": 0.9425,
+    "upper_cov": 0.995
+   },
+   "union": {
+    "lower_cov": 0.9875,
+    "upper_cov": 0.995
+   },
+   "true_theta": 0.03775310710794583
+  },
+  {
+   "ppv": 0.2,
+   "f_not": 0.005,
+   "g_u": 0.75,
+   "g_f": 0.9,
+   "percentile": {
+    "lower_cov": 0.9825,
+    "upper_cov": 0.83
+   },
+   "jeffreys": {
+    "lower_cov": 0.91,
+    "upper_cov": 0.9875
+   },
+   "union": {
+    "lower_cov": 0.9825,
+    "upper_cov": 0.9875
+   },
+   "true_theta": 0.030615480437121343
+  },
+  {
+   "ppv": 0.2,
+   "f_not": 0.015,
+   "g_u": 0.6,
+   "g_f": 0.85,
+   "percentile": {
+    "lower_cov": 0.965,
+    "upper_cov": 0.8925
+   },
+   "jeffreys": {
+    "lower_cov": 0.925,
+    "upper_cov": 0.945
+   },
+   "union": {
+    "lower_cov": 0.965,
+    "upper_cov": 0.945
+   },
+   "true_theta": 0.04369333738971707
+  },
+  {
+   "ppv": 0.2,
+   "f_not": 0.015,
+   "g_u": 0.45,
+   "g_f": 0.75,
+   "percentile": {
+    "lower_cov": 0.98,
+    "upper_cov": 0.84
+   },
+   "jeffreys": {
+    "lower_cov": 0.945,
+    "upper_cov": 0.925
+   },
+   "union": {
+    "lower_cov": 0.98,
+    "upper_cov": 0.925
+   },
+   "true_theta": 0.05013964530093563
+  },
+  {
+   "ppv": 0.2,
+   "f_not": 0.015,
+   "g_u": 0.75,
+   "g_f": 0.9,
+   "percentile": {
+    "lower_cov": 0.9625,
+    "upper_cov": 0.8675
+   },
+   "jeffreys": {
+    "lower_cov": 0.915,
+    "upper_cov": 0.94
+   },
+   "union": {
+    "lower_cov": 0.9625,
+    "upper_cov": 0.94
+   },
+   "true_theta": 0.040660211766038165
+  },
+  {
+   "ppv": 0.2,
+   "f_not": 0.03,
+   "g_u": 0.6,
+   "g_f": 0.85,
+   "percentile": {
+    "lower_cov": 0.97,
+    "upper_cov": 0.9025
+   },
+   "jeffreys": {
+    "lower_cov": 0.945,
+    "upper_cov": 0.96
+   },
+   "union": {
+    "lower_cov": 0.97,
+    "upper_cov": 0.96
+   },
+   "true_theta": 0.05988439306358382
+  },
+  {
+   "ppv": 0.2,
+   "f_not": 0.03,
+   "g_u": 0.45,
+   "g_f": 0.75,
+   "percentile": {
+    "lower_cov": 0.97,
+    "upper_cov": 0.8875
+   },
+   "jeffreys": {
+    "lower_cov": 0.9525,
+    "upper_cov": 0.9175
+   },
+   "union": {
+    "lower_cov": 0.97,
+    "upper_cov": 0.9175
+   },
+   "true_theta": 0.06871945259042034
+  },
+  {
+   "ppv": 0.2,
+   "f_not": 0.03,
+   "g_u": 0.75,
+   "g_f": 0.9,
+   "percentile": {
+    "lower_cov": 0.9725,
+    "upper_cov": 0.905
+   },
+   "jeffreys": {
+    "lower_cov": 0.955,
+    "upper_cov": 0.945
+   },
+   "union": {
+    "lower_cov": 0.9725,
+    "upper_cov": 0.945
+   },
+   "true_theta": 0.0557273087594134
+  },
+  {
+   "ppv": 0.35,
+   "f_not": 0.005,
+   "g_u": 0.6,
+   "g_f": 0.85,
+   "percentile": {
+    "lower_cov": 0.98,
+    "upper_cov": 0.9
+   },
+   "jeffreys": {
+    "lower_cov": 0.9375,
+    "upper_cov": 0.9875
+   },
+   "union": {
+    "lower_cov": 0.98,
+    "upper_cov": 0.9875
+   },
+   "true_theta": 0.05352601156069365
+  },
+  {
+   "ppv": 0.35,
+   "f_not": 0.005,
+   "g_u": 0.45,
+   "g_f": 0.75,
+   "percentile": {
+    "lower_cov": 0.9875,
+    "upper_cov": 0.905
+   },
+   "jeffreys": {
+    "lower_cov": 0.945,
+    "upper_cov": 0.9775
+   },
+   "union": {
+    "lower_cov": 0.9875,
+    "upper_cov": 0.9775
+   },
+   "true_theta": 0.06142298561653401
+  },
+  {
+   "ppv": 0.35,
+   "f_not": 0.005,
+   "g_u": 0.75,
+   "g_f": 0.9,
+   "percentile": {
+    "lower_cov": 0.9775,
+    "upper_cov": 0.8725
+   },
+   "jeffreys": {
+    "lower_cov": 0.935,
+    "upper_cov": 0.98
+   },
+   "union": {
+    "lower_cov": 0.9775,
+    "upper_cov": 0.98
+   },
+   "true_theta": 0.04981031651661854
+  },
+  {
+   "ppv": 0.35,
+   "f_not": 0.015,
+   "g_u": 0.6,
+   "g_f": 0.85,
+   "percentile": {
+    "lower_cov": 0.97,
+    "upper_cov": 0.9225
+   },
+   "jeffreys": {
+    "lower_cov": 0.925,
+    "upper_cov": 0.9675
+   },
+   "union": {
+    "lower_cov": 0.97,
+    "upper_cov": 0.9675
+   },
+   "true_theta": 0.0643200486766048
+  },
+  {
+   "ppv": 0.35,
+   "f_not": 0.015,
+   "g_u": 0.45,
+   "g_f": 0.75,
+   "percentile": {
+    "lower_cov": 0.97,
+    "upper_cov": 0.9
+   },
+   "jeffreys": {
+    "lower_cov": 0.93,
+    "upper_cov": 0.94
+   },
+   "union": {
+    "lower_cov": 0.97,
+    "upper_cov": 0.94
+   },
+   "true_theta": 0.07380952380952381
+  },
+  {
+   "ppv": 0.35,
+   "f_not": 0.015,
+   "g_u": 0.75,
+   "g_f": 0.9,
+   "percentile": {
+    "lower_cov": 0.95,
+    "upper_cov": 0.9
+   },
+   "jeffreys": {
+    "lower_cov": 0.9125,
+    "upper_cov": 0.9525
+   },
+   "union": {
+    "lower_cov": 0.95,
+    "upper_cov": 0.9525
+   },
+   "true_theta": 0.05985504784553536
+  },
+  {
+   "ppv": 0.35,
+   "f_not": 0.03,
+   "g_u": 0.6,
+   "g_f": 0.85,
+   "percentile": {
+    "lower_cov": 0.9675,
+    "upper_cov": 0.895
+   },
+   "jeffreys": {
+    "lower_cov": 0.925,
+    "upper_cov": 0.93
+   },
+   "union": {
+    "lower_cov": 0.9675,
+    "upper_cov": 0.93
+   },
+   "true_theta": 0.08051110435047155
+  },
+  {
+   "ppv": 0.35,
+   "f_not": 0.03,
+   "g_u": 0.45,
+   "g_f": 0.75,
+   "percentile": {
+    "lower_cov": 0.9775,
+    "upper_cov": 0.885
+   },
+   "jeffreys": {
+    "lower_cov": 0.9375,
+    "upper_cov": 0.945
+   },
+   "union": {
+    "lower_cov": 0.9775,
+    "upper_cov": 0.945
+   },
+   "true_theta": 0.09238933109900851
+  },
+  {
+   "ppv": 0.35,
+   "f_not": 0.03,
+   "g_u": 0.75,
+   "g_f": 0.9,
+   "percentile": {
+    "lower_cov": 0.9725,
+    "upper_cov": 0.9125
+   },
+   "jeffreys": {
+    "lower_cov": 0.9425,
+    "upper_cov": 0.9475
+   },
+   "union": {
+    "lower_cov": 0.9725,
+    "upper_cov": 0.9475
+   },
+   "true_theta": 0.07492214483891059
+  },
+  {
+   "ppv": 0.5,
+   "f_not": 0.005,
+   "g_u": 0.6,
+   "g_f": 0.85,
+   "percentile": {
+    "lower_cov": 0.9475,
+    "upper_cov": 0.8975
+   },
+   "jeffreys": {
+    "lower_cov": 0.9025,
+    "upper_cov": 0.98
+   },
+   "union": {
+    "lower_cov": 0.9475,
+    "upper_cov": 0.98
+   },
+   "true_theta": 0.07415272284758138
+  },
+  {
+   "ppv": 0.5,
+   "f_not": 0.005,
+   "g_u": 0.75,
+   "g_f": 0.9,
+   "percentile": {
+    "lower_cov": 0.965,
+    "upper_cov": 0.9075
+   },
+   "jeffreys": {
+    "lower_cov": 0.9175,
+    "upper_cov": 0.9775
+   },
+   "union": {
+    "lower_cov": 0.965,
+    "upper_cov": 0.9775
+   },
+   "true_theta": 0.06900515259611574
+  },
+  {
+   "ppv": 0.5,
+   "f_not": 0.015,
+   "g_u": 0.6,
+   "g_f": 0.85,
+   "percentile": {
+    "lower_cov": 0.9575,
+    "upper_cov": 0.9175
+   },
+   "jeffreys": {
+    "lower_cov": 0.9375,
+    "upper_cov": 0.96
+   },
+   "union": {
+    "lower_cov": 0.9575,
+    "upper_cov": 0.96
+   },
+   "true_theta": 0.08494675996349256
+  },
+  {
+   "ppv": 0.5,
+   "f_not": 0.015,
+   "g_u": 0.75,
+   "g_f": 0.9,
+   "percentile": {
+    "lower_cov": 0.965,
+    "upper_cov": 0.885
+   },
+   "jeffreys": {
+    "lower_cov": 0.925,
+    "upper_cov": 0.95
+   },
+   "union": {
+    "lower_cov": 0.965,
+    "upper_cov": 0.95
+   },
+   "true_theta": 0.07904988392503257
+  },
+  {
+   "ppv": 0.5,
+   "f_not": 0.03,
+   "g_u": 0.6,
+   "g_f": 0.85,
+   "percentile": {
+    "lower_cov": 0.97,
+    "upper_cov": 0.9275
+   },
+   "jeffreys": {
+    "lower_cov": 0.9525,
+    "upper_cov": 0.9625
+   },
+   "union": {
+    "lower_cov": 0.97,
+    "upper_cov": 0.9625
+   },
+   "true_theta": 0.1011378156373593
+  },
+  {
+   "ppv": 0.5,
+   "f_not": 0.03,
+   "g_u": 0.75,
+   "g_f": 0.9,
+   "percentile": {
+    "lower_cov": 0.975,
+    "upper_cov": 0.905
+   },
+   "jeffreys": {
+    "lower_cov": 0.935,
+    "upper_cov": 0.9425
+   },
+   "union": {
+    "lower_cov": 0.975,
+    "upper_cov": 0.9425
+   },
+   "true_theta": 0.0941169809184078
+  }
+ ],
+ "summary": {
+  "percentile": {
+   "min_lower_cov": 0.9475,
+   "min_upper_cov": 0.83
+  },
+  "jeffreys": {
+   "min_lower_cov": 0.9025,
+   "min_upper_cov": 0.9175
+  },
+  "union": {
+   "min_lower_cov": 0.9475,
+   "min_upper_cov": 0.9175
+  }
+ }
+}

@@ -68,7 +68,9 @@ def amendments(x):
 
 PLATFORM_HOST = re.compile(r"f1000(research)?(-files)?\.(com|f1000\.com)|wellcomeopenresearch\.org|"
                            r"gatesopenresearch\.org|hrbopenresearch\.org|open-research-europe\.ec\.europa\.eu|"
-                           r"creativecommons\.org|^mailto:|orcid\.org|crossmark|doi\.org/10\.12688/", re.I)
+                           r"creativecommons\.org|^mailto:|orcid\.org|crossmark|doi\.org/10\.12688/|^doi:10\.12688/", re.I)
+# D2: _norm_link rewrites doi.org URLs to "doi:..." before this filter runs, so the plan's platform-DOI exclusion
+# (doi.org/10.12688/) also has to match the normalised form; image files of <graphic> elements are not links.
 URL_IN_TEXT = re.compile(r"https?://[^\s<>\"')\]]+")
 DOI_IN_TEXT = re.compile(r"\b10\.\d{4,9}/[^\s<>\"')\]]+")
 
@@ -121,7 +123,9 @@ def structure(x):
                      "source": norm(text(src.group(1))) if src else "",
                      "text": norm(text(r))[:300]})
     links = set()
-    for u in re.findall(r'xlink:href="([^"]+)"', c):
+    for tag, u in re.findall(r'<([\w:-]+)\b[^>]*?xlink:href="([^"]+)"', c):
+        if tag in ("graphic", "inline-graphic"):
+            continue   # D2: image files in the article package
         links.add(_norm_link(u))
     plain = text(c)
     for u in URL_IN_TEXT.findall(plain):
