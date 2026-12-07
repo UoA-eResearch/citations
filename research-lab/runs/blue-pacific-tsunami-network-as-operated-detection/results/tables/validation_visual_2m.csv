@@ -1,0 +1,10 @@
+event,set,station,distance_km,status,pick_min,plot_id,model_min,error_min,abs_rel_error,visual_pick_min,pick_disagreement_min
+samoa2009,primary,21415,7462.6,picked,565,P002,549.838,-15.16,0.0268,,
+samoa2009,primary,46408,7249.6,picked,549,P007,535.208,-13.79,0.0251,,
+samoa2009,primary,46413,7065.1,picked,541,P009,519.634,-21.37,0.0395,,
+samoa2009,primary,51425,803.7,picked,62,P010,63.684,1.68,0.0272,,
+samoa2009,primary,51426,932.4,picked,61,P011,66.007,5.01,0.0821,,
+samoa2009,primary,54401,1962.2,picked,128,P014,125.934,-2.07,0.0161,,
+kermadec2021,primary,51407,5907.8,picked,454,P017,418.593,-35.41,0.078,,
+kermadec2021,primary,51425,2250.0,picked,278,P018,162.377,-115.62,0.4159,,
+kermadec2021,primary,52406,3285.1,picked,309,P019,286.506,-22.49,0.0728,,

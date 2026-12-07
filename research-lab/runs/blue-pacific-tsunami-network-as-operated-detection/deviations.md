@@ -151,3 +151,39 @@ The plan's fallback (try the 1 arc-minute grid if the target is missed) is appli
 disagree on whether the target is met, both are reported and the 1 arc-minute grid is tried as well.
 
 The pick-agreement list (G7: picks over 2 minutes apart) compares sets 1 and 3 where both exist.
+
+## D7. Validation outcome (2026-12-07 13:46 NZDT; results, recorded before the main analysis is run)
+
+All on the 2 arc-minute grid. Tables: `results/tables/validation_*_2m.csv` and `validation_summary_*_2m.json`.
+
+| Pick set | Arrivals | Median absolute error / observed time | Median signed error (model − observed) | 10% target |
+|---|---|---|---|---|
+| 1. v2 code picks (D4; primary) | 4 | 14.5% | +49.0 min | missed |
+| 2. v1 code picks (D3) | 18 | 38.3% | +143.6 min | missed |
+| 3. Blind visual picks (G7) | 9 | 3.95% | −15.2 min | met |
+
+**Plan fallback (set 1 missed).** The 1 arc-minute grid was tried: 14.4%, with modelled times changing by under
+1 minute. Per the plan, the error is reported, R stays primary, and the main run uses the preregistered
+2 arc-minute grid.
+
+**Why set 1 failed (G7 agreement list).**
+- The blind picker, without seeing any rule output, independently marked square, 2-minute, +0.1 m instrument
+  glitches on P005, P008 and P009. These are exactly where three of the four v2 picks fell: 524.3, 545.3 and
+  485.3 min for 46404, 46409 and 46413 in 2009. So the persistence test did not exclude a glitch lasting at least
+  four samples.
+- Picks more than 2 minutes apart: P009 (code 485.3, visual 541; the code picked the glitch) and P018 (51425 in
+  2021: code 282.4, visual 278).
+- On P005 and P008 the code picked a glitch and the visual picker gave no arrival.
+
+**The remaining outlier.** 51425 for Kermadec 2021 is 2,250 km from the epicentre. Both pickers see the first clear
+rise at 278 to 282 min; the model gives 162 min. Possible reasons, not tested:
+- 51425 lies roughly along the trench's strike from the epicentre, where the leading wave would be small;
+- the buoy's 2021 position may differ from the current station-page position.
+
+Excluding it is not done, and would not change any conclusion here.
+
+**Use in the report.**
+- The travel-time model is supported by the independent visual picks (median error about 4%).
+- The code-pick validation failed for reasons traced to the records (block starts, then glitches), not to the model.
+- H1 is a ratio of two medians computed with the same travel times, so a common bias in travel times largely
+  cancels.
