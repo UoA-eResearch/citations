@@ -1,0 +1,43 @@
+# Deviations from plan.md
+
+## D1 (2026-12-08 04:45 NZDT; before any record of a main-window export or MIA main state was read)
+
+Everything here comes from the pilot (DPLA 2022-01 part 0; MIA state at 2022-01-01), which no analysis uses, and from
+download timings. No outcome has been computed for any class.
+
+1. **DPLA scope: object records, not only "physical object".** In the pilot third of the 2022-01 export, records
+   typed "physical object" held 1,637 A and 131 B, and only 2 strata had at least 10 of each, so guard (a) would
+   almost surely have made H1 Inconclusive by construction. Many museum objects in DPLA are typed "image" (a
+   photograph of the object). The primary DPLA scope is now an **object record**: typed "physical object", or a
+   record whose first title names an object (a closed list of object nouns: basket, bowl, vessel, mask, moccasins,
+   pipe, war club and so on) and is not a photograph of people or places (title words such as group, portrait, view,
+   women, village, ceremony, excavation, map), not a natural-history specimen (subjects such as Plantae, Animalia,
+   herbarium) and not typed text, sound or moving image (`extract_dpla.py`, `OBJ_TITLE`, `PHOTO_TITLE`,
+   `NATHIST`, `NONOBJ_TYPE`). In the pilot this scope gives 18,683 A and 5,777 B records and 15 strata with at least
+   10 of each (including Smithsonian units, which are excluded from H1). "Physical object" alone becomes secondary
+   S14. MIA's scope is unchanged.
+2. **G7 also checks scope.** The labellers also say, for each DPLA record, whether it describes an object (or a
+   photograph or scan of one) or something else (a photograph of people or places, a document, a book, a
+   specimen). Scope precision is reported; it is not a guard.
+3. **Lexicon tuning from the pilot reading** (as section 2.3 planned): "Native American(s)" no longer gives A when an
+   "Indians of Mexico / Central America / South America" heading is present (the Smithsonian tags South American
+   objects with both); geological and other false names are removed before matching (Navajo sandstone, Apache
+   Junction and the like); the A artefact cues after "Indian" exclude words that are as common for South Asian
+   objects (dress, shirt, bowl, doll, mask, rug) and any record naming India or its regions; "Maya", "Kuna",
+   "Guna", "Wari", "Huari", "Tonga" and "Yap" count only in subject or culture fields or before a people word;
+   "Polynesia", "Oceania" and "Oceanic" count only in text, subjects or culture, or for objects in an
+   Indigenous-arts department (MIA's continent field alone put modern Australian and New Zealand decorative art in
+   B); "&" in department names is read as "and". Frozen `code/lexicon.py` sha256
+   1ce154a1dd5646cdfb5a21810ba53e1e9c462fe25d49333cd89ab7d2be8b0a33.
+4. **Validation sampling frame.** Strata with at least 10 A and 10 B in-scope records at t0 of window T, *before* the
+   whole-collection exclusions (those need the t1 state, which the sampler must not read).
+5. **Met placebo pair.** Several pre-2023 pairs are within 30 days of the test length (1,215 days); the rule takes
+   the one ending latest: 2019-05-13 to 2022-09-07 (1,213 days). Test pair 2023-06-17 to 2026-10-14. All four files
+   were downloaded and match their Git LFS sha256 object ids.
+6. **MIA boundaries.** "The last commit on or before the 1st of the month" is implemented as the last commit on
+   branch `main` committed at or before 23:59:59 UTC on that day.
+7. **Download method.** Inbound from the DPLA bucket runs at about 50 to 300 KB/s per connection here, so
+   `fetch_dpla.py` downloads only the byte ranges of the needed column chunks (plus the footer) into sparse local
+   copies, with 160 parallel connections, length checks on every range and three ranges re-downloaded and compared
+   per file. The extractor reads exactly those leaf columns. The 2025-04 export (S6, t1 only) is fetched with the
+   smaller t1 column set (id, provider, dataProvider, thumbnail, type, title, identifier).
