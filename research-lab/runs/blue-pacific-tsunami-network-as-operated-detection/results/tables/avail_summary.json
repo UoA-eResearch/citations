@@ -1,0 +1,152 @@
+{
+ "NOAA/2016": {
+  "installed_station_days": 11712,
+  "reporting_station_days": 8932,
+  "share": 0.7626
+ },
+ "NOAA/2017": {
+  "installed_station_days": 11636,
+  "reporting_station_days": 8982,
+  "share": 0.7719
+ },
+ "NOAA/2018": {
+  "installed_station_days": 11379,
+  "reporting_station_days": 8995,
+  "share": 0.7905
+ },
+ "NOAA/2019": {
+  "installed_station_days": 11454,
+  "reporting_station_days": 8860,
+  "share": 0.7735
+ },
+ "NOAA/2020": {
+  "installed_station_days": 11712,
+  "reporting_station_days": 8438,
+  "share": 0.7205
+ },
+ "NOAA/2021": {
+  "installed_station_days": 11680,
+  "reporting_station_days": 8633,
+  "share": 0.7391
+ },
+ "NOAA/2022": {
+  "installed_station_days": 11680,
+  "reporting_station_days": 9031,
+  "share": 0.7732
+ },
+ "NOAA/2023": {
+  "installed_station_days": 11680,
+  "reporting_station_days": 9562,
+  "share": 0.8187
+ },
+ "NOAA/2024": {
+  "installed_station_days": 11712,
+  "reporting_station_days": 8269,
+  "share": 0.706
+ },
+ "NOAA/2025": {
+  "installed_station_days": 11448,
+  "reporting_station_days": 7857,
+  "share": 0.6863
+ },
+ "partner/2016": {
+  "installed_station_days": 4027,
+  "reporting_station_days": 3094,
+  "share": 0.7683
+ },
+ "partner/2017": {
+  "installed_station_days": 3024,
+  "reporting_station_days": 2373,
+  "share": 0.7847
+ },
+ "partner/2018": {
+  "installed_station_days": 2555,
+  "reporting_station_days": 1780,
+  "share": 0.6967
+ },
+ "partner/2019": {
+  "installed_station_days": 2310,
+  "reporting_station_days": 2093,
+  "share": 0.9061
+ },
+ "partner/2020": {
+  "installed_station_days": 2196,
+  "reporting_station_days": 2118,
+  "share": 0.9645
+ },
+ "partner/2021": {
+  "installed_station_days": 2961,
+  "reporting_station_days": 2509,
+  "share": 0.8473
+ },
+ "partner/2022": {
+  "installed_station_days": 2809,
+  "reporting_station_days": 2408,
+  "share": 0.8572
+ },
+ "partner/2023": {
+  "installed_station_days": 3650,
+  "reporting_station_days": 2608,
+  "share": 0.7145
+ },
+ "partner/2024": {
+  "installed_station_days": 3762,
+  "reporting_station_days": 2973,
+  "share": 0.7903
+ },
+ "partner/2025": {
+  "installed_station_days": 2920,
+  "reporting_station_days": 2278,
+  "share": 0.7801
+ },
+ "GeoNet/2016": {
+  "installed_station_days": 0,
+  "reporting_station_days": 0,
+  "share": null
+ },
+ "GeoNet/2017": {
+  "installed_station_days": 0,
+  "reporting_station_days": 0,
+  "share": null
+ },
+ "GeoNet/2018": {
+  "installed_station_days": 0,
+  "reporting_station_days": 0,
+  "share": null
+ },
+ "GeoNet/2019": {
+  "installed_station_days": 58,
+  "reporting_station_days": 57,
+  "share": 0.9828
+ },
+ "GeoNet/2020": {
+  "installed_station_days": 1915,
+  "reporting_station_days": 1640,
+  "share": 0.8564
+ },
+ "GeoNet/2021": {
+  "installed_station_days": 3601,
+  "reporting_station_days": 2774,
+  "share": 0.7703
+ },
+ "GeoNet/2022": {
+  "installed_station_days": 4380,
+  "reporting_station_days": 3553,
+  "share": 0.8112
+ },
+ "GeoNet/2023": {
+  "installed_station_days": 4380,
+  "reporting_station_days": 3941,
+  "share": 0.8998
+ },
+ "GeoNet/2024": {
+  "installed_station_days": 4392,
+  "reporting_station_days": 4388,
+  "share": 0.9991
+ },
+ "GeoNet/2025": {
+  "installed_station_days": 4380,
+  "reporting_station_days": 3800,
+  "share": 0.8676
+ }
+}

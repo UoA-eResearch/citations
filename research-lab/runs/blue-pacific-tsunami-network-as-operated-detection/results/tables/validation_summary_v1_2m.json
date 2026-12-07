@@ -1,0 +1,19 @@
+{
+ "primary": {
+  "n_arrivals": 18,
+  "median_abs_rel_error": 0.3829,
+  "max_abs_rel_error": 3.1811,
+  "median_signed_error_min": 143.63,
+  "meets_10pct": false
+ },
+ "supplementary_geonet": {
+  "n_arrivals": 1,
+  "median_abs_rel_error": 0.2604,
+  "max_abs_rel_error": 0.2604,
+  "median_signed_error_min": 23.81,
+  "meets_10pct": false
+ },
+ "picks_disagreeing_over_2_min": [],
+ "tt_file": "validation_tt.csv",
+ "picks_file": "validation_picks_v1.csv"
+}

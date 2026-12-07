@@ -1,0 +1,5 @@
+event,set,station,distance_km,status,pick_min,plot_id,model_min,error_min,abs_rel_error,visual_pick_min,pick_disagreement_min
+samoa2009,primary,46404,8089.9,picked,524.317,P005,615.04,90.72,0.173,,
+samoa2009,primary,46409,8180.3,picked,545.317,P008,608.955,63.64,0.1167,,
+samoa2009,primary,46413,7065.1,picked,485.317,P009,519.634,34.32,0.0707,,
+kermadec2021,primary,51425,2250.0,picked,282.447,P018,162.377,-120.07,0.4251,,
