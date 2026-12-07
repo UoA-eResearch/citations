@@ -114,3 +114,18 @@ the study's code (`code/review_checks.py`, `results/tables/review_checks.json`; 
     defined as the five metered gas-fired stations.
 
 First versions are in git (`report.md` at 3d3f3556).
+
+## D6 (2026-12-07 22:00 NZDT; after the confirmation pass; no verdict changes)
+
+The confirmation pass (Claude Opus 5.5, same reviewer resumed, 2026-12-07 21:58; `review/confirmation.md`) found
+all ten review findings resolved. Every new number matched `results/tables/review_checks.json`. It recommended
+publishing with one edit. Applied:
+1. **Should fix.** The H3 label "fragile: it rests on the 2021 episode" missed a second case. Leaving out the August
+   2020 episode gives 0.285 (0.105 to 0.504), whose upper bound reaches 0.5, so that fit too would be Inconclusive
+   (`review_checks.json`, H3_sensitivity, checked before use). The label, the leave-one-out bullet and the
+   plain-terms sentence now name both episodes.
+2. **Optional, applied.** The last sentence of "In plain terms" dropped its comparison with the three months before
+   (Table 3 shows that comparison moves with the season every year). The G4 note now says the reviewer's simulation
+   held the design fixed and had narrower intervals than the real ones.
+3. **Optional, not applied.** Adding H3's fragility to the title. The title's "about a quarter" is the pooled
+   estimate, and the verdict line beside it says fragile.

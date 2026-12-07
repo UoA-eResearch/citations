@@ -34,7 +34,7 @@ plan was committed before any daily gas value was read, and the analysis code be
   baseline. The largest shortfall, February to June 2021, was 2.8 PJ.
 - The January 2018 episode begins on the first day of the data and has no baseline (D2).
 
-**H3 Refuted (fragile: it rests on the 2021 episode).**
+**H3 Refuted (fragile: leaving out the 2021 episode, or the 2020 one, makes it Inconclusive).**
 
 - Pooled over all five dry episodes, the same-day pass-through is **0.26 (95% CI 0.09 to 0.46)**, below the
   hypothesised 0.5.
@@ -42,6 +42,8 @@ plan was committed before any daily gas value was read, and the analysis code be
   came on average with about a quarter of a unit more gas burned at the five metered power stations that day.
 - **Leaving out one episode at a time gives 0.18 to 0.42 (exploratory, D5).** Without the February to June 2021
   episode, which supplies 104 of the 248 days, the estimate is 0.42 (0.06 to 0.73), which would be Inconclusive.
+  Without the August 2020 episode it is 0.28 (0.11 to 0.50); the upper bound just reaches 0.5, so that too would
+  be Inconclusive.
   Without the field-production control the pooled slope is −0.08 (−0.26 to 0.12): when field output falls, Methanex
   and the power stations both use less.
 
@@ -62,10 +64,9 @@ In three earlier dry spells, in 2018, 2020 and 2021, Methanex cut its use by at 
 
 Power stations did not burn the freed gas one for one. Across the five dry spells, allowing for changes in gas-field
 output, when Methanex's use fell on a given day, power stations' use rose on average by about a quarter as
-much. That figure leans heavily on the 2021 dry spell.
+much. That figure leans heavily on the 2021 and 2020 dry spells.
 
-So the 2024 release was a little below the modelled import need and came mostly after the dry spell, and power stations used
-only slightly more gas than in the three months before.
+So the 2024 release was a little below the modelled import need and came mostly after the dry spell.
 
 ## Key results
 
@@ -229,6 +230,10 @@ before the episodes of October 2018, August 2020, February 2021 and July 2024.
   without the field control, and H1 without the four largest days. The headline, H1 and H3 wording and the Table 2
   reading were rewritten accordingly; H3 is now labelled fragile. The synthetic check's departure from the plan is
   recorded (G4 below).
+- **D6, after the confirmation pass; no verdict changes.** H3's fragility label now names both episodes whose
+  omission makes it Inconclusive (2021, and 2020 at 0.28, 0.11 to 0.50). The last sentence of "In plain terms"
+  no longer repeats the seasonally confounded comparison. The G4 note says the reviewer's simulation held the design
+  fixed.
 
 ## Gates
 
@@ -252,10 +257,13 @@ before the episodes of October 2018, August 2020, February 2021 and July 2024.
 - **G4 and G7.** These do not apply: there is no classifier and no labelled sample. The synthetic check in D1
   stands in for G4. It used assumed noise, not the real data's variance and autocorrelation as `plan.md` section 3
   asked; the departure was not recorded until D5. The reviewer's own simulation on the real design, with real
-  residuals, found 92% coverage for the H1 and H3 intervals (`review/review.md`, finding 9).
+  residuals, found 92% coverage for the H1 and H3 intervals (`review/review.md`, finding 9). That simulation held the
+  design fixed, and its intervals were narrower than the real ones.
 - **Independent review.** Reviewed on 2026-12-07 by **Claude Opus 5.5** (`claude-opus-5-5`), a fresh agent. It is the
   same model as the agent that ran the study, so the review is independent in context only. Recommendation: publish
-  with edits; the edits are D5. The confirmation pass by the same reviewer is in `review/confirmation.md`.
+  with edits; the edits are D5. The same reviewer's confirmation pass (2026-12-07 21:58, `review/confirmation.md`)
+  found all ten findings resolved and every new number matching; it asked for one more edit (H3's fragility also
+  covers leaving out the 2020 episode), applied with two optional ones as D6.
 - **G5 and G6.** Overclaim check in `review/overclaim_check.md`; attribution ledger in
   `results/attribution_ledger.csv`.
 
