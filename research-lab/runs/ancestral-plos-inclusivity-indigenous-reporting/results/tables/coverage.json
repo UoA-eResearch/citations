@@ -1,0 +1,20 @@
+{
+ "retrieval_queries": {
+  "attempted": 84,
+  "ok": 84,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ },
+ "full_text": {
+  "attempted": 8097,
+  "ok": 8097,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ }
+}

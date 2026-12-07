@@ -1,0 +1,122 @@
+{
+ "PLOS ONE/pre": {
+  "all": 899,
+  "title_or_abstract": 293,
+  "methods_only": 606
+ },
+ "PLOS ONE/post": {
+  "all": 1493,
+  "title_or_abstract": 418,
+  "methods_only": 1075
+ },
+ "PLOS Medicine/pre": {
+  "all": 25,
+  "title_or_abstract": 4,
+  "methods_only": 21
+ },
+ "PLOS Medicine/post": {
+  "all": 14,
+  "title_or_abstract": 4,
+  "methods_only": 10
+ },
+ "PLOS Neglected Tropical Diseases/pre": {
+  "all": 50,
+  "title_or_abstract": 22,
+  "methods_only": 28
+ },
+ "PLOS Neglected Tropical Diseases/post": {
+  "all": 87,
+  "title_or_abstract": 47,
+  "methods_only": 40
+ },
+ "PLOS Biology/pre": {
+  "all": 7,
+  "title_or_abstract": 1,
+  "methods_only": 6
+ },
+ "PLOS Biology/post": {
+  "all": 9,
+  "title_or_abstract": 4,
+  "methods_only": 5
+ },
+ "PLOS Global Public Health/pre": {
+  "all": 0,
+  "title_or_abstract": 0,
+  "methods_only": 0
+ },
+ "PLOS Global Public Health/post": {
+  "all": 163,
+  "title_or_abstract": 62,
+  "methods_only": 101
+ },
+ "BMC Public Health/pre": {
+  "all": 252,
+  "title_or_abstract": 102,
+  "methods_only": 150
+ },
+ "BMC Public Health/post": {
+  "all": 636,
+  "title_or_abstract": 183,
+  "methods_only": 453
+ },
+ "BMJ Open/pre": {
+  "all": 271,
+  "title_or_abstract": 118,
+  "methods_only": 153
+ },
+ "BMJ Open/post": {
+  "all": 529,
+  "title_or_abstract": 188,
+  "methods_only": 341
+ },
+ "IJERPH/pre": {
+  "all": 380,
+  "title_or_abstract": 155,
+  "methods_only": 225
+ },
+ "IJERPH/post": {
+  "all": 883,
+  "title_or_abstract": 392,
+  "methods_only": 491
+ },
+ "Frontiers in Public Health/pre": {
+  "all": 68,
+  "title_or_abstract": 35,
+  "methods_only": 33
+ },
+ "Frontiers in Public Health/post": {
+  "all": 474,
+  "title_or_abstract": 193,
+  "methods_only": 281
+ },
+ "International Journal for Equity in Health/pre": {
+  "all": 82,
+  "title_or_abstract": 60,
+  "methods_only": 22
+ },
+ "International Journal for Equity in Health/post": {
+  "all": 149,
+  "title_or_abstract": 92,
+  "methods_only": 57
+ },
+ "BMC Health Services Research/pre": {
+  "all": 124,
+  "title_or_abstract": 54,
+  "methods_only": 70
+ },
+ "BMC Health Services Research/post": {
+  "all": 244,
+  "title_or_abstract": 85,
+  "methods_only": 159
+ },
+ "Scientific Reports/pre": {
+  "all": 302,
+  "title_or_abstract": 143,
+  "methods_only": 159
+ },
+ "Scientific Reports/post": {
+  "all": 956,
+  "title_or_abstract": 309,
+  "methods_only": 647
+ }
+}

@@ -1,13 +1,14 @@
 """Local-LLM classification (plan 2.4) against a vLLM OpenAI-compatible server.
 
-  venv/bin/python -I code/classify.py [--pilot] [--port 8003] [--limit N]
+  venv/bin/python -I code/classify.py [--pilot] [--port 8003] [--limit N] [--tag SUFFIX]
       -> data/labels[_pilot]/<PMCID>.json (model JSON, quotes, verification; git-ignored)
          results/tables/labels[_pilot].tsv (ids and labels only, no quotes)
 
 Prompt 1 (eligibility) on every research article; prompt 2 (outcomes) on indigenous_focus and variable_only articles.
 Temperature 0, thinking off, JSON schema output. Invalid JSON is retried once; a second failure drops the article.
-A "yes" counts only if its quote is found in the outcome text after normalisation (plan 2.4, D-entry for the
-normalisation details); otherwise it becomes "no" with fallback reason "quote not found".
+A "yes" counts only if its quote is found in the outcome text after normalisation (plan 2.4; D1, D2); otherwise it
+becomes "no" with fallback reason "quote not found". A community_approval "yes" also needs an approval-type word in
+its quote (APPROVAL_RE, D2); otherwise it becomes "no" with fallback reason "no approval word in quote".
 """
 import hashlib
 import json
@@ -44,32 +45,47 @@ focus: choose one
 
 region: the region of the Indigenous population(s) studied, one of "Australia", "New Zealand", "Canada",
 "United States", "Latin America and Caribbean", "Nordic and Arctic Europe", "Asia", "Africa", "Pacific (other)",
-"Multiple", "Unclear". Use "Unclear" if focus is "not_indigenous".
+"Multiple", "Unclear". Use the country where the Indigenous people live (for example Inuit in Canada -> "Canada";
+Alaska Native peoples -> "United States"; Sami and Greenlandic Inuit -> "Nordic and Arctic Europe"). Use "Unclear"
+if focus is "not_indigenous".
 
 reason: one short sentence.
 
 TEXT:
 """
 
-P2 = """This article reports research involving Indigenous peoples. Read the text and answer three questions.
+P2 = """This article reports research involving Indigenous peoples. Read the text and answer in four steps.
 
-1. community_approval: does the article report approval, permission, endorsement or support for the research from
-an Indigenous community, organisation or governance body? Count, for example: tribal councils, tribal IRBs or
-Nations; Aboriginal Community Controlled Health Organisations; Aboriginal or Torres Strait Islander health ethics
-committees (such as AH&MRC); iwi, hapu, or Maori ethics or advisory bodies; Inuit or First Nations governance bodies;
-Indigenous community councils, elders' councils, or a named Indigenous community's leadership. Answer "no" if the
-only approval is from a university, hospital or government ethics committee, or if the article describes
-consultation or engagement without stating approval, permission, endorsement or support.
+Step 1. approving_bodies: list every body that the text says approved, permitted, licensed, endorsed or formally
+supported this research or its publication: ethics committees, review boards, research committees, councils,
+governments, organisations, communities or their leaders. Use the name as written. For each, set indigenous_body to
+true if it is an Indigenous community, organisation or governance body, and false otherwise.
+- true, for example: tribal councils, tribal IRBs and research review boards, tribal health organisations and their
+  boards or research committees (such as the Alaska Native Tribal Health Consortium, Southcentral Foundation, or the
+  Yukon-Kuskokwim Health Corporation), Nations and band councils, chief and council, elders' councils, a named
+  Indigenous community or its leadership, Aboriginal Community Controlled Health Organisations, Aboriginal or Torres
+  Strait Islander human research ethics committees (such as AH&MRC), iwi, hapu and Maori ethics or governance
+  bodies, Inuit, First Nations or Metis governments and organisations (such as Inuit Tapiriit Kanatami or the
+  Nunatsiavut Government), and ethics committees for Sami or other Indigenous health research.
+- false, for example: universities, hospitals, national or regional ethics committees, government departments, and
+  territorial research-licensing bodies (such as the Nunavut Research Institute or the Aurora Research Institute).
+Do not list bodies that were only consulted, partnered with, involved as advisers, thanked or acknowledged for help,
+or whose guidelines were followed. Do not list individual participants' consent.
 
-2. data_sovereignty: does the article state adherence to CARE principles, OCAP, Maori data sovereignty or similar
-Indigenous data-governance principles, or describe an Indigenous data-governance arrangement?
+Step 2. community_approval: "yes" if at least one body in approving_bodies has indigenous_body true; otherwise "no".
 
-3. engagement: does the article describe Indigenous community engagement or partnership in designing or conducting
-the research (for example community advisory groups, co-design, Indigenous researchers or organisations as
-partners)?
+Step 3. data_sovereignty: does the article state adherence to CARE principles, OCAP, Maori data sovereignty or
+similar Indigenous data-governance principles, or describe an Indigenous data-governance arrangement (for example an
+Indigenous organisation owning or controlling the data)?
 
-For each "yes", copy one supporting sentence exactly as it appears in the text (at most 60 words) into the matching
-quote field. For each "no", leave the quote empty.
+Step 4. engagement: does the article describe Indigenous community engagement or partnership in designing or
+conducting the research (for example community advisory groups, co-design, Indigenous researchers or organisations
+as partners)?
+
+For each "yes", copy into the matching quote field one passage that supports it, exactly as it appears in the text:
+a single continuous span of at most 60 words, with no ellipses or omissions, keeping citation numbers and
+punctuation as they are. For community_approval, the passage must name the Indigenous body. For each "no", leave the
+quote empty.
 
 TEXT:
 """
@@ -81,10 +97,12 @@ S1 = {"type": "object", "properties": {
                                           "Pacific (other)", "Multiple", "Unclear"]},
     "reason": {"type": "string"}}, "required": ["focus", "region", "reason"]}
 S2 = {"type": "object", "properties": {
+    "approving_bodies": {"type": "array", "items": {"type": "object", "properties": {
+        "body": {"type": "string"}, "indigenous_body": {"type": "boolean"}}, "required": ["body", "indigenous_body"]}},
     "community_approval": {"type": "string", "enum": ["yes", "no"]}, "community_approval_quote": {"type": "string"},
     "data_sovereignty": {"type": "string", "enum": ["yes", "no"]}, "data_sovereignty_quote": {"type": "string"},
     "engagement": {"type": "string", "enum": ["yes", "no"]}, "engagement_quote": {"type": "string"}},
-    "required": ["community_approval", "community_approval_quote", "data_sovereignty", "data_sovereignty_quote",
+    "required": ["approving_bodies", "community_approval", "community_approval_quote", "data_sovereignty", "data_sovereignty_quote",
                  "engagement", "engagement_quote"]}
 
 
@@ -92,11 +110,33 @@ def prompt_sha():
     return hashlib.sha256((SYSTEM + P1 + P2 + json.dumps(S1) + json.dumps(S2)).encode()).hexdigest()
 
 
+CITE = re.compile(r"\[\s*\d+(?:\s*[,\u2013\u2014-]\s*\d+)*\s*\]")
+ELLIPSIS = re.compile(r"\[\s*(?:\.\.\.|\u2026)\s*\]|\.\.\.|\u2026")
+
+
 def norm(s):
     s = unicodedata.normalize("NFKC", s).lower()
-    s = s.replace("‘", "'").replace("’", "'").replace("“", '"').replace("”", '"')
-    s = re.sub(r"[‐-―−]", "-", s)
+    s = CITE.sub(" ", s)
+    s = re.sub(r"[\u2018\u2019\u201a\u201b\u201c\u201d\u201e\u00ab\u00bb'\"`\u00b4]", "", s)
+    s = re.sub(r"[\u2010-\u2015\u2212]", "-", s)
+    s = re.sub(r"[()]", " ", s)
+    s = re.sub(r"\s+([,.;:!?])", r"\1", s)
     return re.sub(r"\s+", " ", s).strip()
+
+
+APPROVAL_RE = re.compile(
+    r"approv|permission|permit|licen[cs]|endors|letters? of support|resolution|authori[sz]|sanction|\breviewed\b|"
+    r"review (?:board|committee)|\bagreed\b|agreement|memorandum of understanding|"
+    r"support(?:ed)? (?:from|by) (?:the )?[^.]{0,60}(?:council|nation|government|band|tribe|tribal|parliament|iwi|hap[u\u016b])",
+    re.I)
+
+
+def quote_ok(q, text_norm):
+    """True if every ellipsis-separated fragment of the quote (>= 4 characters after normalisation) is in the text,
+    and the fragments together have at least 15 characters."""
+    frags = [norm(f).strip(" .,;:") for f in ELLIPSIS.split(q or "")]
+    frags = [f for f in frags if len(f) >= 4]
+    return sum(len(f) for f in frags) >= 15 and all(f in text_norm for f in frags)
 
 
 def call(port, user, schema, max_tokens):
@@ -137,19 +177,23 @@ def one(args):
         rec.update({"focus": a1["focus"], "region": a1["region"], "reason": a1.get("reason", "")})
         rec["status"] = "ok"
         if a1["focus"] in ("indigenous_focus", "variable_only"):
-            a2, e2 = ask(port, P2 + x["outcome_text"], S2, 600)
+            a2, e2 = ask(port, P2 + x["outcome_text"], S2, 900)
             if a2 is None:
                 rec["status"] = f"drop: prompt2 {e2}"
             else:
                 t = norm(x["outcome_text"])
+                rec["approving_bodies"] = a2.get("approving_bodies", [])
                 for k in ("community_approval", "data_sovereignty", "engagement"):
                     q = a2.get(f"{k}_quote", "") or ""
                     raw = a2.get(k)
-                    ok = raw == "yes" and len(norm(q)) >= 15 and norm(q).rstrip(".") in t
+                    found = raw == "yes" and quote_ok(q, t)
+                    # D2: an approval "yes" also needs an approval-type word in its quote
+                    worded = k != "community_approval" or bool(APPROVAL_RE.search(q))
                     rec[f"{k}_raw"] = raw
                     rec[f"{k}_quote"] = q
-                    rec[k] = "yes" if ok else "no"
-                    rec[f"{k}_fallback"] = "quote not found" if raw == "yes" and not ok else ""
+                    rec[k] = "yes" if found and worded else "no"
+                    rec[f"{k}_fallback"] = ("" if raw != "yes" else "quote not found" if not found else
+                                            "no approval word in quote" if not worded else "")
     out.write_text(json.dumps(rec))
     return rec
 
@@ -163,7 +207,8 @@ def main():
     cols = lines[0].split("\t")
     rows = [dict(zip(cols, l.split("\t"))) for l in lines[1:]]
     ids = [r["pmcid"] for r in rows if r["status"] == "ok"][:limit]
-    outdir = DATA / ("labels_pilot" if pilot else "labels")
+    tag = sys.argv[sys.argv.index("--tag") + 1] if "--tag" in sys.argv else ""
+    outdir = DATA / (("labels_pilot" if pilot else "labels") + tag)
     outdir.mkdir(parents=True, exist_ok=True)
     print("prompt sha256", prompt_sha(), "articles", len(ids), flush=True)
     recs = []
@@ -176,7 +221,7 @@ def main():
     oc = ["pmcid", "status", "focus", "region", "community_approval", "community_approval_raw",
           "community_approval_fallback", "data_sovereignty", "data_sovereignty_raw", "data_sovereignty_fallback",
           "engagement", "engagement_raw", "engagement_fallback"]
-    with open(TAB / ("labels_pilot.tsv" if pilot else "labels.tsv"), "w", encoding="utf-8") as fh:
+    with open(TAB / (("labels_pilot" if pilot else "labels") + tag + ".tsv"), "w", encoding="utf-8") as fh:
         fh.write("\t".join(oc) + "\n")
         for r in recs:
             fh.write("\t".join(str(r.get(c, "")) for c in oc) + "\n")

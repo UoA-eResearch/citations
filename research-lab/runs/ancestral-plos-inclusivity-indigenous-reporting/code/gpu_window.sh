@@ -15,7 +15,7 @@ echo "window start $(date '+%F %T'); owner's vllm running: $was_running"
 if [ "$was_running" = "true" ]; then docker stop vllm >/dev/null && echo "owner's vllm stopped $(date '+%F %T')"; fi
 docker run --rm -d --gpus all --name plos-cls -v "$RUN/data/models:/models:ro" -p 127.0.0.1:8003:8000 \
   vllm/vllm-openai:v0.33.0 --model /models/Qwen3-32B-AWQ --served-model-name qwen3-32b-awq \
-  --max-model-len 16384 --gpu-memory-utilization 0.90 --max-num-seqs 64 --seed 0 || exit 1
+  --max-model-len 32768 --max-num-batched-tokens 8192 --gpu-memory-utilization 0.90 --max-num-seqs 64 --seed 0 || exit 1
 for i in $(seq 1 120); do
   if curl -sf http://127.0.0.1:8003/v1/models >/dev/null; then echo "server up $(date '+%F %T')"; break; fi
   if ! docker ps --format '{{.Names}}' | grep -qx plos-cls; then echo "server container exited"; exit 1; fi
