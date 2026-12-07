@@ -1,0 +1,62 @@
+event,set,station,distance_km,status,pick_min,plot_id
+samoa2009,primary,21413,6386.8,no persistent 2 cm excursion,,P001
+samoa2009,primary,21414,7232.1,no tide fit (fewer than 14 days of standard rows),,
+samoa2009,primary,21415,7462.6,picked,372.067,P002
+samoa2009,primary,21416,7481.0,no event-mode rows in the search window,,
+samoa2009,primary,21418,7283.9,no event-mode rows in the search window,,
+samoa2009,primary,32401,10278.0,no event-mode rows in the search window,,
+samoa2009,primary,32411,9228.3,no event-mode rows in the search window,,
+samoa2009,primary,32412,9042.8,no event-mode rows in the search window,,
+samoa2009,primary,43412,7956.8,picked,551.817,P003
+samoa2009,primary,46402,7424.1,no rows in the 3 hours before origin,,
+samoa2009,primary,46403,7720.3,picked,431.817,P004
+samoa2009,primary,46404,8089.9,picked,431.817,P005
+samoa2009,primary,46407,7830.4,picked,431.817,P006
+samoa2009,primary,46408,7249.6,picked,431.817,P007
+samoa2009,primary,46409,8180.3,picked,431.817,P008
+samoa2009,primary,46410,8539.1,no event-mode rows in the search window,,
+samoa2009,primary,46411,7680.1,no event-mode rows in the search window,,
+samoa2009,primary,46412,7638.9,no event-mode rows in the search window,,
+samoa2009,primary,46413,7065.1,picked,372.567,P009
+samoa2009,primary,46419,8284.9,no event-mode rows in the search window,,
+samoa2009,primary,51407,4246.6,no event-mode rows in the search window,,
+samoa2009,primary,51425,803.7,picked,31.817,P010
+samoa2009,primary,51426,932.4,picked,61.817,P011
+samoa2009,primary,52401,5226.3,picked,145.817,P012
+samoa2009,primary,52403,5133.5,picked,130.817,P013
+samoa2009,primary,52404,7284.7,no event-mode rows in the search window,,
+samoa2009,primary,52405,6894.0,no tide fit (fewer than 14 days of standard rows),,
+samoa2009,primary,52406,2743.0,no rows in the 3 hours before origin,,
+samoa2009,primary,54401,1962.2,picked,139.817,P014
+samoa2009,primary,55012,3152.1,no tide fit (fewer than 14 days of standard rows),,
+samoa2009,primary,55015,4325.0,picked,242.817,P015
+samoa2009,primary,55023,3686.7,no tide fit (fewer than 14 days of standard rows),,
+kermadec2021,primary,21413,7436.9,no tide fit (fewer than 14 days of standard rows),,
+kermadec2021,primary,21414,8762.5,picked,151.447,P016
+kermadec2021,primary,21416,8869.4,no event-mode rows in the search window,,
+kermadec2021,primary,21419,8688.3,no event-mode rows in the search window,,
+kermadec2021,primary,21420,8261.8,no event-mode rows in the search window,,
+kermadec2021,primary,32401,10138.4,no event-mode rows in the search window,,
+kermadec2021,primary,32402,9722.4,no event-mode rows in the search window,,
+kermadec2021,primary,32411,9943.9,no event-mode rows in the search window,,
+kermadec2021,primary,32413,9003.8,no event-mode rows in the search window,,
+kermadec2021,primary,43412,9081.6,no event-mode rows in the search window,,
+kermadec2021,primary,46402,9058.6,no event-mode rows in the search window,,
+kermadec2021,primary,46404,9722.2,no event-mode rows in the search window,,
+kermadec2021,primary,46407,9448.9,no event-mode rows in the search window,,
+kermadec2021,primary,46409,9845.7,no event-mode rows in the search window,,
+kermadec2021,primary,46411,9271.3,no event-mode rows in the search window,,
+kermadec2021,primary,46414,9585.9,no event-mode rows in the search window,,
+kermadec2021,primary,46415,9887.5,no event-mode rows in the search window,,
+kermadec2021,primary,46416,9814.6,no event-mode rows in the search window,,
+kermadec2021,primary,46419,9930.6,no event-mode rows in the search window,,
+kermadec2021,primary,51407,5907.8,picked,331.447,P017
+kermadec2021,primary,51425,2250.0,picked,151.447,P018
+kermadec2021,primary,52401,6167.5,no event-mode rows in the search window,,
+kermadec2021,primary,52402,5568.0,no event-mode rows in the search window,,
+kermadec2021,primary,52404,7780.9,no event-mode rows in the search window,,
+kermadec2021,primary,52406,3285.1,picked,211.447,P019
+kermadec2021,primary,55012,2929.1,no event-mode rows in the search window,,
+kermadec2021,primary,55015,2716.5,no event-mode rows in the search window,,
+kermadec2021,primary,55023,3421.0,no event-mode rows in the search window,,
+kermadec2021,supplementary_geonet,NZA/40,1499.3,picked,91.447,P020

@@ -13,8 +13,13 @@ Pick rule (plan 2.4 as made precise in D3, written before any event record was o
   - Level. The median of (height - tide) over all rows in the 3 hours before origin is added to the tide.
   - Search. Event-mode rows (types 2 and 3) from origin + (epicentral distance / 2.5 km/s) + 10 minutes, which
     skips the seismic shaking of the pressure sensor, to origin + 10 hours.
-  - Pick. The first event-mode sample at least 2 cm from the levelled tide whose next three event-mode samples are
-    also at least 2 cm from it, on the same side.
+  - Pick (D3, kept as RULE = "v1"). The first event-mode sample at least 2 cm from the levelled tide whose next three
+    event-mode samples are also at least 2 cm from it, on the same side.
+  - Pick (D4, RULE = "v2", post-result: v1 fired on the first sample of event-mode blocks offset from the
+    extrapolated tide). Baseline: the median residual of the event-mode samples in the 20 minutes before the sample
+    (at least 15 samples, spanning at least 18 minutes, all within 2 cm of that median: a quiet record). Pick: the
+    first sample at least 2 cm from its baseline whose next three event-mode samples (within 5 minutes) are also
+    at least 2 cm from it, on the same side.
 NDBC is the primary set (plan). GeoNet `15s` records of March 2021 are scored as a supplementary set with the same
 rule, using GeoNet `15m` rows as standard mode.
 """
@@ -37,6 +42,8 @@ EVENTS = {
 CPH = {"M2": 0.0805114007, "S2": 0.0833333333, "N2": 0.0789992487, "K1": 0.0417807462, "O1": 0.0387306544,
        "Q1": 0.0372185026}
 THRESH, PERSIST, HORIZON_H = 0.02, 3, 10.0
+RULE = "v2"                 # "v1" = the D3 rule (kept for the record); "v2" = the D4 rule
+BASE_MIN, BASE_N = 20.0, 15  # D4: baseline window (minutes before the sample) and minimum event-mode samples in it
 
 
 def gc_km(la1, lo1, la2, lo2):
@@ -115,13 +122,32 @@ def pick(rows, t0, dist_km):
     em = np.flatnonzero(ev & (mins >= start))
     if len(em) == 0:
         return "no event-mode rows in the search window", None, series
-    r = res[em]
-    for i in range(len(em) - PERSIST):
-        if abs(r[i]) >= THRESH:
-            nxt = r[i + 1:i + 1 + PERSIST]
-            if np.all(np.abs(nxt) >= THRESH) and np.all(np.sign(nxt) == np.sign(r[i])):
-                return "picked", round(float(mins[em[i]]), 3), series
-    return "no persistent 2 cm excursion", None, series
+    if RULE == "v1":   # D3 rule: departure from the levelled tide
+        r = res[em]
+        for i in range(len(em) - PERSIST):
+            if abs(r[i]) >= THRESH:
+                nxt = r[i + 1:i + 1 + PERSIST]
+                if np.all(np.abs(nxt) >= THRESH) and np.all(np.sign(nxt) == np.sign(r[i])):
+                    return "picked", round(float(mins[em[i]]), 3), series
+        return "no persistent 2 cm excursion", None, series
+    # D4 rule: departure from a local, quiet baseline of event-mode samples
+    evi = np.flatnonzero(ev)
+    em_all, r_all = mins[evi], res[evi]
+    for i in np.flatnonzero(em_all >= start):
+        if i + PERSIST >= len(em_all):
+            break
+        base = (em_all >= em_all[i] - BASE_MIN) & (em_all <= em_all[i] - 1.0)
+        if base.sum() < BASE_N or (em_all[i] - em_all[base].min()) < BASE_MIN - 2.0:
+            continue
+        b0 = float(np.median(r_all[base]))
+        if np.max(np.abs(r_all[base] - b0)) >= THRESH:
+            continue
+        d = r_all[i] - b0
+        nxt = r_all[i + 1:i + 1 + PERSIST] - b0
+        if (abs(d) >= THRESH and np.all(np.abs(nxt) >= THRESH) and np.all(np.sign(nxt) == np.sign(d))
+                and em_all[i + PERSIST] - em_all[i] <= 5.0):
+            return "picked", round(float(em_all[i]), 3), series
+    return "no persistent 2 cm departure from a quiet baseline", None, series
 
 
 def blind_plot(path, title, series):
@@ -207,7 +233,7 @@ def picks():
                 blind_plot(FIG / f"{plot_id}.png", f"Plot {plot_id}: sea-level residual after removing the tide", series)
             out.append({"event": ev, "set": "primary" if src == "ndbc" else "supplementary_geonet", "station": key,
                         "distance_km": round(d, 1), "status": status, "pick_min": pm, "plot_id": plot_id})
-    with open(TAB / "validation_picks.csv", "w", newline="") as fh:
+    with open(TAB / ("validation_picks.csv" if RULE == "v2" else "validation_picks_v1.csv"), "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(out[0]))
         w.writeheader()
         w.writerows(out)

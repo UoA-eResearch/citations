@@ -66,3 +66,36 @@ Further details:
 - **Supplementary set (not part of the 10% test):** GeoNet `15s` records for March 2021, scored with the same
   rule, using GeoNet `15m` rows as standard mode.
 - **G7:** the blind plots are numbered P001 onward and show no station, event, threshold or modelled time.
+
+## D4. Arrival picks from a local quiet baseline (2026-12-07 13:05 NZDT; POST-RESULT: after seeing the D3 code picks, before any comparison with modelled travel times and before the blind visual picks)
+
+**What was seen.** The D3 rule's picks (kept as `results/tables/validation_picks_v1.csv`, rule `RULE = "v1"`) sat
+almost all on the first sample of an event-mode block, exactly on the hour. Examples:
+- five 2009 stations at 01:00:00 UTC;
+- 21414, 8,762 km from the 2021 epicentre, at 151 min;
+- 52401, 5,226 km away, at 146 min.
+
+The cause is in the records, not in the waves:
+- Standard-mode rows are often missing (9999) for hours around the events.
+- Event-mode blocks begin at round hours.
+- The tide extrapolated from the 28-day fit and the 3-hour level is more than 2 cm off by the time a block starts.
+
+So the D3 rule measured a tide offset, not an arrival.
+
+**Change (`RULE = "v2"` in `code/validate.py`).** The departure is measured from a local baseline:
+- **Baseline:** the median residual of the event-mode samples in the 20 minutes before the sample. The window must
+  hold at least 15 samples spanning at least 18 minutes, all within 2 cm of that median (a quiet, continuous
+  record).
+- **Pick:** the first sample at least 2 cm from its baseline whose next three event-mode samples, within 5 minutes,
+  are also at least 2 cm from it, on the same side.
+- Unchanged: the tide removal, the 2 cm threshold, the seismic skip and the 10-hour horizon.
+
+A station whose block starts mid-wave, or whose record is never quiet, gets no pick. That is the honest outcome.
+
+**Order of events:**
+- `data/validation_tt.csv` (modelled times from the two epicentres) was computed at 13:00 to time the solver. Only
+  its first two rows (46010, which has no pick) were displayed.
+- No modelled time has been compared with any pick.
+- The blind visual picks (G7) have not been made. They are made from the same plots, which do not depend on the
+  pick rule, and remain the independent check on both rule versions.
+- The report gives the validation under both v1 and v2.
