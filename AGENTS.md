@@ -83,11 +83,18 @@ mirrored as a claude.ai artifact at https://claude.ai/artifact/FL86H7RkNAMkd4CbK
    - Every reported lead gets a one-word `verdict_tag` (Supported / Refuted / Unsupported / Inconclusive / Pending,
      judged against the lead's own hypothesis) and a one-line `verdict_note`. Write "Supported/Refuted", never
      "proven/disproven".
-4. **Independent review before any verdict is published:** a fresh Fable 5.2 reviewer, then a confirmation pass by
-   the same reviewer.
-   - At most **one Fable run per 5 hours**, counted from the previous run's start; a confirmation pass counts as a
+4. **Independent review before any verdict is published:** a fresh reviewer, then a confirmation pass by the same
+   reviewer.
+   - **The reviewer is Claude Opus 5.5** (`claude-opus-5-5`), from 2026-12-07: the owner moved to a Pro plan, so
+     Fable is no longer available (owner, 2026-12-07). Opus 5.5 is the same model as the lab agent, so a review is
+     independent only in context (a fresh agent that sees the files, not the agent's reasoning). Reviews before
+     2026-12-07 were by Fable 5.1 or 5.2.
+   - **Record the reviewer model** every time: in the REVIEW_QUEUE.md log row, on the first line of `review/review.md`
+     and `review/confirmation.md`, and in the report's review line.
+   - At most **one review run per 5 hours**, counted from the previous run's start; a confirmation pass counts as a
      run. Never run two at once.
-   - Log every run (NZ start time, study, kind, outcome) in `research-lab/REVIEW_QUEUE.md` before launching.
+   - Log every run (NZ start time, study, kind, reviewer model, outcome) in `research-lab/REVIEW_QUEUE.md` before
+     launching.
    - The owner has granted one-off exemptions; they are not standing changes.
 5. **Keep the artifact in sync.** Whenever `research-lab/index.html` changes, run
    `python3 research-lab/build_artifact.py OUT.html` and republish OUT.html to the artifact URL above (keep its icon).
@@ -111,7 +118,7 @@ It generates, ranks and runs in-silico research studies. The pieces:
 | `research-lab/METHODS.md` | The study protocol and quality gates G1–G7. Read it before starting a study |
 | `research-lab/leads.json` | The lead database (149 leads; schema in section 7) |
 | `research-lab/index.html` | The Golden Quadrant explorer: value against cost, with leads.json embedded |
-| `research-lab/REVIEW_QUEUE.md` | Drafts awaiting review, the Fable run log, background collections |
+| `research-lab/REVIEW_QUEUE.md` | Drafts awaiting review, the review run log, background collections |
 | `research-lab/runs/<lead-id>/` | One folder per study (layout below) |
 | `research-lab/tools/` | Gate helpers (standard library only), the LFS archiver, `sync_index.py`, `secret_check.sh` |
 | `research-lab/templates/plausibility.md` | G3 template |
@@ -174,7 +181,8 @@ data/, venv/, logs/, out/  git-ignored
 8. **Review.**
    - Write `review/prompt.md` and commit the draft.
    - Check the 5-hour rule and log the run in REVIEW_QUEUE.md.
-   - Launch a fresh Agent with model `fable`, briefed from the prompt.
+   - Launch a fresh Agent with model `opus` (Opus 5.5), briefed from the prompt, and tell it to state its model on
+     the first line of its review.
    - Apply fixes as D-entries, then send a confirmation pass to the same reviewer (resume it; after a Claude Code
      restart a reviewer cannot be resumed, so start a fresh one).
    - Check every number a reviewer quotes against its own output before using it.
@@ -240,7 +248,7 @@ Notes on the collectors:
   `research-lab/tools/lead_dates.py` fills missing ones from git history (the first commit containing the lead, and
   the first commit giving it a `report_url`; today's date if not yet committed) and never overwrites a value.
   `--check` exits non-zero if any is missing.
-- **Review queue (REVIEW_QUEUE.md), one Fable run per 5 h.** Planned slots, NZ time. They were re-planned at
+- **Review queue (REVIEW_QUEUE.md), one review run per 5 h** (Opus 5.5 reviewer from 2026-12-07). Planned slots, NZ time. They were re-planned at
   2026-12-06 20:54, after a usage-limit pause; the slip is about 6 h:
 
   | Study | Review | Confirmation |

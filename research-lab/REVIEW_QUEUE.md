@@ -4,11 +4,15 @@ Each of these is complete through a pre-review draft: preregistration, code, res
 reviewer brief in `runs/<id>/review/prompt.md`. None may be published to `leads.json`, `index.html`, the README or
 the Golden Quadrant artifact until it has been through an independent adversarial review and a confirmation pass.
 
-**Pacing (owner, 2026-10-21 18:30 NZDT): at most one Fable run per 5-hour period.** A run is a review or a
+**Reviewer (owner, 2026-12-07 ~17:00 NZDT):** the owner moved to a Pro plan and Fable is no longer available. From
+2026-12-07 the reviewer is **Claude Opus 5.5** (`claude-opus-5-5`), the same model as the lab agent, run as a fresh
+agent. Every row records the reviewer model, and so do the review files and the report.
+
+**Pacing (owner, 2026-10-21 18:30 NZDT; kept for the Opus reviewer): at most one review run per 5-hour period.** A run is a review or a
 confirmation pass; never two at once. The next run may start only 5 hours after the previous run started (see the
 log below). A reviewer cut off by a limit is resumed, not relaunched, and the resume counts as a run.
 
-### Fable run log (start times, NZDT)
+### Review run log (start times, NZDT; Fable until 2026-12-06, Opus 5.5 from 2026-12-07)
 
 **Re-planned slots after the usage-limit pause (2026-12-06 20:54; one run per 5 h from 20:45):** PLOS confirmation
 12-07 01:45 · device review 06:45, confirmation 11:45 · Methanex 16:45, 21:45 · EDB 12-08 02:45, 07:45 · waitlist
@@ -116,6 +120,7 @@ The slip is about 6 h against the plan in AGENTS.md section 7, so the XRD confir
 | 2026-12-07 06:45 | `future-health-nz-device-recall-reliance-lag` | review (Fable 5.2, fresh; draft 2b54211c; 5 h after the 01:45 PLOS confirmation) | publish with edits: 9 findings, no verdict change (H1 median mixes both-regulator 14 d and TGA-only 1 d; rule-only reading; recall conditional; S4/S5 as ranges; S5 brand = firm name, new H4 sensitivity; G1 wording; H3 sensitivity; D1 pilot figures; disclosures) -> D5; G5 extended to 90 rows |
 | 2026-12-07 11:45 | `future-health-nz-device-recall-reliance-lag` | confirmation (Fable 5.2, same reviewer resumed; D5 0c2c616e + 5f6cf0d5; 5 h after the 06:45 review) | publish with edits: all 9 findings fixed or re-scoped; 4 small edits (N1 mechanical H4 firm-name rule, N2 S4 wording, N3 one bound 7 to 13 from the run's own bootstrap, N4 plain terms 319 words) applied as D6; published 2026-12-07 |
 | 2026-12-07 16:45 | `energy-movement-methanex-gas-circuit-breaker` | review (Fable 5.2, fresh; draft 89794f1e + pre-review D4 3d3f3556; 5 h after the 11:45 device confirmation) | failed at launch: "Fable 5.2 requires usage credits" (HTTP 429); no review produced, not counted as a run; owner alerted |
+| 2026-12-07 16:58 | `energy-movement-methanex-gas-circuit-breaker` | review (**reviewer model: Claude Opus 5.5**, `claude-opus-5-5`, fresh agent; draft 89794f1e + pre-review D4 3d3f3556; 5 h after the 11:45 device confirmation) | running |
 
 **Pre-review gate (from 2026-10-25, METHODS.md):** before launching a draft's Fable review, run G5 (`tools/overclaim_check.py RUN --verify`) and G6 (`tools/attribution.py check RUN`) on it, fix what they find as a D-entry, and add the standard gate-check block to its `review/prompt.md`. New leads apply all of G1–G7.
 

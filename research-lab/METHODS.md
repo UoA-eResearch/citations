@@ -6,7 +6,7 @@ SciClaimEval paper, arXiv 2609.00654). Their lessons on packaging leaks, silent 
 claim-level attribution matched failures this lab had already had.
 
 The gates apply to every lead started from 2026-10-25. For drafts already queued for review, G5 and G6 run as a
-pre-review gate before the draft's Fable slot. The helpers are in `tools/`; they use only the standard library, so
+pre-review gate before the draft's review slot. The helpers are in `tools/`; they use only the standard library, so
 run them with any Python as `python3 -I tools/<name>.py`.
 
 ## Core protocol
@@ -26,9 +26,11 @@ run them with any Python as `python3 -I tools/<name>.py`.
 5. **Report (`report.md`).** The verdict comes first, with an "In plain terms" section, the results tables, "What
    this does and does not show", process and deviations, and how to reproduce it. Every lead also gets a
    `plain_summary` and a one-word `verdict_tag`.
-6. **Independent review.** A fresh Fable reviewer works from `review/prompt.md`, which includes the standard gate
+6. **Independent review.** A fresh reviewer works from `review/prompt.md`, which includes the standard gate
    checks (below). Then come fixes as D-entries, a confirmation pass by the same reviewer, and publication. At most
-   one Fable run every 5 hours; the queue is in `REVIEW_QUEUE.md`.
+   one review run every 5 hours; the queue is in `REVIEW_QUEUE.md`. The reviewer was Fable 5.1 or 5.2 until
+   2026-12-06 and is Claude Opus 5.5 from 2026-12-07 (owner's decision). The reviewer model is recorded in the log,
+   in the review files and in the report.
 7. **Hygiene.**
    - Commits use explicit paths only, and secrets are grepped for before every commit.
    - Quoted paper text, reviewer evidence dumps and quotes stay in `data/`, outside git.
