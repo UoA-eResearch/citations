@@ -1,0 +1,523 @@
+{
+ "counts": {
+  "analysed_research_articles": 7093,
+  "focus_by_group_period": {
+   "plos/pre/indigenous_focus": 271,
+   "plos/pre/not_indigenous": 516,
+   "plos/pre/variable_only": 184,
+   "plos/post/indigenous_focus": 355,
+   "plos/post/not_indigenous": 775,
+   "plos/post/variable_only": 377,
+   "plos_gph/post/indigenous_focus": 59,
+   "plos_gph/post/variable_only": 27,
+   "plos_gph/post/not_indigenous": 62,
+   "comparator/pre/indigenous_focus": 463,
+   "comparator/pre/variable_only": 220,
+   "comparator/pre/not_indigenous": 274,
+   "comparator/post/indigenous_focus": 817,
+   "comparator/post/variable_only": 655,
+   "comparator/post/not_indigenous": 783,
+   "scirep/pre/not_indigenous": 214,
+   "scirep/pre/indigenous_focus": 56,
+   "scirep/pre/variable_only": 31,
+   "scirep/post/indigenous_focus": 167,
+   "scirep/post/variable_only": 199,
+   "scirep/post/not_indigenous": 588
+  },
+  "focus_by_journal": {
+   "PLOS ONE": 559,
+   "PLOS Medicine": 7,
+   "PLOS Neglected Tropical Diseases": 57,
+   "PLOS Biology": 3,
+   "BMC Public Health": 264,
+   "BMJ Open": 189,
+   "IJERPH": 453,
+   "Frontiers in Public Health": 112,
+   "International Journal for Equity in Health": 113,
+   "BMC Health Services Research": 149
+  },
+  "region_focus": {
+   "Australia": 577,
+   "Canada": 217,
+   "Nordic and Arctic Europe": 43,
+   "United States": 219,
+   "Latin America and Caribbean": 331,
+   "Asia": 186,
+   "Africa": 97,
+   "Multiple": 67,
+   "New Zealand": 105,
+   "Pacific (other)": 55,
+   "Unclear": 9
+  },
+  "truncated_focus_by_group": {
+   "plos/0": 593,
+   "plos/1": 33,
+   "comparator/0": 1034,
+   "comparator/1": 246
+  }
+ },
+ "H1": {
+  "beta": 0.03158590825934686,
+  "se": 0.02644997198496675,
+  "clusters": 62,
+  "n": 1906,
+  "ci90": [
+   -0.029742885539922423,
+   0.09291470205861616
+  ],
+  "ci95": [
+   -0.04183827563487208,
+   0.1050100921535658
+  ],
+  "share_treated_pre": {
+   "n": 271,
+   "share": 0.2066
+  },
+  "share_treated_post": {
+   "n": 355,
+   "share": 0.1915
+  },
+  "share_comparator_pre": {
+   "n": 463,
+   "share": 0.2959
+  },
+  "share_comparator_post": {
+   "n": 817,
+   "share": 0.2595
+  },
+  "ci90_unwidened": [
+   -0.012591350295214097,
+   0.07576316681390782
+  ],
+  "ci95_unwidened": [
+   -0.02130407954424806,
+   0.08447589606294179
+  ],
+  "widen_factor": 1.388243539909236,
+  "verdict_rule": "Inconclusive"
+ },
+ "H2": {
+  "with_questionnaire": 43,
+  "eligible_plos_2022_2025": 355,
+  "share": 0.1211,
+  "wilson95": [
+   0.09118163413621722,
+   0.1591836919924322
+  ],
+  "verdict_rule": "Supported"
+ },
+ "S1_event_study": {
+  "plos_2018": {
+   "beta": -0.07881007015833882,
+   "se": 0.05159292277834939,
+   "clusters": 62,
+   "n": 1906,
+   "ci90": [
+    -0.1649815750075718,
+    0.0073614346908941475
+   ],
+   "ci95": [
+    -0.18197649536474889,
+    0.024356355048071238
+   ]
+  },
+  "plos_2019": {
+   "beta": -0.044307279249414626,
+   "se": 0.04728525053928089,
+   "clusters": 62,
+   "n": 1906,
+   "ci90": [
+    -0.12328402599524416,
+    0.0346694674964149
+   ],
+   "ci95": [
+    -0.13885998145015535,
+    0.050245422951326106
+   ]
+  },
+  "plos_2022": {
+   "beta": -0.023435401483908613,
+   "se": 0.044409187971219614,
+   "clusters": 62,
+   "n": 1906,
+   "ci90": [
+    -0.09760849249200987,
+    0.050737689524192636
+   ],
+   "ci95": [
+    -0.11223706114163291,
+    0.06536625817381568
+   ]
+  },
+  "plos_2023": {
+   "beta": 0.02957314640894375,
+   "se": 0.04539019057205224,
+   "clusters": 62,
+   "n": 1906,
+   "ci90": [
+    -0.04623843425670088,
+    0.10538472707458837
+   ],
+   "ci95": [
+    -0.06119014918634684,
+    0.12033644200423434
+   ]
+  },
+  "plos_2024": {
+   "beta": -0.027824580605391086,
+   "se": 0.05127227246437592,
+   "clusters": 62,
+   "n": 1906,
+   "ci90": [
+    -0.11346052905274741,
+    0.057811367841965236
+   ],
+   "ci95": [
+    -0.13034982588144378,
+    0.0747006646706616
+   ]
+  },
+  "plos_2025": {
+   "beta": 0.008106217069556498,
+   "se": 0.06689436149142311,
+   "clusters": 62,
+   "n": 1906,
+   "ci90": [
+    -0.10362204884802192,
+    0.11983448298713492
+   ],
+   "ci95": [
+    -0.12565732587187037,
+    0.14186976001098336
+   ]
+  }
+ },
+ "S2_data_sovereignty": {
+  "beta": -0.05493178152486797,
+  "se": 0.023336441464880148,
+  "clusters": 62,
+  "n": 1906,
+  "ci90": [
+   -0.0939087607414561,
+   -0.01595480230827983
+  ],
+  "ci95": [
+   -0.10159588026789615,
+   -0.008267682781839779
+  ],
+  "share_treated_pre": {
+   "n": 271,
+   "share": 0.0074
+  },
+  "share_treated_post": {
+   "n": 355,
+   "share": 0.031
+  },
+  "share_comparator_pre": {
+   "n": 463,
+   "share": 0.0605
+  },
+  "share_comparator_post": {
+   "n": 817,
+   "share": 0.1481
+  }
+ },
+ "S3_indigenous_affiliation": {
+  "beta": -0.015681341759271907,
+  "se": 0.02600715965356377,
+  "clusters": 62,
+  "n": 1906,
+  "ci90": [
+   -0.05911900653026833,
+   0.02775632301172452
+  ],
+  "ci95": [
+   -0.06768587158126683,
+   0.036323188062723014
+  ],
+  "share_treated_pre": {
+   "n": 271,
+   "share": 0.0923
+  },
+  "share_treated_post": {
+   "n": 355,
+   "share": 0.1014
+  },
+  "share_comparator_pre": {
+   "n": 463,
+   "share": 0.2441
+  },
+  "share_comparator_post": {
+   "n": 817,
+   "share": 0.2558
+  }
+ },
+ "S4_focus_plus_variable_only": {
+  "beta": 0.006559335071252958,
+  "se": 0.015473268504810482,
+  "clusters": 66,
+  "n": 3342,
+  "ci90": [
+   -0.019259917419822678,
+   0.032378587562328594
+  ],
+  "ci95": [
+   -0.024342916026432116,
+   0.037461586168938035
+  ],
+  "share_treated_pre": {
+   "n": 455,
+   "share": 0.1297
+  },
+  "share_treated_post": {
+   "n": 732,
+   "share": 0.0956
+  },
+  "share_comparator_pre": {
+   "n": 683,
+   "share": 0.205
+  },
+  "share_comparator_post": {
+   "n": 1472,
+   "share": 0.1454
+  }
+ },
+ "S5_scirep": {
+  "plos_vs_scirep": {
+   "beta": -0.023086294545415366,
+   "se": 0.04532561655979105,
+   "clusters": 27,
+   "n": 849,
+   "ci90": [
+    -0.10039447837393262,
+    0.05422188928310189
+   ],
+   "ci95": [
+    -0.11625443370870481,
+    0.07008184461787406
+   ],
+   "share_treated_pre": {
+    "n": 271,
+    "share": 0.2066
+   },
+   "share_treated_post": {
+    "n": 355,
+    "share": 0.1915
+   },
+   "share_comparator_pre": {
+    "n": 0,
+    "share": null
+   },
+   "share_comparator_post": {
+    "n": 0,
+    "share": null
+   }
+  },
+  "scirep_vs_comparators": {
+   "beta": 0.033157596594556756,
+   "se": 0.039326291846123,
+   "clusters": 49,
+   "n": 1503,
+   "ci90": [
+    -0.03280141163360802,
+    0.09911660482272153
+   ],
+   "ci95": [
+    -0.045913212679732564,
+    0.11222840586884608
+   ],
+   "share_treated_pre": {
+    "n": 56,
+    "share": 0.1071
+   },
+   "share_treated_post": {
+    "n": 167,
+    "share": 0.1078
+   },
+   "share_comparator_pre": {
+    "n": 463,
+    "share": 0.2959
+   },
+   "share_comparator_post": {
+    "n": 817,
+    "share": 0.2595
+   }
+  }
+ },
+ "S6_leave_one_comparator_out": {
+  "BMC Health Services Research": {
+   "beta": 0.03681094921576562,
+   "ci95": [
+    -0.022837862600438616,
+    0.09645976103196986
+   ]
+  },
+  "BMC Public Health": {
+   "beta": 0.05013285069750708,
+   "ci95": [
+    -0.001722177629178888,
+    0.10198787902419304
+   ]
+  },
+  "BMJ Open": {
+   "beta": 0.024547827150062408,
+   "ci95": [
+    -0.02564535650714949,
+    0.0747410108072743
+   ]
+  },
+  "Frontiers in Public Health": {
+   "beta": 0.039652877563215984,
+   "ci95": [
+    -0.014292004737880754,
+    0.09359775986431272
+   ]
+  },
+  "IJERPH": {
+   "beta": 0.009535202165291128,
+   "ci95": [
+    -0.05380601140915602,
+    0.07287641573973827
+   ]
+  },
+  "International Journal for Equity in Health": {
+   "beta": 0.022750321386501217,
+   "ci95": [
+    -0.03266425789274976,
+    0.07816490066575218
+   ]
+  }
+ },
+ "S7_wild_cluster_journal": {
+  "beta": 0.03158590825934686,
+  "se": 0.03293279383090472,
+  "clusters": 10,
+  "B": 9999,
+  "ci90": [
+   -0.04945091508187151,
+   0.11120017544750864
+  ],
+  "ci95": [
+   -0.07431289118837571,
+   0.13536022616469404
+  ],
+  "verdict_rule_if_used": "Inconclusive"
+ },
+ "S8_no_region_fe": {
+  "beta": 0.029859306707390135,
+  "se": 0.02956501516588565,
+  "clusters": 62,
+  "n": 1906,
+  "ci90": [
+   -0.019520757660738082,
+   0.07923937107551834
+  ],
+  "ci95": [
+   -0.02925959490904787,
+   0.08897820832382813
+  ],
+  "share_treated_pre": {
+   "n": 271,
+   "share": 0.2066
+  },
+  "share_treated_post": {
+   "n": 355,
+   "share": 0.1915
+  },
+  "share_comparator_pre": {
+   "n": 463,
+   "share": 0.2959
+  },
+  "share_comparator_post": {
+   "n": 817,
+   "share": 0.2595
+  }
+ },
+ "S8_hc1": {
+  "beta": 0.03158590825934686,
+  "se": 0.03961498205953186,
+  "ci90": [
+   -0.033574938662891615,
+   0.09674675518158533
+  ],
+  "ci95": [
+   -0.04605802982553596,
+   0.10922984634422968
+  ]
+ },
+ "S9_plos_one_only": {
+  "beta": 0.015124769833673238,
+  "se": 0.024950466938299203,
+  "clusters": 49,
+  "n": 1839,
+  "ci90": [
+   -0.026722757019842537,
+   0.05697229668718901
+  ],
+  "ci95": [
+   -0.03504150621142539,
+   0.06529104587877187
+  ],
+  "share_treated_pre": {
+   "n": 246,
+   "share": 0.2154
+  },
+  "share_treated_post": {
+   "n": 313,
+   "share": 0.1917
+  },
+  "share_comparator_pre": {
+   "n": 463,
+   "share": 0.2959
+  },
+  "share_comparator_post": {
+   "n": 817,
+   "share": 0.2595
+  }
+ },
+ "S11_within_plos_post": {
+  "with_questionnaire": {
+   "n": 43,
+   "share": 0.3256
+  },
+  "without": {
+   "n": 312,
+   "share": 0.1731
+  }
+ },
+ "S12_engagement": {
+  "beta": -0.02440391667278857,
+  "se": 0.03392968816255619,
+  "clusters": 62,
+  "n": 1906,
+  "ci90": [
+   -0.08107394292025703,
+   0.03226610957467989
+  ],
+  "ci95": [
+   -0.09225052135415952,
+   0.04344268800858238
+  ],
+  "share_treated_pre": {
+   "n": 271,
+   "share": 0.2989
+  },
+  "share_treated_post": {
+   "n": 355,
+   "share": 0.3155
+  },
+  "share_comparator_pre": {
+   "n": 463,
+   "share": 0.5097
+  },
+  "share_comparator_post": {
+   "n": 817,
+   "share": 0.5581
+  }
+ },
+ "S13_plos_gph": {
+  "n": 59,
+  "questionnaire": 11,
+  "community_approval": 7
+ }
+}

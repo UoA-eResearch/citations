@@ -127,3 +127,21 @@ wild-bootstrap coverage is also below 0.95, so S7 is reported with that caveat a
    classifier's labels. Labellers run on **Claude Sonnet 5.5** to save the shared quota. The adjudicator, which sees
    both labels and the packet but not the classifier, runs on **Claude Opus 5.5**. The models are recorded here and
    in the report.
+
+## D6. S10 implemented after the H1 result (2026-12-07 21:39 NZDT; post-result)
+
+`analyse.py` (committed before any label was read) computes H1, H2 and S1-S9, S11-S13, and its docstring defers
+S10 to the validation step. `validation.py score` reports sensitivity and specificity but does not compute S10, so
+when `analyse.py` ran (H1 Inconclusive, β 0.032) S10 had not been implemented. `code/s10.py` implements the plan's
+wording exactly:
+- each group's observed approval share in each period is corrected with that group's validation sensitivity and
+  specificity, (observed − (1 − Sp)) / (Se + Sp − 1);
+- S10 is the corrected difference-in-differences of shares.
+
+Se and Sp are the stratum-weighted values that `validation.py score` uses. The interval is a bootstrap over the
+validation sample (within strata) and over articles (within group × period cells). Choices not in the plan: no
+regression adjustment, and equal Se and Sp across periods. Because S10 was written after H1 was known, the report
+labels it post-result. It carries no verdict.
+
+G7 outcome that triggers the plan's 2.5 flag: approval recall is 0.53 in PLOS and 0.83 in the comparators (below
+0.70 in PLOS, and a gap of 0.30 > 0.15). The report says so beside H1.
