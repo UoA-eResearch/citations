@@ -1,0 +1,32 @@
+{
+ "j25b2fb4a": {
+  "category": 1,
+  "confidence": "medium",
+  "outage_confirmed": "yes",
+  "sources": [
+   "https://www.pacificislandtimes.com/post/mawar-takes-its-toll-on-palau-s-cable-network",
+   "https://www.rnz.co.nz/international/pacific-news/494117/pacific-news-in-brief-for-july-20",
+   "https://islandtimes.org/pncc-announces-brief-internet-outage-on-26th/"
+  ],
+  "note": "Reports dated 19-25 Jul 2023 tie the nationwide data outage to emergency repair of damaged SEA-US / Palau cable plant at Piti beach, Guam (likely Typhoon Mawar damage); the damage named is to the cable itself, no landing-station equipment, power or cooling failure is reported, so code 1 not 2; exact sea vs shore-end site unstated."
+ },
+ "j69031f6b": {
+  "category": 3,
+  "confidence": "high",
+  "outage_confirmed": "yes",
+  "sources": [
+   "https://www.vodafone.co.ck/post/public-notice-power-outage-affecting-all-services",
+   "https://teaponga.com/?p=5796"
+  ],
+  "note": "Utility (TAU) reports a power-station mechanical fault cut the Rarotonga grid about 03:30 on 1 Nov 2023; the operator's same-day notice says the mains outage tripped its core-site power systems into protection mode, with internet back about three hours after restoration began at 04:15, matching the 04:00-07:30 event; first failure is the grid outage."
+ },
+ "j1ae4663d": {
+  "category": 8,
+  "confidence": "medium",
+  "outage_confirmed": "no",
+  "sources": [
+   "https://mbjguam.com/node/747"
+  ],
+  "note": "The only report linking a power cut to an early-February communications blackout in Majuro is a retrospective piece published weeks later, with no exact date and a near-24 h duration; no source within 7 days of 5 Feb 2024 was found, so the evidence rule is not met."
+ }
+}

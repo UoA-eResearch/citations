@@ -1,0 +1,103 @@
+{
+ "c740774b2": {
+  "category": 5,
+  "confidence": "medium",
+  "outage_confirmed": "yes",
+  "sources": [
+   "https://blog.cloudflare.com/q2-2026-internet-disruption-summary/",
+   "https://ghs.guam.gov/sites/default/files/jic_recovery_release_no._15_-_gwa_update_telecommunications_updates_.docx.pdf"
+  ],
+  "note": "Super Typhoon Sinlaku's winds cut Guam's power in mid-April 2026, which sources say hit connectivity; sources are day-level so the exact window is not matched."
+ },
+ "c71520577": {
+  "category": 5,
+  "confidence": "medium",
+  "outage_confirmed": "yes",
+  "sources": [
+   "https://blog.cloudflare.com/q2-2026-internet-disruption-summary/",
+   "https://ghs.guam.gov/sites/default/files/jic_recovery_release_no._15_-_gwa_update_telecommunications_updates_.docx.pdf"
+  ],
+  "note": "Super Typhoon Sinlaku's winds cut Guam's power in mid-April 2026, which sources say hit connectivity; sources are day-level so the exact window is not matched."
+ },
+ "cbfb70024": {
+  "category": 5,
+  "confidence": "low",
+  "outage_confirmed": "yes",
+  "sources": [
+   "https://blog.cloudflare.com/q2-2026-internet-disruption-summary/",
+   "https://ghs.guam.gov/sites/default/files/jic_recovery_release_no._15_-_gwa_update_telecommunications_updates_.docx.pdf"
+  ],
+  "note": "Super Typhoon Sinlaku's winds cut Guam's power in mid-April 2026, which sources say hit connectivity; sources are day-level so the exact window is not matched."
+ },
+ "cff82585d": {
+  "category": 5,
+  "confidence": "medium",
+  "outage_confirmed": "yes",
+  "sources": [
+   "https://www.rnz.co.nz/international/pacific-news/485283/vanuatu-residents-exhausted-after-two-cyclones-in-three-days",
+   "https://reliefweb.int/report/vanuatu/vanuatu-earthquake-and-cyclones-emergency-etc-situation-report-1-reporting-period-03032023-13032023"
+  ],
+  "note": "Cyclone Kevin (after Judy) disrupted power and telecoms across Port Vila from 3-4 March 2023; no source gives the exact hours."
+ },
+ "c2296581e": {
+  "category": 2,
+  "confidence": "medium",
+  "outage_confirmed": "yes",
+  "sources": [
+   "https://etcluster.org/sites/default/files/documents/ETC%20Pacific_Vanuatu_Earthquake_SitRep%20%231_2024_12_18_1.pdf",
+   "https://www.rnz.co.nz/news/pacific/537040/services-still-down-nearly-24-hours-after-vanuatu-quake",
+   "https://testblogs.griffith.edu.au/asiainsights/?p=11540"
+  ],
+  "note": "Earthquake of 17 Dec 2024 led to the landing station's fire suppression and power failing; one source says the cable was damaged instead, so sources partly conflict."
+ },
+ "c681d7f17": {
+  "category": 2,
+  "confidence": "low",
+  "outage_confirmed": "yes",
+  "sources": [
+   "https://etcluster.org/sites/default/files/documents/ETC%20Pacific_Vanuatu_Earthquake_SitRep%20%231_2024_12_18_1.pdf",
+   "https://www.rnz.co.nz/news/pacific/537040/services-still-down-nearly-24-hours-after-vanuatu-quake",
+   "https://testblogs.griffith.edu.au/asiainsights/?p=11540"
+  ],
+  "note": "Follow-on disruption during staged restoration after the same quake and landing-station failure; not separately described."
+ },
+ "cf7a9be11": {
+  "category": 8,
+  "confidence": "high",
+  "outage_confirmed": "no",
+  "sources": [],
+  "note": "No report of a Vanuatu outage on 19 June 2022 found."
+ },
+ "c895a32de": {
+  "category": 8,
+  "confidence": "medium",
+  "outage_confirmed": "no",
+  "sources": [],
+  "note": "No report found for Marshall Islands on 13-14 April 2024; Majuro's power crisis that spring is only general background."
+ },
+ "c5f442610": {
+  "category": 8,
+  "confidence": "low",
+  "outage_confirmed": "no",
+  "sources": [
+   "https://teaponga.com/?p=5796"
+  ],
+  "note": "Rarotonga power cut at 3:30 local on 1 Nov 2023 was fixed by 4:00, before the event, and no source ties it to an internet outage; ICT outage on 9 Nov is a different time."
+ },
+ "c2c830f12": {
+  "category": 8,
+  "confidence": "medium",
+  "outage_confirmed": "no",
+  "sources": [],
+  "note": "No report found for Nauru on 28-29 April 2024."
+ },
+ "cd1020a61": {
+  "category": 3,
+  "confidence": "low",
+  "outage_confirmed": "yes",
+  "sources": [
+   "https://mbjguam.com/node/747"
+  ],
+  "note": "A later article says a power outage in early Feb 2024 caused a near 24-hour telecom blackout in Majuro; retrospective, undated and operator unnamed, so not within the 7-day rule strictly."
+ }
+}

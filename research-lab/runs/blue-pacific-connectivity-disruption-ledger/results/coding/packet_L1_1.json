@@ -1,0 +1,136 @@
+{
+ "c30a2893a": {
+  "country": "Guam",
+  "start_utc": "2026-04-15 10:30",
+  "end_utc": "2026-04-15 18:00",
+  "start_local": "2026-04-15 20:30 (Pacific/Guam)",
+  "end_local": "2026-04-16 04:00",
+  "duration_hours": 7.5,
+  "signals_down": [
+   "responsive address blocks (active probing)",
+   "Google traffic"
+  ]
+ },
+ "c60d7fdbb": {
+  "country": "Guam",
+  "start_utc": "2023-05-25 12:10",
+  "end_utc": "2023-05-25 17:30",
+  "start_local": "2023-05-25 22:10 (Pacific/Guam)",
+  "end_local": "2023-05-26 03:30",
+  "duration_hours": 5.33,
+  "signals_down": [
+   "responsive address blocks (active probing)",
+   "Google traffic"
+  ]
+ },
+ "c8375c57e": {
+  "country": "Vanuatu",
+  "start_utc": "2022-06-19 07:30",
+  "end_utc": "2022-06-19 11:30",
+  "start_local": "2022-06-19 18:30 (Pacific/Efate)",
+  "end_local": "2022-06-19 22:30",
+  "duration_hours": 4.0,
+  "signals_down": [
+   "BGP routes (visible address prefixes)",
+   "responsive address blocks (active probing)",
+   "Google traffic"
+  ]
+ },
+ "c5756247a": {
+  "country": "Tuvalu",
+  "start_utc": "2022-12-04 03:50",
+  "end_utc": "2022-12-04 05:50",
+  "start_local": "2022-12-04 15:50 (Pacific/Funafuti)",
+  "end_local": "2022-12-04 17:50",
+  "duration_hours": 2.0,
+  "signals_down": [
+   "responsive address blocks (active probing)",
+   "Google traffic"
+  ]
+ },
+ "c0d8e8156": {
+  "country": "Vanuatu",
+  "start_utc": "2024-12-17 02:10",
+  "end_utc": "2024-12-18 08:20",
+  "start_local": "2024-12-17 13:10 (Pacific/Efate)",
+  "end_local": "2024-12-18 19:20",
+  "duration_hours": 30.17,
+  "signals_down": [
+   "BGP routes (visible address prefixes)",
+   "responsive address blocks (active probing)",
+   "Google traffic"
+  ]
+ },
+ "c6909b726": {
+  "country": "Guam",
+  "start_utc": "2026-04-15 19:00",
+  "end_utc": "2026-04-15 21:00",
+  "start_local": "2026-04-16 05:00 (Pacific/Guam)",
+  "end_local": "2026-04-16 07:00",
+  "duration_hours": 2.0,
+  "signals_down": [
+   "responsive address blocks (active probing)",
+   "Google traffic"
+  ]
+ },
+ "cb9851ca6": {
+  "country": "Guam",
+  "start_utc": "2026-04-14 10:00",
+  "end_utc": "2026-04-15 08:00",
+  "start_local": "2026-04-14 20:00 (Pacific/Guam)",
+  "end_local": "2026-04-15 18:00",
+  "duration_hours": 22.0,
+  "signals_down": [
+   "responsive address blocks (active probing)",
+   "Google traffic"
+  ]
+ },
+ "cae227ece": {
+  "country": "Vanuatu",
+  "start_utc": "2024-12-18 09:50",
+  "end_utc": "2024-12-18 13:00",
+  "start_local": "2024-12-18 20:50 (Pacific/Efate)",
+  "end_local": "2024-12-19 00:00",
+  "duration_hours": 3.17,
+  "signals_down": [
+   "responsive address blocks (active probing)",
+   "Google traffic"
+  ]
+ },
+ "ce391347e": {
+  "country": "Vanuatu",
+  "start_utc": "2023-03-03 19:00",
+  "end_utc": "2023-03-04 04:10",
+  "start_local": "2023-03-04 06:00 (Pacific/Efate)",
+  "end_local": "2023-03-04 15:10",
+  "duration_hours": 9.17,
+  "signals_down": [
+   "responsive address blocks (active probing)",
+   "Google traffic"
+  ]
+ },
+ "c67ee2706": {
+  "country": "Guam",
+  "start_utc": "2026-07-05 22:30",
+  "end_utc": "2026-07-06 07:30",
+  "start_local": "2026-07-06 08:30 (Pacific/Guam)",
+  "end_local": "2026-07-06 17:30",
+  "duration_hours": 9.0,
+  "signals_down": [
+   "responsive address blocks (active probing)",
+   "Google traffic"
+  ]
+ },
+ "c710403ed": {
+  "country": "Cook Islands",
+  "start_utc": "2023-11-01 14:00",
+  "end_utc": "2023-11-01 17:30",
+  "start_local": "2023-11-01 04:00 (Pacific/Rarotonga)",
+  "end_local": "2023-11-01 07:30",
+  "duration_hours": 3.5,
+  "signals_down": [
+   "responsive address blocks (active probing)",
+   "Google traffic"
+  ]
+ }
+}

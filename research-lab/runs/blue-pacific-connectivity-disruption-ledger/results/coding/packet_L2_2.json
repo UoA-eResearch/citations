@@ -1,0 +1,136 @@
+{
+ "c71520577": {
+  "country": "Guam",
+  "start_utc": "2026-04-15 10:30",
+  "end_utc": "2026-04-15 18:00",
+  "start_local": "2026-04-15 20:30 (Pacific/Guam)",
+  "end_local": "2026-04-16 04:00",
+  "duration_hours": 7.5,
+  "signals_down": [
+   "responsive address blocks (active probing)",
+   "Google traffic"
+  ]
+ },
+ "cbfb70024": {
+  "country": "Guam",
+  "start_utc": "2026-04-15 19:00",
+  "end_utc": "2026-04-15 21:00",
+  "start_local": "2026-04-16 05:00 (Pacific/Guam)",
+  "end_local": "2026-04-16 07:00",
+  "duration_hours": 2.0,
+  "signals_down": [
+   "responsive address blocks (active probing)",
+   "Google traffic"
+  ]
+ },
+ "cff82585d": {
+  "country": "Vanuatu",
+  "start_utc": "2023-03-03 08:10",
+  "end_utc": "2023-03-03 16:30",
+  "start_local": "2023-03-03 19:10 (Pacific/Efate)",
+  "end_local": "2023-03-04 03:30",
+  "duration_hours": 8.33,
+  "signals_down": [
+   "responsive address blocks (active probing)",
+   "Google traffic"
+  ]
+ },
+ "c2296581e": {
+  "country": "Vanuatu",
+  "start_utc": "2024-12-17 02:10",
+  "end_utc": "2024-12-18 08:20",
+  "start_local": "2024-12-17 13:10 (Pacific/Efate)",
+  "end_local": "2024-12-18 19:20",
+  "duration_hours": 30.17,
+  "signals_down": [
+   "BGP routes (visible address prefixes)",
+   "responsive address blocks (active probing)",
+   "Google traffic"
+  ]
+ },
+ "cf7a9be11": {
+  "country": "Vanuatu",
+  "start_utc": "2022-06-19 07:30",
+  "end_utc": "2022-06-19 11:30",
+  "start_local": "2022-06-19 18:30 (Pacific/Efate)",
+  "end_local": "2022-06-19 22:30",
+  "duration_hours": 4.0,
+  "signals_down": [
+   "BGP routes (visible address prefixes)",
+   "responsive address blocks (active probing)",
+   "Google traffic"
+  ]
+ },
+ "c895a32de": {
+  "country": "Marshall Islands",
+  "start_utc": "2024-04-13 17:30",
+  "end_utc": "2024-04-13 20:50",
+  "start_local": "2024-04-14 05:30 (Pacific/Majuro)",
+  "end_local": "2024-04-14 08:50",
+  "duration_hours": 3.33,
+  "signals_down": [
+   "responsive address blocks (active probing)",
+   "Google traffic"
+  ]
+ },
+ "c5f442610": {
+  "country": "Cook Islands",
+  "start_utc": "2023-11-01 14:00",
+  "end_utc": "2023-11-01 17:30",
+  "start_local": "2023-11-01 04:00 (Pacific/Rarotonga)",
+  "end_local": "2023-11-01 07:30",
+  "duration_hours": 3.5,
+  "signals_down": [
+   "responsive address blocks (active probing)",
+   "Google traffic"
+  ]
+ },
+ "c740774b2": {
+  "country": "Guam",
+  "start_utc": "2026-04-14 03:30",
+  "end_utc": "2026-04-14 07:30",
+  "start_local": "2026-04-14 13:30 (Pacific/Guam)",
+  "end_local": "2026-04-14 17:30",
+  "duration_hours": 4.0,
+  "signals_down": [
+   "responsive address blocks (active probing)",
+   "Google traffic"
+  ]
+ },
+ "c681d7f17": {
+  "country": "Vanuatu",
+  "start_utc": "2024-12-18 09:50",
+  "end_utc": "2024-12-18 13:00",
+  "start_local": "2024-12-18 20:50 (Pacific/Efate)",
+  "end_local": "2024-12-19 00:00",
+  "duration_hours": 3.17,
+  "signals_down": [
+   "responsive address blocks (active probing)",
+   "Google traffic"
+  ]
+ },
+ "c2c830f12": {
+  "country": "Nauru",
+  "start_utc": "2024-04-28 12:20",
+  "end_utc": "2024-04-28 17:50",
+  "start_local": "2024-04-29 00:20 (Pacific/Nauru)",
+  "end_local": "2024-04-29 05:50",
+  "duration_hours": 5.5,
+  "signals_down": [
+   "BGP routes (visible address prefixes)",
+   "responsive address blocks (active probing)"
+  ]
+ },
+ "cd1020a61": {
+  "country": "Marshall Islands",
+  "start_utc": "2024-02-04 14:10",
+  "end_utc": "2024-02-05 00:00",
+  "start_local": "2024-02-05 02:10 (Pacific/Majuro)",
+  "end_local": "2024-02-05 12:00",
+  "duration_hours": 9.83,
+  "signals_down": [
+   "responsive address blocks (active probing)",
+   "Google traffic"
+  ]
+ }
+}

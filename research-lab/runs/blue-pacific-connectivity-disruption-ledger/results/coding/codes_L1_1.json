@@ -1,0 +1,106 @@
+{
+ "c30a2893a": {
+  "category": 5,
+  "confidence": "medium",
+  "outage_confirmed": "yes",
+  "sources": [
+   "https://blog.cloudflare.com/q2-2026-internet-disruption-summary/",
+   "https://ghs.guam.gov/node/4202"
+  ],
+  "note": "Super Typhoon Sinlaku winds cut island power and water; recovery of connectivity followed power restoration (chain: typhoon, grid, network)."
+ },
+ "cb9851ca6": {
+  "category": 5,
+  "confidence": "medium",
+  "outage_confirmed": "yes",
+  "sources": [
+   "https://blog.cloudflare.com/q2-2026-internet-disruption-summary/",
+   "https://ghs.guam.gov/node/4202"
+  ],
+  "note": "Super Typhoon Sinlaku passed north of Guam; traffic fell sharply on 13-14 Apr as power was lost (chain: typhoon, grid, network)."
+ },
+ "c6909b726": {
+  "category": 5,
+  "confidence": "medium",
+  "outage_confirmed": "yes",
+  "sources": [
+   "https://blog.cloudflare.com/q2-2026-internet-disruption-summary/",
+   "https://ghs.guam.gov/node/4202"
+  ],
+  "note": "Late phase of Sinlaku recovery; remaining service gaps tied to commercial power still being restored. Window-level match only."
+ },
+ "c67ee2706": {
+  "category": 5,
+  "confidence": "medium",
+  "outage_confirmed": "yes",
+  "sources": [
+   "https://news.gta.net/267896-gta-continues-network-restoration-following-super-typhoon-bavi/",
+   "https://news.gta.net/267991-gta-advisory-network-restoration-update-day-3/"
+  ],
+  "note": "Super Typhoon Bavi hit Guam 6 Jul; operator restored network over days; FCC disaster response activated."
+ },
+ "c60d7fdbb": {
+  "category": 5,
+  "confidence": "medium",
+  "outage_confirmed": "yes",
+  "sources": [
+   "https://news.gta.net/226548-gta-typhoon-mawar-restoration-update-6-01-23/",
+   "https://docs.fcc.gov/public/attachments/DOC-393951A1.pdf"
+  ],
+  "note": "Typhoon Mawar struck 24-25 May; cell sites and network down from damage, transport and power problems. Event is late in the storm window."
+ },
+ "c8375c57e": {
+  "category": 8,
+  "confidence": "high",
+  "outage_confirmed": "no",
+  "sources": [],
+  "note": "No source found for Vanuatu naming any outage or cause around 19 Jun 2022."
+ },
+ "c5756247a": {
+  "category": 8,
+  "confidence": "high",
+  "outage_confirmed": "no",
+  "sources": [],
+  "note": "No source found for a Tuvalu outage or cause around 4 Dec 2022."
+ },
+ "c0d8e8156": {
+  "category": 2,
+  "confidence": "high",
+  "outage_confirmed": "yes",
+  "sources": [
+   "https://etcluster.org/emergency/vanuatu-earthquake-december-2024",
+   "https://etcluster.org/sites/default/files/documents/ETC%20Pacific_Vanuatu_Earthquake_SitRep%20%233%202024_12_30.pdf"
+  ],
+  "note": "After the 17 Dec quake, fire suppression at the cable landing station triggered a power cut and took the cable link down; chain: quake, station."
+ },
+ "cae227ece": {
+  "category": 2,
+  "confidence": "medium",
+  "outage_confirmed": "yes",
+  "sources": [
+   "https://etcluster.org/emergency/vanuatu-earthquake-december-2024",
+   "https://etcluster.org/sites/default/files/documents/ETC%20Pacific_Vanuatu_Earthquake_SitRep%20%233%202024_12_30.pdf"
+  ],
+  "note": "Same landing-station problem continuing/recurring while operators restored service in stages from 18 Dec."
+ },
+ "ce391347e": {
+  "category": 5,
+  "confidence": "medium",
+  "outage_confirmed": "yes",
+  "sources": [
+   "https://www.etcluster.org/sites/default/files/documents/ETC%20Vanuatu%20SitRep_2023_03_22_0.pdf",
+   "https://etcluster.org/emergency/vanuatu-earthquake-and-cyclones-judy-and-kevin"
+  ],
+  "note": "Cyclone Kevin (3 Mar) damaged telecom plant and power; limited connectivity in provinces. Sources not specific to national outage window."
+ },
+ "c710403ed": {
+  "category": 3,
+  "confidence": "high",
+  "outage_confirmed": "yes",
+  "sources": [
+   "https://www.vodafone.co.ck/post/public-notice-power-outage-affecting-all-services",
+   "https://teaponga.com/?p=5796"
+  ],
+  "note": "Rarotonga grid outage from a mechanical fault at the power station put operator core sites into protection mode; mobile and internet down until about 7am."
+ }
+}

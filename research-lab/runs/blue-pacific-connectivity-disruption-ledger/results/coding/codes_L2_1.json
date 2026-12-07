@@ -1,0 +1,103 @@
+{
+ "c74055aca": {
+  "category": 5,
+  "confidence": "medium",
+  "outage_confirmed": "yes",
+  "sources": [
+   "https://etcluster.org/sites/default/files/documents/Vanuatu_Global%20ETC%20Teleconference%20Minutes%20%232%2020230310.pdf",
+   "https://etcluster.org/sites/default/files/documents/ETC%20Vanuatu%20SitRep_2023_03_13.pdf",
+   "https://www.acaps.org/sites/acaps/files/products/files/acaps_20230314_briefing_note_vanuatu_the_impact_of_cyclones_judy_and_kevin_0.pdf"
+  ],
+  "note": "Cyclones Judy and Kevin damaged mobile networks, with the Vodafone network reported fully down; cyclone damage to land plant."
+ },
+ "c1a1ad866": {
+  "category": 5,
+  "confidence": "medium",
+  "outage_confirmed": "yes",
+  "sources": [
+   "https://bettertogether.pr.co/226489-docomo-pacific-typhoon-mawar-restoration-update-5-27-23",
+   "https://news.gta.net/226548-gta-typhoon-mawar-restoration-update-6-01-23/",
+   "https://www.rnz.co.nz/international/pacific-news/490696/post-typhoon-restoration-process-begins-in-guam"
+  ],
+  "note": "Typhoon Mawar struck Guam on this date; storm damage and island power loss took fixed and mobile services down."
+ },
+ "c7f72fb5c": {
+  "category": 5,
+  "confidence": "low",
+  "outage_confirmed": "yes",
+  "sources": [
+   "https://bettertogether.pr.co/226489-docomo-pacific-typhoon-mawar-restoration-update-5-27-23",
+   "https://news.gta.net/226548-gta-typhoon-mawar-restoration-update-6-01-23/",
+   "https://www.rnz.co.nz/international/pacific-news/490696/post-typhoon-restoration-process-begins-in-guam"
+  ],
+  "note": "Mawar aftermath; fixed services still down or intermittent pending island power restoration; sources do not isolate this specific window."
+ },
+ "c846e3efa": {
+  "category": 5,
+  "confidence": "medium",
+  "outage_confirmed": "yes",
+  "sources": [
+   "https://blog.cloudflare.com/q2-2026-internet-disruption-summary/",
+   "https://ghs.guam.gov/sites/default/files/jic_recovery_release_no._15_-_gwa_update_telecommunications_updates_.docx.pdf"
+  ],
+  "note": "Super Typhoon Sinlaku passed north of Guam; storm winds cut island power, which disrupted connectivity (chain: typhoon, power)."
+ },
+ "c64386a09": {
+  "category": 5,
+  "confidence": "low",
+  "outage_confirmed": "yes",
+  "sources": [
+   "https://blog.cloudflare.com/q2-2026-internet-disruption-summary/",
+   "https://ghs.guam.gov/sites/default/files/jic_recovery_release_no._15_-_gwa_update_telecommunications_updates_.docx.pdf"
+  ],
+  "note": "Same Sinlaku event; Cloudflare reports Guam traffic dropping on Apr 13-14, but no source isolates this short window."
+ },
+ "cc08841ed": {
+  "category": 5,
+  "confidence": "medium",
+  "outage_confirmed": "yes",
+  "sources": [
+   "https://news.gta.net/267896-gta-continues-network-restoration-following-super-typhoon-bavi/",
+   "https://docs.fcc.gov/public/attachments/DOC-422830A1.pdf"
+  ],
+  "note": "Super Typhoon Bavi hit Guam; many subscribers lost service and the carrier restored core network after the storm; power and generators damaged."
+ },
+ "c9b769283": {
+  "category": 2,
+  "confidence": "low",
+  "outage_confirmed": "yes",
+  "sources": [
+   "https://www.pacificislandtimes.com/post/mawar-takes-its-toll-on-palau-s-cable-network",
+   "https://www.rnz.co.nz/international/pacific-news/494117/pacific-news-in-brief-for-july-20"
+  ],
+  "note": "Palau lost its only cable link while emergency repairs were made at the SEA-US landing area at Beach Piti in Guam, damaged likely by Mawar; could instead be read as cable fault (1)."
+ },
+ "c192f703e": {
+  "category": 8,
+  "confidence": "medium",
+  "outage_confirmed": "no",
+  "sources": [],
+  "note": "No source found naming a cause or confirming an outage for the Marshall Islands in this window."
+ },
+ "c034a77ca": {
+  "category": 8,
+  "confidence": "medium",
+  "outage_confirmed": "no",
+  "sources": [],
+  "note": "No source found naming a cause or confirming an outage for the Marshall Islands in this window."
+ },
+ "cb90bf70e": {
+  "category": 8,
+  "confidence": "medium",
+  "outage_confirmed": "no",
+  "sources": [],
+  "note": "No source found naming a cause or confirming an outage for Tuvalu in this window."
+ },
+ "c68caedc9": {
+  "category": 8,
+  "confidence": "medium",
+  "outage_confirmed": "no",
+  "sources": [],
+  "note": "No source found naming a cause or confirming an outage for Tuvalu in this window."
+ }
+}

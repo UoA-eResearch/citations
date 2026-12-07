@@ -1,0 +1,99 @@
+{
+ "j25b2fb4a": {
+  "event": {
+   "country": "Palau",
+   "start_utc": "2023-07-17 22:30",
+   "end_utc": "2023-07-21 09:30",
+   "start_local": "2023-07-18 07:30 (Pacific/Palau)",
+   "end_local": "2023-07-21 18:30",
+   "duration_hours": 83.0,
+   "signals_down": [
+    "responsive address blocks (active probing)",
+    "Google traffic"
+   ]
+  },
+  "coding_X": {
+   "category": 1,
+   "confidence": "medium",
+   "outage_confirmed": "yes",
+   "sources": [
+    "https://www.pacificislandtimes.com/post/mawar-takes-its-toll-on-palau-s-cable-network",
+    "https://www.rnz.co.nz/international/pacific-news/494117/pacific-news-in-brief-for-july-20"
+   ],
+   "note": "Nationwide data outage while the SEA-US cable and Palau's spur were emergency-repaired after damage at Guam, suspected from the May typhoon; exact fault site (sea versus shore) not stated."
+  },
+  "coding_Y": {
+   "category": 2,
+   "confidence": "low",
+   "outage_confirmed": "yes",
+   "sources": [
+    "https://www.pacificislandtimes.com/post/mawar-takes-its-toll-on-palau-s-cable-network",
+    "https://www.rnz.co.nz/international/pacific-news/494117/pacific-news-in-brief-for-july-20"
+   ],
+   "note": "Palau lost its only cable link while emergency repairs were made at the SEA-US landing area at Beach Piti in Guam, damaged likely by Mawar; could instead be read as cable fault (1)."
+  }
+ },
+ "j69031f6b": {
+  "event": {
+   "country": "Cook Islands",
+   "start_utc": "2023-11-01 14:00",
+   "end_utc": "2023-11-01 17:30",
+   "start_local": "2023-11-01 04:00 (Pacific/Rarotonga)",
+   "end_local": "2023-11-01 07:30",
+   "duration_hours": 3.5,
+   "signals_down": [
+    "responsive address blocks (active probing)",
+    "Google traffic"
+   ]
+  },
+  "coding_X": {
+   "category": 3,
+   "confidence": "high",
+   "outage_confirmed": "yes",
+   "sources": [
+    "https://www.vodafone.co.ck/post/public-notice-power-outage-affecting-all-services",
+    "https://teaponga.com/?p=5796"
+   ],
+   "note": "Rarotonga grid outage from a mechanical fault at the power station put operator core sites into protection mode; mobile and internet down until about 7am."
+  },
+  "coding_Y": {
+   "category": 8,
+   "confidence": "low",
+   "outage_confirmed": "no",
+   "sources": [
+    "https://teaponga.com/?p=5796"
+   ],
+   "note": "Rarotonga power cut at 3:30 local on 1 Nov 2023 was fixed by 4:00, before the event, and no source ties it to an internet outage; ICT outage on 9 Nov is a different time."
+  }
+ },
+ "j1ae4663d": {
+  "event": {
+   "country": "Marshall Islands",
+   "start_utc": "2024-02-04 14:10",
+   "end_utc": "2024-02-05 00:00",
+   "start_local": "2024-02-05 02:10 (Pacific/Majuro)",
+   "end_local": "2024-02-05 12:00",
+   "duration_hours": 9.83,
+   "signals_down": [
+    "responsive address blocks (active probing)",
+    "Google traffic"
+   ]
+  },
+  "coding_X": {
+   "category": 8,
+   "confidence": "high",
+   "outage_confirmed": "no",
+   "sources": [],
+   "note": "No report found naming a cause or confirming an outage for the Marshall Islands in this window."
+  },
+  "coding_Y": {
+   "category": 3,
+   "confidence": "low",
+   "outage_confirmed": "yes",
+   "sources": [
+    "https://mbjguam.com/node/747"
+   ],
+   "note": "A later article says a power outage in early Feb 2024 caused a near 24-hour telecom blackout in Majuro; retrospective, undated and operator unnamed, so not within the 7-day rule strictly."
+  }
+ }
+}
