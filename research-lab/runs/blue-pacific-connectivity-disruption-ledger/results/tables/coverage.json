@@ -1,0 +1,51 @@
+{
+ "ioda_signal_requests": {
+  "attempted": 660,
+  "ok": 660,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ },
+ "ioda_alert_requests": {
+  "attempted": 110,
+  "ok": 110,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ },
+ "country_months_h2": {
+  "attempted": 1276,
+  "ok": 1221,
+  "fallback": 55,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {
+   "signals thin (<50% of slots with 2+ usable signals): in H2, excluded in S8": 55
+  },
+  "drop_reasons": {}
+ },
+ "events_to_coding": {
+  "attempted": 22,
+  "ok": 22,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ },
+ "single_cable_h1": {
+  "attempted": 11,
+  "ok": 6,
+  "fallback": 0,
+  "dropped": 5,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "coded 8 (unknown cause)": 5
+  }
+ }
+}

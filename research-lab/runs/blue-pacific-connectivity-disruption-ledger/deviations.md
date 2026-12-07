@@ -59,3 +59,22 @@
   batch: 2 batches for each of roles L1 and L2. This saves the owner's shared quota (Pro plan from 2026-12-07). The
   adjudicator is **Claude Opus 5.5**. Each coder is told to read only the codebook and its own packet, and to write
   only its own codes file.
+
+## D4. Coding outcome and two exploratory checks (2026-12-07 17:32 NZDT; after the results)
+
+- **Coding.** Roles L1 and L2 agreed on 19 of 22 events (86%, Cohen's kappa 0.79). The fresh Opus 5.5 adjudicator
+  decided the other 3: Palau, July 2023 (1 against 2) became 1; Cook Islands, November 2023 (3 against 8) became 3;
+  Marshall Islands, February 2024 (8 against 3) became 8. Final codes are in `results/tables/cause_codes.csv`
+  (source URLs and one-line paraphrases only), produced by `code/coding.py final`. `code/analyse.py` then ran
+  unchanged.
+- **Exploratory 1: the known in-window events.** Plan section 5 names two in-window events the lab knew from the
+  news: a Manatua cable fault in August 2026 and a PNG landing-station power fault in September 2026. Neither is in
+  events.csv. `code/known_events_check.py` reports how far each country's signals fell
+  (`results/tables/known_events_check.json`). In August 2026 the second-lowest signal in any slot reached 0.59 of
+  its usual level in the Cook Islands (5 August), 0.88 in Niue, 0.81 in Samoa and 0.92 in French Polynesia. In
+  September 2026 it reached 0.86 in PNG. None reached the 0.5 two-signal rule. The detector counts near-total
+  national blackouts, so faults that only degrade service, for example where traffic fails over to satellite, are
+  outside the ledger. The report states this as a limit on what H1 and H2 measure. No rule was changed.
+- **Exploratory 2: three more hand traces at random.** Seed 20261207, from the events not already traced: E004,
+  E005 and E022. All match events.csv exactly. The first three traces (E013, E008, E010) were chosen, not drawn at
+  random.

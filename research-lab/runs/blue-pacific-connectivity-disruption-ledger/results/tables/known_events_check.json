@@ -1,0 +1,65 @@
+{
+ "CK 2026-08": {
+  "days_with_data": 31,
+  "days_any_signal_below_0.6": {
+   "2026-08-05": {
+    "bgp": 0.508,
+    "ping-slash24": 0.588,
+    "gtr": 0.651
+   },
+   "2026-08-22": {
+    "bgp": 1.0,
+    "ping-slash24": 0.882,
+    "gtr": 0.57
+   }
+  },
+  "lowest_second_signal": {
+   "fraction": 0.588,
+   "slot": "2026-08-05T05:10Z"
+  }
+ },
+ "NU 2026-08": {
+  "days_with_data": 31,
+  "days_any_signal_below_0.6": {},
+  "lowest_second_signal": {
+   "fraction": 0.875,
+   "slot": "2026-08-05T02:10Z"
+  }
+ },
+ "WS 2026-08": {
+  "days_with_data": 31,
+  "days_any_signal_below_0.6": {},
+  "lowest_second_signal": {
+   "fraction": 0.806,
+   "slot": "2026-08-24T15:30Z"
+  }
+ },
+ "PF 2026-08": {
+  "days_with_data": 31,
+  "days_any_signal_below_0.6": {
+   "2026-08-17": {
+    "bgp": 0.948,
+    "ping-slash24": 0.44,
+    "gtr": 0.511
+   }
+  },
+  "lowest_second_signal": {
+   "fraction": 0.919,
+   "slot": "2026-08-17T16:10Z"
+  }
+ },
+ "PG 2026-09": {
+  "days_with_data": 30,
+  "days_any_signal_below_0.6": {
+   "2026-09-12": {
+    "bgp": 1.0,
+    "ping-slash24": 0.565,
+    "gtr": 0.789
+   }
+  },
+  "lowest_second_signal": {
+   "fraction": 0.856,
+   "slot": "2026-09-12T21:00Z"
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "events": 22,
+ "percent_agreement": 0.8636,
+ "cohen_kappa": 0.7891,
+ "land_sea_other_agreement": 0.8636,
+ "land_sea_other_kappa": 0.7227,
+ "disagreements": 3,
+ "by_pair": {
+  "1-2": 1,
+  "3-8": 1,
+  "8-3": 1
+ }
+}

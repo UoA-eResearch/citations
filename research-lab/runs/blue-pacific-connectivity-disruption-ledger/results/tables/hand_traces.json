@@ -73,5 +73,80 @@
    }
   },
   "start_end_match": true
+ },
+ {
+  "event_id": "E004",
+  "iso": "VU",
+  "independent": {
+   "start_utc": "2023-03-03T08:10Z",
+   "end_utc": "2023-03-03T16:30Z",
+   "duration_h": 8.33,
+   "minfrac": {
+    "bgp": 0.55,
+    "ping-slash24": 0.2381,
+    "gtr": 0.0871
+   }
+  },
+  "events_csv": {
+   "start_utc": "2023-03-03T08:10Z",
+   "end_utc": "2023-03-03T16:30Z",
+   "duration_h": 8.33,
+   "minfrac": {
+    "bgp": 0.55,
+    "ping-slash24": 0.238,
+    "gtr": 0.087
+   }
+  },
+  "start_end_match": true
+ },
+ {
+  "event_id": "E005",
+  "iso": "VU",
+  "independent": {
+   "start_utc": "2023-03-03T19:00Z",
+   "end_utc": "2023-03-04T04:10Z",
+   "duration_h": 9.17,
+   "minfrac": {
+    "bgp": 0.55,
+    "ping-slash24": 0.25,
+    "gtr": 0.2034
+   }
+  },
+  "events_csv": {
+   "start_utc": "2023-03-03T19:00Z",
+   "end_utc": "2023-03-04T04:10Z",
+   "duration_h": 9.17,
+   "minfrac": {
+    "bgp": 0.55,
+    "ping-slash24": 0.25,
+    "gtr": 0.203
+   }
+  },
+  "start_end_match": true
+ },
+ {
+  "event_id": "E022",
+  "iso": "GU",
+  "independent": {
+   "start_utc": "2026-07-05T22:30Z",
+   "end_utc": "2026-07-06T07:30Z",
+   "duration_h": 9.0,
+   "minfrac": {
+    "bgp": 0.9952,
+    "ping-slash24": 0.3101,
+    "gtr": 0.4127
+   }
+  },
+  "events_csv": {
+   "start_utc": "2026-07-05T22:30Z",
+   "end_utc": "2026-07-06T07:30Z",
+   "duration_h": 9.0,
+   "minfrac": {
+    "bgp": 0.995,
+    "ping-slash24": 0.31,
+    "gtr": 0.413
+   }
+  },
+  "start_end_match": true
  }
 ]
