@@ -1,0 +1,31 @@
+{
+ "n_sample": 160,
+ "labeller_agreement": {
+  "focus_kappa": 0.8950513810946724,
+  "approval_kappa": 0.9735099337748345,
+  "n_both": 160,
+  "disagreements_focus": 9,
+  "disagreements_approval": 2
+ },
+ "classifier_all": {
+  "focus_precision": 0.7493878978663872,
+  "focus_recall": 1.0,
+  "approval_precision": 0.8754052149400986,
+  "approval_recall": 0.7182007400555039,
+  "approval_specificity": 0.9556714471968709
+ },
+ "classifier_plos": {
+  "focus_precision": 0.7326943556975506,
+  "focus_recall": 1.0,
+  "approval_precision": 0.9,
+  "approval_recall": 0.5264150943396229,
+  "approval_specificity": 0.9700483091787441
+ },
+ "classifier_comparator": {
+  "focus_precision": 0.7575520833333333,
+  "focus_recall": 1.0,
+  "approval_precision": 0.8666666666666666,
+  "approval_recall": 0.829736649597659,
+  "approval_specificity": 0.949169822312846
+ }
+}
