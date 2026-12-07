@@ -9,7 +9,8 @@ E3  Mean minutes lost by year, split into source-days where the operated network
 E4  Blind source-days (H2) by the designed network's nearest station that day: how concentrated the blind days are on
     a few stations (the share from the top 3 stations), with station ids and owner classes. Not a ranking of operators:
     a station matters here only because of where it sits relative to the sources.
-E5  H1's statistic before and after the NZ DART network (days before 2019-12-13 and from 2020-01-01).
+E5  H1's statistic before and after the NZ DART network (days before 2019-12-13 and from 2020-01-01), with H1's
+    month-block interval (the interval was added after the first E5 numbers were seen).
 E6  Reporting days by year for the stations nearest the three trench regions' sources (the designed network's
     nearest station on at least 5% of source-days), to explain years with large losses.
 E7  GeoNet down-days (installed, not reporting) inside a sensor deployment versus between deployments.
@@ -88,8 +89,9 @@ def main():
     cut0, cut1 = (date(2019, 12, 13) - A.D0).days, (date(2020, 1, 1) - A.D0).days
     for name, sl in (("before_2019-12-13", slice(0, cut0)), ("from_2020", slice(cut1, nday))):
         Tdd, Too = Td[:, sl], To[:, sl]
+        r_era, ci_era = A.ratio_block(Tdd, Too, months[sl])
         out.setdefault("E5_H1_by_era", {})[name] = {
-            "R": round(float(np.median(Too)) / float(np.median(Tdd)), 4),
+            "R": round(r_era, 4), "ci95_month_block": [round(ci_era[0], 4), round(ci_era[1], 4)],
             "median_designed": round(float(np.median(Tdd)), 2), "median_operated": round(float(np.median(Too)), 2),
             "mean_lost": round(float(np.nanmean(lost[:, sl])), 2)}
     # E6

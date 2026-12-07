@@ -1,0 +1,13 @@
+{
+ "reps": 200,
+ "B": 500,
+ "true_R": 1.0597,
+ "coverage": 0.89,
+ "mean_ci_width": 0.0802,
+ "replicate_R_p2.5_p97.5": [
+  1.0305,
+  1.0844
+ ],
+ "replicate_R_mean": 1.0674,
+ "real_down_share_designed": 0.2212
+}

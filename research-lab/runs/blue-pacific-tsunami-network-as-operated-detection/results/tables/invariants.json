@@ -1,0 +1,29 @@
+{
+ "designed_eq_installed_minus_not_archived": [
+  169413,
+  171292,
+  1879
+ ],
+ "operated_subset_of_designed": true,
+ "slots_range": [
+  0,
+  96
+ ],
+ "T_operated_ge_T_designed": true,
+ "designed_finite_all_source_days": true,
+ "operated_infinite_source_days": 0,
+ "travel_time_pairs": [
+  6077,
+  59,
+  103
+ ],
+ "source_days": 215527,
+ "avail_summary_reconciles": [
+  169413,
+  131946
+ ],
+ "H2_counts_recomputed": [
+  77826,
+  13689
+ ]
+}

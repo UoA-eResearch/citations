@@ -125,12 +125,20 @@
  "E5_H1_by_era": {
   "before_2019-12-13": {
    "R": 1.1267,
+   "ci95_month_block": [
+    1.0825,
+    1.1996
+   ],
    "median_designed": 80.97,
    "median_operated": 91.23,
    "mean_lost": 28.8
   },
   "from_2020": {
    "R": 1.3108,
+   "ci95_month_block": [
+    1.1082,
+    1.4707
+   ],
    "median_designed": 37.48,
    "median_operated": 49.13,
    "mean_lost": 5.72
