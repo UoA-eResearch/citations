@@ -109,3 +109,12 @@ picks a class. `max_tokens` goes from 160 to 220 for the extra field. Downstream
 This is the last revision. Whatever pilot v3 shows, v3 runs on the main set. The validation sample (G7, 240
 datasets excluding the pilot) measures its precision, and guard (b) makes H1 Inconclusive if focus precision is below
 0.70.
+
+**Pilot v3 reading (2026-12-07 22:17 NZDT, while the main run was already going under v3).** Prompt sha e97ed1a2daea: 24 focus, 74 not,
+2 variable_only. All 21 mission and colonial photographs labelled focus only for their headings, plus the landraces
+and buffalo breeds, are now "not". Read by the analyst, about 18 of the 24 focus labels are right (precision about
+0.75, against about 0.55 for v1). The doubtful six are three large African ethnic groups the rule excludes (Luba,
+Kikuyu, Efik), "indigenous social sciences", an African food-systems database and a military record mentioning hill
+tribes. New false negatives: 5 of the 11 records for Curtis's *The North American Indian* volumes are now "not", their
+whole text being the title plus a stock collection line. This is the final prompt, and these are pilot figures from one
+reader. G7 measures precision and recall on 240 other datasets, and guard (b) applies.

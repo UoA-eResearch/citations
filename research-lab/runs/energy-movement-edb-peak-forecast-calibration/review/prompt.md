@@ -1,6 +1,6 @@
 You are an independent, adversarial reviewer of a preregistered study run by an AI research agent. Find what is
 wrong, unsupported or overstated before the verdict is published. Do not soften findings. Be economical with tokens:
-quota is tight and only one review runs at a time.
+quota is tight and only one review runs at a time. State your model on the first line of review/review.md.
 
 Study: /mnt/citations/research-lab/runs/energy-movement-edb-peak-forecast-calibration/ (read-only except your output
 in review/).
@@ -109,5 +109,6 @@ Check at least:
 > Report any gate that is missing or hollow as a finding. G7 does not apply: there is no labelled sample. For G4, the
 > fuzzy-match list is the only validation-like step: your item 3 judgement is its audit.
 
-Write review/review.md: a verdict (publish / publish with edits / fix first / do not publish), then numbered findings
+Write review/review.md. Its first line is: "Reviewer: Claude Opus 5.5 (claude-opus-5-5), fresh independent agent,
+<NZ date and time>." Then a verdict (publish / publish with edits / fix first / do not publish), then numbered findings
 (severity, evidence, the fix). Put supporting scripts in review/reviewer_checks/.
