@@ -9720,7 +9720,8 @@
    "scout_value_score": 6,
    "critic_note": "Searched for any study of online-collection withdrawals after the Jan 2024 NAGPRA rules. Found physical-display coverage (Art Newspaper, Harvard Peabody, AAM duty-of-care pieces, Advances in Archaeological Practice), but nothing measuring digital records, so the gap holds. The design is strong: non-US Indigenous objects as an internal placebo and the Smithsonian as an arm not bound by NAGPRA. Coverage problems: art museums hold few NAGPRA items; the Met's snapshots around the rule are coarse (2023-06 to 2026-03); DPLA has a gap from Nov 2023 to Mar 2024 and suffers harvest churn. Check that the MIA git history actually spans Jan 2024 before committing. About 50 GB of DPLA column reads from S3 is fine. Value lowered from 6 to 5 because a null from art museums is weakly informative; cost 5 holds.",
    "scout_round": 3,
-   "date_scouted": "2026-12-02"
+   "date_scouted": "2026-12-02",
+   "status": "deep dive · in progress (preregistered 2026-12-08)"
   },
   {
    "id": "ancestral-maori-placename-orthography-propagation",
@@ -10705,7 +10706,7 @@
    "scout_value_score": 7,
    "critic_note": "Searched for an open cross-publisher duplicate-review screen. Found IOPP's internal Duplicate Review Checker (May 2026: about 500k reports, about 2,500 with high overlap; IOPP says it will share the method), Day 2022 (SAGE), Piniewski 2024 and the Nature news piece; no open screen across public corpora validated against outcomes, so the gap holds. Main risk is the polite MDPI crawl of 0.5-1M pages over 1-2 weeks; obey robots.txt, with the journal-subset fallback. Excluding retractions for peer-review manipulation weakens the test, but correctly. The ethical framing (withhold reviewer names, publish aggregates) is right. Value lowered from 7 to 6; cost 5 holds. Share the allofplos parsing with trust-plos-reviewer-verdicts.",
    "scout_round": 3,
-   "status": "deep dive · in progress (preregistered 2026-12-06)",
+   "status": "deep dive · drafted 2026-12-07, awaiting review",
    "date_scouted": "2026-12-02"
   },
   {

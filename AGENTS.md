@@ -216,6 +216,7 @@ The VM's cron collectors stop on 2026-12-08. From then on, everything runs on Gi
 | `blue-pacific-crw-bleaching-outlook-vs-persistence`, H2 | Rules in `plan.md` (H2); outlooks fetched with `code/fetch.py prospective` (SHA-256 recorded at fetch), station truth from CRW's Regional Virtual Stations | Outlooks with IC 2026-12-06 to 2027-02-28, frozen as issued. Score with `code/score.py prospective` once the station data cover the last window (about July 2027). Same Supported/Refuted rule as H1 |
 | `energy-movement-rooftop-solar-equity-cost-shift` (collection only) | EA solar-installations files (street and region), monthly; the **`EA solar installations snapshot`** workflow uploads release assets `ea-solar-snapshots-YYYY` from 2026-12-08 (first VM snapshot 20261205T1841Z is in the run's data/ and its hashes in plan.md) | No date: a panel for a later uptake-trend study. The NSLR workflow keeps the schedule enabled |
 | `future-health-nz-device-recall-reliance-lag`, H4 | Rules in `plan.md` (H4); firm-name sensitivity in D5 item 5 and D6 (`code/h4_firm_name.py`); Medsafe, TGA and openFDA recall records plus the Pharmac hospital device schedule of 1 February 2027 | Recalls Feb 2027 - Jan 2028; score after **2028-05-01** with the frozen matcher |
+| `energy-movement-edb-peak-forecast-calibration`, S8 | `results/tables/prospective_frozen.csv` (3,102 rows; sha256 in `prospective_seal.json`): network forecasts in plans of 2022-2026, substation forecasts of 2022-2024 | Score each August from 2027 to 2031, when the distributors disclose the year's realised peaks (descriptive, no verdict) |
 | `trust-retraction-risk-frozen-forecast`, H3 | `age`-encrypted forecast in LFS (`archive/*.age`); hashes in `forecast_seal.json` | Unseal on **2028-12-31**. Only the owner holds the private key; never publish the forecast before then |
 
 Notes on the collectors:
@@ -225,12 +226,12 @@ Notes on the collectors:
   `.gitattributes`. `lfs_archive_nightly.sh` commits only archive paths. `--final` is scheduled for 2026-12-08 18:10,
   at the switch-over.
 
-## 7. State on 2026-12-07
+## 7. State on 2026-12-08
 
-- **149 leads.** 90 have reports, with verdicts: 41 Inconclusive, 30 Refuted, 15 Supported, 2 Unsupported and 2
+- **149 leads.** 91 have reports, with verdicts: 41 Inconclusive, 31 Refuted, 15 Supported, 2 Unsupported and 2
   Pending (the City Rail Link test and the meta-study paper). 10 were skipped. Eleven drafts await review (not yet in
-  these counts; twelve from 2026-12-08), 1 study is collecting data, and 1 is running
-  (`trust-availability-reviewer-only-links`). 35 have not been started, 30 of them within reach.
+  these counts), 1 study is collecting data, and 2 are running (`trust-availability-reviewer-only-links`,
+  `ancestral-nagpra-2024-digital-withdrawal`). 34 have not been started, 29 of them within reach.
 - **leads.json schema.** Every lead has:
   - `id`, `title`, `domain`, `hypothesis`, `gap`;
   - `value_score`, `cost_score` and their rationales, `est_wall_time`, `est_data_gb`;
@@ -258,7 +259,7 @@ Notes on the collectors:
   | `trust-plos-reviewer-verdicts-predict-amendments` | 12-06 12:51, cut off by the usage limit; resumed 20:45 (done; D4) | 12-07 01:45 (done; D5; published 12-07) |
   | `future-health-nz-device-recall-reliance-lag` | 12-07 06:45 (done; D5) | 12-07 11:45 (done; D6; published 12-07) |
   | `energy-movement-methanex-gas-circuit-breaker` | 12-07 16:58, Opus 5.5 (done; D5) | 12-07 21:58 (done; D6; published 12-07) |
-  | `energy-movement-edb-peak-forecast-calibration` | 12-08 02:58 | 12-08 07:58 |
+  | `energy-movement-edb-peak-forecast-calibration` | 12-08 02:58, Opus 5.5 (done; D5) | 12-08 07:58 (done; D6; published 12-08) |
   | `future-health-waitlist-validation-sweeps` | 12-08 12:58 (inputs in LFS since 12-06) | 12-08 17:58 |
   | `frontier-xrd-domain-randomised-sim2real` | 12-08 22:58 | 12-09 03:58 (D4: per-seed probabilities saved for an LFS bundle, so it can be reviewed without the weights) |
   | `trust-review-mill-open-screen` | 12-09 08:58, ahead of CRW: its corpora take about 18 h to re-fetch and its flagged-DOI table can never be archived | 12-09 13:58 if the VM is still up |
@@ -276,7 +277,6 @@ Notes on the collectors:
     VM. After the slip, only the XRD confirmation (12-09 03:58) is at risk. Its evaluation probabilities go to LFS,
     so a reviewer on a new machine can finish it.
   - The device study adds H4 (scored after 2028-05-01) to section 6 when published.
-  - The EDB study's frozen forecasts (`prospective_frozen.csv`, S8) can be scored each August from 2027 to 2031.
 - **Published 2026-12-07: device recall lag** (`future-health-nz-device-recall-reliance-lag`). H1 Refuted: New
   Zealand recall actions started a median of 7 days (6 to 11) after the first linked TGA or FDA action, against a
   14-day bar; exploratory, 14 days where both regulators acted. H2 Supported (86.5% linked), H3 Refuted, H4 Pending
@@ -328,10 +328,20 @@ Notes on the collectors:
   One library (USC Digital Library) is 48% of the denominator and holds 22 of the 26 focus false positives. Published
   by repository only: per-dataset labels are git-ignored and never committed (plan section 8). At publication set the
   lead's status; its `gap` cites Zuniga 2025 and the ANU catalogue, which the report does not rely on (unchecked in G6).
-- **EDB review (2026-12-08 02:58, Opus 5.5): fix first, verdicts hold.** D5 (2b1f02aa): Powerco's 2017, 2018 and 2024
-  12c rows were dropped by a field-name filter; re-run (H1 n 258, still 2.6%) and the prospective freeze re-sealed
-  (3,102 rows, sha256 f8528236...); H3 now "Supported, only just" (5.19 against 5.00; leaving out Orion or WEL tips
-  it under); Table 2b sensitivities. Confirmation 07:58.
+- **Published 2026-12-08: EDB peak-forecast calibration** (`energy-movement-edb-peak-forecast-calibration`). H1
+  Refuted: five-year network forecasts ran a median 2.6% high (1.0 to 4.0), 258 pairs, against a 5% bar. H2 Refuted:
+  substations 6.2% (4.4 to 7.5) against 8%. H3 Supported, only just (5.19 against 5.00; leaving out Orion or WEL tips
+  it under). Review fix-first: D5 re-ran 18 Powerco rows lost to a field-name filter and re-sealed the prospective
+  freeze (3,102 rows); confirmation: publish (D6). Its frozen forecasts are in section 6.
+- **Started 2026-12-08: NAGPRA digital withdrawal** (`ancestral-nagpra-2024-digital-withdrawal`; plan 948a4e70, D1-D3).
+  A triple difference on monthly DPLA exports (byte-range column fetches, D1) and the Minneapolis Institute of Art's
+  daily git history, with Met and Smithsonian arms. G7 (D3, before any outcome): B precision 0.631, so H1 is
+  Inconclusive by guard (b) whatever the estimate; exploratory E1 drops two weak B signals (0.815). Only class-by-
+  stratum aggregates are ever committed.
+- **Reviewer-only links census, D7 (2026-12-08 08:00, before any main statistic):** `analyse.py` would have read
+  the D5 first-version check files after the re-checked ones (sorted glob), undoing D5; both scripts now skip
+  `*_v1.jsonl`. The successor search (10,590 article DOIs) runs in 12 threads, random order, to 15:00 at most
+  (PID in `logs/successor.pid`).
 - **Published 2026-12-06: hydro inflow stationarity backtest** (H1 Refuted, fragile: −4.1%, −15.1 to +4.6, against
   a 5% bar; H3 Refuted, fragile; H2 Supported: winter's share of South Island inflow +3.4 points).
 - **Published 2026-12-06: bowel screening and colonoscopy crowd-out** (H1 Inconclusive: −2.1 points, −12.1 to
@@ -357,11 +367,6 @@ Notes on the collectors:
 - **Drafted 2026-12-06 and queued: CRW coral heat-stress outlook against persistence** (H1 Inconclusive: Brier
   skill −0.18, −0.64 to +0.17; the outlook overforecasts). H2 is prospective (section 6).
 - **Drafted 2026-12-05 and queued:**
-  - **EDB peak-forecast calibration.**
-    - H1 Refuted: network forecasts ran 2.6% high, against a 5% bar.
-    - H2 Refuted: substation forecasts ran 6.2% high, against an 8% bar.
-    - H3 Supported.
-    - Exploratory: plans of 2022-2024 overshot the 2025-26 peaks by 7-10%.
   - **Waitlist validation sweeps** (`2644d3c3`).
     - H1 Refuted: abrupt drops in long-waiter counts were rarer in 2024-26 (rate ratio 0.31).
     - H2 Refuted: the South Island project left no dent in district counts.
