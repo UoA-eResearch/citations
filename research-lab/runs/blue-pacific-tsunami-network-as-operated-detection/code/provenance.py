@@ -107,28 +107,41 @@ def slot(dt):
 
 
 def ncei_series(path):
-    """Recovered record: {epoch seconds: height}. The .dat format is parsed from its numeric columns."""
+    """Recovered record: {epoch seconds: measured value} from the zip's 15-second member.
+
+    Lines look like "21413|2008.04.23 02.27.00.000|8697.87793|...": station, UTC time, measured value (column 3),
+    then model and residual columns. Values of 0 are gaps. The processing summary says gaps can be filled by copying
+    the previous value, so runs of 40 or more identical consecutive values (10 minutes) are dropped as no data. The
+    measured value is on a different scale from NDBC's heights; compare() rescales by the median ratio.
+    """
     z = zipfile.ZipFile(path)
-    name = [n for n in z.namelist() if not n.endswith("/")][0]
-    out, bad = {}, 0
+    name = [n for n in z.namelist() if "_15sec" in n][0]
+    times, vals, bad = [], [], 0
     for line in io.TextIOWrapper(z.open(name), encoding="ascii", errors="replace"):
-        p = line.split()
-        if len(p) < 7 or not p[0].isdigit():
+        p = line.split("|")
+        if len(p) < 3:
             continue
         try:
-            dt = datetime(int(p[0]), int(p[1]), int(p[2]), int(p[3]), int(p[4]), int(float(p[5])), tzinfo=timezone.utc)
-            h = float(p[6])
+            dt = datetime.strptime(p[1].strip()[:19], "%Y.%m.%d %H.%M.%S").replace(tzinfo=timezone.utc)
+            h = float(p[2])
         except ValueError:
             bad += 1
             continue
-        if h >= 9000:
-            continue
-        out[int(dt.timestamp())] = h
-    return out, name, bad
+        times.append(int(dt.timestamp()))
+        vals.append(h)
+    t, v = np.array(times), np.array(vals)
+    keep = v > 0
+    run_start = np.r_[True, v[1:] != v[:-1]]
+    ids = np.cumsum(run_start)
+    run_len = np.bincount(ids)[ids]
+    keep &= run_len < 40
+    return dict(zip(t[keep].tolist(), v[keep].tolist())), name, {"unparsed_lines": bad, "dropped_zero": int((v <= 0).sum()),
+                                                               "dropped_copied_runs": int(((run_len >= 40) & (v > 0)).sum())}
 
 
-def compare_one(recovered, archived, lo, hi):
-    """recovered: {epoch: h}; archived: {slot: h}; window [lo, hi) as datetimes."""
+def compare_one(recovered, archived, lo, hi, rescale=False):
+    """recovered: {epoch: h}; archived: {slot: h}; window [lo, hi) as datetimes. With rescale, recovered values are
+    multiplied by the median archived/recovered ratio over the matched slots before differencing."""
     rec_slots = {}
     for t, h in recovered.items():
         s, off = divmod(t, 900)
@@ -140,19 +153,23 @@ def compare_one(recovered, archived, lo, hi):
     rs = {s for s in rec_slots if s0 <= s < s1}
     ar = {s for s in archived if s0 <= s < s1}
     both = rs & ar
-    diffs = np.array([abs(archived[s] - rec_slots[s]) for s in both]) if both else np.array([])
+    scale = 1.0
+    if rescale and both:
+        scale = float(np.median([archived[s] / rec_slots[s] for s in both]))
+    diffs = np.array([abs(archived[s] - scale * rec_slots[s]) for s in both]) if both else np.array([])
     return {"window": [lo.isoformat(), hi.isoformat()], "slots_in_window": s1 - s0, "slots_recovered": len(rs),
             "slots_archived": len(ar), "recovered_not_archived": len(rs - ar), "archived_not_recovered": len(ar - rs),
             "both": len(both),
             "median_abs_diff_m": round(float(np.median(diffs)), 4) if len(diffs) else None,
             "p99_abs_diff_m": round(float(np.percentile(diffs, 99)), 4) if len(diffs) else None,
-            "share_identical_to_1mm": round(float(np.mean(diffs < 0.001)), 4) if len(diffs) else None}
+            "share_identical_to_1mm": round(float(np.mean(diffs < 0.001)), 4) if len(diffs) else None,
+            "scale_applied": round(scale, 6)}
 
 
 def compare():
     res = {"noaa": {}, "geonet": {}}
     for sid, f in NOAA.items():
-        rec, name, bad = ncei_series(P / "ncei" / f)
+        rec, name, drops = ncei_series(P / "ncei" / f)
         arch = {}
         for line in gzip.decompress((DATA / "ndbc" / f"{sid}t2009.txt.gz").read_bytes()).decode().splitlines():
             p = line.split()
@@ -164,8 +181,8 @@ def compare():
         b = datetime.strptime(f[16:24], "%Y%m%d").replace(tzinfo=timezone.utc)
         lo = max(a + timedelta(days=1), datetime(2009, 1, 1, tzinfo=timezone.utc))
         hi = min(b, datetime(2010, 1, 1, tzinfo=timezone.utc))
-        r = compare_one(rec, arch, lo, hi)
-        r.update({"ncei_file": f, "ncei_member": name, "ncei_unparsed_lines": bad, "recovered_samples": len(rec)})
+        r = compare_one(rec, arch, lo, hi, rescale=True)
+        r.update({"ncei_file": f, "ncei_member": name, "recovered_samples_kept": len(rec), **drops})
         res["noaa"][sid] = r
     for (sta, sc), (first, _) in GEONET.items():
         tot = None
