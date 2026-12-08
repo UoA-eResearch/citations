@@ -6,7 +6,7 @@ It identified the extinction group (the symmetry family that decides which refle
 an input-blind prior, and far better than the same network trained on clean simulations. Most RRUFF test patterns
 (213 of 325, by a formula mapping made after the results) are of compounds among the training structures, so the
 study mostly tests reading real patterns of known compounds; on the other 112 the gain over the prior is about half
-as large. The plan was committed before any model was trained or any real pattern was read.*
+as large as on the familiar ones. The plan was committed before any model was trained or any real pattern was read.*
 
 **Verdict: H1 Supported, H2 Supported; H3 names two factors (background and noise), by the preregistered rule.**
 - **H1 Supported.** Arm A (all ten factors randomised) reaches 85.2% Top-5 extinction-group accuracy on RRUFF-325.
@@ -23,7 +23,7 @@ as large. The plan was committed before any model was trained or any real patter
 - **H2 Supported.** Arm A beats arm B (the same network trained on ideal simulations) by 40.9 Top-5 points (35.1 to
   46.8; clustered by mineral, 33.4 to 48.4), against a bar of 5. Arm B scores 44.3%, about the same as the prior.
   H2 is less exposed to the overlap than H1, but not free of it: the gap is 30.4 points (18.1 to 42.9) on patterns
-  without a training match and 46.5 (37.1 to 55.7) on matched ones (difference 16.1, 0.3 to 31.2; D6).
+  without a training match and 46.5 (37.1 to 55.7) on matched ones (difference 16.1, 0.3 to 31.2, borderline; D6).
 - **H3: two factors matter under both versions.** Switching off background lowers Top-5 by 8.9 points (95% CI 5.2
   to 12.9), and switching off Poisson noise by 7.1 (3.1 to 11.4). Preferred orientation matters at the 95% level
   only (4.9, 1.2 to 8.6). The other seven factors show no loss that clears the 3-point bar.
@@ -203,8 +203,8 @@ Further observations (descriptive):
   classifier.
 - **Top-1 and single models point to two factors that hurt.** Several C arms beat A at Top-1 on RRUFF-325: no
   crystallite-size broadening 65.8%, no zero shift 62.8%, no impurity 61.8%, against 59.1% (no intervals; not
-  preregistered, D5). The crystallite-size reversal holds in every seed pair (10.8, 11.7 and 16.3 points); the
-  impurity one does not (−12.9, +5.8, −5.5). On single models, dropping crystallite size or range truncation raises
+  preregistered, D5). Per seed pair, C arm minus A: the crystallite-size reversal holds in every pair (+16.3, +11.7 and
+  +10.8 points); the impurity one does not (+12.9, −5.8, +5.5). On single models, dropping crystallite size or range truncation raises
   Top-5 in every seed pair (D6). One possible cause, untested: the renderer cuts each peak at ±3°, which turns the
   broad tails of very small crystallites into step edges (7-11% of peak height at 5 nm, 2-3% at 10 nm; reviewer's check).
 
@@ -267,6 +267,8 @@ From `deviations.md`:
   compound overlap counted (`code/d6_overlap.py`); seed-level sensitivity for H3 and the single-model pattern; the
   background-matching claim withdrawn; formula-clustered opXRD interval; renderer notes; G2 regenerated. No verdict
   tag changes.
+- **D7 (2026-12-08 18:54; after the confirmation pass).** One sign convention in the Top-1 bullet; three wording edits. No
+  verdict changes.
 
 ## Review
 
@@ -275,7 +277,9 @@ From `deviations.md`:
   no leakage found. The fixes are in D6; the lab recomputed the overlap split with its own code
   (`code/d6_overlap.py`) and checked every quoted per-seed number against `results/tables/eval_per_seed.csv`.
   The reviewer is the same model as the lab agent, so the review is independent in context only.
-- **Confirmation pass** by the same reviewer: pending.
+- **Confirmation pass** by the same reviewer (Claude Opus 5.5), 2026-12-08 18:51 NZDT: publish with edits
+  (`review/confirmation.md`). All 11 findings resolved; a sign-convention fix in the Top-1 bullet and three optional
+  wording edits, applied as D7. No verdict changed.
 
 ## How to reproduce
 

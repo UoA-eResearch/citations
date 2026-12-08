@@ -228,8 +228,8 @@ Notes on the collectors:
 
 ## 7. State on 2026-12-08
 
-- **149 leads.** 92 have reports, with verdicts: 42 Inconclusive, 31 Refuted, 15 Supported, 2 Unsupported and 2
-  Pending (the City Rail Link test and the meta-study paper). 10 were skipped. Thirteen drafts await review (not yet
+- **149 leads.** 93 have reports, with verdicts: 42 Inconclusive, 31 Refuted, 16 Supported, 2 Unsupported and 2
+  Pending (the City Rail Link test and the meta-study paper). 10 were skipped. Twelve drafts await review (not yet
   in these counts) and 1 study is collecting data. 33 have not been started, 28 of them within reach.
 - **Wind-down (owner, 2026-12-08 about 15:05): finish work in hand, start no new leads; the VM is about to be
   deleted.** Everything needed to resume is in git. Three studies keep private per-unit files in `archive/*.age`,
@@ -274,7 +274,7 @@ Notes on the collectors:
   | `energy-movement-methanex-gas-circuit-breaker` | 12-07 16:58, Opus 5.5 (done; D5) | 12-07 21:58 (done; D6; published 12-07) |
   | `energy-movement-edb-peak-forecast-calibration` | 12-08 02:58, Opus 5.5 (done; D5) | 12-08 07:58 (done; D6; published 12-08) |
   | `future-health-waitlist-validation-sweeps` | 12-08 15:01, Opus 5.5 (done; D6) | 12-08 18:24 (done; D7; published 12-08) |
-  | `frontier-xrd-domain-randomised-sim2real` | 12-08 22:58 | 12-09 03:58 (D4: per-seed probabilities saved for an LFS bundle, so it can be reviewed without the weights) |
+  | `frontier-xrd-domain-randomised-sim2real` | 12-08 18:30, Opus 5.5 (done; D6) | 12-08 18:51 (done; D7; published 12-08) |
   | `trust-review-mill-open-screen` | 12-09 08:58, ahead of CRW: its corpora take about 18 h to re-fetch and its flagged-DOI table can never be archived | 12-09 13:58 if the VM is still up |
   | `blue-pacific-crw-bleaching-outlook-vs-persistence` | after the review-mill study (inputs re-downloadable; can wait for a new machine) | |
   | `ancestral-maori-placename-orthography-propagation` | after CRW (inputs in LFS; new machine) | |
@@ -398,6 +398,11 @@ Notes on the collectors:
   publication).
 - **Drafted 2026-12-06 and queued: CRW coral heat-stress outlook against persistence** (H1 Inconclusive: Brier
   skill −0.18, −0.64 to +0.17; the outlook overforecasts). H2 is prospective (section 6).
+- **Published 2026-12-08: XRD sim-to-real** (`frontier-xrd-domain-randomised-sim2real`). H1 Supported: Top-5 85.2%
+  against the input-blind prior's 43.7% on RRUFF-325 (41.5, 35.4 to 47.4). H2 Supported (+40.9 over clean
+  simulation). H3: background and noise matter. Review D6: beryl is in the validation split; the compound overlap was
+  counted (213 of 325 patterns match training; on the rest the gain is 24.1, 9.2 to 38.7; opXRD-98 unmatched 10.5,
+  −2.7 to 27.9); preferred orientation not robust to seed variance. Confirmation: publish with edits (D7).
 - **Published 2026-12-08: waitlist validation sweeps** (`future-health-waitlist-validation-sweeps`). Inconclusive
   for the lead. H1 Refuted by the rule through H1b only (abrupt drops rarer in 2024-26: rate ratio 0.31, 0.19 to
   0.49), a narrow result; H1a uninformative (D6). H2 Refuted, H3 Inconclusive. The confirmatory detector is nearly

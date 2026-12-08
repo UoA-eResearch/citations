@@ -34,7 +34,8 @@ The result is large, so it was checked hardest: sections 2 to 4 below. None of t
 ## 3. Three hand traces (RRUFF-325)
 
 Each trace gives the pattern's true extinction group (EG), each arm's ensemble top 5, and whether the mineral's
-composition is in the Materials Project training set with the same EG.
+composition occurs among the Materials Project structures with the same EG, and in which split (training or
+the held-out validation split; D6).
 
 | Pattern | True EG | Arm A top 5 (p of true) | Arm B top 5 (p of true) | Prior top 5 | Among MP structures with true EG (split, D6) |
 |---|---|---|---|---|---|

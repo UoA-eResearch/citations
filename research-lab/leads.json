@@ -10047,7 +10047,7 @@
    "id": "frontier-xrd-domain-randomised-sim2real",
    "title": "Can training on simulated diffraction beat a blind guess on real powder patterns? Domain-randomised synthetic training for XRD symmetry classification, tested against the InformedXRD input-blind baseline",
    "domain": "frontier-technologies",
-   "status": "deep dive · pre-review draft, awaiting independent review",
+   "status": "deep dive · report (revised after review and a confirmation pass)",
    "hypothesis": "A 1D convolutional classifier is trained only on powder patterns simulated from the 154,387 open Materials Project structures (fetched through keyless OPTIMADE). Simulation uses a preregistered domain-randomisation recipe: pseudo-Voigt instrument profile, Cu K-alpha2, zero shift, polynomial background with an amorphous hump, March-Dollase preferred orientation, crystallite-size broadening, 0-30% impurity-phase admixture, and Poisson noise. This classifier will beat the InformedXRD input-blind extinction-group prior by at least 10 percentage points in Top-5 extinction-group accuracy on the frozen RRUFF-325 benchmark, with the lower bound of the paired bootstrap 95% CI above 0.",
    "gap": "InformedXRD (arXiv 2611.01525, NeurIPS 2026 Evaluations & Datasets track; benchmarks frozen on Hugging Face on 2026-11-01) found that an input-blind label-frequency predictor matches the leading XRDBench models on aggregate Top-k on RRUFF, and that six SimXRD-trained architectures reach only 4-10% extinction-group Top-1 on opXRD-98. It tests no remedy on the training side. opXRD (Hollarek et al., arXiv 2503.05577) documents the gap between simulated and real patterns. Earlier augmentation work came before the blind-baseline check and trained on ICSD (Szymanski et al. 2021 XRD-AutoAnalyzer; Schuetzke et al. 2023; npj Comput. Mater. 2023, doi 10.1038/s41524-023-01164-8, ~54% to ~82% on the half of the experimental data it classifies). Two questions are open: does realistic randomisation of simulations from open structures learn anything beyond the label prior on real patterns, and which nuisance factor matters most?",
    "value_score": 5,
@@ -10112,11 +10112,16 @@
     "If Zenodo access recovers, extend the secondary evaluation to the full fully labelled opXRD subset. Report every arm, including nulls."
    ],
    "risks": "The small primary test set limits statistical power, and the DFT lattice bias may hurt. Some RRUFF labels may be uncertain, although InformedXRD's curation reduces this. The Zenodo block may rule out the opXRD extension. A gain could come from one factor that happens to match RRUFF's instruments; the leave-one-out ablations would expose this.",
-   "plain_summary": "Software that reads X-ray diffraction patterns, the standard fingerprint of a crystal, learns from simulated patterns. A recent study found that on real lab data the best such models do no better than guessing the most common answers. This study tests whether deliberately messy simulations, which imitate real instruments and samples, let a model actually read real patterns, and which kind of mess matters most.",
+   "plain_summary": "Software that reads X-ray diffraction patterns, the standard fingerprint of a crystal, learns from simulated patterns, and on real lab data the best published models had done no better than guessing the most common answers. Training on deliberately messy simulations, imitating real instruments and samples, let a model name the symmetry family of real mineral patterns far more often than a blind guess, while clean simulations did not. Most test minerals were among the structures it trained on; on unfamiliar ones its lead was about half as large, and on a small set of laboratory patterns of unfamiliar compounds it was not clearly better than the guess.",
    "scout_value_score": 5.5,
    "critic_note": "Searched for sim-to-real remedies tested against the InformedXRD blind baseline. InformedXRD (NeurIPS 2026, arXiv 2611.01525) confirms the blind-prior finding and tests no training-side remedy. SimXRD-4M and the npj 2023 work predate the blind-baseline check. Gap holds and is about a month old, so scooping risk is real: move quickly. RRUFF-325 is small, so a 10-pp Top-5 gain needs a large effect, and MP DFT lattice bias is a genuine confound. Leave-one-factor-out ablations are good. The opXRD extension is blocked by the Zenodo 403. Value lowered from 5.5 to 5; cost 3 confirmed (about 2 GPU-days). The domain could equally be chem-materials, but frontier-technologies is acceptable.",
    "scout_round": 3,
-   "date_scouted": "2026-12-02"
+   "date_scouted": "2026-12-02",
+   "report_url": "runs/frontier-xrd-domain-randomised-sim2real/report.html",
+   "verdict_tag": "Supported",
+   "verdict_note": "H1 Supported: Top-5 85.2% against the input-blind prior's 43.7% on RRUFF-325 (41.5 points, 35.4 to 47.4); H2 Supported: 40.9 points over the same network trained on clean simulations; H3 names background and noise (preferred orientation not robust to seed variance). Exploratory: 213 of 325 test patterns are of compounds in training; on the other 112 the gain is 24.1 (9.2 to 38.7), and on opXRD-98's unfamiliar compounds 10.5 (-2.7 to 27.9).",
+   "headline": "A classifier trained only on deliberately messy simulations read real powder patterns far better than a blind guess (Top-5 85% against 44%), mostly on compounds it had seen simulated; clean simulations did no better than the guess",
+   "date_published": "2026-12-08"
   },
   {
    "id": "future-health-nz-device-recall-reliance-lag",

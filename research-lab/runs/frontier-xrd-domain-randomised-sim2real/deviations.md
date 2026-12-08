@@ -176,3 +176,10 @@ the framing fixes below; no verdict tag changes. First versions are kept: `data/
    small crystallite sizes noted as a possible cause of C6's advantage (untested); `code/gates.py` re-run so
    coverage.json lists the scored benchmarks (`tools/coverage.py`'s printer does not read this study's own
    coverage schema; that predates D6).
+
+## D7. Confirmation-pass edits (2026-12-08 18:54 NZDT; AFTER scoring; Claude Opus 5.5, publish with edits)
+
+All 11 review findings resolved (`review/confirmation.md`). Applied: one sign convention (C arm minus A) for the
+per-seed Top-1 figures in the Top-1 bullet (crystallite size +16.3, +11.7, +10.8; impurity +12.9, −5.8, +5.5); the
+report's review line; "as on the familiar ones" in the standfirst; the A − B gap difference called borderline; the
+sentence above the trace table in `results/plausibility.md` now names the split. No verdict changes.
