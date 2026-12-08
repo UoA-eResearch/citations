@@ -1,0 +1,57 @@
+{
+ "order_swap_agreement_A": [
+  30,
+  30
+ ],
+ "order_swap_agreement_B": [
+  30,
+  30
+ ],
+ "labeller_agreement": 0.9766666666666667,
+ "kappa": 0.967918849967155,
+ "usable_items": 290,
+ "confusion_pipeline_vs_label": {
+  "A->A": 88,
+  "A->B": 10,
+  "A->C": 1,
+  "A->D": 2,
+  "B->B": 37,
+  "B->D": 4,
+  "C->B": 2,
+  "C->C": 100,
+  "D->A": 1,
+  "D->B": 18,
+  "D->D": 22,
+  "E->C": 2,
+  "E->E": 3
+ },
+ "agreement_fail_vs_ok_RO-FAIL": {
+  "k": 53,
+  "n": 73,
+  "precision": 0.726027397260274,
+  "lo": 0.6143679489221651,
+  "hi": 0.815086929685256
+ },
+ "agreement_fail_vs_ok_RO-OK": {
+  "k": 67,
+  "n": 71,
+  "precision": 0.9436619718309859,
+  "lo": 0.8639019960075406,
+  "hi": 0.9778758387795298
+ },
+ "agreement_fail_vs_ok_DOI-FAIL": {
+  "k": 74,
+  "n": 75,
+  "precision": 0.9866666666666667,
+  "lo": 0.9282646257525621,
+  "hi": 0.997642509566863
+ },
+ "agreement_fail_vs_ok_DOI-OK": {
+  "k": 68,
+  "n": 71,
+  "precision": 0.9577464788732394,
+  "lo": 0.8829739389031531,
+  "hi": 0.9855270017501733
+ },
+ "exact_state_agreement": 250
+}
