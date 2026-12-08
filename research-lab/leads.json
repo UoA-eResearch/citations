@@ -9816,12 +9816,17 @@
     "Publish aggregate rates and the code. The lab edits nothing on OSM or Wikidata; per-feature discrepancy lists are left for local mappers to regenerate."
    ],
    "risks": "Matching errors for duplicated generic names, such as many Waimate or Waikari features. Gazette references that do not resolve to exact dates (year-level fallback). The OSM API usage policy constrains bulk history requests (fallback to the planet ORC). Overture's limited release retention prevents retrospective analysis there. The result may be dominated by remote features with no OSM object.\n\nCare note (not a gate): the study uses only public official names and treats the official form as the reference, not as the only correct form. Dialectal double-vowel orthographies are reported as their own class, not as errors. The lab makes no edits and contacts no one. Iwi, Te Taura Whiri i te Reo Maori and the NZGB are the natural audience.",
-   "plain_summary": "New Zealand is officially restoring hundreds of Maori place names a year, including the macrons that mark long vowels. This study measures whether those official spellings reach the free map databases that apps, search engines and AI tools rely on, and how long that takes.",
+   "plain_summary": "New Zealand is officially restoring hundreds of Māori place names a year, including the macrons that mark long vowels. We followed 376 names made official in 2025-26 through OpenStreetMap's edit history. Of those already on the map 180 days later, about 60% had the exact spelling, mostly thanks to one volunteer's bulk edit; counting streams not yet drawn, it was about half. Wikidata had about two thirds of all official macronised names right and GeoNames almost none. A second cohort, the Far North names of November 2026, will be scored after May 2027.",
    "scout_value_score": 5,
    "critic_note": "Searched for studies of macron adoption in OSM, Wikidata or GeoNames. Found only OSM NZ wiki conventions, the 2021 talk-nz dispute, a 2024 DWG statement that macrons have wide community support, and LINZ/Te Taura Whiri orthographic advice; no measurement, so novelty holds. The pilot has already done much of the descriptive work (GeoNames 98.9% unmacronised, Wikidata 68% exact). OSM-NZ mappers may well sync from LINZ quickly, so the primary test could be rejected trivially. The prospective arm adds 6 months of calendar time for a modest question. Value 4 confirmed as solid but narrow; cost 2 confirmed. Keep the scout's commitment that the lab makes no OSM or Wikidata edits.",
    "scout_round": 3,
-   "status": "drafted 2026-12-06 · awaiting review (H1 Refuted; H2 pending after 2027-05-16)",
-   "date_scouted": "2026-12-02"
+   "status": "deep dive · report (revised after review and a confirmation pass)",
+   "date_scouted": "2026-12-02",
+   "report_url": "runs/ancestral-maori-placename-orthography-propagation/report.html",
+   "verdict_tag": "Inconclusive",
+   "verdict_note": "Refuted by the preregistered rule among names already on the map at day 180 (60.3%, 54.9 to 65.5%), but Inconclusive on the lead's wording: counting 46 names not yet drawn, 52.8% (47.4 to 57.9%); Kaplan-Meier as planned, 50.6% (45.0 to 56.0%). One changeset made 151 of 172 adoptions; streams lagged. H2 (Far North) Pending, after 2027-05-16.",
+   "headline": "Of newly official Māori place names already on OpenStreetMap at 180 days, 60% carried the exact official spelling, a fragile result: one bulk edit made most of the change, 46 streams were not yet drawn, and streams lagged for months",
+   "date_published": "2026-12-08"
   },
   {
    "id": "ancestral-plos-inclusivity-indigenous-reporting",

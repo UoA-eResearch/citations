@@ -68,6 +68,17 @@ cov["h1_denominator_R"] = dict(attempted=len(matched), ok=len(den), fallback=0, 
                                fallback_reasons={}, drop_reasons={"no matched element existing at day 180 (plan's denominator; D10)": len(late)})
 cov_p.write_text(json.dumps(cov, indent=1))
 out["coverage_added"] = {k: cov[k] for k in ("element_histories", "h1_denominator_R")}
+# D11 (after the confirmation pass): streams alone, and the largest changeset's names by feature type. Reads the
+# git-ignored data/name_states_full.csv (changeset ids); writes counts only, never an id.
+full = [r for r in csv.DictReader(open(RUN / "data" / "name_states_full.csv", encoding="utf-8")) if r["cohort"] == "R"]
+ev = [r for r in full if r.get("km_event") == "1" and int(r["km_days"]) <= 180]
+top = Counter(c for r in ev for c in r["exact_changesets"].split(";") if c).most_common(1)[0][0]
+in_top = [r for r in ev if top in r["exact_changesets"].split(";")]
+out["largest_changeset_names_by_feat_type"] = dict(Counter(r["feat_type"] for r in in_top))
+out["largest_changeset_names_by_group"] = dict(Counter(r["group"] for r in in_top))
+out["stream_only"] = {lab: [sum(r[f"{lab}_state"] == "exact" for r in rows if r["feat_type"] == "Stream" and r[f"{lab}_state"]),
+                            sum(1 for r in rows if r["feat_type"] == "Stream" and r[f"{lab}_state"])]
+                      for lab in ("m1", "d30", "d90", "d180", "snap")}
 (RUN / "results" / "tables" / "d10_sensitivity.json").write_text(json.dumps(out, indent=1))
 for k in ("primary", "A", "A_all", "KM_plan", "KM_lab"):
     s = out[k]; print(f"{k:8s} {s['k']}/{s['n']} = {s['share']:.3f} ({s['lo']:.3f} to {s['hi']:.3f}) {s['verdict']}")

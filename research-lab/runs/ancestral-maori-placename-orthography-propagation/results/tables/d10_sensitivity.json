@@ -125,5 +125,55 @@
     "no matched element existing at day 180 (plan's denominator; D10)": 46
    }
   }
+ },
+ "largest_changeset_names_by_feat_type": {
+  "Suburb": 1,
+  "Bay": 15,
+  "Lake": 10,
+  "Hill": 61,
+  "Locality": 33,
+  "Range": 2,
+  "Historic Site": 4,
+  "Beach": 2,
+  "Point": 8,
+  "Island": 3,
+  "Ridge": 2,
+  "Place": 1,
+  "Cliff": 2,
+  "Pass": 3,
+  "Waterfall": 3,
+  "Facility": 1
+ },
+ "largest_changeset_names_by_group": {
+  "populated": 35,
+  "coast-water": 15,
+  "water-body": 10,
+  "relief": 70,
+  "historic": 4,
+  "coast-land": 13,
+  "water-flow": 3,
+  "other": 1
+ },
+ "stream_only": {
+  "m1": [
+   2,
+   129
+  ],
+  "d30": [
+   3,
+   129
+  ],
+  "d90": [
+   3,
+   129
+  ],
+  "d180": [
+   7,
+   130
+  ],
+  "snap": [
+   170,
+   175
+  ]
  }
 }

@@ -130,3 +130,31 @@ reads `name_states.csv`) -> `results/tables/d10_sensitivity.json`:
    says "of names already on the map"; the deviations table's D1 description corrected, D9 and D10 added.
 6. **G2.** `coverage.json` gains two stages written by `code/d10_sensitivity.py`: element histories (1,795 of 1,795
    matched elements, no errors) and the R denominator (325 of 371; 46 dropped, no element existing at day 180).
+
+## D11 (2026-12-08 23:26 NZDT; AFTER the results; the confirmation pass, Claude Opus 5.5: publish with edits)
+
+The confirmation (`review/confirmation.md`) found all 11 review findings resolved and asked for these edits. Second
+version kept as `data/report_v2_pre_d11.md`. The lab checked each with its own code: `code/d10_sensitivity.py` now
+also reads the git-ignored `data/name_states_full.csv` and writes counts only (no changeset id) to
+`d10_sensitivity.json` (`largest_changeset_names_by_feat_type`, `stream_only`); earlier statistics in that file are
+unchanged (same seed per statistic).
+1. **Waterfalls, not streams.** The 3 water-flow names among the 151 the 2025-11-16 changeset made exact are
+   waterfalls (feature type Waterfall 3, Stream 0). "It changed 3 stream names" (E2) and "It included only 3 stream
+   names" (plain terms) were wrong; both now say it changed no stream names. G5 rows re-labelled.
+2. **"Stream" counts that included the 3 waterfalls** are now labelled as streams and waterfalls, with stream-only
+   counts beside them: day 180, 7 of 130 (plain terms now "about 1 in 19", was "1 in 13"); extract, 170 of 175; E3
+   series 2 of 129, 3, 7 of 130, 170 of 175; the S3 table row ("Streams and rivers" -> "Streams and waterfalls");
+   the Figure 2 caption; the H2 baseline (2 of 192 streams and waterfalls); "163 of the 171 water-flow adoptions, all of
+   them streams". No conclusion changes.
+3. **Found by the lab while applying these, not by the reviewer:** "46 stream names had no element yet" at day 180
+   used the reviewer's day -1 count; at day 180 it is 45 (175 - 130; the 45 late streams of D10).
+4. **Late names' elements:** "first drawn in May to August 2026" now says their matched elements were created in
+   April to October 2026, mostly May to August, 232 of 236 carrying the official name from version 1 (reviewer's counts,
+   `late_and_km.json`).
+5. **Verdict tag Inconclusive.** AGENTS.md judges the tag against the lead's own hypothesis, which names a
+   Kaplan-Meier estimate over matched features. Both readings of that wording fail to reject (KM with the plan's risk
+   set 0.506, 0.450 to 0.560; all matched names 0.528, 0.474 to 0.579); Refuted comes only from the plan's denominator
+   of names already on the map at day 180. The lab had planned Refuted; it adopts the reviewer's recommendation
+   (precedent: the waitlist study, "Inconclusive for the lead"). The verdict line adds "(Inconclusive on the lead's own
+   wording)"; H1 itself stays Refuted by the preregistered rule, fragile.
+6. Review section's confirmation line filled in; deviations table gains D11.

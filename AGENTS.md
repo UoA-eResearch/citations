@@ -217,6 +217,7 @@ The VM's cron collectors stop on 2026-12-08. From then on, everything runs on Gi
 | `energy-movement-rooftop-solar-equity-cost-shift` (collection only) | EA solar-installations files (street and region), monthly; the **`EA solar installations snapshot`** workflow uploads release assets `ea-solar-snapshots-YYYY` from 2026-12-08 (first VM snapshot 20261205T1841Z is in the run's data/ and its hashes in plan.md) | No date: a panel for a later uptake-trend study. The NSLR workflow keeps the schedule enabled |
 | `future-health-nz-device-recall-reliance-lag`, H4 | Rules in `plan.md` (H4); firm-name sensitivity in D5 item 5 and D6 (`code/h4_firm_name.py`); Medsafe, TGA and openFDA recall records plus the Pharmac hospital device schedule of 1 February 2027 | Recalls Feb 2027 - Jan 2028; score after **2028-05-01** with the frozen matcher |
 | `energy-movement-edb-peak-forecast-calibration`, S8 | `results/tables/prospective_frozen.csv` (3,102 rows; sha256 in `prospective_seal.json`): network forecasts in plans of 2022-2026, substation forecasts of 2022-2024 | Score each August from 2027 to 2031, when the distributors disclose the year's realised peaks (descriptive, no verdict) |
+| `ancestral-maori-placename-orthography-propagation`, H2 | Rules in `plan.md` (H2); P-cohort baseline committed (`results/tables/name_states.csv`, cohort P) | After **2027-05-16** (day 180 of the last P name): a fresh Geofabrik NZ extract, then `code/match.py` and `code/analyse.py prospective`. Same statistic and rule as H1; report the late-mapped-name and Kaplan-Meier sensitivities of D10 beside it |
 | `trust-retraction-risk-frozen-forecast`, H3 | `age`-encrypted forecast in LFS (`archive/*.age`); hashes in `forecast_seal.json` | Unseal on **2028-12-31**. Only the owner holds the private key; never publish the forecast before then |
 
 Notes on the collectors:
@@ -228,8 +229,8 @@ Notes on the collectors:
 
 ## 7. State on 2026-12-08
 
-- **149 leads.** 95 have reports, with verdicts: 43 Inconclusive, 31 Refuted, 17 Supported, 2 Unsupported and 2
-  Pending (the City Rail Link test and the meta-study paper). 10 were skipped. Ten drafts await review (not yet
+- **149 leads.** 96 have reports, with verdicts: 44 Inconclusive, 31 Refuted, 17 Supported, 2 Unsupported and 2
+  Pending (the City Rail Link test and the meta-study paper). 10 were skipped. Nine drafts await review (not yet
   in these counts) and 1 study is collecting data. 33 have not been started, 28 of them within reach.
 - **Wind-down (owner, 2026-12-08 about 15:05): finish work in hand, start no new leads; the VM is about to be
   deleted.** Everything needed to resume is in git. Three studies keep private per-unit files in `archive/*.age`,
@@ -277,8 +278,8 @@ Notes on the collectors:
   | `frontier-xrd-domain-randomised-sim2real` | 12-08 18:30, Opus 5.5 (done; D6) | 12-08 18:51 (done; D7; published 12-08) |
   | `trust-review-mill-open-screen` | 12-08 18:55, Opus 5.5 (done; D12) | 12-08 19:18 (done; D13; published 12-08) |
   | `blue-pacific-crw-bleaching-outlook-vs-persistence` | 12-08 19:23, Opus 5.5 (paused by the usage limit 19:30-22:51; done; D7) | 12-08 23:01 (done; D8; published 12-08) |
-  | `ancestral-maori-placename-orthography-propagation` | next, on this VM if it is still up (inputs in LFS; data also under `/mnt/data`) | |
-  | `energy-movement-rooftop-solar-equity-cost-shift` | after place-name (inputs in LFS; new machine) | |
+  | `ancestral-maori-placename-orthography-propagation` | 12-08 23:05, Opus 5.5 (done; D10) | 12-08 23:22 (done; publish with edits, D11; published 12-08) |
+  | `energy-movement-rooftop-solar-equity-cost-shift` | next, on this VM if it is still up (inputs in LFS; data also under `/mnt/data`) | |
   | `blue-pacific-icu-outlook-proper-score-verification` | after solar (frozen table committed; bulletins and rainfall data re-downloadable) | |
   | `blue-pacific-tsunami-network-as-operated-detection` | after ICU (inputs in LFS, `archive/inputs_20261207.tar.zst`; travel times committed) | |
   | `blue-pacific-connectivity-disruption-ledger` | after tsunami (IODA data re-fetchable with `code/fetch_ioda.py`; coding files only on the VM) | |
@@ -398,6 +399,10 @@ Notes on the collectors:
   publication).
 - **Drafted 2026-12-06 and queued: CRW coral heat-stress outlook against persistence** (H1 Inconclusive: Brier
   skill −0.18, −0.64 to +0.17; the outlook overforecasts). H2 is prospective (section 6).
+- **Published 2026-12-08: Māori place-name propagation** (`ancestral-maori-placename-orthography-propagation`). H1
+  Refuted by the preregistered rule, but fragile: of names already on OSM at day 180, 60.3% exact (54.9 to 65.5%);
+  counting 46 late-mapped names 52.8% and on the lead's Kaplan-Meier wording 50.6%, both Inconclusive (D10). Verdict tag
+  Inconclusive. One changeset made 151 of 172 adoptions. H2 (Far North) after 2027-05-16 (section 6). Confirmation: publish with edits, D11.
 - **Published 2026-12-08: CRW coral heat-stress outlook** (`blue-pacific-crw-bleaching-outlook-vs-persistence`). H1
   Inconclusive: Brier skill −0.18 (−0.64 to +0.17; widened −0.98 to +0.43) against a persistence-plus-ENSO baseline,
   380 issues, 35 stations, 2019-2026. Against these regional station records the outlook overforecasts (90% verified
