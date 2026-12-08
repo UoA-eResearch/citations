@@ -1,0 +1,30 @@
+{
+ "late_names_elements": 236,
+ "late_elements_v1_name_class": {
+  "exact": 232,
+  "absent": 4
+ },
+ "late_elements_distinct_creating_changesets": 49,
+ "late_elements_created_by_month": {
+  "2026-04": 3,
+  "2026-05": 36,
+  "2026-06": 116,
+  "2026-07": 45,
+  "2026-08": 35,
+  "2026-10": 1
+ },
+ "KM_lab_risk_set": {
+  "n": 300,
+  "events": 294,
+  "adopted_by_180": 0.5733333333333333
+ },
+ "KM_all_not_exact_at_m1_incl_no_element": {
+  "n": 354,
+  "events": 348,
+  "adopted_by_180": 0.5056497175141242
+ },
+ "stream_names_adopted_to_snapshot": {
+  "after_d180": 163,
+  "by_d180": 8
+ }
+}

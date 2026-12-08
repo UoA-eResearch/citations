@@ -1,4 +1,4 @@
-# Do newly official Māori place names reach OpenStreetMap within 180 days? Yes for 60% (95% CI 55 to 65%), but one bulk edit made most of the change, and streams lagged until long after day 180
+# Do newly official Māori place names reach OpenStreetMap within 180 days? Of names already on the map, 60% were exact (95% CI 55 to 65%), a fragile result: one bulk edit made most of the change, and streams lagged until long after day 180
 
 *New Zealand's Geographic Board makes hundreds of Māori place names official each year, many with macrons that mark
 long vowels. This study asked whether the exact official spelling reaches OpenStreetMap (OSM), the volunteer-built open
@@ -7,18 +7,30 @@ full edit history of every matched map element. It also took a baseline for 619 
 North notice of 17 November 2026), which will be scored after 16 May 2027. It compared Wikidata, GeoNames and
 Overture Maps at one date. The plan was committed before any platform's name for a cohort feature was read.*
 
-**Verdict: H1 Refuted. H2 Pending (prospective, scored after 2027-05-16).**
+**Verdict: H1 Refuted by the preregistered rule, but fragile. H2 Pending (prospective, scored after 2027-05-16).**
 
 - **Primary (H1).** 180 days after gazettal, **60.3%** of the retrospective-cohort names with a matched OSM element
   carried the exact official form (196 of 325; 95% CI 54.9% to 65.5%, bootstrap over 54 map cells of 25 km).
   - The hypothesis was that fewer than half would. The whole interval lies above 50%, so H1 is Refuted.
+- **Fragile (D10, after the result).**
+  - **Names not yet on the map.** 46 further names, 45 of them streams, had no matched OSM element until after day
+    180 (most were first drawn in May to August 2026, already with the official name). By the plan's rule they are
+    outside the denominator; counting them as not exact gives 52.8% (196 of 371; 47.4% to 57.9%), Inconclusive.
+  - **The lead's estimator.** The Kaplan-Meier risk set as the plan words it (every matched name not exact the day
+    before its notice) gives 50.6% adopted by day 180 (179 of 354; 45.0% to 56.0%), Inconclusive under the lead's
+    wording. The code had used only names with an element that day: 57.3%.
+  - **What the interval means.** It treats names as the sampling unit. It does not reflect that one changeset made
+    151 of the 172 adoptions, or that the result is set mainly by the share of water-flow names (7.5% exact) against
+    other features (96.9%). Read P180 as a description of these notices' names, not as an estimate of how OSM handles
+    official names.
 - **One edit did most of it** (post-result, exploratory). 172 names became exact between gazettal and day 180. **151**
   of them changed in a single OSM changeset on 2025-11-16, 24 days after the Hawke's Bay notice that holds 329 of the
-  376 names. Five mappers made all 172 changes. Leaving out the names that changeset made exact, 45 of the 325 names (14%)
-  were exact at day 180.
-- **Streams lagged.** Only **10 of 133** stream names (7.5%) were exact at day 180, against **186 of 192** (96.9%) for
-  every other feature type. Streams were named later: 117 of the 125 stream names adopted by the extract changed after day 180, mostly from May
-  to August 2026, in 102 smaller changesets.
+  376 names. Five mappers made all 172 changes. Among the other 174 names, 45 (26%) were exact
+  at day 180, 17 of them already before their notice.
+- **Streams lagged.** Only **10 of 133** water-flow names (130 streams and 3 waterfalls; 7.5%) were exact at day 180,
+  against **186 of 192** (96.9%) for every other feature type. Most stream ways already carried the name without
+  macrons; the macrons, and the streams not yet drawn, came months after day 180: 163 of 171 stream adoptions came
+  after day 180, mostly from May to August 2026, in many smaller changesets (reviewer's count).
   By the extract of 4 December 2026, 173 of 178 matched stream names were exact.
 - **By the end, OSM had caught up:** 365 of 371 matched names (98.4%) were exact on 4 December 2026.
 - **The other platforms differ a lot** (S1, all 3,031 official macronised names, at one date):
@@ -39,13 +51,14 @@ published in October 2025. We found each one in OpenStreetMap, the volunteer wor
 the full edit history of every matching map feature. We then checked what each name looked like 180 days after it
 became official.
 
-About 60% carried the exact official spelling by then. We had predicted fewer than half, so our prediction was
-wrong. But the speed came from very few people: one map edit, made 24 days after the list came out, updated 151 names at
+Of the names already on the map by then, about 60% carried the exact official spelling. We had predicted fewer than
+half, so by our rule the prediction was wrong. The result is fragile: 46 more names, almost all streams, were not
+on the map at all until later; counting them, the share is about 53%, too close to half to call. But the speed came from very few people: one map edit, made 24 days after the list came out, updated 151 names at
 once. It included only 3 stream names. Only about 1 in 13 stream names was right at 180 days, and
 most were fixed months later. By December 2026 nearly all were right.
 
-Other databases vary. Wikidata had about two thirds of all official macronised names exactly right. GeoNames, another
-open place-name database, had almost none.
+Wikidata had about two thirds of all official macronised names exactly right. GeoNames, another open place-name
+database, had almost none.
 
 So the official spelling did reach OpenStreetMap, but in this group of names it depended on a handful of mappers,
 and streams waited a long time.
@@ -65,9 +78,11 @@ and streams waited a long time.
   - S3, H1 by feature group;
   - S6, how many edits and mappers made the changes, counts only.
   - S7, a Hawaiian replication, was optional and was not done (D8).
+  - S4 (Wikidata label lag) and S5 (older cohorts by Gazette year) were preregistered and were not done (D10).
 
 The lead's own wording used a Kaplan-Meier estimate. The plan (`plan.md`) fixed P180 as the primary statistic before
-any data were read. The Kaplan-Meier figure is S2 and agrees: 57.3% adopted by day 180.
+any data were read. The Kaplan-Meier figure is S2. With the plan's risk set it is 50.6% (45.0% to 56.0%), which
+would not reject the lead's hypothesis; with the risk set the code used, 57.3% (D10).
 
 ## Data and method
 
@@ -122,8 +137,12 @@ any data were read. The Kaplan-Meier figure is S2 and agrees: 57.3% adopted by d
 the Gazette notice. Denominator: names with at least one matched element existing that day. Dashed line: H1's 50%
 threshold.*
 
-- Of the 300 names that were not exact the day before their notice, the Kaplan-Meier estimate of adoption by day
-  180 is 57.3%. 294 of the 300 were exact by the extract date.
+- Of the 300 names that had an element but were not exact the day before their notice, the Kaplan-Meier estimate
+  of adoption by day 180 is 57.3%; 294 of the 300 were exact by the extract date. The plan's risk set also includes
+  the 54 matched names with no element that day: 179 of 354, 50.6% (45.0% to 56.0%; no name is censored before day
+  180, so this is a plain share; D10).
+- The table's denominator rises from 325 at day 180 to 371 at the extract because 46 names (45 streams) had no matched
+  element until after day 180.
 - At day 180, the 473 matched elements of the 325 names read:
   - exact 248;
   - unmacronised 177;
@@ -149,7 +168,8 @@ threshold.*
 - **By match route** (a name can match by more than one route):
   - names with an element carrying the Gazetteer ID: 189 of 291 exact (64.9%);
   - names matched through Wikidata: 6 of 29 (20.7%);
-  - names matched by name and place only: 14 of 134 (10.4%), mostly streams.
+  - names with at least one element matched by name and place: 14 of 134 (10.4%), mostly streams (only 5 names
+    were matched by name and place alone).
 
 ### Who made the changes (S6, counts only)
 
@@ -174,8 +194,9 @@ threshold.*
   - **Streams:** exact for 2 of 132 the day before the notice, 6 at day 30, 10 at day 180, and 173 of 178 by the
     extract.
   - **Other features:** 15 of 185, 173, 186 and 192 of 193 at the same points.
-  - Hand trace 2 in `results/plausibility.md` shows the usual pattern: a stream mapped years earlier without a name
-    receives the official name many months after the notice.
+  - At day 180 most existing stream elements were unmacronised (172 of 276) and few unnamed (34); 46 stream names
+    had no element yet (reviewer's counts). Hand trace 2 in `results/plausibility.md` shows one stream mapped years
+    earlier without a name that received the official name many months after the notice.
 - **E4, all adoptions.** All 294 R-cohort adoptions up to the extract came from 110 changesets by 6 mappers.
 
 ### Other platforms at one date (S1)
@@ -191,7 +212,8 @@ threshold.*
 - **Wikidata.** The R cohort's items carried the exact English label by December 2026. The P cohort's, three weeks
   after the Far North notice, mostly did not yet (465 of 487 unmacronised).
 - **GeoNames** is unmacronised almost everywhere (2,201 of 2,318 matched names, 95.0%). This matches the lead's
-  scouting pilot. It reflects the database's coverage more than a lag.
+  scouting pilot. GeoNames carries these names without macrons whenever they were made official (for example 3 of
+  316 names gazetted in 2019 are exact; reviewer's count), so this is not a lag.
 - **Overture** has no matching feature for most of these names: 2,671 of 3,031 have none within 5 km.
 
 ### H2 baseline (P cohort)
@@ -205,8 +227,9 @@ threshold.*
 ## What this does and does not show
 
 **It shows:**
-- For names gazetted from 2025 to mid-2026, most matched OSM features carried the exact official spelling within
-  180 days. By December 2026 almost all did.
+- For names gazetted from 2025 to mid-2026 that were already on the map at day 180, most carried the exact official
+  spelling. Counting the 46 names not yet drawn, it was about half (52.8%), and the verdict is fragile. By December
+  2026 almost all did.
 - The fast part of that came from very few edits: one changeset made 151 of the 172 changes before day 180.
 - Streams were the exception at day 180. They caught up later.
 - GeoNames carries almost none of the official macronised spellings; Wikidata carries about two thirds.
@@ -225,10 +248,17 @@ threshold.*
 
 ## Limits
 
+- **Names not yet on the map.** 46 R names (45 streams, 1 reserve) had matched elements only after day 180; by the
+  plan's denominator they are outside H1 (above, D10).
 - **Matching.** Names the matcher could not link to any element (5 in R, 60 in P) are outside H1 and H2.
   - The pilot near misses suggest the matcher also misses some true elements of matched names.
   - If missed elements are less often exact (for example unlinked stream ways), P180 is an upper bound for those
-    names.
+    names. Matching uses the extract's current name tags, so a stream way unnamed today is not a candidate; this can
+    only lower P180, by at most the 10 water-flow names exact at day 180 (P180 at least 186 of 325, 0.572).
+  - One false match was found after review: the locality Karamū also matches the Hastings city node through an
+    alternate-name tag. Karamū is exact at day 180 either way, so no statistic changes.
+  - The G7 labellers applied the matcher's own rule, so precision 1.00 measures rule compliance; it cannot detect a
+    different feature with the same name nearby. The extract result (365 of 371 names exact) bounds that error.
 - **The 50% element rule.** A name with two stream ways, one exact and one unnamed, counts as exact. At day 180, 248 of the 473 elements (52%) were exact, against
   60% of names, so the name-level rule gives a somewhat higher share.
 - **One 25 km cell holds many names.** The cluster bootstrap allows for spatial dependence, not for one edit
@@ -245,7 +275,7 @@ All are in `deviations.md`, with NZ timestamps.
 
 | | When | What |
 |---|---|---|
-| D1 | before any cohort match | Pilot pool restricted to Gazette page-style references (2017-2024); undersea notice 2026-ln6418 excluded |
+| D1 | before any cohort match | Pilot pool widened to both 2017-2024 reference formats (page references and notice IDs); undersea notice 2026-ln6418 excluded |
 | D2 | before any label | G7 precision rule fixed; Overture places schema has no categories column |
 | D3 | after pilot labels, before any cohort match | Identifier route uses `name_id` only (the three pilot errors were `feat_id` collisions) |
 | D4 | after the cohort match, before fidelity | Identifier matches beyond 50 km rejected (two cohort elements); audit sample redrawn before labelling |
@@ -253,6 +283,19 @@ All are in `deviations.md`, with NZ timestamps.
 | D6 | before the deciding run | S1 completed as the plan states (Overture; all 3,031 names) |
 | D7 | crash fix | The first run stopped at the figure step (matplotlib missing); re-run unchanged |
 | D8 | after the result | Wikidata label history and S7 not done; exploratory checks E1-E4 added and labelled |
+| D9 | after the result, before review | Wording only: an unsourced claim removed, element and name shares stated |
+| D10 | after the result, prompted by review | Denominator and Kaplan-Meier sensitivities (`code/d10_sensitivity.py`); S4 and S5 recorded as not done; wording fixes; H1 labelled fragile |
+
+## Review
+
+- **Independent review:** Claude Opus 5.5 (`claude-opus-5-5`), a fresh agent, 2026-12-08 23:05 NZDT: publish with
+  edits, the edits required (`review/review.md`). It re-implemented the day-by-day name states from the raw histories
+  and reproduced all 995 names at all five time points, P180 and the bootstrap; D3 and D4 checked out. It found that
+  46 late-mapped names sit outside the H1 denominator without disclosure and that the Kaplan-Meier risk set was
+  narrower than planned; both sensitivities read Inconclusive. The fixes are in D10; the lab re-derived both with its
+  own code (`code/d10_sensitivity.py`). The reviewer is the same model as the lab agent, so the review is independent
+  in context only.
+- **Confirmation pass** by the same reviewer: pending.
 
 ## How to reproduce
 

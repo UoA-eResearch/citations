@@ -1,0 +1,64 @@
+{
+ "D4_removed_rows": 2,
+ "D4_added_rows": 0,
+ "D4_removed_names_cohort": {
+  "P": 2
+ },
+ "P180_with_v1_matches": {
+  "n": 325,
+  "exact": 196,
+  "p180": 0.6031
+ },
+ "P180_with_final_matches": {
+  "n": 325,
+  "exact": 196,
+  "p180": 0.6031
+ },
+ "D3_ref_hits_pilot": {
+  "name_id_le50km": 176,
+  "feat_id_gt50km": 15
+ },
+ "D3_ref_hits_cohort": {
+  "name_id_le50km": 697,
+  "feat_id_gt50km": 3
+ },
+ "names_route_only_name_place_d180": {
+  "n": 5,
+  "exact": 1
+ },
+ "names_route_includes_name_place_d180": {
+  "n": 134,
+  "exact": 14
+ },
+ "S6_adopted_by_180": 172,
+ "S6_changesets": 13,
+ "S6_users": 5,
+ "S6_top_changeset_names": 151,
+ "S6_names_with_more_than_one_changeset": 0,
+ "E2_top_by_group": {
+  "populated": 35,
+  "coast-water": 15,
+  "water-body": 10,
+  "relief": 70,
+  "historic": 4,
+  "coast-land": 13,
+  "water-flow": 3,
+  "other": 1
+ },
+ "E2_top_by_notice": {
+  "2025-ln5442": 151
+ },
+ "E2_exact_d180_not_top": 45,
+ "E2_exact_d180_not_top_already_exact_m1": 17,
+ "E2_share_excluding_top_names": {
+  "n": 174,
+  "exact": 45
+ },
+ "streams_lab_riskset": {
+  "n": 130,
+  "adopted": 125,
+  "adopted_after_180": 117
+ },
+ "streams_no_element_at_m1": 46,
+ "streams_after180_changesets_lab_riskset": 96
+}

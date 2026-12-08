@@ -1,0 +1,129 @@
+{
+ "R_names": 376,
+ "matched": 371,
+ "primary": {
+  "label": "plan H1",
+  "k": 196,
+  "n": 325,
+  "share": 0.6030769230769231,
+  "lo": 0.5488572724915738,
+  "hi": 0.6549356483729966,
+  "cells": 54,
+  "wilson": [
+   0.5489787394123302,
+   0.6547668595396117
+  ],
+  "verdict": "Refuted"
+ },
+ "late_names": {
+  "n": 46,
+  "feat_types": {
+   "Stream": 45,
+   "Scientific Reserve": 1
+  },
+  "exact_at_snapshot": 46
+ },
+ "A": {
+  "label": "plus late-mapped names",
+  "k": 196,
+  "n": 371,
+  "share": 0.5283018867924528,
+  "lo": 0.4741885426095952,
+  "hi": 0.5794292004023547,
+  "cells": 56,
+  "wilson": [
+   0.4774754093936174,
+   0.578548276093772
+  ],
+  "verdict": "Inconclusive"
+ },
+ "A_all": {
+  "label": "every R name",
+  "k": 196,
+  "n": 376,
+  "share": 0.5212765957446809,
+  "lo": 0.46745527728085867,
+  "hi": 0.5748380988661318,
+  "cells": 57,
+  "wilson": [
+   0.47082399738327324,
+   0.5712988399897796
+  ],
+  "verdict": "Inconclusive"
+ },
+ "KM_plan": {
+  "label": "S2 risk set as planned",
+  "k": 179,
+  "n": 354,
+  "share": 0.5056497175141242,
+  "lo": 0.4496850069646701,
+  "hi": 0.5598984571010884,
+  "cells": 54,
+  "wilson": [
+   0.453787208714473,
+   0.5573909259055483
+  ],
+  "verdict": "Inconclusive"
+ },
+ "KM_lab": {
+  "label": "S2 risk set as coded",
+  "k": 172,
+  "n": 300,
+  "share": 0.5733333333333334,
+  "lo": 0.5157853618421053,
+  "hi": 0.6245863461663735,
+  "cells": 49,
+  "wilson": [
+   0.5167859396112906,
+   0.6280264245802263
+  ],
+  "verdict": "Refuted"
+ },
+ "KM_lab_check_vs_km_days": 172,
+ "stream_split": {
+  "streams": [
+   7,
+   130
+  ],
+  "other": [
+   189,
+   195
+  ]
+ },
+ "water_flow_split": {
+  "water_flow": [
+   10,
+   133
+  ],
+  "other_groups": [
+   186,
+   192
+  ],
+  "water_flow_types": {
+   "Stream": 130,
+   "Waterfall": 3
+  }
+ },
+ "coverage_added": {
+  "element_histories": {
+   "attempted": 1795,
+   "ok": 1795,
+   "fallback": 0,
+   "dropped": 0,
+   "unresolved": 0,
+   "fallback_reasons": {},
+   "drop_reasons": {}
+  },
+  "h1_denominator_R": {
+   "attempted": 371,
+   "ok": 325,
+   "fallback": 0,
+   "dropped": 46,
+   "unresolved": 0,
+   "fallback_reasons": {},
+   "drop_reasons": {
+    "no matched element existing at day 180 (plan's denominator; D10)": 46
+   }
+  }
+ }
+}

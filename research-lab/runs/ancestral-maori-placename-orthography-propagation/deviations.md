@@ -104,3 +104,29 @@ Confirmed in the same pass:
 - unmatched names 5 (R) and 60 (P);
 - the Wikidata, GeoNames and Overture shares;
 - 2025-ln5442 holds 329 of the 376 R names.
+
+## D10 (2026-12-08 23:20 NZDT; AFTER the results; prompted by the independent review, Claude Opus 5.5: publish with edits, required)
+
+The review (`review/review.md`) reproduced every name state, P180 and the bootstrap from the raw histories with
+independent code. No rule changes; H1 stays Refuted by the preregistered rule, now labelled fragile. First version
+kept as `data/report_v1_pre_d10.md`. `code/d10_sensitivity.py` (lab code; analyse.py's cell bootstrap, same seed;
+reads `name_states.csv`) -> `results/tables/d10_sensitivity.json`:
+1. **Denominator.** 46 R names (45 Stream, 1 Scientific Reserve) had matched elements only after day 180, all exact
+   at the extract. The plan's denominator excludes them, and the report did not say so. Counted as not exact: 196 of
+   371 = 0.528 (0.474 to 0.579), Inconclusive; every R name: 196 of 376 = 0.521 (0.467 to 0.575).
+2. **Kaplan-Meier risk set.** Plan S2 says "names not exact at day -1"; `analyse.py` used `m1_state == "not"`,
+   leaving out 54 matched names with no element at day -1. As planned: 179 of 354 = 0.506 (0.450 to 0.560); as
+   coded: 172 of 300 = 0.573. No R name is censored before day 180. On the lead's wording (rejected if the lower
+   bound is at or above 50%) the planned risk set does not reject. "Agrees" is deleted.
+3. **Interval and streams.** The cell bootstrap equals the Wilson interval; water-flow names (130 streams, 3
+   waterfalls) 10 of 133 exact against 186 of 192 other names. A sentence under the verdict says what the interval
+   does not capture.
+4. **S4 and S5** were preregistered and not done; D8's "No preregistered statistic uses it" was wrong (S4 uses the
+   Wikidata label history). Recorded here; the report lists both as not done.
+5. **Wording** (counts from the reviewer's outputs where marked): E2 "45 of 174 (26%)"; name-and-place matches
+   "at least one element" (5 by that route alone); stream adoptions 163 of 171 after day 180, stream elements at day
+   180 mostly unmacronised (172 of 276) rather than unnamed (34); GeoNames "not a lag" (3 of 316 names of 2019 exact);
+   the G1 bound P180 >= 186/325 = 0.572; the Karamū alternate-name match; the G7 rule-compliance caveat; the title
+   says "of names already on the map"; the deviations table's D1 description corrected, D9 and D10 added.
+6. **G2.** `coverage.json` gains two stages written by `code/d10_sensitivity.py`: element histories (1,795 of 1,795
+   matched elements, no errors) and the R denominator (325 of 371; 46 dropped, no element existing at day 180).

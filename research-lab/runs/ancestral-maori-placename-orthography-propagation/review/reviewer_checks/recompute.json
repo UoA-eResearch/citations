@@ -1,0 +1,200 @@
+{
+ "mismatches_vs_lab_name_states": {},
+ "S2_reviewer": {
+  "m1": {
+   "n": 317,
+   "exact": 17,
+   "share": 0.0536
+  },
+  "d30": {
+   "n": 319,
+   "exact": 179,
+   "share": 0.5611
+  },
+  "d90": {
+   "n": 319,
+   "exact": 183,
+   "share": 0.5737
+  },
+  "d180": {
+   "n": 325,
+   "exact": 196,
+   "share": 0.6031
+  },
+  "snap": {
+   "n": 371,
+   "exact": 365,
+   "share": 0.9838
+  }
+ },
+ "S2_true_NZ_day": {
+  "m1": {
+   "n": 317,
+   "exact": 17,
+   "share": 0.0536
+  },
+  "d30": {
+   "n": 319,
+   "exact": 179,
+   "share": 0.5611
+  },
+  "d90": {
+   "n": 319,
+   "exact": 183,
+   "share": 0.5737
+  },
+  "d180": {
+   "n": 325,
+   "exact": 196,
+   "share": 0.6031
+  },
+  "snap": {
+   "n": 371,
+   "exact": 365,
+   "share": 0.9838
+  }
+ },
+ "H1_reviewer": {
+  "n": 325,
+  "exact": 196,
+  "p180": 0.6031,
+  "ci_cells": [
+   0.5467,
+   0.655,
+   54
+  ]
+ },
+ "H1_element_classes_d180": {
+  "exact": 248,
+  "unmacronised": 177,
+  "absent": 35,
+  "other": 13
+ },
+ "A_names_matched_but_no_element_at_d180": {
+  "n": 46,
+  "by_feat_type": {
+   "Stream": 45,
+   "Scientific Reserve": 1
+  },
+  "created_after_d180": 46,
+  "exact_at_snap": 46
+ },
+ "A_p180_with_late_as_not_exact": {
+  "n": 371,
+  "exact": 196,
+  "p180": 0.5283,
+  "ci_cells": [
+   0.4717,
+   0.5833,
+   56
+  ]
+ },
+ "A2_also_unmatched_as_not_exact": {
+  "n": 376,
+  "exact": 196,
+  "p180": 0.5213,
+  "ci_cells": [
+   0.4667,
+   0.5753,
+   57
+  ]
+ },
+ "B_p180_absent_elements_dropped": {
+  "n": 313,
+  "exact": 196,
+  "p180": 0.6262,
+  "ci_cells": [
+   0.5661,
+   0.6815,
+   54
+  ]
+ },
+ "C_rule_variants_d180": {
+  "n": 325,
+  "all_exact": 190,
+  "any_exact": 196
+ },
+ "D_notice_bootstrap": {
+  "ci": [
+   0.5765,
+   0.8621,
+   12
+  ],
+  "by_notice": {
+   "2025-ln1347": {
+    "n": 8,
+    "exact": 5
+   },
+   "2025-ln2127": {
+    "n": 4,
+    "exact": 4
+   },
+   "2025-ln2253": {
+    "n": 2,
+    "exact": 0
+   },
+   "2025-ln2255": {
+    "n": 3,
+    "exact": 1
+   },
+   "2025-ln3334": {
+    "n": 6,
+    "exact": 6
+   },
+   "2025-ln5442": {
+    "n": 283,
+    "exact": 164
+   },
+   "2025-ln5446": {
+    "n": 1,
+    "exact": 0
+   },
+   "2025-ln5673": {
+    "n": 1,
+    "exact": 1
+   },
+   "2025-ln6286": {
+    "n": 2,
+    "exact": 2
+   },
+   "2025-ln6679": {
+    "n": 1,
+    "exact": 1
+   },
+   "2026-ln2464": {
+    "n": 11,
+    "exact": 10
+   },
+   "2026-ln899": {
+    "n": 3,
+    "exact": 2
+   }
+  }
+ },
+ "streams_d180": {
+  "n": 133,
+  "exact": 10,
+  "share": 0.0752
+ },
+ "other_d180": {
+  "n": 192,
+  "exact": 186,
+  "share": 0.9688
+ },
+ "streams_late_matched": 45,
+ "P_snap": {
+  "n": 559,
+  "exact": 328,
+  "share": 0.5868
+ },
+ "P_m1": {
+  "n": 558,
+  "exact": 103,
+  "share": 0.1846
+ },
+ "P_streams_snap": {
+  "n": 192,
+  "exact": 2,
+  "share": 0.0104
+ }
+}

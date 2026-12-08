@@ -31,5 +31,25 @@
   "drop_reasons": {
    "no OSM element matched": 65
   }
+ },
+ "element_histories": {
+  "attempted": 1795,
+  "ok": 1795,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ },
+ "h1_denominator_R": {
+  "attempted": 371,
+  "ok": 325,
+  "fallback": 0,
+  "dropped": 46,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "no matched element existing at day 180 (plan's denominator; D10)": 46
+  }
  }
 }

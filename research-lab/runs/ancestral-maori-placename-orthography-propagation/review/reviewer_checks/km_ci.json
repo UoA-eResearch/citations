@@ -1,0 +1,31 @@
+{
+ "min_followup_days_R": 200,
+ "lab_riskset_element_exists_at_m1": {
+  "n": 300,
+  "adopted_by_180": 172,
+  "share": 0.5733,
+  "wilson": [
+   0.5168,
+   0.628
+  ],
+  "cell_boot": [
+   0.5145,
+   0.6276,
+   49
+  ]
+ },
+ "plan_riskset_all_not_exact_at_m1": {
+  "n": 354,
+  "adopted_by_180": 179,
+  "share": 0.5056,
+  "wilson": [
+   0.4538,
+   0.5574
+  ],
+  "cell_boot": [
+   0.4503,
+   0.5633,
+   54
+  ]
+ }
+}

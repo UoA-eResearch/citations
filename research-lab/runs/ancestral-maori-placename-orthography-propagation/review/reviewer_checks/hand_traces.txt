@@ -1,0 +1,277 @@
+== late-stream: Āpiti Stream (Stream, name_id 15548, notice 2025-ln5442 2025-10-23, day180 2026-04-21 end 2026-04-21T11:00:00+00:00)
+  relation20980897 [ref:linz:place_id]
+     v1 2026-06-15T01:14:25+00:00 visible=True name='Āpiti Stream' -> exact
+  way1529509854 [name+place]
+     v1 2026-06-15T01:14:25+00:00 visible=True name='Āpiti Stream' -> exact
+  way1529509855 [name+place]
+     v1 2026-06-15T01:14:25+00:00 visible=True name='Āpiti Stream' -> exact
+  way1529509856 [name+place]
+     v1 2026-06-15T01:14:25+00:00 visible=True name='Āpiti Stream' -> exact
+  way1529509857 [name+place]
+     v1 2026-06-15T01:14:25+00:00 visible=True name='Āpiti Stream' -> exact
+  way1529509858 [name+place]
+     v1 2026-06-15T01:14:25+00:00 visible=True name='Āpiti Stream' -> exact
+  state m1: (None, [])
+  state d30: (None, [])
+  state d180: (None, [])
+== multi-stream-not: Hāwea Stream (Stream, name_id 22445, notice 2025-ln5442 2025-10-23, day180 2026-04-21 end 2026-04-21T11:00:00+00:00)
+  relation21227383 [ref:linz:place_id]
+     v1 2026-08-14T03:45:31+00:00 visible=True name='Hāwea Stream' -> exact
+  way316488485 [name+place]
+     v1 2014-12-09T08:26:50+00:00 visible=True name=None -> absent
+     v2 2026-08-14T03:45:31+00:00 visible=True name='Hāwea Stream' -> exact
+  way1549527413 [name+place]
+     v1 2026-08-14T03:45:31+00:00 visible=True name='Hāwea Stream' -> exact
+  way1549527414 [name+place]
+     v1 2026-08-14T03:45:31+00:00 visible=True name='Hāwea Stream' -> exact
+  way1549527415 [name+place]
+     v1 2026-08-14T03:45:31+00:00 visible=True name='Hāwea Stream' -> exact
+  way1549527418 [name+place]
+     v1 2026-08-14T03:45:31+00:00 visible=True name='Hāwea Stream' -> exact
+  way1549527419 [name+place]
+     v1 2026-08-14T03:45:31+00:00 visible=True name='Hāwea Stream' -> exact
+  state m1: ('not', ['absent'])
+  state d30: ('not', ['absent'])
+  state d180: ('not', ['absent'])
+== relief-adopted: Kāhuitara (Hill, name_id 23991, notice 2025-ln5442 2025-10-23, day180 2026-04-21 end 2026-04-21T11:00:00+00:00)
+  node10703910462 [ref:linz:place_id]
+     v1 2023-03-02T09:13:22+00:00 visible=True name='Kahuitara' -> unmacronised
+     v2 2024-01-19T02:23:00+00:00 visible=True name='Kahuitara' -> unmacronised
+     v3 2024-05-25T10:57:14+00:00 visible=True name='Kahuitara' -> unmacronised
+     v4 2025-11-16T03:43:55+00:00 visible=True name='Kāhuitara' -> exact
+     v5 2025-11-22T03:37:38+00:00 visible=True name='Kāhuitara' -> exact
+  state m1: ('not', ['unmacronised'])
+  state d30: ('exact', ['exact'])
+  state d180: ('exact', ['exact'])
+== multi-stream-exact: Kā Pūtahi (Stream, name_id 59768, notice 2025-ln5673 2025-10-16, day180 2026-04-14 end 2026-04-14T11:00:00+00:00)
+  way445837312 [name+place]
+     v1 2016-10-05T00:24:47+00:00 visible=True name=None -> absent
+     v2 2017-02-18T09:32:02+00:00 visible=True name=None -> absent
+     v3 2017-03-25T03:58:16+00:00 visible=True name=None -> absent
+     v4 2022-07-02T03:08:58+00:00 visible=True name=None -> absent
+     v5 2025-10-30T18:23:39+00:00 visible=True name='Kā Pūtahi' -> exact
+     v6 2026-01-27T09:47:17+00:00 visible=True name='Kā Pūtahi' -> exact
+  way475442381 [name+place]
+     v1 2017-02-18T09:31:58+00:00 visible=True name=None -> absent
+     v2 2017-02-18T09:44:25+00:00 visible=True name='Kaputone Greek' -> other
+     v3 2017-03-25T03:58:16+00:00 visible=True name='Kaputone Greek' -> other
+     v4 2019-03-12T07:54:58+00:00 visible=True name='Kaputone Creek' -> other
+     v5 2019-06-17T07:40:50+00:00 visible=True name='Kaputone Creek' -> other
+     v6 2020-05-23T00:15:54+00:00 visible=True name='Kaputone Creek' -> other
+     v7 2021-10-23T04:58:17+00:00 visible=True name='Kaputone Creek' -> other
+     v8 2025-10-30T18:23:39+00:00 visible=True name='Kā Pūtahi' -> exact
+     v9 2026-01-27T09:47:17+00:00 visible=True name='Kā Pūtahi' -> exact
+     v10 2026-01-31T00:22:14+00:00 visible=True name='Kā Pūtahi' -> exact
+  way482579059 [name+place]
+     v1 2017-03-25T03:58:14+00:00 visible=True name='Kaputone Greek' -> other
+     v2 2018-05-25T12:23:56+00:00 visible=True name='Kaputone Creek' -> other
+     v3 2020-02-29T21:41:25+00:00 visible=True name='Kaputone Creek' -> other
+     v4 2023-05-10T19:50:20+00:00 visible=True name='Kaputone Creek' -> other
+     v5 2025-10-30T18:23:39+00:00 visible=True name='Kā Pūtahi' -> exact
+     v6 2026-01-27T09:47:17+00:00 visible=True name='Kā Pūtahi' -> exact
+     v7 2026-01-31T00:22:09+00:00 visible=True name='Kā Pūtahi' -> exact
+  way482579060 [name+place]
+     v1 2017-03-25T03:58:14+00:00 visible=True name='Kaputone Greek' -> other
+     v2 2020-05-23T00:15:54+00:00 visible=True name='Kaputone Greek' -> other
+     v3 2023-05-10T19:54:06+00:00 visible=True name='Kaputone Creek' -> other
+     v4 2025-10-30T18:23:39+00:00 visible=True name='Kā Pūtahi' -> exact
+     v5 2026-01-27T09:47:17+00:00 visible=True name='Kā Pūtahi' -> exact
+     v6 2026-01-31T00:22:10+00:00 visible=True name='Kā Pūtahi' -> exact
+  way482579061 [name+place]
+     v1 2017-03-25T03:58:14+00:00 visible=True name='Kaputone Greek' -> other
+     v2 2018-05-25T12:23:56+00:00 visible=True name='Kaputone Greek' -> other
+     v3 2019-03-12T07:54:59+00:00 visible=True name='Kaputone Creek' -> other
+     v4 2025-10-30T18:23:39+00:00 visible=True name='Kā Pūtahi' -> exact
+     v5 2026-01-27T09:47:17+00:00 visible=True name='Kā Pūtahi' -> exact
+     v6 2026-01-31T00:22:11+00:00 visible=True name='Kā Pūtahi' -> exact
+  way482579062 [name+place]
+     v1 2017-03-25T03:58:14+00:00 visible=True name='Kaputone Greek' -> other
+     v2 2019-03-12T07:54:59+00:00 visible=True name='Kaputone Creek' -> other
+     v3 2020-05-23T00:15:54+00:00 visible=True name='Kaputone Creek' -> other
+     v4 2023-09-07T23:50:20+00:00 visible=True name='Kaputone Creek' -> other
+     v5 2025-10-30T18:23:39+00:00 visible=True name='Kā Pūtahi' -> exact
+     v6 2026-01-27T09:47:17+00:00 visible=True name='Kā Pūtahi' -> exact
+     v7 2026-01-31T00:22:11+00:00 visible=True name='Kā Pūtahi' -> exact
+  way482579063 [name+place]
+     v1 2017-03-25T03:58:14+00:00 visible=True name='Kaputone Greek' -> other
+     v2 2020-05-23T00:15:54+00:00 visible=True name='Kaputone Greek' -> other
+     v3 2023-09-07T23:50:20+00:00 visible=True name='Kaputone Greek' -> other
+     v4 2025-10-30T18:23:39+00:00 visible=True name='Kā Pūtahi' -> exact
+     v5 2026-01-27T09:47:17+00:00 visible=True name='Kā Pūtahi' -> exact
+  way482579064 [name+place]
+     v1 2017-03-25T03:58:14+00:00 visible=True name='Kaputone Greek' -> other
+     v2 2018-05-25T12:23:56+00:00 visible=True name='Kaputone Creek' -> other
+     v3 2022-07-04T23:54:42+00:00 visible=True name='Kaputone Creek' -> other
+     v4 2025-10-30T18:23:39+00:00 visible=True name='Kā Pūtahi' -> exact
+     v5 2026-01-31T00:22:12+00:00 visible=True name='Kā Pūtahi' -> exact
+  way482579065 [name+place]
+     v1 2017-03-25T03:58:14+00:00 visible=True name='Kaputone Greek' -> other
+     v2 2019-03-12T07:54:59+00:00 visible=True name='Kaputone Creek' -> other
+     v3 2019-06-17T07:40:50+00:00 visible=True name='Kaputone Creek' -> other
+     v4 2021-10-23T04:58:17+00:00 visible=True name='Kaputone Creek' -> other
+     v5 2025-10-30T18:23:39+00:00 visible=True name='Kā Pūtahi' -> exact
+     v6 2026-01-27T09:47:17+00:00 visible=True name='Kā Pūtahi' -> exact
+     v7 2026-01-31T00:22:13+00:00 visible=True name='Kā Pūtahi' -> exact
+  way482579066 [name+place]
+     v1 2017-03-25T03:58:14+00:00 visible=True name='Kaputone Greek' -> other
+     v2 2019-03-12T07:54:58+00:00 visible=True name='Kaputone Creek' -> other
+     v3 2020-05-23T00:15:54+00:00 visible=True name='Kaputone Creek' -> other
+     v4 2023-09-07T23:50:20+00:00 visible=True name='Kaputone Creek' -> other
+     v5 2025-10-30T18:23:39+00:00 visible=True name='Kā Pūtahi' -> exact
+     v6 2026-01-27T09:47:17+00:00 visible=True name='Kā Pūtahi' -> exact
+     v7 2026-01-31T00:22:13+00:00 visible=True name='Kā Pūtahi' -> exact
+  way482579067 [name+place]
+     v1 2017-03-25T03:58:15+00:00 visible=True name=None -> absent
+     v2 2025-10-30T18:23:39+00:00 visible=True name='Kā Pūtahi' -> exact
+     v3 2026-01-27T09:47:17+00:00 visible=True name='Kā Pūtahi' -> exact
+  way482579068 [name+place]
+     v1 2017-03-25T03:58:15+00:00 visible=True name=None -> absent
+     v2 2018-11-29T12:44:16+00:00 visible=True name=None -> absent
+     v3 2025-10-30T18:23:39+00:00 visible=True name='Kā Pūtahi' -> exact
+     v4 2026-01-27T09:47:17+00:00 visible=True name='Kā Pūtahi' -> exact
+  way482579069 [name+place]
+     v1 2017-03-25T03:58:15+00:00 visible=True name='Kaputone Greek' -> other
+     v2 2018-05-25T12:23:56+00:00 visible=True name='Kaputone Creek' -> other
+     v3 2020-05-23T00:15:54+00:00 visible=True name='Kaputone Creek' -> other
+     v4 2023-05-10T19:54:06+00:00 visible=True name='Kaputone Creek' -> other
+     v5 2025-10-30T18:23:39+00:00 visible=True name='Kā Pūtahi' -> exact
+     v6 2026-01-27T09:47:17+00:00 visible=True name='Kā Pūtahi' -> exact
+     v7 2026-01-31T00:22:10+00:00 visible=True name='Kā Pūtahi' -> exact
+  way482579070 [name+place]
+     v1 2017-03-25T03:58:15+00:00 visible=True name='Kaputone Greek' -> other
+     v2 2020-05-23T00:15:54+00:00 visible=True name='Kaputone Greek' -> other
+     v3 2023-09-07T23:50:20+00:00 visible=True name='Kaputone Greek' -> other
+     v4 2025-10-30T18:23:39+00:00 visible=True name='Kā Pūtahi' -> exact
+     v5 2026-01-27T09:47:17+00:00 visible=True name='Kā Pūtahi' -> exact
+  way482579071 [name+place]
+     v1 2017-03-25T03:58:15+00:00 visible=True name='Kaputone Creek' -> other
+     v2 2019-06-17T07:40:50+00:00 visible=True name='Kaputone Creek' -> other
+     v3 2020-04-11T00:22:49+00:00 visible=True name='Kaputone Creek' -> other
+     v4 2020-07-11T23:05:57+00:00 visible=True name='Kaputone Creek' -> other
+     v5 2021-10-23T23:57:54+00:00 visible=True name='Kaputone Creek' -> other
+     v6 2022-04-07T08:45:04+00:00 visible=True name='Kaputone Creek' -> other
+     v7 2022-04-08T09:49:48+00:00 visible=True name='Kaputone Creek' -> other
+     v8 2023-05-10T19:44:07+00:00 visible=True name='Kaputone Creek' -> other
+     v9 2025-10-30T18:23:39+00:00 visible=True name='Kā Pūtahi' -> exact
+     v10 2026-01-27T09:47:17+00:00 visible=True name='Kā Pūtahi' -> exact
+     v11 2026-01-31T00:22:06+00:00 visible=True name='Kā Pūtahi' -> exact
+  way482579072 [name+place]
+     v1 2017-03-25T03:58:15+00:00 visible=True name='Kaputone Creek' -> other
+     v2 2019-06-17T07:40:50+00:00 visible=True name='Kaputone Creek' -> other
+     v3 2020-05-23T00:15:54+00:00 visible=True name='Kaputone Creek' -> other
+     v4 2021-01-04T08:00:56+00:00 visible=True name='Kaputone Creek' -> other
+     v5 2021-10-22T01:00:41+00:00 visible=True name='Kaputone Creek' -> other
+     v6 2022-02-06T07:37:46+00:00 visible=True name='Kaputone Creek' -> other
+     v7 2022-03-05T21:16:42+00:00 visible=True name='Kaputone Creek' -> other
+     v8 2022-04-01T20:48:11+00:00 visible=True name='Kaputone Creek' -> other
+     v9 2025-10-30T18:23:39+00:00 visible=True name='Kā Pūtahi' -> exact
+     v10 2026-01-15T17:03:54+00:00 visible=True name='Kā Pūtahi' -> exact
+     v11 2026-01-27T09:47:17+00:00 visible=True name='Kā Pūtahi' -> exact
+     v12 2026-01-31T00:22:04+00:00 visible=True name='Kā Pūtahi' -> exact
+  way482579073 [name+place]
+     v1 2017-03-25T03:58:15+00:00 visible=True name='Kaputone Creek' -> other
+     v2 2019-06-17T07:40:50+00:00 visible=True name='Kaputone Creek' -> other
+     v3 2025-10-30T18:23:39+00:00 visible=True name='Kā Pūtahi' -> exact
+     v4 2026-01-27T09:47:17+00:00 visible=True name='Kā Pūtahi' -> exact
+     v5 2026-01-31T00:22:12+00:00 visible=True name='Kā Pūtahi' -> exact
+  way482579074 [name+place]
+     v1 2017-03-25T03:58:15+00:00 visible=True name='Kaputone Creek' -> other
+     v2 2018-05-25T12:23:57+00:00 visible=True name='Kaputone Creek' -> other
+     v3 2021-12-05T00:46:50+00:00 visible=True name='Kaputone Creek' -> other
+     v4 2022-04-07T08:45:04+00:00 visible=True name='Kaputone Creek' -> other
+     v5 2025-10-30T18:23:39+00:00 visible=True name='Kā Pūtahi' -> exact
+     v6 2026-01-15T04:03:23+00:00 visible=True name='Kā Pūtahi' -> exact
+     v7 2026-01-27T09:47:17+00:00 visible=True name='Kā Pūtahi' -> exact
+     v8 2026-01-31T00:22:07+00:00 visible=True name='Kā Pūtahi' -> exact
+     v9 2026-08-16T08:33:20+00:00 visible=True name='Kā Pūtahi' -> exact
+  way482579075 [name+place]
+     v1 2017-03-25T03:58:16+00:00 visible=True name='Kaputone Creek' -> other
+     v2 2018-02-12T06:37:19+00:00 visible=True name='Kaputone Creek' -> other
+     v3 2019-06-17T07:40:50+00:00 visible=True name='Kaputone Creek' -> other
+     v4 2025-10-30T18:23:39+00:00 visible=True name='Kā Pūtahi' -> exact
+     v5 2026-01-27T09:47:17+00:00 visible=True name='Kā Pūtahi' -> exact
+     v6 2026-01-31T00:22:12+00:00 visible=True name='Kā Pūtahi' -> exact
+  way482579076 [name+place]
+     v1 2017-03-25T03:58:16+00:00 visible=True name='Kaputone Creek' -> other
+     v2 2019-06-17T07:40:50+00:00 visible=True name='Kaputone Creek' -> other
+     v3 2020-04-11T00:22:49+00:00 visible=True name='Kaputone Creek' -> other
+     v4 2025-10-30T18:23:39+00:00 visible=True name='Kā Pūtahi' -> exact
+     v5 2026-01-27T09:47:17+00:00 visible=True name='Kā Pūtahi' -> exact
+     v6 2026-01-31T00:22:13+00:00 visible=True name='Kā Pūtahi' -> exact
+  way599504657 [name+place]
+     v1 2018-06-20T02:47:40+00:00 visible=True name='Kaputone Creek' -> other
+     v2 2019-11-19T08:38:09+00:00 visible=True name='Kaputone Creek' -> other
+     v3 2020-02-29T21:41:25+00:00 visible=True name='Kaputone Creek' -> other
+     v4 2023-05-10T19:50:20+00:00 visible=True name='Kaputone Creek' -> other
+     v5 2024-04-15T01:43:46+00:00 visible=True name='Kaputone Creek' -> other
+     v6 2025-10-30T18:23:39+00:00 visible=True name='Kā Pūtahi' -> exact
+     v7 2026-01-27T09:47:17+00:00 visible=True name='Kā Pūtahi' -> exact
+     v8 2026-01-31T00:22:09+00:00 visible=True name='Kā Pūtahi' -> exact
+  way746895650 [name+place]
+     v1 2019-11-19T08:38:09+00:00 visible=True name='Kaputone Creek' -> other
+     v2 2025-10-30T18:23:39+00:00 visible=True name='Kā Pūtahi' -> exact
+     v3 2026-01-27T09:47:17+00:00 visible=True name='Kā Pūtahi' -> exact
+     v4 2026-01-31T00:22:10+00:00 visible=True name='Kā Pūtahi' -> exact
+  way777351536 [name+place]
+     v1 2020-02-29T21:41:25+00:00 visible=True name='Kaputone Creek' -> other
+     v2 2023-05-10T19:50:20+00:00 visible=True name='Kaputone Creek' -> other
+     v3 2025-10-30T18:23:39+00:00 visible=True name='Kā Pūtahi' -> exact
+     v4 2026-01-27T09:47:17+00:00 visible=True name='Kā Pūtahi' -> exact
+     v5 2026-01-31T00:22:09+00:00 visible=True name='Kā Pūtahi' -> exact
+  way891805035 [name+place]
+     v1 2021-01-04T08:00:56+00:00 visible=True name='Kaputone Creek' -> other
+     v2 2023-05-10T19:47:31+00:00 visible=True name='Kaputone Creek' -> other
+     v3 2025-10-30T18:23:39+00:00 visible=True name='Kā Pūtahi' -> exact
+     v4 2026-01-27T09:47:17+00:00 visible=True name='Kā Pūtahi' -> exact
+     v5 2026-01-31T00:22:06+00:00 visible=True name='Kā Pūtahi' -> exact
+  way1075246364 [name+place]
+     v1 2022-07-02T03:08:58+00:00 visible=True name=None -> absent
+     v2 2025-10-30T18:23:39+00:00 visible=True name='Kā Pūtahi' -> exact
+     v3 2026-01-27T09:47:17+00:00 visible=True name='Kā Pūtahi' -> exact
+  way1075246365 [name+place]
+     v1 2022-07-02T03:08:58+00:00 visible=True name=None -> absent
+     v2 2025-10-30T18:23:39+00:00 visible=True name='Kā Pūtahi' -> exact
+     v3 2026-01-27T09:47:17+00:00 visible=True name='Kā Pūtahi' -> exact
+  state m1: ('not', ['absent', 'other', 'other', 'other', 'other', 'other', 'other', 'other', 'other', 'other', 'absent', 'absent', 'other', 'other', 'other', 'other', 'other', 'other', 'other', 'other', 'other', 'other', 'other', 'other', 'absent', 'absent'])
+  state d30: ('exact', ['exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact'])
+  state d180: ('exact', ['exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact', 'exact'])
+== nonstream-not: Ngā Māipi-e-Waru-a-Kupe (Hill, name_id 61978, notice 2025-ln2253 2025-05-05, day180 2025-11-01 end 2025-11-01T11:00:00+00:00)
+  node10201176986 [ref:linz:place_id]
+     v1 2022-11-19T07:49:20+00:00 visible=True name='Te Maipa' -> other
+     v2 2023-03-02T08:13:43+00:00 visible=True name='Te Maipa' -> other
+     v3 2024-03-05T08:27:56+00:00 visible=True name='Te Māipi' -> other
+     v4 2025-11-16T05:11:15+00:00 visible=True name='Ngā Māipi-e-Waru-a-Kupe' -> exact
+  state m1: ('not', ['other'])
+  state d30: ('not', ['other'])
+  state d180: ('not', ['other'])
+== half-rule: Papakōrito Falls (Waterfall, name_id 35248, notice 2025-ln5442 2025-10-23, day180 2026-04-21 end 2026-04-21T11:00:00+00:00)
+  node1116388812 [name+place]
+     v1 2011-01-23T02:02:26+00:00 visible=True name=None -> absent
+     v2 2020-08-24T23:22:25+00:00 visible=True name='Papakorito Falls' -> unmacronised
+  way96322955 [ref:linz:place_id]
+     v1 2011-01-23T02:02:56+00:00 visible=True name='Papakorito Falls' -> unmacronised
+     v2 2020-08-24T23:22:25+00:00 visible=True name='Papakorito Falls' -> unmacronised
+     v3 2023-01-06T07:03:42+00:00 visible=True name='Papakorito Falls' -> unmacronised
+     v4 2025-11-16T03:43:55+00:00 visible=True name='Papakōrito Falls' -> exact
+     v5 2025-11-22T03:37:38+00:00 visible=True name='Papakōrito Falls' -> exact
+     v6 2026-05-26T15:36:31+00:00 visible=True name='Papakōrito Falls' -> exact
+  state m1: ('not', ['unmacronised', 'unmacronised'])
+  state d30: ('exact', ['unmacronised', 'exact'])
+  state d180: ('exact', ['unmacronised', 'exact'])
+
+== 'other'-class elements at day 180 (R, denominator names)
+  ref='Karamū' osm='Hastings' (Locality)
+  ref='Ngā Māipi-e-Waru-a-Kupe' osm='Te Māipi' (Hill)
+  ref='Ngāmoko' osm='Ngāmoko Range' (Hill)
+  ref='Ōākuramatapū River' osm='Ōakura River' (Stream)
+  ref='Pouākai' osm='Pouākai Range' (Hill)
+  ref='Pūkorokoro / Miranda Taramaire Government Purpose Reserve Wildlife Management Area' osm='Pūkorokoro / Miranda Taramaire Reserve Wildlife Management Area' (Government Purpose Reserve)
+  ref='Te Awa o Rere Tāruke' osm='Retaruke River' (Stream)
+  ref='Te Awa o Rere Tāruke' osm='Retaruke River' (Stream)
+  ref='Te Awa o Rere Tāruke' osm='Retaruke River' (Stream)
+  ref='Te Awa o Rere Tāruke' osm='Retaruke River' (Stream)
+  ref='Te Awa o Rere Tāruke' osm='Retaruke River' (Stream)
+  ref='Te Awa o Rere Tāruke' osm='Retaruke River' (Stream)
+  ref='Te Awa o Rere Tāruke' osm='Retaruke River' (Stream)
+
+== element classes at day 180 by group: {'other features': {'exact': 186, 'other': 5, 'absent': 1, 'unmacronised': 5}, 'streams': {'unmacronised': 172, 'absent': 34, 'exact': 62, 'other': 8}}

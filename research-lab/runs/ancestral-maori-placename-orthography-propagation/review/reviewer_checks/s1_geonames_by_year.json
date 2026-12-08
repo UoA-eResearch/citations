@@ -1,0 +1,65 @@
+{
+ "2017": {
+  "no match": 33,
+  "unmacronised": 3,
+  "exact": 1
+ },
+ "2018": {
+  "exact": 2,
+  "unmacronised": 132,
+  "other": 36,
+  "no match": 46
+ },
+ "2019": {
+  "unmacronised": 311,
+  "no match": 73,
+  "exact": 3,
+  "other": 2
+ },
+ "2020": {
+  "unmacronised": 113,
+  "no match": 21,
+  "exact": 2,
+  "other": 4
+ },
+ "2021": {
+  "unmacronised": 313,
+  "no match": 22,
+  "other": 10
+ },
+ "2022": {
+  "unmacronised": 63,
+  "no match": 14,
+  "other": 2
+ },
+ "2023": {
+  "unmacronised": 184,
+  "no match": 22,
+  "other": 1,
+  "exact": 1
+ },
+ "2024": {
+  "no match": 2
+ },
+ "2025": {
+  "unmacronised": 325,
+  "other": 4,
+  "no match": 31
+ },
+ "2026": {
+  "unmacronised": 587,
+  "no match": 48,
+  "other": 10,
+  "exact": 1
+ },
+ "none": {
+  "unmacronised": 32,
+  "no match": 172
+ },
+ "pre-2017": {
+  "no match": 229,
+  "unmacronised": 137,
+  "other": 33,
+  "exact": 6
+ }
+}

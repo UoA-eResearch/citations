@@ -1,0 +1,33 @@
+{
+ "rows": {
+  "R_rows": 3,
+  "P_rows": 1
+ },
+ "names_by_cohort": {
+  "R": 3,
+  "P": 1
+ },
+ "R_examples": [
+  {
+   "ref": "Karamū",
+   "osm_name": "Hastings",
+   "osm_class": "place=city",
+   "km": "3.491",
+   "name_d180": "exact"
+  },
+  {
+   "ref": "Ngāmoko",
+   "osm_name": "Ngāmoko Range",
+   "osm_class": "natural=ridge",
+   "km": "0.035",
+   "name_d180": "exact"
+  },
+  {
+   "ref": "Pouākai",
+   "osm_name": "Pouākai Range",
+   "osm_class": "natural=ridge",
+   "km": "0.008",
+   "name_d180": "exact"
+  }
+ ]
+}

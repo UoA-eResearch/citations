@@ -1,0 +1,6 @@
+One changeset that created a late stream (Apiti Stream, 2026-06-15); operation counts only:
+  ('create', 'node') 53
+  ('create', 'relation') 1
+  ('create', 'way') 5
+  ('modify', 'way') 3
+ways created/modified by waterway tag and naming: {('create', 'stream', 'named'): 5, ('modify', '-', 'unnamed'): 3}
