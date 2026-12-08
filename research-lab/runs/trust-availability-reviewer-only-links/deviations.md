@@ -188,3 +188,29 @@ keeps every first-version row.
   20261206) is unchanged.
 - No label existed and no confirmatory number depends on the capture. Captures are made on 2026-12-08, one to two
   days after the checks, so a pointer can genuinely change state in between; the report says so.
+
+## D11 — 2026-12-08 15:59. G7 result and an exploratory re-check of figshare private links called "no files" (after the main results and the G7 scores)
+
+- **What G7 found** (`results/tables/g7_validation.json`, `g7_corrected.json`). Two blind labeller roles (Claude
+  Sonnet 5.5, four packets each) agreed with each other on 97.7% of items (kappa 0.97); 290 of 300 items have an
+  agreed label. Agreement of the pipeline's fail/ok call with that label: RO-FAIL 53 of 73 (0.73, Wilson 0.61 to
+  0.82), RO-OK 67 of 71 (0.94), DOI-FAIL 74 of 75 (0.99), DOI-OK 68 of 71 (0.96). RO-FAIL precision is below the
+  plan's 0.85 line (plan section 5), so the audit-corrected values are reported beside H1 and H2. By the correction
+  committed before any label (0033d429), corrected R is 1.32 (range 0.52 to 3.07) and corrected H2 is 11.1% (7.5% to
+  18.0%): **H1's verdict is fragile** (the corrected range crosses 3), H2's is not.
+- **Where the errors are.** 18 of the 20 RO-FAIL disagreements are figshare `/s/` links the checker called
+  `FAIL_EMPTY` and both labellers saw files through. All 532 figshare `FAIL_EMPTY` records come from the D5
+  re-check run (2026-12-06 20:56 to 12-07 06:40); the first run (v1) had found files for 190 of them, found none
+  for 215, and had not reached 127. The
+  checker's file test (`ndownloader/files/<id>` in the page HTML after network idle plus 2.5 s) therefore failed
+  intermittently, most likely because the file list had not rendered yet, and it never counts folder downloads
+  (`ndownloader/articles/<id>?folder_path=`; 4 of the 18). The OK-side disagreements are 6 OSF items where the
+  API saw files and the captured overview page lists none (OSF shows files on another tab; 17 of 46 OSF items the
+  pipeline called OK show no file names in the capture), and 1 Mendeley item.
+- **Exploratory re-check (E1), decided now, after all results.** The 532 figshare `/s/` pointers in `FAIL_EMPTY`
+  are re-checked once with the D10 page wait (DOMContentLoaded, up to 20 s for network idle, then 4 s), counting
+  `ndownloader/files/<id>` or folder downloads as files, and the same public-item test
+  (`code/e1_figshare_recheck.py`, output `data/checks_e1/`). E1 then recomputes H1 and H2 with those pointers'
+  new states (`code/analyse.py` is not changed; `code/e1_apply.py` substitutes the states and re-runs the same
+  functions). E1 is reported as exploratory beside the confirmatory verdicts, which stay as computed, with the
+  plan's G7 fragility call. The re-check is two days after the original, so a few states may genuinely differ.
