@@ -1,0 +1,50 @@
+{
+ "crude": 0.84,
+ "standardised": 0.913,
+ "standardised_ci": [
+  0.825,
+  1.011
+ ],
+ "injection": {
+  "0.25": [
+   {
+    "n_sweeps": 20,
+    "injected": 2166.0,
+    "crude": 0.843,
+    "standardised": 0.912
+   },
+   {
+    "n_sweeps": 32,
+    "injected": 2085.0,
+    "crude": 0.85,
+    "standardised": 0.917
+   },
+   {
+    "n_sweeps": 19,
+    "injected": 2621.0,
+    "crude": 0.848,
+    "standardised": 0.917
+   }
+  ],
+  "1.0": [
+   {
+    "n_sweeps": 61,
+    "injected": 8286.0,
+    "crude": 0.863,
+    "standardised": 0.929
+   },
+   {
+    "n_sweeps": 76,
+    "injected": 8256.0,
+    "crude": 0.866,
+    "standardised": 0.926
+   },
+   {
+    "n_sweeps": 73,
+    "injected": 8237.0,
+    "crude": 0.861,
+    "standardised": 0.919
+   }
+  ]
+ }
+}

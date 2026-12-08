@@ -53,8 +53,9 @@ median and e by hand. All three D values match the pipeline exactly.
 
 ## 4. Invariants
 
-- Within each of the 426 cells with no masked month in the window, the window D values sum to
-  the June 2024 to June 2026 change: True.
+- Within each of the 426 cells that are complete after imputation, the window D values sum to
+  the June 2024 to June 2026 change: True. (D6: this is a telescoping identity and cannot fail, so it checks the
+  bookkeeping only; 384 cells have no masked month, June 2024 included.)
 - L = T − U ≥ 0 in every unmasked row: True (0 negative
   rows).
 - G2 coverage counts add up at every stage (`results/tables/coverage.json`).

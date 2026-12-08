@@ -49,7 +49,7 @@ Changes, all made before any real count was tabulated:
    plan used the data as found. This does not matter for the results: the early months fall in the near-zero
    long-waiter era (D3).
 
-## D3 (2026-12-05 15:15-15:27 NZDT; AFTER the confirmatory results; exploratory, no verdict changes)
+## D3 (2026-12-05 15:15-15:27 NZDT [start corrected in D6 to about 15:23, reconstructed from file times]; AFTER the confirmatory results; exploratory, no verdict changes)
 
 **What the gates found after the run.**
 - The national FSA long-waiter stock was near zero until about 2018: 563 in June 2017, then 2,270 (2018), 12,083
@@ -113,3 +113,62 @@ Confirmed in the same pass:
 - "H2's verdict rests on the counts not falling at all" contradicted the verdict block, where West Coast was 2.4
   log points below trend in December 2025. It now reads "the counts barely moving: no named district fell more than
   2.4 log points below its local trend".
+
+## D6 (2026-12-08 15:21 NZDT; AFTER the results; prompted by the independent review, Claude Opus 5.5, fix first)
+
+The reviewer rebuilt every confirmatory count independently and found them exact; the inference is what changes.
+Each number the review quotes was checked against its own output files (`review/reviewer_checks/*.json`) or recomputed
+by the lab in `code/d6_checks.py` (`results/tables/d6_checks.json`). Every change here is post-result.
+
+1. **H1a relabelled Inconclusive (uninformative).** The netted share is non-zero only if the window flag rate exceeds
+   the baseline rate (3.2%), which needs at least 161 window flags against the 50 observed. The reviewer injected
+   sweeps carrying 21-56% of the fall F into the real series (15 runs, `power_checks.json`): A_net stayed 0.00 and
+   the rate ratio 0.30-0.33 every time. The test therefore returns "Refuted" whatever the truth is, and the detector
+   also failed its positive controls (H2; injection recall 1.5-7.8%). Following the lab lesson "let a failed control
+   make the null uninformative rather than contradicted", H1a is reported as uninformative; its computed "Refuted"
+   stays visible as the mechanical outcome.
+2. **H1 and the lead's verdict tag.** The preregistered combination rule (either part Refuted) still gives H1
+   Refuted, through H1b alone. H1b's refutation is real but narrow: the 4-fold bar would need 12.9% of window
+   cell-months flagged (641 of 4,978) under D1, 33% under the plan's detector and 97% under the 15% rule. Sweeps
+   carrying 25-100% of F take only about 11-92 swept cell-months of 4,978 in the injections, and move the 15%-rule
+   ratio from 0.84 to 0.84-0.87 (`v3_power.json`). The lead's question is the share (H1a), which this design cannot
+   answer, so the lead's `verdict_tag` is **Inconclusive**, with H1b reported as Refuted (narrow) beside the rule-based
+   H1. Title, verdict block, plain terms and "What this does and does not show" are rewritten accordingly.
+3. **D1's synthetic check did not carry over.** The synthetic worlds' monthly log-change SD was 0.07 against 0.37 in
+   real cells (2022-23, L(t-1) >= 20), and the 15% rule fired in 1.6% of synthetic flaggable months against 24.1% of
+   real ones (reviewer's `r_synth_noise.py`, re-run by the lab). The D1 detector's own un-netted share also failed
+   the synthetic check (bias +0.12, coverage 0%, `synthetic_checks.json`); only the netting passed. Stated in "Why
+   D1 replaced the plan's detector" and in the limits; a README lesson is added.
+4. **Verdicts under each statistic** are tabulated: plan's detector (S9) A 4.39 (1.84 to 47.3) would meet H1a's
+   Supported rule mechanically (a share above 1 means gross falls exceed the net fall) and H1b 1.33 (1.04 to 1.69) is
+   Refuted; D1 un-netted A 0.30 (0.146 to 2.94) is Inconclusive; D1 netted 0.00 is the mechanical Refuted. H1b's
+   robustness now rests on S9 (preregistered; recall 48-85% for 20-60% removals in real cells, reviewer's
+   `raw_recall.json`; upper bound 1.69) rather than on V3.
+5. **V3 standardised by stock size.** The 15% rule's rate falls with stock size and the window has more large cells.
+   At 2022-23 stratum rates the window would have 1,105.6 flags against 1,009 observed: ratio 0.91 (0.83 to 1.01),
+   against the crude 0.84 (0.74 to 0.95). "Somewhat less common" becomes "no more common".
+6. **H2 is about the FSA list.** "FSA" added to the title and bullets. Exploratory (not tested): elective
+   long-waiters fell in the named districts from January to March 2026 (Canterbury 3,703 to 3,160; West Coast 98 to
+   58; "<5" rows left out) while Southern rose (2,582 to 2,667); November-to-March log change, named-district mean
+   -0.087, median of the other 15 districts 0.00, Southern +0.104 (2024/25: +0.047, +0.123, +0.137). Suggestive
+   only. Because there was no FSA fall to detect, H2 did not test the detector's sensitivity. "The counts themselves
+   did not fall" becomes "barely moved" (Nelson Marlborough fell by 7 in December).
+7. **National pattern wording (and D5).** The count falls into June every year: from a March or April peak by 10.8%
+   (2022), 8.6% (2023) and 4.0% (2024), against 13.5% (2025, from February) and 17.1% (2026, from January). D5's
+   "2.0%, 4.3%, 1.6%" used the January-February maximum, not the peak, so its replacement sentence was still wrong.
+   Every year from 2016 to 2026 rose from December to January (by 629 to 8,206). The 2025 February peak exists only
+   in the Q4 vintage (Auckland's February 2025 count was revised from 8,220 to 11,348), and the 2025 fall includes the
+   reversal of Hawke's Bay's January 2025 spike (3,047 to 6,412 to 3,393).
+8. **S5 district names normalised.** The two earliest vintages spell "Hawkes Bay". Normalised, survival is 68% (file
+   to March 2025) and 76% (Q1 2025/26), not 63% and 74%; Q2 and Q3 unchanged. "63-99%" becomes "68-99%".
+9. **D3's start time.** "15:15" is impossible: D1 is 15:20, its commit 15:21:13, and the first confirmatory output
+   was written at 15:22:41. The start is corrected to about 15:23 (reconstructed from file times).
+10. **South Canterbury caveat.** June 2026 is the last month available, so whether its fall persists is unknown;
+    other one-month district falls in the window reversed (Lakes, April 2026: 446, 185, 327, 570; Hawke's Bay,
+    February 2025). V2's district flags are listed: Auckland October 2024, Hawke's Bay February 2025, South Canterbury
+    and Tairawhiti June 2026.
+11. **G3 relabelled.** The "window D sums to the June-to-June change" check is a telescoping identity, and its 426
+    cells are cells complete after imputation (384 have no masked month, June 2024 included). The 56 cells with a
+    threshold of 0 contribute one flaggable window cell-month in total.
+12. **Housekeeping.** D5 and D6 added to the report's deviations table; plain terms cut to 300 words or fewer; the A
+    interval is noted as conditional on F > 0 (153 of 2,000 resamples dropped).

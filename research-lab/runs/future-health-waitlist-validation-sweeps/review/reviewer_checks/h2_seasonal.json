@@ -1,0 +1,606 @@
+{
+ "FSA": {
+  "2016": {
+   "dec": {
+    "named_mean": NaN,
+    "others_median": NaN,
+    "southern": 2.098,
+    "canterbury": 2.7228,
+    "west_coast": 1.3863
+   },
+   "jan": {
+    "named_mean": NaN,
+    "others_median": 1.5041,
+    "southern": 3.0374,
+    "canterbury": 3.2055,
+    "west_coast": 2.0149
+   },
+   "feb": {
+    "named_mean": NaN,
+    "others_median": 0.9808,
+    "southern": 2.8064,
+    "canterbury": 2.0075,
+    "west_coast": 2.3354
+   },
+   "mar": {
+    "named_mean": Infinity,
+    "others_median": NaN,
+    "southern": 2.4204,
+    "canterbury": -0.4055,
+    "west_coast": -1.7918
+   }
+  },
+  "2017": {
+   "dec": {
+    "named_mean": 1.0226,
+    "others_median": 0.6087,
+    "southern": 0.0,
+    "canterbury": 2.2102,
+    "west_coast": 0.4842
+   },
+   "jan": {
+    "named_mean": 0.6777,
+    "others_median": 1.1126,
+    "southern": 0.3899,
+    "canterbury": 0.1625,
+    "west_coast": 0.5805
+   },
+   "feb": {
+    "named_mean": 1.0509,
+    "others_median": 1.1175,
+    "southern": 0.8464,
+    "canterbury": 2.3258,
+    "west_coast": 0.6931
+   },
+   "mar": {
+    "named_mean": -Infinity,
+    "others_median": 1.3471,
+    "southern": 1.1269,
+    "canterbury": 2.8504,
+    "west_coast": 0.8164
+   }
+  },
+  "2018": {
+   "dec": {
+    "named_mean": 0.1899,
+    "others_median": 0.3617,
+    "southern": 0.1423,
+    "canterbury": 1.8425,
+    "west_coast": -0.0251
+   },
+   "jan": {
+    "named_mean": -Infinity,
+    "others_median": 0.6865,
+    "southern": 0.3242,
+    "canterbury": 1.9997,
+    "west_coast": -0.1265
+   },
+   "feb": {
+    "named_mean": -Infinity,
+    "others_median": 0.768,
+    "southern": 0.4479,
+    "canterbury": 1.9081,
+    "west_coast": -0.3666
+   },
+   "mar": {
+    "named_mean": 0.7349,
+    "others_median": 0.8871,
+    "southern": 0.5612,
+    "canterbury": 2.0603,
+    "west_coast": -0.8309
+   }
+  },
+  "2019": {
+   "dec": {
+    "named_mean": -Infinity,
+    "others_median": 0.2266,
+    "southern": 0.1557,
+    "canterbury": -0.3085,
+    "west_coast": 0.5436
+   },
+   "jan": {
+    "named_mean": -Infinity,
+    "others_median": 0.2652,
+    "southern": 0.2937,
+    "canterbury": -0.2278,
+    "west_coast": 0.3548
+   },
+   "feb": {
+    "named_mean": -Infinity,
+    "others_median": 0.3365,
+    "southern": -0.4315,
+    "canterbury": -0.2802,
+    "west_coast": 0.1054
+   },
+   "mar": {
+    "named_mean": 0.6844,
+    "others_median": 0.5411,
+    "southern": 0.3631,
+    "canterbury": -0.2834,
+    "west_coast": -0.0377
+   }
+  },
+  "2020": {
+   "dec": {
+    "named_mean": Infinity,
+    "others_median": 0.1071,
+    "southern": 0.284,
+    "canterbury": 0.1991,
+    "west_coast": 1.0678
+   },
+   "jan": {
+    "named_mean": Infinity,
+    "others_median": 0.331,
+    "southern": 0.5384,
+    "canterbury": 0.5564,
+    "west_coast": 0.8979
+   },
+   "feb": {
+    "named_mean": Infinity,
+    "others_median": NaN,
+    "southern": 0.5979,
+    "canterbury": 0.5495,
+    "west_coast": 0.8602
+   },
+   "mar": {
+    "named_mean": Infinity,
+    "others_median": 0.3912,
+    "southern": 0.6121,
+    "canterbury": 0.5228,
+    "west_coast": 1.5724
+   }
+  },
+  "2021": {
+   "dec": {
+    "named_mean": 0.2088,
+    "others_median": 0.0806,
+    "southern": 0.102,
+    "canterbury": 0.0137,
+    "west_coast": 0.2202
+   },
+   "jan": {
+    "named_mean": 0.3745,
+    "others_median": 0.1611,
+    "southern": 0.2274,
+    "canterbury": 0.134,
+    "west_coast": -0.038
+   },
+   "feb": {
+    "named_mean": 0.3832,
+    "others_median": 0.2021,
+    "southern": 0.222,
+    "canterbury": 0.1099,
+    "west_coast": 0.1648
+   },
+   "mar": {
+    "named_mean": 0.4028,
+    "others_median": 0.2228,
+    "southern": 0.173,
+    "canterbury": 0.151,
+    "west_coast": 0.2081
+   }
+  },
+  "2022": {
+   "dec": {
+    "named_mean": 0.2383,
+    "others_median": 0.16,
+    "southern": 0.1843,
+    "canterbury": 0.1399,
+    "west_coast": 0.6493
+   },
+   "jan": {
+    "named_mean": 0.4855,
+    "others_median": 0.2975,
+    "southern": 0.3436,
+    "canterbury": 0.311,
+    "west_coast": 1.2238
+   },
+   "feb": {
+    "named_mean": 0.553,
+    "others_median": 0.3986,
+    "southern": 0.3902,
+    "canterbury": 0.3731,
+    "west_coast": 1.4945
+   },
+   "mar": {
+    "named_mean": 0.6217,
+    "others_median": 0.3724,
+    "southern": 0.398,
+    "canterbury": 0.4115,
+    "west_coast": 1.5009
+   }
+  },
+  "2023": {
+   "dec": {
+    "named_mean": 0.2027,
+    "others_median": 0.1255,
+    "southern": 0.2281,
+    "canterbury": 0.1043,
+    "west_coast": 0.2287
+   },
+   "jan": {
+    "named_mean": 0.2483,
+    "others_median": 0.1965,
+    "southern": 0.2644,
+    "canterbury": 0.2032,
+    "west_coast": 0.1312
+   },
+   "feb": {
+    "named_mean": 0.1884,
+    "others_median": 0.2182,
+    "southern": 0.4245,
+    "canterbury": 0.2401,
+    "west_coast": 0.1105
+   },
+   "mar": {
+    "named_mean": 0.2109,
+    "others_median": 0.2367,
+    "southern": 0.4747,
+    "canterbury": 0.2541,
+    "west_coast": -0.0284
+   }
+  },
+  "2024": {
+   "dec": {
+    "named_mean": 0.1295,
+    "others_median": 0.0648,
+    "southern": 0.0533,
+    "canterbury": 0.0179,
+    "west_coast": 0.0938
+   },
+   "jan": {
+    "named_mean": 0.2455,
+    "others_median": 0.1725,
+    "southern": 0.157,
+    "canterbury": 0.0946,
+    "west_coast": 0.2013
+   },
+   "feb": {
+    "named_mean": 0.2261,
+    "others_median": 0.1614,
+    "southern": 0.1729,
+    "canterbury": 0.0949,
+    "west_coast": 0.1768
+   },
+   "mar": {
+    "named_mean": 0.2316,
+    "others_median": 0.1561,
+    "southern": 0.1905,
+    "canterbury": 0.1031,
+    "west_coast": 0.149
+   }
+  },
+  "2025": {
+   "dec": {
+    "named_mean": 0.0597,
+    "others_median": 0.0372,
+    "southern": 0.0153,
+    "canterbury": 0.0226,
+    "west_coast": 0.0
+   },
+   "jan": {
+    "named_mean": 0.141,
+    "others_median": 0.1077,
+    "southern": 0.1162,
+    "canterbury": 0.0865,
+    "west_coast": 0.086
+   },
+   "feb": {
+    "named_mean": 0.1471,
+    "others_median": 0.125,
+    "southern": 0.1326,
+    "canterbury": 0.0968,
+    "west_coast": 0.1416
+   },
+   "mar": {
+    "named_mean": 0.1403,
+    "others_median": 0.0831,
+    "southern": 0.1143,
+    "canterbury": 0.0636,
+    "west_coast": 0.1086
+   }
+  }
+ },
+ "Elective": {
+  "2016": {
+   "dec": {
+    "named_mean": 0.4993,
+    "others_median": 0.2231,
+    "southern": 0.753,
+    "canterbury": -0.015,
+    "west_coast": 0.5108
+   },
+   "jan": {
+    "named_mean": 0.8708,
+    "others_median": 0.6931,
+    "southern": 1.2149,
+    "canterbury": 0.7153,
+    "west_coast": 1.0986
+   },
+   "feb": {
+    "named_mean": 0.463,
+    "others_median": 0.636,
+    "southern": 0.8743,
+    "canterbury": 0.5048,
+    "west_coast": 0.6931
+   },
+   "mar": {
+    "named_mean": -0.0415,
+    "others_median": -0.2451,
+    "southern": 1.0028,
+    "canterbury": 0.2141,
+    "west_coast": -1.0986
+   }
+  },
+  "2017": {
+   "dec": {
+    "named_mean": 0.084,
+    "others_median": 0.3514,
+    "southern": 0.2991,
+    "canterbury": 0.0841,
+    "west_coast": -1.3863
+   },
+   "jan": {
+    "named_mean": 0.6659,
+    "others_median": 0.7949,
+    "southern": 0.5154,
+    "canterbury": 0.5419,
+    "west_coast": -0.2877
+   },
+   "feb": {
+    "named_mean": 0.2387,
+    "others_median": 1.0,
+    "southern": 0.5969,
+    "canterbury": 0.6109,
+    "west_coast": -0.2877
+   },
+   "mar": {
+    "named_mean": 0.6086,
+    "others_median": 1.0902,
+    "southern": 0.7402,
+    "canterbury": 0.5419,
+    "west_coast": 0.8109
+   }
+  },
+  "2018": {
+   "dec": {
+    "named_mean": 0.5799,
+    "others_median": 0.2668,
+    "southern": 0.1582,
+    "canterbury": 0.603,
+    "west_coast": 0.1719
+   },
+   "jan": {
+    "named_mean": 0.8462,
+    "others_median": 0.4531,
+    "southern": 0.2611,
+    "canterbury": 0.8419,
+    "west_coast": 0.1719
+   },
+   "feb": {
+    "named_mean": 0.9592,
+    "others_median": 0.5364,
+    "southern": 0.3455,
+    "canterbury": 0.4169,
+    "west_coast": 0.3629
+   },
+   "mar": {
+    "named_mean": 0.9643,
+    "others_median": 0.7241,
+    "southern": 0.4897,
+    "canterbury": 0.2703,
+    "west_coast": 0.2719
+   }
+  },
+  "2019": {
+   "dec": {
+    "named_mean": 0.0108,
+    "others_median": 0.1621,
+    "southern": 0.1292,
+    "canterbury": -0.0172,
+    "west_coast": 0.077
+   },
+   "jan": {
+    "named_mean": -0.0035,
+    "others_median": 0.4206,
+    "southern": 0.2685,
+    "canterbury": 0.1715,
+    "west_coast": -0.1278
+   },
+   "feb": {
+    "named_mean": 0.1555,
+    "others_median": 0.4552,
+    "southern": 0.3528,
+    "canterbury": 0.2039,
+    "west_coast": -0.4463
+   },
+   "mar": {
+    "named_mean": 0.3784,
+    "others_median": 0.7608,
+    "southern": 0.4274,
+    "canterbury": 0.3918,
+    "west_coast": -0.1985
+   }
+  },
+  "2020": {
+   "dec": {
+    "named_mean": 0.2703,
+    "others_median": 0.2388,
+    "southern": 0.1027,
+    "canterbury": 0.2411,
+    "west_coast": 0.2231
+   },
+   "jan": {
+    "named_mean": 0.4141,
+    "others_median": 0.5108,
+    "southern": 0.2269,
+    "canterbury": 0.5005,
+    "west_coast": 0.3483
+   },
+   "feb": {
+    "named_mean": 0.4547,
+    "others_median": 0.5706,
+    "southern": 0.2677,
+    "canterbury": 0.5064,
+    "west_coast": 0.4238
+   },
+   "mar": {
+    "named_mean": 0.4418,
+    "others_median": 0.5506,
+    "southern": 0.361,
+    "canterbury": 0.3966,
+    "west_coast": 0.494
+   }
+  },
+  "2021": {
+   "dec": {
+    "named_mean": 0.0254,
+    "others_median": 0.0492,
+    "southern": 0.031,
+    "canterbury": 0.1037,
+    "west_coast": -0.1076
+   },
+   "jan": {
+    "named_mean": 0.0741,
+    "others_median": 0.0686,
+    "southern": 0.0748,
+    "canterbury": 0.2217,
+    "west_coast": -0.0963
+   },
+   "feb": {
+    "named_mean": 0.1019,
+    "others_median": 0.1365,
+    "southern": 0.0633,
+    "canterbury": 0.2374,
+    "west_coast": 0.2108
+   },
+   "mar": {
+    "named_mean": 0.006,
+    "others_median": 0.2483,
+    "southern": 0.0807,
+    "canterbury": 0.364,
+    "west_coast": 0.0302
+   }
+  },
+  "2022": {
+   "dec": {
+    "named_mean": 0.0994,
+    "others_median": 0.0962,
+    "southern": 0.0873,
+    "canterbury": 0.0561,
+    "west_coast": 0.2189
+   },
+   "jan": {
+    "named_mean": 0.104,
+    "others_median": 0.156,
+    "southern": 0.1667,
+    "canterbury": 0.1142,
+    "west_coast": 0.3747
+   },
+   "feb": {
+    "named_mean": 0.051,
+    "others_median": 0.1602,
+    "southern": 0.1771,
+    "canterbury": 0.1354,
+    "west_coast": 0.3254
+   },
+   "mar": {
+    "named_mean": 0.0061,
+    "others_median": 0.1362,
+    "southern": 0.2031,
+    "canterbury": 0.1511,
+    "west_coast": 0.2466
+   }
+  },
+  "2023": {
+   "dec": {
+    "named_mean": 0.115,
+    "others_median": 0.1006,
+    "southern": 0.0692,
+    "canterbury": 0.0177,
+    "west_coast": 0.1335
+   },
+   "jan": {
+    "named_mean": 0.1981,
+    "others_median": 0.1555,
+    "southern": 0.1895,
+    "canterbury": 0.0522,
+    "west_coast": 0.2231
+   },
+   "feb": {
+    "named_mean": 0.1943,
+    "others_median": 0.1517,
+    "southern": 0.211,
+    "canterbury": 0.059,
+    "west_coast": 0.1146
+   },
+   "mar": {
+    "named_mean": 0.23,
+    "others_median": 0.1518,
+    "southern": 0.2084,
+    "canterbury": 0.0186,
+    "west_coast": 0.1335
+   }
+  },
+  "2024": {
+   "dec": {
+    "named_mean": 0.0876,
+    "others_median": 0.0938,
+    "southern": 0.0466,
+    "canterbury": 0.0726,
+    "west_coast": 0.0962
+   },
+   "jan": {
+    "named_mean": 0.1453,
+    "others_median": 0.1765,
+    "southern": 0.0903,
+    "canterbury": 0.1825,
+    "west_coast": 0.0424
+   },
+   "feb": {
+    "named_mean": 0.0989,
+    "others_median": 0.1409,
+    "southern": 0.0934,
+    "canterbury": 0.1547,
+    "west_coast": -0.0697
+   },
+   "mar": {
+    "named_mean": 0.0649,
+    "others_median": 0.1234,
+    "southern": 0.1355,
+    "canterbury": 0.0763,
+    "west_coast": -0.08
+   }
+  },
+  "2025": {
+   "dec": {
+    "named_mean": 0.0746,
+    "others_median": 0.0394,
+    "southern": 0.0163,
+    "canterbury": 0.0728,
+    "west_coast": 0.0924
+   },
+   "jan": {
+    "named_mean": 0.1044,
+    "others_median": 0.0964,
+    "southern": 0.0707,
+    "canterbury": 0.1157,
+    "west_coast": 0.0726
+   },
+   "feb": {
+    "named_mean": -0.0109,
+    "others_median": 0.0806,
+    "southern": 0.0753,
+    "canterbury": 0.0464,
+    "west_coast": -0.2559
+   },
+   "mar": {
+    "named_mean": -0.1016,
+    "others_median": 0.0219,
+    "southern": 0.1109,
+    "canterbury": -0.0385,
+    "west_coast": -0.4722
+   }
+  }
+ }
+}

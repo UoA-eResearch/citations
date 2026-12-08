@@ -1,4 +1,4 @@
-# Did waitlist clean-ups drive New Zealand's specialist-appointment target? Sudden falls in long-wait counts were no more common in 2024-26 than before, and the South Island validation months left district counts rising
+# Did waitlist clean-ups drive New Zealand's specialist-appointment target? This design cannot say: clean-ups large enough to matter would barely change how often sudden falls occur, and the South Island validation months left district FSA counts rising
 
 *Health NZ reports the share of people waiting for a first specialist assessment (FSA) who have waited under four
 months. Between June 2024 and June 2026 that share rose from 61.5% to 66.1%. Health NZ has also said it ran "waitlist
@@ -8,7 +8,8 @@ counts. It uses Health NZ's open waitlist extract: 20 districts × 37 specialtie
 was committed before any count was tabulated, and the analysis code and a synthetic check before the code ran on the
 real data.*
 
-**Verdict: H1 Refuted** (both parts).
+**Verdict: Inconclusive** (the lead's question is unanswered). By the preregistered rule H1 is Refuted, through
+H1b alone. After the independent review, H1a is relabelled uninformative (D6, after the results).
 
 - **The hypothesis.**
   - **H1a.** At least 25% of the June 2024 to June 2026 fall in FSA long-waiters (people waiting four months or more)
@@ -17,33 +18,43 @@ real data.*
 - **The result.**
   - **Rates.** The confirmatory detector flagged **1.0%** of eligible window cell-months (50 of 4,978), against
     **3.2%** of baseline cell-months judged out of sample (186 of 5,781).
-  - **H1b.** The rate ratio is **0.31** (95% interval 0.19 to 0.49).
-  - **H1a.** Abrupt drops were rarer in the window than before, so after netting out the drops expected anyway
-    (deviation D1), the share of the fall attributable to excess abrupt drops is **0.00** (interval 0.00 to 0.00).
-    The un-netted share is 0.30 (0.15 to 2.94).
-- **Why Refuted.** Both interval upper bounds lie below their bars (0.25 and 4), which is the rule set in advance.
+  - **H1b.** The rate ratio is **0.31** (95% interval 0.19 to 0.49): abrupt drops did not become four times as
+    common. **Refuted, in a narrow sense** (below).
+  - **H1a.** After netting out the drops expected anyway (deviation D1), the share of the fall attributable to
+    excess abrupt drops is **0.00** (interval 0.00 to 0.00). The un-netted share is 0.30 (0.146 to 2.94, conditional
+    on a positive fall). The rule gives Refuted; we report it as **uninformative**.
+- **Why H1a is uninformative (D6).** The netted share can rise above zero only if the window flag rate exceeds the
+  baseline rate, which needs at least 161 window flags; 50 were found. When the reviewer added sweeps carrying 21% to
+  56% of the fall to the real series, the netted share stayed at 0.00 and the rate ratio at 0.30-0.33 in all 15 runs.
+  The test would have said "Refuted" whatever the truth.
+- **Why H1b is narrow.** In those injections, clean-ups carrying 25% to 100% of the fall touched only about 11 to 92
+  of the 4,978 flaggable cell-months. The four-fold bar would need 12.9% of cell-months flagged under the
+  confirmatory detector, 33% under the plan's detector and 97% under the 15% rule. H1b rules out only a
+  near-universal rise in sudden drops.
 - **Caution.** After the results, a check (D3) found that the confirmatory detector **is nearly blind in these data.**
   - **Recall.** In simulations on the real series, it caught only 1.5% to 7.8% of one-month removals of 20-60% of a
     cell's long-waiters.
   - **Why.** Long-waiter counts swing so much from month to month that each cell's 1st-percentile threshold is
     extreme: the median cell needs a fall of 78% beyond its local trend.
-  - **A simpler rule agrees.** "More than 15% below the local trend", with no percentile, catches 72-99% of the
-    same removals. Under it, **20.3%** of window cell-months were flagged, against **24.1%** in 2022-2023: a ratio
-    of 0.84 (0.74 to 0.95).
-  - **So:** apart from the plan's original detector, no detector we tried shows abrupt drops becoming more common
-    during the target period. That detector shows a ratio of 1.33 (1.04 to 1.69; S9), but in synthetic tests it
-    flags ordinary noise whenever counts fall, as they did through much of the window.
+  - **Other detectors.** The plan's original detector catches 48-85% of the same removals (reviewer's check) and
+    gives a ratio of 1.33 (1.04 to 1.69; S9), well under 4. The simpler "more than 15% below the local trend" rule
+    (exploratory, after the results) gives 0.84 (0.74 to 0.95) against 2022-2023, or 0.91 (0.83 to 1.01) once stock
+    size is allowed for: sudden drops were no more common.
 
-**H2 Refuted** (positive control).
+**H2 Refuted** (positive control, FSA list).
 
 - **The hypothesis.** Health NZ announced its South Island waitlist validation project on 27 November 2025. Its
   four named districts (Canterbury, Nelson Marlborough, South Canterbury, West Coast) show abrupt drops in their
   district FSA long-waiter totals in December 2025 or January 2026, and Southern, which was not named, does not.
 - **The result.** None of the four was flagged.
 - **Why the result holds despite the detector.** The district detector has the same insensitivity: its thresholds
-  ask for falls of 83-98% beyond trend. But the counts themselves did not fall. In those two months no named
+  ask for falls of 83-98% beyond trend. But the counts themselves hardly fell, if at all. In those two months no named
   district's total fell more than 2.4 log points (2.3%) below its local trend. All four were higher in January
   than in November: Canterbury's rose from 9,721 to 10,599. Figure 4 shows all five districts.
+- **What it does not test (D6).** With no FSA fall to detect, H2 says nothing about the detector's sensitivity. The
+  project covered "an appointment or treatment". Exploratory and untested: elective long-waiters in the named
+  districts fell from January to March 2026 (Canterbury 3,703 to 3,160; West Coast 98 to 58), while Southern rose
+  (2,582 to 2,667). One season, and not a preregistered test, so this is suggestive only.
 
 **H3 Inconclusive** (conversion test).
 
@@ -54,11 +65,15 @@ real data.*
 - **Why Inconclusive.** The interval straddles both bars. For scale: the same rule applied to ordinary, unflagged
   falls gives 0.67.
 
-**Exploratory: the improvement came in the first half of each year, spread across many cells** (descriptive; D3).
+**Exploratory: the improvement came in the first half of each year, spread across many cells** (descriptive; D3,
+reworded in D6).
 
-- **The pattern.** In 2025 and 2026 the national long-waiter count jumped in January, peaked in January or February,
-  and then fell every month to June: by 11,409 (13%) from January to June 2025, and by 13,741 (17%) in 2026. The
-  January-to-June change was between −2% and +1% in each of 2022, 2023 and 2024.
+- **The pattern.** In each of 2022-2026 the national long-waiter count fell into June. In 2022-2024 it fell from a March or
+  April peak, by 10.8%, 8.6% and 4.0%. In 2025 and 2026 the fall started earlier (February, then January) and was
+  larger: 13.5% (11,591 from the February 2025 peak) and 17.1% (13,741 from the January 2026 peak).
+- **Caveats.** The February 2025 peak exists only in the latest vintage: Auckland's February 2025 count was later
+  revised from 8,220 to 11,348. The 2025 fall also includes the reversal of Hawke's Bay's one-month spike (3,047,
+  6,412 and 3,393 from December 2024 to February 2025).
 - **Little of it was flagged.** Flagged cell-level drops add up to 827 people in the 2025 fall (11,591 from the
   February peak) and 629 in the 2026 fall (13,741 from the January peak) (S6).
 - **Scale.** Over the whole window the count fell from 74,846 in June 2024 to 66,639 in June 2026. F, the fall summed
@@ -76,20 +91,18 @@ drive in June 2025 and a South Island project from late November 2025. Validatio
 here is only how much of the improvement it explains.
 
 We looked at monthly counts of people waiting four months or more, for each district and specialty, from 2015 to
-2026. If clean-ups had driven the improvement, sudden one-month drops in these counts should have become much more
-common after mid-2024. They should also have shown up in the four South Island districts named in the November 2025
-project.
+2026, to see whether sudden one-month drops, the mark a clean-up leaves, became much more common after mid-2024.
 
-Neither happened. Sudden drops were no more common in 2024-26 than in earlier years. One rule did show more, but
-simulations showed it mistakes ordinary ups and downs for drops whenever a list is shrinking. In the four named
-districts the counts were higher in January 2026 than in November 2025.
+They did not become four times as common, the bar we set, but that result is narrower than it sounds. Clean-ups
+large enough to explain a quarter of the fall would touch only a few dozen of about 5,000 district-specialty months,
+too few to change how often sudden drops occur. So this study cannot say how much of the improvement validation
+explains. It can say that sudden drops did not become much more common.
 
-The detection rule we set in advance turned out to be too strict to catch most realistic clean-ups. We therefore also
-checked with a simpler rule, after seeing the results, and it agrees.
+In the four South Island districts named in the November 2025 project, specialist-assessment counts did not drop in
+December or January: all four were higher in January than in November. Their surgery-list counts fell in February and March, a hint that was not tested.
 
-What this cannot rule out is checking spread over many months, which would not cause sudden drops. The national count
-did fall month after month from a summer peak to June in 2025 and 2026, which the three years before did not show.
-That fall could come from more appointments, steady validation, or both.
+The national count fell into June in each of 2022-2026; in 2025 and 2026 the fall started earlier and was larger. That could
+come from more appointments, steady validation, or both.
 
 ## Data and definitions
 
@@ -120,6 +133,10 @@ That fall could come from more appointments, steady validation, or both.
   - **The trend-adjusted detector, with the netted share:** false-flag rates of 1.5% and 1.3%, bias −1.4 points,
     coverage 95%.
   - **The plan's detector is still reported,** as S9.
+  - **But the synthetic worlds were too calm (D6).** Their month-to-month swings (SD of the log change 0.07) were a
+    fifth of the real cells' (0.37), and the 15% rule fired in 1.6% of synthetic months against 24.1% of real ones.
+    The D1 detector's own un-netted share also failed the synthetic check (bias +0.12, coverage 0%); only the
+    netting passed, and in the real data the netting is what forces the share to zero.
 - **Netted share (D1).** A_net = A × max(0, 1 − r_base / r_win), where A is the flagged drop volume divided by the
   national fall F, and r_base and r_win are the out-of-sample baseline flag rate and the window flag rate.
 - **Uncertainty.** Every interval is a 95% percentile interval from 2,000 bootstrap resamples of the 20 districts,
@@ -131,12 +148,20 @@ That fall could come from more appointments, steady validation, or both.
 
 | | Statistic | 95% interval | Bar (Supported / Refuted) | Verdict |
 |---|---|---|---|---|
-| H1a, netted share of the fall | **0.00** | 0.00 to 0.00 | ≥ 0.25 with lower ≥ 0.15 / upper < 0.25 | Refuted |
-| H1a, un-netted share (reported) | 0.30 | 0.15 to 2.94 (1,847 valid resamples) | — | — |
-| H1b, rate ratio (window ÷ baseline) | **0.31** | 0.19 to 0.49 | ≥ 4 with lower > 1 / upper < 4 | Refuted |
-| H1 overall | | | both Supported / either Refuted | **Refuted** |
-| H2, named districts flagged, Dec 2025 or Jan 2026 | **0 of 4** (Southern not flagged) | — | ≥ 3 and Southern not / ≤ 1 | **Refuted** |
+| H1a, netted share of the fall | **0.00** | 0.00 to 0.00 | ≥ 0.25 with lower ≥ 0.15 / upper < 0.25 | Refuted by the rule; **uninformative** (D6) |
+| H1a, un-netted share (reported) | 0.30 | 0.146 to 2.94 (1,847 valid resamples, conditional on F > 0) | — | — |
+| H1b, rate ratio (window ÷ baseline) | **0.31** | 0.19 to 0.49 | ≥ 4 with lower > 1 / upper < 4 | Refuted (narrow) |
+| H1 overall | | | both Supported / either Refuted | **Refuted** by the rule, through H1b; lead's tag **Inconclusive** (D6) |
+| H2, named districts flagged (FSA totals), Dec 2025 or Jan 2026 | **0 of 4** (Southern not flagged) | — | ≥ 3 and Southern not / ≤ 1 | **Refuted** |
 | H3, weighted converted share | **0.43** (19 drops) | 0.21 to 1.00 | ≤ 0.50 with upper < 0.75 / lower > 0.50 | **Inconclusive** |
+
+**Verdicts under each statistic (D6).**
+
+| Statistic | H1a share (95% interval) | H1a by the rule | H1b ratio (95% interval) | H1b |
+|---|---|---|---|---|
+| Plan's detector (S9, preregistered) | 4.39 (1.84 to 47.3) | Supported, mechanically: a share above 1 means flagged gross falls exceed the net fall | 1.33 (1.04 to 1.69) | Refuted |
+| Confirmatory detector, un-netted | 0.30 (0.146 to 2.94) | Inconclusive | 0.31 (0.19 to 0.49) | Refuted |
+| Confirmatory detector, netted (D1) | 0.00 (0.00 to 0.00) | Refuted, mechanically: above 0 needs at least 161 flags | 0.31 (0.19 to 0.49) | Refuted |
 
 **Coverage of H3.** Of the 50 flagged drops:
 - 13 are in specialties with no elective counterpart;
@@ -192,7 +217,8 @@ The changes are e × 100 (log points). Positive means the count rose relative to
   with a netted share of 0.00.
 - **S5, vintages.**
   - Of the volume flagged in the Q4 2025/26 file, the share also flagged in the earlier vintages covering those months
-    is 63% (the file ending March 2025), 74% (Q1 2025/26), 91% (Q2) and 99% (Q3).
+    is 68% (the file ending March 2025), 76% (Q1 2025/26), 91% (Q2) and 99% (Q3), with district names normalised
+    (D6; 63% and 74% before "Hawkes Bay" was matched to "Hawke's Bay").
   - The two earliest vintages differ from the latest by up to 3,128 long-waiters nationally, in February 2025.
 - **S6, timing.** The largest monthly flagged volumes were June 2025 (360), January 2025 (285) and June 2026 (249).
 - **S7, adjusted four-month share.** Adding the cumulative flagged volume back to the list moves June 2026 from 66.1%
@@ -216,8 +242,8 @@ The changes are e × 100 (log points). Positive means the count rose relative to
 | Check | Rate ratio (95% interval) | Netted share | Note |
 |---|---|---|---|
 | V1: thresholds from months with a count of at least 20 | 0.27 (0.10 to 0.45) | 0.00 | Only 126 cells eligible; median cell needs an 88% fall |
-| V2: baseline 2022-2023 only | 0.44 (0.28 to 0.64) | 0.00 | Leave-one-year-out thresholds come from a single year (12 months) against 24 for the window, so the two rates are less comparable |
-| V3: 15% rule alone, baseline 2022-2023 | 0.84 (0.74 to 0.95) | 0.00 | 1,009 window flags; un-netted share 5.18, because flagged gross falls far exceed the net fall |
+| V2: baseline 2022-2023 only | 0.44 (0.28 to 0.64) | 0.00 | Leave-one-year-out thresholds come from a single year (12 months) against 24 for the window, so the two rates are less comparable. District flags in the window: Auckland Oct 2024, Hawke's Bay Feb 2025, South Canterbury and Tairawhiti Jun 2026 |
+| V3: 15% rule alone, baseline 2022-2023 | 0.84 (0.74 to 0.95); standardised by stock size 0.91 (0.83 to 1.01) (D6) | 0.00 | 1,009 window flags against 1,105.6 expected at 2022-2023 stock-stratum rates; un-netted share 5.18, because flagged gross falls far exceed the net fall; 2022-2023 chosen after the results |
 | District totals, 15% rule | 5.8% of window district-months against 12.0% in 2022-2023 | — | 28 of 480 against 57 of 475 |
 
 **Injection recall in real cells** (Figure 3; 400 random window cell-months):
@@ -236,6 +262,9 @@ The changes are e × 100 (log points). Positive means the count rose relative to
 - **Where it sits.** This is outside H2's test months, and the confirmatory district detector did not flag it.
 - **What counts cannot tell.** Whether it reflects validation, extra clinics, a data change, or something else. It
   is reported as an observation, not an attribution.
+- **Whether it lasts.** June 2026 is the last month available, so it cannot yet be told whether this fall persists.
+  Other one-month district falls in the window reversed: Lakes fell from 446 to 185 in April 2026 and stood at 570
+  by June.
 
 ## Figures
 
@@ -262,17 +291,20 @@ shaded. Caption: `results/figures/fig4_south_island.txt`.
 ## What this does and does not show
 
 **It shows:**
-- **No rise in sudden drops.** The confirmatory detector and the simpler 15% rule agree: sudden one-month falls in
-  long-waiter counts did not become more common in 2024-26 than in 2022-2023; under both they were somewhat less
-  common. Only the plan's original detector shows a rise (S9), and synthetic tests show it flags noise when counts
-  fall.
-- **No visible dent from the South Island project.** It left no visible fall in the named districts' FSA long-waiter
-  totals in December 2025 or January 2026.
-- **A fall spread over months and cells.** The national improvement came as falls from a January or February peak to
-  June, in 2025 and in 2026, mostly not as flagged cell-level drops; in 2022-2024 the same months fell only
-  1.6% to 4.3%.
+- **No large rise in sudden drops (narrow).** Sudden one-month falls in long-waiter counts did not become four times
+  as common in 2024-26 under any detector tried. The plan's own detector gives 1.33 (1.04 to 1.69; S9), and the 15%
+  rule, standardised for stock size, 0.91 (0.83 to 1.01), so sudden drops were no more common. This rules out only
+  a near-universal rise: clean-ups big enough to matter would not move these rates.
+- **No visible dent in the FSA list from the South Island project.** It left no visible fall in the named
+  districts' FSA long-waiter totals in December 2025 or January 2026. Their elective totals fell in February and
+  March 2026 (exploratory, untested).
+- **A fall spread over months and cells.** The national falls into June started earlier and ran larger in 2025 and
+  2026 (13.5% and 17.1%) than in 2022-2024 (4.0% to 10.8% from a March or April peak), and mostly did not come as
+  flagged cell-level drops.
 
 **It does not show:**
+- **How much of the improvement validation explains.** H1a is uninformative (D6): the netted share could not have
+  risen above zero for any plausible amount of sweeping.
 - **That validation removed few people.** Validation spread over many months, or removals made as part of routine
   booking, would not produce sudden drops. This study bounds only the abrupt component.
 - **Why patients left the list.** The extract has no removal reasons and no counts of appointments delivered, so the
@@ -283,16 +315,16 @@ shaded. Caption: `results/figures/fig4_south_island.txt`.
   elective rises too.
 
 **Limits stated in advance, and found later.**
-- **The confirmatory detector has almost no power in these data.** This was found after the results; the synthetic
-  worlds used to design it had no near-zero early years.
-  - **Why the verdicts still stand.** H2's verdict rests on the counts barely moving: no named district fell
-    more than 2.4 log points below its local trend. H1b's verdict is backed
-    by the post-result 15% rule, whose ratio is 0.84 (0.74 to 0.95).
-  - **What remains uncertain.** H1a's netted share depends on the netting, which turns any non-excess of abrupt drops
-    into zero. The un-netted share under the 15% rule (5.18) shows that ordinary month-to-month churn dwarfs the net
-    change, which is why the netting matters.
-- **Revisions.** The data are revised between vintages (S5). Flags in the latest vintage survived 63-99% of the time
-  in earlier ones.
+- **The confirmatory detector has almost no power in these data.** This was found after the results. The synthetic
+  worlds used to design it were far calmer than the real series (SD of the monthly log change 0.07 against 0.37) and
+  had no near-zero early years (D6).
+  - **What still stands.** H2's verdict for the FSA list rests on the counts hardly falling: no named district fell
+    more than 2.4 log points below its local trend. H1b's narrow verdict rests on the plan's own detector as well
+    (S9: recall about 50-85%, upper bound 1.69).
+  - **What does not.** H1a: the netting turns any non-excess of abrupt drops into zero, and ordinary month-to-month
+    churn dwarfs the net change (the un-netted share under the 15% rule is 5.18).
+- **Revisions.** The data are revised between vintages (S5). Flags in the latest vintage survived 68-99% of the time
+  in earlier ones (district names normalised, D6).
 - **The mapping.** The FSA-to-elective specialty mapping (plan.md section 3) is a judgement. 14 FSA specialties have
   no elective counterpart.
 
@@ -302,8 +334,10 @@ shaded. Caption: `results/figures/fig4_south_island.txt`.
 |---|---|---|---|
 | D1 | 2026-12-05, before any count | Trend-adjusted detector replaces the raw one; H1a uses the netted share; S2 uses the local trend; S9 added (the plan's detector); "<5" elective rows count as 2 in S4 | Before |
 | D2 | 15:25 | The file labelled "Q4 2024/25" ends in March 2025 and is relabelled; output otherwise identical | After (label only) |
-| D3 | 15:15-15:36 | Exploratory checks: V1-V3, injection recall, district 15% rule, South Canterbury's specialties, seasonal pattern | After; no verdict changes |
+| D3 | about 15:23-15:36 (start reconstructed from file times, D6) | Exploratory checks: V1-V3, injection recall, district 15% rule, South Canterbury's specialties, seasonal pattern | After; no verdict changes |
 | D4 | 15:38 | S8 restricted to 2016-2019 as planned; first version kept | After; implementation fix |
+| D5 | 2026-12-07 07:15 | G5 extended to two more sections; two sentences reworded | After; wording only |
+| D6 | 2026-12-08 15:21 | Review fixes: H1a uninformative and the lead's tag Inconclusive; verdicts under each statistic; V3 standardised by stock size; elective note; national-pattern wording; S5 names normalised; D3 time; G3 labels | After; verdict relabelled |
 
 ## Gates
 
@@ -316,16 +350,27 @@ shaded. Caption: `results/figures/fig4_south_island.txt`.
   - **Hand traces.** Three, recomputed from the raw workbook with a different reader; all match exactly.
   - **Thresholds.** The cells' 1st-percentile thresholds have a median of e = −1.50 (a 78% fall beyond trend;
     `results/tables/threshold_summary.json`). For at least a tenth of cells the threshold is 0, because their
-    baseline counts were mostly zero; in those cells only the 15% rule binds.
+    baseline counts were mostly zero; in those cells only the 15% rule binds. Those 56 cells contribute one flaggable
+    window cell-month in total (D6).
   - **National check.** The four-month share agrees with Health NZ's published results: 61.47% against 61.5% (June
     2024) and 66.12% against 66.1% (June 2026). June 2025 is 61.4% against 62.0%, a gap that reflects revisions in
     the later vintage.
 - **G4 (error audit).** The synthetic check (`results/tables/synthetic_checks.json`) audits the detector and the
-  bootstrap against known answers. The injection test audits recall in the real series.
+  bootstrap against known answers, but its noise was far calmer than the real series' (D6), so it did not protect
+  the D1 decision. The injection tests in the real series audit recall (D3) and H1a's power (the review, D6); the
+  latter is why H1a is reported as uninformative.
 - **G5 (overclaiming).** `review/overclaim_check.md`.
 - **G6 (attribution).** `results/attribution_ledger.csv`, 6 claims. The Q4 extract was re-downloaded and its hash
   matched.
 - **G7.** Not applicable: no labelled sample.
+
+## Review
+
+- **Independent review:** Claude Opus 5.5 (`claude-opus-5-5`), a fresh agent, 2026-12-08 15:01 NZDT: fix first
+  (`review/review.md`). It rebuilt every confirmatory count exactly and found the inference overstated. Fixes are in
+  D6; the lab checked each quoted number against the reviewer's output files and recomputed V3's standardised ratio,
+  S5 and the elective totals in `code/d6_checks.py`.
+- **Confirmation pass** by the same reviewer: pending.
 
 ## How to reproduce
 
@@ -339,6 +384,7 @@ venv/bin/python -I code/synthetic_checks.py   # D1's synthetic check
 venv/bin/python -I code/analyse.py            # H1-H3, S1-S9
 venv/bin/python -I code/gates.py              # G2 coverage, G3 hand traces and invariants
 venv/bin/python -I code/explore_checks.py     # D3 exploratory checks
+venv/bin/python -I code/d6_checks.py          # D6: V3 standardised, S5 names, elective totals, national pattern
 venv/bin/python -I code/figures.py
 venv/bin/python -I code/report_numbers.py
 venv/bin/python -I code/build_report_html.py

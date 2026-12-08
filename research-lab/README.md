@@ -265,6 +265,10 @@ Lessons from the first deep dive, to carry into the next ones (details in its de
   own (ML-paper) benchmark flagged 44% of psychology citation contexts as "negative"; true doubt was ~3%.
 - **Compute a positive control on the same sample as the hypothesis,** and let a failed control make the null
   uninformative rather than "contradicted".
+- **Calibrate synthetic noise to a separate real series before adopting a detector on synthetic evidence.** The
+  waitlist sweeps study replaced its detector after a synthetic check whose month-to-month swings were a fifth of the
+  real data's (SD 0.07 against 0.37); the new detector turned out nearly blind, and its netted share could only ever
+  return zero, so H1a was uninformative (review D6). A pilot on held-out real months would have shown it.
 - **For perturbation experiments with AI models, run a sign-flip / scaling control.** A response that does not track
   the imposed signal member by member may still be real (AIFS responded linearly to scaled CMIP6 warming), or may be an
   off-manifold penalty; only the control distinguishes them. Report how unphysical the counterfactual starting state is

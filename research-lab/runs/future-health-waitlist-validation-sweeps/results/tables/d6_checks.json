@@ -1,0 +1,199 @@
+{
+ "S5_normalised": {
+  "Q3 2024/25 (to Mar 2025)": {
+   "as_is": 0.6344206974128234,
+   "normalised": 0.6827896512935883
+  },
+  "Q1 2025/26": {
+   "as_is": 0.7358813462635482,
+   "normalised": 0.7604107244723332
+  },
+  "Q2 2025/26": {
+   "as_is": 0.908058409951325,
+   "normalised": 0.908058409951325
+  },
+  "Q3 2025/26": {
+   "as_is": 0.9879518072289156,
+   "normalised": 0.9879518072289156
+  }
+ },
+ "V3_stock_standardised": {
+  "strata": [
+   {
+    "stock": "20-49",
+    "flags_window": 346,
+    "flaggable_window": 1018,
+    "rate_window": 0.33988212180746563,
+    "flags_2022_23": 383,
+    "flaggable_2022_23": 1069,
+    "rate_2022_23": 0.35827876520112256
+   },
+   {
+    "stock": "50-99",
+    "flags_window": 248,
+    "flaggable_window": 792,
+    "rate_window": 0.31313131313131315,
+    "flags_2022_23": 227,
+    "flaggable_2022_23": 698,
+    "rate_2022_23": 0.32521489971346706
+   },
+   {
+    "stock": "100-199",
+    "flags_window": 194,
+    "flaggable_window": 840,
+    "rate_window": 0.23095238095238096,
+    "flags_2022_23": 186,
+    "flaggable_2022_23": 846,
+    "rate_2022_23": 0.2198581560283688
+   },
+   {
+    "stock": "200-499",
+    "flags_window": 169,
+    "flaggable_window": 1230,
+    "rate_window": 0.13739837398373983,
+    "flags_2022_23": 177,
+    "flaggable_2022_23": 1030,
+    "rate_2022_23": 0.17184466019417477
+   },
+   {
+    "stock": "500+",
+    "flags_window": 52,
+    "flaggable_window": 1098,
+    "rate_window": 0.04735883424408015,
+    "flags_2022_23": 46,
+    "flaggable_2022_23": 579,
+    "rate_2022_23": 0.07944732297063903
+   }
+  ],
+  "observed": 1009,
+  "expected": 1105.580927272235,
+  "ratio": 0.9126423720871107,
+  "ci": [
+   0.8254647219807942,
+   1.0108627991559227
+  ],
+  "boot_valid": 2000,
+  "crude_check": 0.8398086024040616,
+  "crude_in_explore_checks": 0.8398086024040616
+ },
+ "elective_south_island": {
+  "note": "Elective long-waiters (waiting 120 days or more); '<5' rows left out of the sums.",
+  "totals": {
+   "Canterbury": {
+    "2025-11": 3298.0,
+    "2026-01": 3703.0,
+    "2026-03": 3160.0
+   },
+   "Nelson Marlborough": {
+    "2025-11": 1209.0,
+    "2026-01": 1281.0,
+    "2026-03": 1170.0
+   },
+   "South Canterbury": {
+    "2025-11": 316.0,
+    "2026-01": 375.0,
+    "2026-03": 340.0
+   },
+   "West Coast": {
+    "2025-11": 82.0,
+    "2026-01": 98.0,
+    "2026-03": 58.0
+   },
+   "Southern": {
+    "2025-11": 2403.0,
+    "2026-01": 2582.0,
+    "2026-03": 2667.0
+   }
+  },
+  "nov_to_mar_log_change_2025_26": {
+   "named_mean": -0.08715171301402902,
+   "others_median": 0.0,
+   "southern": 0.1042362884455454,
+   "n_others": 15
+  },
+  "nov_to_mar_log_change_2024_25": {
+   "named_mean": 0.047021003264728314,
+   "others_median": 0.12341685337463955,
+   "southern": 0.1372137338420364
+  }
+ },
+ "national_seasonal": {
+  "2016": {
+   "dec_to_jan": 718.0,
+   "peak_month_jan_may": 2,
+   "peak": 1121.0,
+   "june": 776.0,
+   "fall_peak_to_june_pct": 30.77609277430865
+  },
+  "2017": {
+   "dec_to_jan": 898.0,
+   "peak_month_jan_may": 1,
+   "peak": 1941.0,
+   "june": 563.0,
+   "fall_peak_to_june_pct": 70.99433281813499
+  },
+  "2018": {
+   "dec_to_jan": 629.0,
+   "peak_month_jan_may": 4,
+   "peak": 2469.0,
+   "june": 2270.0,
+   "fall_peak_to_june_pct": 8.059943296881332
+  },
+  "2019": {
+   "dec_to_jan": 2765.0,
+   "peak_month_jan_may": 4,
+   "peak": 12042.0,
+   "june": 12083.0,
+   "fall_peak_to_june_pct": -0.34047500415212983
+  },
+  "2020": {
+   "dec_to_jan": 1827.0,
+   "peak_month_jan_may": 5,
+   "peak": 27329.0,
+   "june": 25393.0,
+   "fall_peak_to_june_pct": 7.084049910351641
+  },
+  "2021": {
+   "dec_to_jan": 4346.0,
+   "peak_month_jan_may": 2,
+   "peak": 21102.0,
+   "june": 17435.0,
+   "fall_peak_to_june_pct": 17.37749976305564
+  },
+  "2022": {
+   "dec_to_jan": 2863.0,
+   "peak_month_jan_may": 4,
+   "peak": 39323.0,
+   "june": 35073.0,
+   "fall_peak_to_june_pct": 10.807924115657508
+  },
+  "2023": {
+   "dec_to_jan": 7647.0,
+   "peak_month_jan_may": 4,
+   "peak": 56097.0,
+   "june": 51294.0,
+   "fall_peak_to_june_pct": 8.561955184769243
+  },
+  "2024": {
+   "dec_to_jan": 6271.0,
+   "peak_month_jan_may": 3,
+   "peak": 77953.0,
+   "june": 74846.0,
+   "fall_peak_to_june_pct": 3.985734994163148
+  },
+  "2025": {
+   "dec_to_jan": 8206.0,
+   "peak_month_jan_may": 2,
+   "peak": 86128.0,
+   "june": 74537.0,
+   "fall_peak_to_june_pct": 13.4578766487089
+  },
+  "2026": {
+   "dec_to_jan": 5502.0,
+   "peak_month_jan_may": 1,
+   "peak": 80380.0,
+   "june": 66639.0,
+   "fall_peak_to_june_pct": 17.09504851953222
+  }
+ }
+}

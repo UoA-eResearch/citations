@@ -1,0 +1,290 @@
+{
+ "rule15_strata": [
+  {
+   "stock": "20-50",
+   "n_win": 1018,
+   "rate_win": 0.3399,
+   "n_base": 1069,
+   "rate_base": 0.3583
+  },
+  {
+   "stock": "50-100",
+   "n_win": 792,
+   "rate_win": 0.3131,
+   "n_base": 698,
+   "rate_base": 0.3252
+  },
+  {
+   "stock": "100-200",
+   "n_win": 840,
+   "rate_win": 0.231,
+   "n_base": 846,
+   "rate_base": 0.2199
+  },
+  {
+   "stock": "200-500",
+   "n_win": 1230,
+   "rate_win": 0.1374,
+   "n_base": 1030,
+   "rate_base": 0.1718
+  },
+  {
+   "stock": "500-1e+09",
+   "n_win": 1098,
+   "rate_win": 0.0474,
+   "n_base": 579,
+   "rate_base": 0.0794
+  }
+ ],
+ "rule15_window_observed": 1009,
+ "rule15_window_expected_at_2022_23_stratum_rates": 1105.6,
+ "rule15_stock_standardised_ratio": 0.913,
+ "h1_power_injection": {
+  "0.25": [
+   {
+    "sweeps": 24,
+    "injected": 2219.0,
+    "F": 10584.0,
+    "true_share": 0.21,
+    "flags": 50,
+    "rate_w": 0.0101,
+    "RR": 0.313,
+    "A": 0.228,
+    "A_net": 0.0
+   },
+   {
+    "sweeps": 11,
+    "injected": 2123.0,
+    "F": 10209.0,
+    "true_share": 0.208,
+    "flags": 50,
+    "rate_w": 0.01,
+    "RR": 0.312,
+    "A": 0.242,
+    "A_net": 0.0
+   },
+   {
+    "sweeps": 14,
+    "injected": 2217.0,
+    "F": 9804.0,
+    "true_share": 0.226,
+    "flags": 49,
+    "rate_w": 0.0099,
+    "RR": 0.307,
+    "A": 0.252,
+    "A_net": 0.0
+   },
+   {
+    "sweeps": 30,
+    "injected": 2147.0,
+    "F": 9884.0,
+    "true_share": 0.217,
+    "flags": 51,
+    "rate_w": 0.0103,
+    "RR": 0.32,
+    "A": 0.257,
+    "A_net": 0.0
+   },
+   {
+    "sweeps": 27,
+    "injected": 2271.0,
+    "F": 9959.0,
+    "true_share": 0.228,
+    "flags": 49,
+    "rate_w": 0.0099,
+    "RR": 0.307,
+    "A": 0.246,
+    "A_net": 0.0
+   }
+  ],
+  "0.5": [
+   {
+    "sweeps": 46,
+    "injected": 4372.0,
+    "F": 11064.0,
+    "true_share": 0.395,
+    "flags": 50,
+    "rate_w": 0.0101,
+    "RR": 0.313,
+    "A": 0.226,
+    "A_net": 0.0
+   },
+   {
+    "sweeps": 25,
+    "injected": 4449.0,
+    "F": 11841.0,
+    "true_share": 0.376,
+    "flags": 50,
+    "rate_w": 0.0101,
+    "RR": 0.312,
+    "A": 0.209,
+    "A_net": 0.0
+   },
+   {
+    "sweeps": 32,
+    "injected": 4334.0,
+    "F": 12155.0,
+    "true_share": 0.357,
+    "flags": 51,
+    "rate_w": 0.0103,
+    "RR": 0.319,
+    "A": 0.206,
+    "A_net": 0.0
+   },
+   {
+    "sweeps": 43,
+    "injected": 4341.0,
+    "F": 11737.0,
+    "true_share": 0.37,
+    "flags": 51,
+    "rate_w": 0.0103,
+    "RR": 0.32,
+    "A": 0.217,
+    "A_net": 0.0
+   },
+   {
+    "sweeps": 35,
+    "injected": 4275.0,
+    "F": 11783.0,
+    "true_share": 0.363,
+    "flags": 48,
+    "rate_w": 0.0097,
+    "RR": 0.302,
+    "A": 0.205,
+    "A_net": 0.0
+   }
+  ],
+  "1.0": [
+   {
+    "sweeps": 77,
+    "injected": 8227.0,
+    "F": 14890.0,
+    "true_share": 0.553,
+    "flags": 48,
+    "rate_w": 0.0097,
+    "RR": 0.302,
+    "A": 0.156,
+    "A_net": 0.0
+   },
+   {
+    "sweeps": 82,
+    "injected": 8361.0,
+    "F": 14962.0,
+    "true_share": 0.559,
+    "flags": 52,
+    "rate_w": 0.0105,
+    "RR": 0.327,
+    "A": 0.174,
+    "A_net": 0.0
+   },
+   {
+    "sweeps": 85,
+    "injected": 8300.0,
+    "F": 14982.0,
+    "true_share": 0.554,
+    "flags": 50,
+    "rate_w": 0.0101,
+    "RR": 0.315,
+    "A": 0.159,
+    "A_net": 0.0
+   },
+   {
+    "sweeps": 74,
+    "injected": 8210.0,
+    "F": 15106.0,
+    "true_share": 0.543,
+    "flags": 49,
+    "rate_w": 0.0099,
+    "RR": 0.309,
+    "A": 0.161,
+    "A_net": 0.0
+   },
+   {
+    "sweeps": 92,
+    "injected": 8201.0,
+    "F": 15452.0,
+    "true_share": 0.531,
+    "flags": 51,
+    "rate_w": 0.0103,
+    "RR": 0.321,
+    "A": 0.158,
+    "A_net": 0.0
+   }
+  ]
+ },
+ "rate_needed_for_nonzero_A_net": 0.03217436429683446,
+ "window_flags_needed_for_nonzero_A_net": 160.16398546964191,
+ "window_flags_needed_for_RR4": 640.6559418785677,
+ "h2_plan_raw_detector": {
+  "Canterbury": {
+   "2025-12": {
+    "D": -222.0,
+    "rel": -0.0228,
+    "q99": 561.5199999999995,
+    "flag": false
+   },
+   "2026-01": {
+    "D": -656.0,
+    "rel": -0.066,
+    "q99": 561.5199999999995,
+    "flag": false
+   }
+  },
+  "Nelson Marlborough": {
+   "2025-12": {
+    "D": 7.0,
+    "rel": 0.002,
+    "q99": 269.8399999999999,
+    "flag": false
+   },
+   "2026-01": {
+    "D": -49.0,
+    "rel": -0.0137,
+    "q99": 269.8399999999999,
+    "flag": false
+   }
+  },
+  "South Canterbury": {
+   "2025-12": {
+    "D": -48.0,
+    "rel": -0.2437,
+    "q99": 70.15999999999966,
+    "flag": false
+   },
+   "2026-01": {
+    "D": -43.0,
+    "rel": -0.1755,
+    "q99": 70.15999999999966,
+    "flag": false
+   }
+  },
+  "West Coast": {
+   "2025-12": {
+    "D": 0.0,
+    "rel": 0.0,
+    "q99": 53.43999999999997,
+    "flag": false
+   },
+   "2026-01": {
+    "D": -36.0,
+    "rel": -0.0898,
+    "q99": 53.43999999999997,
+    "flag": false
+   }
+  },
+  "Southern": {
+   "2025-12": {
+    "D": -82.0,
+    "rel": -0.0154,
+    "q99": 548.7599999999991,
+    "flag": false
+   },
+   "2026-01": {
+    "D": -573.0,
+    "rel": -0.1061,
+    "q99": 548.7599999999991,
+    "flag": false
+   }
+  }
+ }
+}
