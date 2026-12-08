@@ -1,0 +1,302 @@
+{
+ "check_RO_osf": {
+  "attempted": 6739,
+  "ok": 6738,
+  "fallback": 0,
+  "dropped": 1,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "not reached (random order)": 0,
+   "UNVERIFIABLE": 1
+  }
+ },
+ "check_RO_figshare": {
+  "attempted": 5533,
+  "ok": 5518,
+  "fallback": 0,
+  "dropped": 15,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "not reached (random order)": 0,
+   "UNVERIFIABLE": 15
+  }
+ },
+ "check_RO_dryad": {
+  "attempted": 1599,
+  "ok": 1597,
+  "fallback": 0,
+  "dropped": 2,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "not reached (random order)": 0,
+   "UNVERIFIABLE": 2
+  }
+ },
+ "check_RO_zenodo": {
+  "attempted": 283,
+  "ok": 283,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "not reached (random order)": 0,
+   "UNVERIFIABLE": 0
+  }
+ },
+ "check_RO_mendeley": {
+  "attempted": 132,
+  "ok": 132,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "not reached (random order)": 0,
+   "UNVERIFIABLE": 0
+  }
+ },
+ "check_DOI_osf": {
+  "attempted": 665,
+  "ok": 665,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "not reached (random order)": 0,
+   "UNVERIFIABLE": 0
+  }
+ },
+ "check_DOI_figshare": {
+  "attempted": 1680,
+  "ok": 1680,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "not reached (random order)": 0,
+   "UNVERIFIABLE": 0
+  }
+ },
+ "check_DOI_dryad": {
+  "attempted": 1601,
+  "ok": 1601,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "not reached (random order)": 0,
+   "UNVERIFIABLE": 0
+  }
+ },
+ "check_DOI_zenodo": {
+  "attempted": 1357,
+  "ok": 1357,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "not reached (random order)": 0,
+   "UNVERIFIABLE": 0
+  }
+ },
+ "check_DOI_mendeley": {
+  "attempted": 1119,
+  "ok": 1114,
+  "fallback": 0,
+  "dropped": 5,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "not reached (random order)": 0,
+   "UNVERIFIABLE": 5
+  }
+ },
+ "harvest_ro_osf": {
+  "attempted": 10033,
+  "ok": 10033,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "Europe PMC returned fewer IDs than its hitCount (D3)": 0
+  }
+ },
+ "harvest_ro_figshare": {
+  "attempted": 6164,
+  "ok": 6164,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "Europe PMC returned fewer IDs than its hitCount (D3)": 0
+  }
+ },
+ "harvest_ro_dryad": {
+  "attempted": 5095,
+  "ok": 5095,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "Europe PMC returned fewer IDs than its hitCount (D3)": 0
+  }
+ },
+ "harvest_ro_zenodo": {
+  "attempted": 1107,
+  "ok": 1107,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "Europe PMC returned fewer IDs than its hitCount (D3)": 0
+  }
+ },
+ "harvest_ro_mendeley": {
+  "attempted": 199,
+  "ok": 199,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "Europe PMC returned fewer IDs than its hitCount (D3)": 0
+  }
+ },
+ "harvest_doi_zenodo": {
+  "attempted": 103545,
+  "ok": 103533,
+  "fallback": 0,
+  "dropped": 12,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "Europe PMC returned fewer IDs than its hitCount (D3)": 12
+  }
+ },
+ "harvest_doi_figshare": {
+  "attempted": 50718,
+  "ok": 50718,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "Europe PMC returned fewer IDs than its hitCount (D3)": 0
+  }
+ },
+ "harvest_doi_dryad": {
+  "attempted": 11369,
+  "ok": 11369,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "Europe PMC returned fewer IDs than its hitCount (D3)": 0
+  }
+ },
+ "harvest_doi_osf": {
+  "attempted": 21097,
+  "ok": 21097,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "Europe PMC returned fewer IDs than its hitCount (D3)": 0
+  }
+ },
+ "harvest_doi_mendeley": {
+  "attempted": 14559,
+  "ok": 14559,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "Europe PMC returned fewer IDs than its hitCount (D3)": 0
+  }
+ },
+ "select_RO": {
+  "attempted": 21988,
+  "ok": 21988,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "same article selected under two repositories (one article, several rows)": 0
+  }
+ },
+ "select_DOI": {
+  "attempted": 10000,
+  "ok": 9988,
+  "fallback": 0,
+  "dropped": 12,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "same article selected under two repositories (one article, several rows)": 12
+  }
+ },
+ "xml": {
+  "attempted": 31976,
+  "ok": 31967,
+  "fallback": 0,
+  "dropped": 9,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "no full-text XML (HTTP 500 after retries)": 9
+  }
+ },
+ "successor": {
+  "attempted": 10592,
+  "ok": 8088,
+  "fallback": 2493,
+  "dropped": 11,
+  "unresolved": 0,
+  "fallback_reasons": {
+   "not reached by the 15:00 deadline: D7 estimator imputes; S9 bounds": 2493
+  },
+  "drop_reasons": {
+   "UNVERIFIABLE search": 9,
+   "article has no DOI (cannot be searched)": 2
+  }
+ },
+ "analysis_RO_pointers": {
+  "attempted": 14286,
+  "ok": 14268,
+  "fallback": 0,
+  "dropped": 18,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "not reached or UNVERIFIABLE (excluded, S7)": 18
+  }
+ },
+ "analysis_DOI_pointers": {
+  "attempted": 6814,
+  "ok": 6417,
+  "fallback": 0,
+  "dropped": 397,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "DOI to a repository other than the one the article was sampled for": 392,
+   "not reached or UNVERIFIABLE (excluded, S7)": 5
+  }
+ }
+}

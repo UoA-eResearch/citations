@@ -168,3 +168,6 @@ research-lab/runs/*/archive/nightly.log
 # Repository holdings study: per-dataset labels would list individual Indigenous datasets (plan section 8; D4)
 research-lab/runs/ancestral-repository-indigenous-holdings-policy-gap/results/tables/focus_*.tsv
 research-lab/runs/ancestral-repository-indigenous-holdings-policy-gap/results/tables/datasets_*.tsv
+# reviewer-only links census: pointer-level states stay out of git (D9); they are in the encrypted archive
+research-lab/runs/trust-availability-reviewer-only-links/results/tables/pointers_checked*.csv
+research-lab/runs/trust-availability-reviewer-only-links/results/tables/osf_at_risk_frozen_pilot.csv

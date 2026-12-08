@@ -1,0 +1,86 @@
+{
+ "check_RO_osf": {
+  "attempted": 13,
+  "ok": 13,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "not reached (random order)": 0,
+   "UNVERIFIABLE": 0
+  }
+ },
+ "check_RO_figshare": {
+  "attempted": 9,
+  "ok": 9,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "not reached (random order)": 0,
+   "UNVERIFIABLE": 0
+  }
+ },
+ "check_RO_dryad": {
+  "attempted": 3,
+  "ok": 1,
+  "fallback": 0,
+  "dropped": 2,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "not reached (random order)": 2,
+   "UNVERIFIABLE": 0
+  }
+ },
+ "check_RO_mendeley": {
+  "attempted": 2,
+  "ok": 2,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "not reached (random order)": 0,
+   "UNVERIFIABLE": 0
+  }
+ },
+ "check_DOI_figshare": {
+  "attempted": 397,
+  "ok": 57,
+  "fallback": 0,
+  "dropped": 340,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "not reached (random order)": 340,
+   "UNVERIFIABLE": 0
+  }
+ },
+ "check_DOI_dryad": {
+  "attempted": 190,
+  "ok": 48,
+  "fallback": 0,
+  "dropped": 142,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "not reached (random order)": 142,
+   "UNVERIFIABLE": 0
+  }
+ },
+ "check_DOI_zenodo": {
+  "attempted": 46,
+  "ok": 46,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "not reached (random order)": 0,
+   "UNVERIFIABLE": 0
+  }
+ }
+}

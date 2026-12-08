@@ -1,0 +1,41 @@
+{
+ "scenarios": {
+  "R3_p0.02": {
+   "coverage": 0.93,
+   "median_rel_bias": 0.005713852153462318,
+   "valid": 500,
+   "sims": 500,
+   "widen_to_95": 1.1
+  },
+  "R3_p0.05": {
+   "coverage": 0.948,
+   "median_rel_bias": 0.013428231788924494,
+   "valid": 500,
+   "sims": 500,
+   "widen_to_95": 1.05
+  },
+  "R1_p0.02": {
+   "coverage": 0.936,
+   "median_rel_bias": 0.006403936727602422,
+   "valid": 500,
+   "sims": 500,
+   "widen_to_95": 1.1
+  },
+  "R1_p0.05": {
+   "coverage": 0.958,
+   "median_rel_bias": -0.0023480951932752236,
+   "valid": 500,
+   "sims": 500,
+   "widen_to_95": 1.0
+  }
+ },
+ "worst_coverage": 0.93,
+ "widen_factor": 1.0,
+ "rule": "widen if any scenario's coverage < 0.90, by the largest factor restoring 0.95 (plan section 3)",
+ "structure": {
+  "ro_articles": 13131,
+  "ro_pointers": 14231,
+  "doi_articles": 5647,
+  "doi_pointers": 6417
+ }
+}

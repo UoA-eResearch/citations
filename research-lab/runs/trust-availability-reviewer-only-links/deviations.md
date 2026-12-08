@@ -162,3 +162,15 @@ keeps every first-version row.
   plan's 0.90 widening threshold, so no widening applies (results/tables/synthetic_summary.json).
 - Owner's wind-down instruction (2026-12-08 about 15:05): finish work in hand, start nothing new. This study is
   finished as far as the VM allows; the check results are archived encrypted (archive/README.md).
+
+## D9 — 2026-12-08 15:27. What is committed from the main analysis (after the main statistics; no number changes)
+
+- **Committed:** aggregates only (`results/summary.json`, `results/tables/s1_rates.csv`, `coverage.json`, the
+  synthetic summaries) and the H3 frozen at-risk set the plan requires (`results/tables/osf_at_risk_frozen.csv`:
+  PMCID, OSF node id, truncated SHA-256 of the key, year, publisher; 2930 rows; sha256 `ccebd7b294e896d29b26a994c295a223cd08ebe63e0bbc536b399b5d5edf9cf3`). Node ids
+  alone give no access to a private project; keys are never committed (plan section 8).
+- **Not committed:** the pointer-level table `pointers_checked.csv` (and its pilot version). It holds no key or URL,
+  but per article it says whose data link failed, and the plan frames the findings as a workflow gap, not as
+  individual authors. It is in the encrypted archive (`archive/README.md`) and is rebuilt by `code/analyse.py` from
+  the decrypted files. A .gitignore rule keeps it out.
+- **G7 sample** (`data/validation/`) stays in data/: it holds raw URLs and keys.

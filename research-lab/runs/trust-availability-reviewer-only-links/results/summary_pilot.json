@@ -1,0 +1,554 @@
+{
+ "mode": "pilot",
+ "coverage": {
+  "rows": [
+   {
+    "group": "RO",
+    "repo": "osf",
+    "pointers": 13,
+    "reached": 13,
+    "verified": 13,
+    "share_verified": 1.0
+   },
+   {
+    "group": "RO",
+    "repo": "figshare",
+    "pointers": 9,
+    "reached": 9,
+    "verified": 9,
+    "share_verified": 1.0
+   },
+   {
+    "group": "RO",
+    "repo": "dryad",
+    "pointers": 3,
+    "reached": 1,
+    "verified": 1,
+    "share_verified": 0.3333
+   },
+   {
+    "group": "RO",
+    "repo": "mendeley",
+    "pointers": 2,
+    "reached": 2,
+    "verified": 2,
+    "share_verified": 1.0
+   },
+   {
+    "group": "DOI",
+    "repo": "figshare",
+    "pointers": 397,
+    "reached": 57,
+    "verified": 57,
+    "share_verified": 0.1436
+   },
+   {
+    "group": "DOI",
+    "repo": "dryad",
+    "pointers": 190,
+    "reached": 48,
+    "verified": 48,
+    "share_verified": 0.2526
+   },
+   {
+    "group": "DOI",
+    "repo": "zenodo",
+    "pointers": 46,
+    "reached": 46,
+    "verified": 46,
+    "share_verified": 1.0
+   }
+  ],
+  "rule_80pct_met": false
+ },
+ "H1": {
+  "R": 11.190184049079756,
+  "lo": null,
+  "hi": null,
+  "lo_unwidened": null,
+  "hi_unwidened": null,
+  "widen_factor": 1.0,
+  "boot_valid": 1577,
+  "observed": 2,
+  "expected": 0.17872807017543857,
+  "ro_pointers": 25,
+  "ro_articles": 18,
+  "doi_pointers": 151,
+  "doi_articles": 140,
+  "ro_without_rate": 15,
+  "verdict": "Inconclusive",
+  "S1b_any_excess": null,
+  "fragile_S7": false
+ },
+ "H2": {
+  "f1": 2,
+  "n": 25,
+  "share": 0.08,
+  "lo": 0.0,
+  "hi": 0.21739130434782608,
+  "verdict": "Inconclusive",
+  "fragile_S7": false
+ },
+ "S7": {
+  "fail": {
+   "R": 11.190184049079756,
+   "lo": null,
+   "hi": null,
+   "h1": "Inconclusive",
+   "h2_share": 0.08,
+   "h2_lo": 0.0,
+   "h2_hi": 0.21992753623188394,
+   "h2": "Inconclusive"
+  },
+  "pass": {
+   "R": 11.190184049079756,
+   "lo": null,
+   "hi": null,
+   "h1": "Inconclusive",
+   "h2_share": 0.08,
+   "h2_lo": 0.0,
+   "h2_hi": 0.21992753623188394,
+   "h2": "Inconclusive"
+  }
+ },
+ "S1": [
+  {
+   "group": "RO",
+   "form": "RO",
+   "repo": "osf",
+   "n": 13,
+   "F1": 0,
+   "F1_rate": 0.0,
+   "F1_lo": 0.0,
+   "F1_hi": 0.22810184305529166,
+   "F2": 10,
+   "F2_rate": 0.7692307692307693,
+   "F2_lo": 0.49743126004873084,
+   "F2_hi": 0.918206209075343,
+   "OK_PUBLIC": 3,
+   "OK_KEY_ONLY": 10,
+   "FAIL_GONE": 0,
+   "FAIL_EMPTY": 0,
+   "FAIL_AUTH": 0
+  },
+  {
+   "group": "RO",
+   "form": "RO",
+   "repo": "figshare",
+   "n": 9,
+   "F1": 2,
+   "F1_rate": 0.2222222222222222,
+   "F1_lo": 0.06322376231222723,
+   "F1_hi": 0.5474166563271946,
+   "F2": 7,
+   "F2_rate": 0.7777777777777778,
+   "F2_lo": 0.4525833436728054,
+   "F2_hi": 0.9367762376877727,
+   "OK_PUBLIC": 1,
+   "OK_KEY_ONLY": 6,
+   "FAIL_GONE": 1,
+   "FAIL_EMPTY": 1,
+   "FAIL_AUTH": 0
+  },
+  {
+   "group": "RO",
+   "form": "RO",
+   "repo": "dryad",
+   "n": 1,
+   "F1": 0,
+   "F1_rate": 0.0,
+   "F1_lo": 0.0,
+   "F1_hi": 0.7934567085261071,
+   "F2": 1,
+   "F2_rate": 1.0,
+   "F2_lo": 0.20654329147389294,
+   "F2_hi": 1.0,
+   "OK_PUBLIC": 0,
+   "OK_KEY_ONLY": 1,
+   "FAIL_GONE": 0,
+   "FAIL_EMPTY": 0,
+   "FAIL_AUTH": 0
+  },
+  {
+   "group": "RO",
+   "form": "RO",
+   "repo": "mendeley",
+   "n": 2,
+   "F1": 0,
+   "F1_rate": 0.0,
+   "F1_lo": 0.0,
+   "F1_hi": 0.6576280471103807,
+   "F2": 0,
+   "F2_rate": 0.0,
+   "F2_lo": 0.0,
+   "F2_hi": 0.6576280471103807,
+   "OK_PUBLIC": 2,
+   "OK_KEY_ONLY": 0,
+   "FAIL_GONE": 0,
+   "FAIL_EMPTY": 0,
+   "FAIL_AUTH": 0
+  },
+  {
+   "group": "RO",
+   "form": "DOI",
+   "repo": "figshare",
+   "n": 2,
+   "F1": 0,
+   "F1_rate": 0.0,
+   "F1_lo": 0.0,
+   "F1_hi": 0.6576280471103807,
+   "F2": 0,
+   "F2_rate": 0.0,
+   "F2_lo": 0.0,
+   "F2_hi": 0.6576280471103807,
+   "OK_PUBLIC": 2,
+   "OK_KEY_ONLY": 0,
+   "FAIL_GONE": 0,
+   "FAIL_EMPTY": 0,
+   "FAIL_AUTH": 0
+  },
+  {
+   "group": "RO",
+   "form": "DOI",
+   "repo": "dryad",
+   "n": 7,
+   "F1": 1,
+   "F1_rate": 0.14285714285714285,
+   "F1_lo": 0.02567895594897479,
+   "F1_hi": 0.51313450331903,
+   "F2": 1,
+   "F2_rate": 0.14285714285714285,
+   "F2_lo": 0.02567895594897479,
+   "F2_hi": 0.51313450331903,
+   "OK_PUBLIC": 5,
+   "OK_KEY_ONLY": 0,
+   "FAIL_GONE": 2,
+   "FAIL_EMPTY": 0,
+   "FAIL_AUTH": 0
+  },
+  {
+   "group": "RO",
+   "form": "DOI",
+   "repo": "mendeley",
+   "n": 2,
+   "F1": 0,
+   "F1_rate": 0.0,
+   "F1_lo": 0.0,
+   "F1_hi": 0.6576280471103807,
+   "F2": 0,
+   "F2_rate": 0.0,
+   "F2_lo": 0.0,
+   "F2_hi": 0.6576280471103807,
+   "OK_PUBLIC": 2,
+   "OK_KEY_ONLY": 0,
+   "FAIL_GONE": 0,
+   "FAIL_EMPTY": 0,
+   "FAIL_AUTH": 0
+  },
+  {
+   "group": "RO",
+   "form": "LANDING",
+   "repo": "osf",
+   "n": 1,
+   "F1": 0,
+   "F1_rate": 0.0,
+   "F1_lo": 0.0,
+   "F1_hi": 0.7934567085261071,
+   "F2": 0,
+   "F2_rate": 0.0,
+   "F2_lo": 0.0,
+   "F2_hi": 0.7934567085261071,
+   "OK_PUBLIC": 1,
+   "OK_KEY_ONLY": 0,
+   "FAIL_GONE": 0,
+   "FAIL_EMPTY": 0,
+   "FAIL_AUTH": 0
+  },
+  {
+   "group": "RO",
+   "form": "LANDING",
+   "repo": "dryad",
+   "n": 2,
+   "F1": 0,
+   "F1_rate": 0.0,
+   "F1_lo": 0.0,
+   "F1_hi": 0.6576280471103807,
+   "F2": 0,
+   "F2_rate": 0.0,
+   "F2_lo": 0.0,
+   "F2_hi": 0.6576280471103807,
+   "OK_PUBLIC": 2,
+   "OK_KEY_ONLY": 0,
+   "FAIL_GONE": 0,
+   "FAIL_EMPTY": 0,
+   "FAIL_AUTH": 0
+  },
+  {
+   "group": "RO",
+   "form": "LANDING",
+   "repo": "mendeley",
+   "n": 1,
+   "F1": 0,
+   "F1_rate": 0.0,
+   "F1_lo": 0.0,
+   "F1_hi": 0.7934567085261071,
+   "F2": 0,
+   "F2_rate": 0.0,
+   "F2_lo": 0.0,
+   "F2_hi": 0.7934567085261071,
+   "OK_PUBLIC": 1,
+   "OK_KEY_ONLY": 0,
+   "FAIL_GONE": 0,
+   "FAIL_EMPTY": 0,
+   "FAIL_AUTH": 0
+  },
+  {
+   "group": "DOI",
+   "form": "DOI",
+   "repo": "figshare",
+   "n": 57,
+   "F1": 1,
+   "F1_rate": 0.017543859649122806,
+   "F1_lo": 0.003103584706680096,
+   "F1_hi": 0.09290966938262721,
+   "F2": 1,
+   "F2_rate": 0.017543859649122806,
+   "F2_lo": 0.003103584706680096,
+   "F2_hi": 0.09290966938262721,
+   "OK_PUBLIC": 56,
+   "OK_KEY_ONLY": 0,
+   "FAIL_GONE": 1,
+   "FAIL_EMPTY": 0,
+   "FAIL_AUTH": 0
+  },
+  {
+   "group": "DOI",
+   "form": "DOI",
+   "repo": "dryad",
+   "n": 48,
+   "F1": 1,
+   "F1_rate": 0.020833333333333332,
+   "F1_lo": 0.003687015979399688,
+   "F1_hi": 0.10899469137531158,
+   "F2": 1,
+   "F2_rate": 0.020833333333333332,
+   "F2_lo": 0.003687015979399688,
+   "F2_hi": 0.10899469137531158,
+   "OK_PUBLIC": 47,
+   "OK_KEY_ONLY": 0,
+   "FAIL_GONE": 1,
+   "FAIL_EMPTY": 0,
+   "FAIL_AUTH": 0
+  },
+  {
+   "group": "DOI",
+   "form": "DOI",
+   "repo": "zenodo",
+   "n": 46,
+   "F1": 1,
+   "F1_rate": 0.021739130434782608,
+   "F1_lo": 0.0038477551112426345,
+   "F1_hi": 0.11335554494333024,
+   "F2": 1,
+   "F2_rate": 0.021739130434782608,
+   "F2_lo": 0.0038477551112426345,
+   "F2_hi": 0.11335554494333024,
+   "OK_PUBLIC": 44,
+   "OK_KEY_ONLY": 0,
+   "FAIL_GONE": 2,
+   "FAIL_EMPTY": 0,
+   "FAIL_AUTH": 0
+  },
+  {
+   "group": "DOI",
+   "form": "LANDING",
+   "repo": "figshare",
+   "n": 1,
+   "F1": 0,
+   "F1_rate": 0.0,
+   "F1_lo": 0.0,
+   "F1_hi": 0.7934567085261071,
+   "F2": 0,
+   "F2_rate": 0.0,
+   "F2_lo": 0.0,
+   "F2_hi": 0.7934567085261071,
+   "OK_PUBLIC": 1,
+   "OK_KEY_ONLY": 0,
+   "FAIL_GONE": 0,
+   "FAIL_EMPTY": 0,
+   "FAIL_AUTH": 0
+  },
+  {
+   "group": "DOI",
+   "form": "LANDING",
+   "repo": "zenodo",
+   "n": 2,
+   "F1": 0,
+   "F1_rate": 0.0,
+   "F1_lo": 0.0,
+   "F1_hi": 0.6576280471103807,
+   "F2": 0,
+   "F2_rate": 0.0,
+   "F2_lo": 0.0,
+   "F2_hi": 0.6576280471103807,
+   "OK_PUBLIC": 2,
+   "OK_KEY_ONLY": 0,
+   "FAIL_GONE": 0,
+   "FAIL_EMPTY": 0,
+   "FAIL_AUTH": 0
+  }
+ ],
+ "S3": {
+  "osf": {
+   "n": 0,
+   "handle_100": 0
+  },
+  "figshare": {
+   "n": 79,
+   "handle_100": 2
+  },
+  "dryad": {
+   "n": 90,
+   "handle_100": 4
+  },
+  "zenodo": {
+   "n": 51,
+   "handle_100": 2
+  },
+  "mendeley": {
+   "n": 4,
+   "handle_100": 0
+  }
+ },
+ "S5_landing_vs_doi": {
+  "R": 0.0,
+  "lo": null,
+  "hi": null,
+  "n": 3
+ },
+ "S6_all_outside_reflist": {
+  "R": 5.1758407101838175,
+  "lo": 0.0,
+  "hi": 74.0,
+  "h1": "Inconclusive",
+  "ro_pointers": 48,
+  "doi_pointers": 198,
+  "h2_share": 0.08333333333333333,
+  "h2_lo": 0.0,
+  "h2_hi": 0.20194444444444437
+ },
+ "S8": {
+  "RO": {
+   "F1_before": 2,
+   "F1_after": 2,
+   "n": 25,
+   "successor_pending": 0
+  },
+  "DOI": {
+   "F1_before": 4,
+   "F1_after": 3,
+   "n": 151,
+   "successor_pending": 1
+  }
+ },
+ "S4": {
+  "osf_ro_pointers": 13,
+  "at_risk_pointers": 10,
+  "at_risk_share": 0.7692307692307693,
+  "articles_with_at_risk": 6,
+  "articles_only_at_risk": 5,
+  "by_year": {
+   "2026": 6,
+   "2027": 4
+  },
+  "top_publishers": [
+   [
+    "American Psychiatry Association",
+    4
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "Springer",
+    2
+   ],
+   [
+    "Nature Publishing Group",
+    2
+   ]
+  ]
+ },
+ "S2_note": "RO articles were harvested in full, DOI articles sampled (2,000 per repository): prevalence is reported as counts by year and publisher, not as a rate over a common denominator.",
+ "S2_ro_articles_by_year": {
+  "2014": 2,
+  "2026": 19,
+  "2027": 4
+ },
+ "S2_ro_by_publisher": [
+  [
+   "PLOS",
+   7
+  ],
+  [
+   "American Psychiatry Association",
+   4
+  ],
+  [
+   "Springer",
+   3
+  ],
+  [
+   "American Chemical Society",
+   2
+  ],
+  [
+   "",
+   2
+  ],
+  [
+   "Nature Publishing Group",
+   2
+  ],
+  [
+   "BMC",
+   1
+  ],
+  [
+   "Multidisciplinary Digital Publishing Institute (MDPI)",
+   1
+  ],
+  [
+   "Wiley",
+   1
+  ],
+  [
+   "Taylor & Francis",
+   1
+  ]
+ ],
+ "state_counts": {
+  "RO": {
+   "osf|OK_KEY_ONLY": 10,
+   "figshare|OK_KEY_ONLY": 6,
+   "osf|OK_PUBLIC": 3,
+   "mendeley|OK_PUBLIC": 2,
+   "dryad|NOT_REACHED": 2,
+   "figshare|FAIL_EMPTY": 1,
+   "dryad|OK_KEY_ONLY": 1,
+   "figshare|OK_PUBLIC": 1,
+   "figshare|FAIL_GONE": 1
+  },
+  "DOI": {
+   "figshare|NOT_REACHED": 340,
+   "dryad|NOT_REACHED": 142,
+   "figshare|OK_PUBLIC": 56,
+   "dryad|OK_PUBLIC": 47,
+   "zenodo|OK_PUBLIC": 44,
+   "zenodo|FAIL_GONE": 2,
+   "figshare|FAIL_GONE": 1,
+   "dryad|FAIL_GONE": 1
+  }
+ }
+}
