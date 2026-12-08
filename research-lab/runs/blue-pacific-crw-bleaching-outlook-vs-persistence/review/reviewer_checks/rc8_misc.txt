@@ -1,0 +1,8 @@
+full-history train rates {'2019': 0.11, '2020': 0.113, '2021': 0.114, '2022': 0.115, '2023': 0.117, '2024': 0.121, '2025': 0.13, '2026': 0.132}
+recent-10y train rates {'2019': 0.179, '2020': 0.182, '2021': 0.185, '2022': 0.197, '2023': 0.21, '2024': 0.228, '2025': 0.249, '2026': 0.243}
+S5 lead3 bss -0.472 hi -0.023 hi_w(1.75) 0.314
+S5 lead4 bss -0.467 hi -0.018 hi_w(1.75) 0.32
+S8 hawaii bss -0.81 hi -0.072 hi_w(1.75) 0.482
+S9 bss -0.23 hi 0.041 hi_w(1.75) 0.244
+coverage.json keys ['stations', 'issues', 'pairs'] stations fallback 0
+Brier gap 0.0202 reliability gap 0.0141 resolution gap 0.0051

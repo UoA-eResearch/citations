@@ -20,14 +20,17 @@ was downloaded, and the scoring code before it ran.*
   coverage in the synthetic histories, the interval runs from −0.982 to +0.432. That is still Inconclusive, so the
   verdict is not fragile under the rule fixed before the run (D3).
 - **Calibration explains most of the gap.**
-  - The outlook gives high probabilities too often. When it said 90%, an event followed in 67% of pairs; when it
-    said 50%, in 28%.
+  - Against these regional station records, the outlook gives high probabilities too often. When it said 90%, an
+    event followed in 67% of pairs; when it said 50%, in 28%. The size depends on how grid cells are mapped to
+    regions: with the centroid cell, 90% forecasts verified 75%.
   - The baseline errs the other way. Trained on 1985 onward, when events were rarer, its 50% forecasts verified 71%
     of the time.
   - Both rank pairs well, and almost equally: ROC AUC 0.901 for the outlook and 0.914 for the baseline (difference
     −0.014, −0.034 to +0.011).
   - Brier scores: outlook 0.131, baseline 0.111, a climatology of past seasons 0.174.
 - **Against climatology** the outlook gains +0.243 (−0.109 to +0.489). The baseline gains +0.360 (0.299 to 0.410).
+  The climatology is each station-season's base rate from 1985 to the year before issue (mean 0.117 over the
+  pairs), well below the 2019-2026 event rate of 0.252, so it is an easy reference.
 - **Exploratory, after the results (D5).**
   - E1 re-reads each outlook probability through a table of how often it verified in the reprocessed 2011-2019
     outlooks. Recalibrated this way, the outlook scores **+0.029 (−0.126 to +0.155)** against the baseline,
@@ -35,12 +38,13 @@ was downloaded, and the scoring code before it ran.*
   - E2 recalibrates both forecasts on the primary pairs themselves, an upper bound that no forecaster could have
     issued. On that bound the outlook still scores slightly below the baseline (−0.073).
 - **Patterns (secondary, not confirmatory):**
-  - The outlook's deficit grows with lead time: −0.05 in the first month of the window and −0.47 in the third and
-    fourth.
-  - It scored better than the baseline when El Niño was under way at issue (+0.46). That is a point estimate from 49
+  - The outlook's point estimates fall with lead time: −0.05 in the first month of the window and −0.47 in the
+    third and fourth. The third- and fourth-month intervals exclude 0 (upper bounds −0.02), but widened ×1.75 for
+    their known under-coverage they reach +0.31 and +0.32.
+  - Its point estimate was better than the baseline's when El Niño was under way at issue (+0.46). That rests on 49
     issues, too few for an interval.
   - In the 2023-25 global bleaching event it scored +0.15 (−0.37 to +0.48).
-  - At the two Hawaiian stations it scored −0.81 (−2.44 to −0.07).
+  - At the two Hawaiian stations it scored −0.81 (−2.44 to −0.07; widened, up to +0.48).
 
 ## In plain terms
 
@@ -56,15 +60,16 @@ On average the simple forecast scored better, but the margin is uncertain. We co
 forecast is slightly better, so the test is inconclusive.
 
 The clearest finding is about how to read the forecast. NOAA's forecast rarely misses a heat event: fewer than 3 in
-100 came when it had given no chance at all. But it gives high chances too often. When it said 90%, heat came about
-two times in three; when it said 50%, a little more than one time in four. The simple forecast had the opposite problem. It
+100 came when it had given no chance at all. But against these regional station records it gives high chances too often. When it said 90%,
+heat came about two times in three; when it said 50%, a little more than one time in four. The simple forecast had the opposite problem. It
 learned from earlier decades, when heat events were rarer, so it gave chances that were too low.
 
-NOAA's forecast scored better than the simple one when El Niño was already under way and during the record 2023-25
-bleaching years, though these smaller samples are less certain. It did worse further ahead and around Hawai'i.
+NOAA's forecast had the better average score when El Niño was already under way and during the record 2023-25
+bleaching years, but neither difference is clear from chance. It averaged worse further ahead and around Hawai'i,
+but not clearly so, given how small those samples are.
 
-This checks heat forecasts, not bleaching itself. We are also scoring this summer's forecasts, frozen now, once the
-results are in (about July 2027).
+This checks heat forecasts, not bleaching itself. We will also score this summer's forecasts, exactly as issued, once
+the results are in (about July 2027).
 
 ## What was asked
 
@@ -202,7 +207,9 @@ All intervals carry the coverage caveat above.
   - Against climatology: outlook +0.103, baseline +0.271.
   - AUC: outlook 0.870, baseline 0.857.
   - The same overforecasting appears: 0.9 forecasts verified 56%, and 1.0 forecasts 73%.
-  - The reprocessed sample therefore agrees with the as-issued one.
+  - The reprocessed sample therefore agrees with the as-issued one. On its own it would just meet the H1
+    "Supported" rule (upper bound +0.041 < +0.05), but not after widening (+0.244); it is the reading that comes
+    closest to a verdict other than Inconclusive.
 - **E1, out-of-sample recalibration (post hoc, D5).**
   - The table maps each outlook level to its frequency in S9, for example 0.5 → 0.31, 0.9 → 0.56 and 1.0 → 0.73.
     Applied to the primary pairs, it lowers the outlook's Brier score from 0.131 to 0.108.
@@ -229,15 +236,15 @@ handful of independent seasons each.
 - **It shows** that over 2019-2026 at Pacific island reef regions, the outlook as issued did not clearly beat a
   statistical forecast built from information available at issue. The point estimate favours the simple forecast,
   but the data cannot exclude a modest advantage for the outlook.
-- **It shows** that the outlook's probabilities ran high, as issued (2019-2026) and in the reprocessed 2011-2019
-  files. Its 0.5-0.9 forecasts verified at roughly 0.28-0.67 as issued. A user who reads the 90% map as "very
+- **It shows** that the outlook's probabilities ran high against these regional station records, as issued
+  (2019-2026) and in the reprocessed 2011-2019 files. Its 0.5-0.9 forecasts verified at roughly 0.28-0.67 as issued. A user who reads the 90% map as "very
   likely" gets about two chances in three.
 - **It shows** that the outlook and the baseline rank pairs almost equally well (AUC 0.90 and 0.91). Most of the
   Brier gap is calibration, not information.
   - Reliability accounts for 0.014 of the 0.020 gap in Brier score (S4).
   - A recalibration table built from the 2011-2019 outlooks brings the outlook level with the baseline (E1,
     exploratory).
-  - Even with both perfectly recalibrated in-sample, the baseline keeps a small edge (E2).
+  - Even with both recalibrated in-sample (E2, exploratory, post hoc), the baseline keeps a small edge (−0.073).
 - **It does not show** that the outlook is useless. Its point estimate beat climatology (+0.24, interval −0.11 to 0.49), it rarely missed an
   event, and its point estimates were positive when El Niño was under way (+0.46, 49 issues) and in the 2023-25 event
   (+0.15). Those subsets are small and were not the
@@ -245,8 +252,13 @@ handful of independent seasons each.
 - **It does not show** anything about bleaching itself. The truth is satellite heat stress from Coral Reef Watch's 5 km product suite, built on the
   CoralTemp sea-surface temperature dataset (Skirving et al. 2020, doi:10.3390/rs12233856), not observed bleaching.
 - **It does not show** that the baseline would have done as well operationally. It is fitted on the current version
-  of the station series, which may have been revised since the outlooks were issued (G1). Any such revision favours
-  the baseline.
+  of the station series and of the RONI El Niño index, both of which may have been revised since the outlooks were
+  issued (G1). Any such revision favours the baseline.
+- **It does not show** how much of the overforecasting is forecast error. The baseline is trained on the very station
+  series it is scored against, so it learns each region's mapping from conditions at issue to its 5 km,
+  90th-percentile alert level; the 0.5-degree outlook cannot. The size of the overforecast also depends on how cells
+  are mapped to regions: with the centroid cell, the outlook's 90% forecasts verify about 75% rather than 67%. The
+  direction holds under all three mappings.
 
 ## Limits
 
@@ -254,13 +266,26 @@ handful of independent seasons each.
   constructions, but over different pixels at different resolutions (5 km against about 55 km). The cell-mapping
   variants (S10) range from −0.08 to −0.31, and none changes the reading.
 - **Interval coverage.** The block bootstrap under-covers in synthetic histories with this sample's length
-  (81-87%). The ×1.75 widening addresses this, and the verdict holds under both.
+  (81-87%). The ×1.75 widening addresses this, and the verdict holds under both. The block length does not matter
+  either: in the reviewer's re-implementation, blocks of 13, 26 and 104 issues and a whole-calendar-year bootstrap
+  all give intervals containing +0.05 (blocks of 13: −0.530 to +0.081).
 - **Ten-point probability steps** limit the reliability analysis to 11 levels.
+- **What CRW's probability means.** The four-month composite at each probability level is the highest of the weekly
+  layers in the window (checked by the reviewer in every valid cell of all 396 issues), and each layer's level is
+  the one met by that share of ensemble members, floored to 10% steps. So P_O is the highest weekly probability, a
+  lower bound on the ensemble's probability of Alert Level 1 at some time in the window, which is the event scored
+  here. The extraction therefore does not create the overforecasting; if anything it understates the outlook.
+- **Cells on polygon edges.** Station polygons are 0.025-degree staircases, so some 0.5-degree cell centres fall
+  exactly on an edge; the code assigns them by its ray-casting rule. The reviewer's library assigns them differently
+  at 24 of 35 stations, changing about 5% of P_O values and moving the BSS from −0.181 to −0.182.
+- **Nauru** uses the planned nearest-cell fallback in all 380 issues (the `fallback` column of `pairs.csv`);
+  `coverage.json` counts station fallbacks as 0, which is wrong (D7).
 - **One period.** 2019-2026 includes a strong La Niña run (221 of 380 issues) and the 2023-25 global event. Results
   may not carry over to other periods.
 - **Missing days.** Pairs touching station gaps are left out (683 for gaps in the window, 228 for missing features).
   The gaps look like station outages; whether they relate to heat stress was not checked.
-- **Baseline training.** The baseline learned from 1985 onward and underforecast in a warmer period. A baseline
+- **Baseline training.** The baseline learned from 1985 onward and underforecast in a warmer period (in every
+  probability bin up to 0.9; about right above it). A baseline
   trained on recent years only might have scored better. That was not tested, and it would favour the baseline
   further.
 - **Alert Level 1 may not be the right ecological threshold everywhere.** This is a question of interpretation,
@@ -280,6 +305,22 @@ All are in `deviations.md`.
   - No interval for subsets shorter than one block.
   - More secondary download streams.
   - The exploratory recalibrations E1 and E2.
+- **D6 (after the results, before review).** A wording pass: the climatology comparison carries its interval, the
+  outage claim is hedged, and one citation is added to the ledger and narrowed.
+- **D7 (after the results; prompted by the independent review).** Wording only: the overforecasting is stated
+  against these regional station records and its dependence on the cell mapping; subset and lead-time claims carry
+  their widened intervals; the H2 forecasts are scored as issued, not frozen now; what CRW's probability means;
+  cells on polygon edges; Nauru's fallback; RONI revisions; the stale climatology. No number or verdict changed.
+
+## Review
+
+- **Independent review:** Claude Opus 5.5 (`claude-opus-5-5`), a fresh agent, started 2026-12-08 19:23 NZDT and
+  paused by a usage limit from about 19:30 to 22:51: publish with edits (`review/review.md`). It rebuilt the truth
+  (12,009 of 12,009 comparable pairs), the window rule (396 of 396 issues), the baseline (to the CSV's rounding) and
+  the score (BSS −0.1812) from the raw files with its own code, and confirmed the commit order and code freeze. The
+  fixes are in D7; the lab re-checked the reliability figures, widened bounds and S9 bounds against its own tables.
+  The reviewer is the same model as the lab agent, so the review is independent in context only.
+- **Confirmation pass** by the same reviewer: pending.
 
 ## How to reproduce
 

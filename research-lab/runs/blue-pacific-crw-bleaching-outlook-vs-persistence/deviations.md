@@ -138,3 +138,29 @@ Confirmed in the same pass:
    doi:10.3390/rs12233856, OpenAlex W3107846761. Its abstract supports only the truth half: CRW's v3.1 heat-stress
    suite is built on CoralTemp. The outlook files state that they are built from CFSv2-predicted SST. The sentence
    now claims only the truth half, and ledger row A15 is added.
+
+## D7. Fixes after the independent review (2026-12-08 22:59 NZDT; AFTER the results; review by Claude Opus 5.5: publish with edits)
+
+The review (`review/review.md`) reproduced the primary result from the raw files with independent code and found
+no error that changes a number or the verdict. H1 stays Inconclusive. Wording fixes, all applied to `report.md`
+(first version kept as `data/report_v1_pre_d7.md`):
+1. **Overforecasting** is stated "against these regional station records" (verdict bullet, plain terms, "It shows").
+   A new "does not show" bullet says that the baseline is trained on the verifying station series and that the size
+   of the overforecast depends on the cell mapping. Lab check from `pairs.csv` (Hawai'i rows excluded): 90% forecasts
+   verify 0.670 with the 90th-percentile mapping, 0.746 with the centroid cell, 0.597 with the maximum.
+2. **Subset and lead-time claims** carry their widened intervals (lead months 3 and 4 widened upper bounds +0.314 and
+   +0.320; Hawai'i +0.482; `summary.json` `hi_w`). El Niño and 2023-25 are described as point estimates whose
+   differences are not clear.
+3. **H2:** "frozen now" was untrue (`data/raw/manifest_prospective.tsv` is empty; the prospective fetch runs in
+   2027). Plain terms now say the forecasts will be scored as issued.
+4. Minor: what CRW's probability means (highest weekly layer, a lower bound on the window probability; reviewer's
+   check); cells on polygon edges (reviewer's rule differs at 24 of 35 stations, BSS −0.1823); S9 alone would just
+   meet "Supported" (upper +0.041) but not after widening (+0.244); RONI revisions added to the baseline-revision
+   caveat; E2 labelled exploratory in "What this does and does not show"; the climatology's mean of 0.117 against an
+   event rate of 0.252 (lab, `pairs.csv` `p_c`); block length immaterial (reviewer's `rc2_out.json`).
+5. **Coverage.** Nauru uses the planned nearest-cell fallback in all 380 issues (`pairs.csv` `fallback`), but
+   `coverage.json` (written by the frozen `score.py`) counts station fallbacks as 0. The file is left as generated;
+   the report's Limits and `results/plausibility.md` state the correct count.
+6. D6's confirmation list says "the baseline underforecasts in every bin"; the accurate statement is "in every bin up
+   to 0.9, about right above it" (decile bins: top bin mean 0.951, observed 0.962; the reviewer's finer top bin
+   0.974 against 0.966). D6 is left as written; this item corrects it.

@@ -1,0 +1,8 @@
+rows 13149 invariant failures {'range': 0, 'step': 0, 'e2_gt_e': 0, 'po2_gt_po': 0, 'po_gt_max': 0}
+trace ('20211121', 'fiji') lab p_o/e 1.000000 1 reviewer p_o/e ('1.0', '1')
+trace ('20200308', 'marshall_islands') lab p_o/e 0.800000 0 reviewer p_o/e ('0.8', '0')
+trace ('20240107', 'nauru') lab p_o/e 0.800000 1 reviewer p_o/e not rebuilt (fallback cell)
+baseline top bin (rint(p*10)=10): n 238 mean p 0.9744 obs 0.9664
+meta description: NOAA Coral Reef Watch issues a weekly Four-Month Coral Bleaching Heat Stress Outlook. This study scored 380 of those outlooks, issued from April 2019 to August 2026, at 35 Pacific island reef regions against what the regions&#x27; satellite heat-stress records then showed. The comparison was a simpl
+plain terms words 283
+'every bin' in report.md: False

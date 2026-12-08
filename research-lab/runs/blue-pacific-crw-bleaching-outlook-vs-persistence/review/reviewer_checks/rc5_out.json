@@ -1,0 +1,910 @@
+{
+ "primary": {
+  "n_pairs": 12389,
+  "n_issues": 380,
+  "event_rate": 0.2522,
+  "bs_a": 0.1314,
+  "bs_b": 0.1112,
+  "bss": -0.1812,
+  "lo": -0.639,
+  "hi": 0.1694,
+  "lo_w": -0.9824,
+  "hi_w": 0.4323
+ },
+ "S1_o": {
+  "n_pairs": 12389,
+  "n_issues": 380,
+  "event_rate": 0.2522,
+  "bs_a": 0.1314,
+  "bs_b": 0.1737,
+  "bss": 0.2434,
+  "lo": -0.109,
+  "hi": 0.4894,
+  "lo_w": -0.3734,
+  "hi_w": 0.6739
+ },
+ "S1_b": {
+  "n_pairs": 12389,
+  "n_issues": 380,
+  "event_rate": 0.2522,
+  "bs_a": 0.1112,
+  "bs_b": 0.1737,
+  "bss": 0.3595,
+  "lo": 0.2987,
+  "hi": 0.4096,
+  "lo_w": 0.2532,
+  "hi_w": 0.4472
+ },
+ "S2": {
+  "n_pairs": 12389,
+  "n_issues": 380,
+  "event_rate": 0.1453,
+  "bs_a": 0.0806,
+  "bs_b": 0.0792,
+  "bss": -0.0174,
+  "lo": -0.3844,
+  "hi": 0.2183,
+  "lo_w": -0.6596,
+  "hi_w": 0.395
+ },
+ "S3": {
+  "auc_a": 0.9006478929188255,
+  "auc_b": 0.9143697063903282,
+  "diff": -0.013721813471502697,
+  "lo": -0.03392203802249338,
+  "hi": 0.010778785955602424,
+  "reps_used": 1999
+ },
+ "S5": {
+  "1": {
+   "n_pairs": 12389,
+   "n_issues": 380,
+   "event_rate": 0.1365,
+   "bs_a": 0.0503,
+   "bs_b": 0.0478,
+   "bss": -0.0511,
+   "lo": -0.2692,
+   "hi": 0.1243,
+   "lo_w": -0.4329,
+   "hi_w": 0.2558
+  },
+  "2": {
+   "n_pairs": 12389,
+   "n_issues": 380,
+   "event_rate": 0.1364,
+   "bs_a": 0.0886,
+   "bs_b": 0.0696,
+   "bss": -0.2728,
+   "lo": -0.745,
+   "hi": 0.0582,
+   "lo_w": -1.0991,
+   "hi_w": 0.3066
+  },
+  "3": {
+   "n_pairs": 12389,
+   "n_issues": 380,
+   "event_rate": 0.1358,
+   "bs_a": 0.119,
+   "bs_b": 0.0808,
+   "bss": -0.4718,
+   "lo": -1.1474,
+   "hi": -0.0227,
+   "lo_w": -1.6542,
+   "hi_w": 0.3142
+  },
+  "4": {
+   "n_pairs": 12259,
+   "n_issues": 378,
+   "event_rate": 0.1357,
+   "bs_a": 0.1296,
+   "bs_b": 0.0883,
+   "bss": -0.4674,
+   "lo": -1.1677,
+   "hi": -0.0175,
+   "lo_w": -1.6929,
+   "hi_w": 0.3199
+  }
+ },
+ "S6": {
+  "el_nino": {
+   "n_pairs": 1715,
+   "n_issues": 49,
+   "event_rate": 0.4717,
+   "bs_a": 0.1058,
+   "bs_b": 0.1951,
+   "bss": 0.4576,
+   "lo": 0.4576,
+   "hi": 0.4576,
+   "lo_w": 0.4576,
+   "hi_w": 0.4576
+  },
+  "la_nina": {
+   "n_pairs": 7095,
+   "n_issues": 221,
+   "event_rate": 0.2276,
+   "bs_a": 0.1262,
+   "bs_b": 0.1002,
+   "bss": -0.2592,
+   "lo": -0.6251,
+   "hi": 0.0308,
+   "lo_w": -0.8996,
+   "hi_w": 0.2483
+  },
+  "neutral": {
+   "n_pairs": 3579,
+   "n_issues": 110,
+   "event_rate": 0.1959,
+   "bs_a": 0.1539,
+   "bs_b": 0.0929,
+   "bss": -0.6571,
+   "lo": -1.3795,
+   "hi": 0.078,
+   "lo_w": -1.9213,
+   "hi_w": 0.6294
+  }
+ },
+ "S7": {
+  "n_pairs": 4214,
+  "n_issues": 131,
+  "event_rate": 0.3536,
+  "bs_a": 0.1244,
+  "bs_b": 0.1466,
+  "bss": 0.1517,
+  "lo": -0.3699,
+  "hi": 0.4754,
+  "lo_w": -0.7611,
+  "hi_w": 0.7182
+ },
+ "S8": {
+  "n_pairs": 760,
+  "n_issues": 380,
+  "event_rate": 0.1434,
+  "bs_a": 0.1148,
+  "bs_b": 0.0634,
+  "bss": -0.8102,
+  "lo": -2.4422,
+  "hi": -0.0721,
+  "lo_w": -3.6662,
+  "hi_w": 0.4815
+ },
+ "S10": {
+  "p_o_max": {
+   "n_pairs": 12389,
+   "n_issues": 380,
+   "event_rate": 0.2522,
+   "bs_a": 0.1462,
+   "bs_b": 0.1112,
+   "bss": -0.3145,
+   "lo": -0.8463,
+   "hi": 0.0879,
+   "lo_w": -1.2452,
+   "hi_w": 0.3898
+  },
+  "p_o_cent": {
+   "n_pairs": 12389,
+   "n_issues": 380,
+   "event_rate": 0.2522,
+   "bs_a": 0.1201,
+   "bs_b": 0.1112,
+   "bss": -0.08,
+   "lo": -0.3735,
+   "hi": 0.1533,
+   "lo_w": -0.5937,
+   "hi_w": 0.3282
+  },
+  "p_o_nb3": {
+   "n_pairs": 12389,
+   "n_issues": 380,
+   "event_rate": 0.2522,
+   "bs_a": 0.1235,
+   "bs_b": 0.1112,
+   "bss": -0.1103,
+   "lo": -0.478,
+   "hi": 0.177,
+   "lo_w": -0.7538,
+   "hi_w": 0.3926
+  }
+ },
+ "S11": {
+  "n_pairs": 12389,
+  "n_issues": 380,
+  "event_rate": 0.2522,
+  "bs_a": 0.1314,
+  "bs_b": 0.1026,
+  "bss": -0.2801,
+  "lo": -0.7873,
+  "hi": 0.1144,
+  "lo_w": -1.1677,
+  "hi_w": 0.4103
+ },
+ "S12": {
+  "bss": -0.18116863175759979,
+  "lo": -0.7570641414333125,
+  "hi": 0.1944090538903599
+ },
+ "S9_primary_set": {
+  "n_pairs": 14280,
+  "n_issues": 408,
+  "event_rate": 0.1984,
+  "bs_a": 0.1378,
+  "bs_b": 0.112,
+  "bss": -0.2303,
+  "lo": -0.6831,
+  "hi": 0.0406,
+  "lo_w": -1.0227,
+  "hi_w": 0.2438
+ },
+ "S9_S1_o": {
+  "n_pairs": 14280,
+  "n_issues": 408,
+  "event_rate": 0.1984,
+  "bs_a": 0.1378,
+  "bs_b": 0.1536,
+  "bss": 0.1025,
+  "lo": -0.2685,
+  "hi": 0.316,
+  "lo_w": -0.5467,
+  "hi_w": 0.4762
+ },
+ "S9_S1_b": {
+  "n_pairs": 14280,
+  "n_issues": 408,
+  "event_rate": 0.1984,
+  "bs_a": 0.112,
+  "bs_b": 0.1536,
+  "bss": 0.2705,
+  "lo": 0.2021,
+  "hi": 0.3208,
+  "lo_w": 0.1509,
+  "hi_w": 0.3586
+ },
+ "S9_auc": {
+  "auc_a": 0.8699459480394782,
+  "auc_b": 0.8573740806592153,
+  "diff": 0.012571867380262947,
+  "lo": -0.01568659152721843,
+  "hi": 0.04319755467039814,
+  "reps_used": 1999
+ },
+ "S9_bins_o": [
+  [
+   0.0,
+   6805,
+   0.014
+  ],
+  [
+   0.1,
+   983,
+   0.112
+  ],
+  [
+   0.2,
+   728,
+   0.17
+  ],
+  [
+   0.3,
+   633,
+   0.232
+  ],
+  [
+   0.4,
+   620,
+   0.281
+  ],
+  [
+   0.5,
+   542,
+   0.308
+  ],
+  [
+   0.6,
+   685,
+   0.314
+  ],
+  [
+   0.7,
+   694,
+   0.393
+  ],
+  [
+   0.8,
+   788,
+   0.449
+  ],
+  [
+   0.9,
+   800,
+   0.562
+  ],
+  [
+   1.0,
+   1002,
+   0.726
+  ]
+ ],
+ "E": {
+  "block": 52,
+  "reps": 9999,
+  "n_pairs": 12389,
+  "E1_secondary_table": {
+   "0.0": {
+    "n": 6805,
+    "events": 92,
+    "freq": 0.013590949162503673
+   },
+   "0.1": {
+    "n": 983,
+    "events": 110,
+    "freq": 0.11229674796747967
+   },
+   "0.2": {
+    "n": 728,
+    "events": 124,
+    "freq": 0.17078189300411523
+   },
+   "0.3": {
+    "n": 633,
+    "events": 147,
+    "freq": 0.23264984227129337
+   },
+   "0.4": {
+    "n": 620,
+    "events": 174,
+    "freq": 0.2809983896940419
+   },
+   "0.5": {
+    "n": 542,
+    "events": 167,
+    "freq": 0.30847145488029465
+   },
+   "0.6": {
+    "n": 685,
+    "events": 215,
+    "freq": 0.3141399416909621
+   },
+   "0.7": {
+    "n": 694,
+    "events": 273,
+    "freq": 0.3935251798561151
+   },
+   "0.8": {
+    "n": 788,
+    "events": 354,
+    "freq": 0.44930291508238274
+   },
+   "0.9": {
+    "n": 800,
+    "events": 450,
+    "freq": 0.5624219725343321
+   },
+   "1.0": {
+    "n": 1002,
+    "events": 727,
+    "freq": 0.7253240279162513
+   }
+  },
+  "E1_recalibrated_outlook_vs_baseline": {
+   "bss": 0.029388382886431308,
+   "lo": -0.12566938448171444,
+   "hi": 0.15504731735676577,
+   "n_secondary_pairs": 14280,
+   "bs_recal": 0.10797081279049892
+  },
+  "E2_oracle": {
+   "bs_outlook_raw": 0.13139317136169185,
+   "bs_baseline_raw": 0.11123997579133191,
+   "bs_outlook_recal": 0.10568143951225104,
+   "bs_baseline_recal": 0.09850852734111792,
+   "bss_recal_outlook_vs_recal_baseline": -0.0728151396101433,
+   "bss_recal_outlook_vs_raw_baseline": 0.049968873505580214
+  }
+ },
+ "by_station_n_positive": 14,
+ "by_station_worst3": [
+  [
+   "marquesas_islands",
+   -109.69
+  ],
+  [
+   "northern_cook_islands",
+   -1.53
+  ],
+  [
+   "wake_atoll",
+   -1.32
+  ],
+  [
+   "marshall_islands",
+   -1.15
+  ]
+ ],
+ "by_station_best3": [
+  [
+   "eastern_new_caledonia",
+   0.36
+  ],
+  [
+   "western_fsm",
+   0.46
+  ],
+  [
+   "austral_islands",
+   0.66
+  ]
+ ],
+ "marquesas": {
+  "n": 380,
+  "events": 0,
+  "bs_o": 0.053842105263157886,
+  "bs_b": 0.0004864112140151991,
+  "bss": -109.69256569704714,
+  "n_cells": 2
+ },
+ "reliability_p_o": {
+  "mean_p": 0.349,
+  "bins": [
+   [
+    0.0,
+    5749,
+    0.015
+   ],
+   [
+    0.1,
+    614,
+    0.104
+   ],
+   [
+    0.2,
+    432,
+    0.16
+   ],
+   [
+    0.3,
+    443,
+    0.194
+   ],
+   [
+    0.4,
+    444,
+    0.241
+   ],
+   [
+    0.5,
+    353,
+    0.283
+   ],
+   [
+    0.6,
+    539,
+    0.321
+   ],
+   [
+    0.7,
+    641,
+    0.381
+   ],
+   [
+    0.8,
+    790,
+    0.477
+   ],
+   [
+    0.9,
+    992,
+    0.67
+   ],
+   [
+    1.0,
+    1392,
+    0.827
+   ]
+  ]
+ },
+ "reliability_p_o_cent": {
+  "mean_p": 0.2844,
+  "bins": [
+   [
+    0.0,
+    6505,
+    0.031
+   ],
+   [
+    0.1,
+    676,
+    0.172
+   ],
+   [
+    0.2,
+    467,
+    0.227
+   ],
+   [
+    0.3,
+    466,
+    0.275
+   ],
+   [
+    0.4,
+    451,
+    0.344
+   ],
+   [
+    0.5,
+    396,
+    0.424
+   ],
+   [
+    0.6,
+    503,
+    0.459
+   ],
+   [
+    0.7,
+    595,
+    0.491
+   ],
+   [
+    0.8,
+    662,
+    0.612
+   ],
+   [
+    0.9,
+    713,
+    0.746
+   ],
+   [
+    1.0,
+    955,
+    0.826
+   ]
+  ]
+ },
+ "reliability_p_o_max": {
+  "mean_p": 0.3726,
+  "bins": [
+   [
+    0.0,
+    5562,
+    0.014
+   ],
+   [
+    0.1,
+    598,
+    0.097
+   ],
+   [
+    0.2,
+    402,
+    0.149
+   ],
+   [
+    0.3,
+    416,
+    0.171
+   ],
+   [
+    0.4,
+    420,
+    0.238
+   ],
+   [
+    0.5,
+    333,
+    0.282
+   ],
+   [
+    0.6,
+    508,
+    0.317
+   ],
+   [
+    0.7,
+    605,
+    0.349
+   ],
+   [
+    0.8,
+    774,
+    0.419
+   ],
+   [
+    0.9,
+    1018,
+    0.597
+   ],
+   [
+    1.0,
+    1753,
+    0.776
+   ]
+  ]
+ },
+ "by_year": {
+  "2019": {
+   "rate": 0.157,
+   "mean_po": 0.345,
+   "mean_pb": 0.158
+  },
+  "2020": {
+   "rate": 0.195,
+   "mean_po": 0.367,
+   "mean_pb": 0.128
+  },
+  "2021": {
+   "rate": 0.146,
+   "mean_po": 0.301,
+   "mean_pb": 0.119
+  },
+  "2022": {
+   "rate": 0.212,
+   "mean_po": 0.301,
+   "mean_pb": 0.147
+  },
+  "2023": {
+   "rate": 0.34,
+   "mean_po": 0.375,
+   "mean_pb": 0.199
+  },
+  "2024": {
+   "rate": 0.417,
+   "mean_po": 0.42,
+   "mean_pb": 0.285
+  },
+  "2025": {
+   "rate": 0.246,
+   "mean_po": 0.316,
+   "mean_pb": 0.168
+  },
+  "2026": {
+   "rate": 0.335,
+   "mean_po": 0.387,
+   "mean_pb": 0.217
+  }
+ },
+ "A5_points_total": 214,
+ "A5_regions_sample": [
+  [
+   "caribbean.php#abc_islands",
+   1
+  ],
+  [
+   "brazil.php#abrolhos_reefs",
+   1
+  ],
+  [
+   "middle_east.php#aden",
+   1
+  ],
+  [
+   "middle_east.php#al_wusta",
+   1
+  ],
+  [
+   "southeast_asia.php#andaman",
+   1
+  ],
+  [
+   "polynesia.php#austral_islands",
+   1
+  ],
+  [
+   "middle_east.php#bahrain",
+   1
+  ],
+  [
+   "southeast_asia.php#bangka_belitung",
+   1
+  ],
+  [
+   "western_indian_ocean.php#bassas_da_india",
+   1
+  ],
+  [
+   "australia.php#beagle_gulf",
+   1
+  ],
+  [
+   "caribbean.php#belize",
+   1
+  ],
+  [
+   "atlantic_ocean.php#bermuda",
+   1
+  ],
+  [
+   "southeast_asia.php#brunei_darussalam",
+   1
+  ],
+  [
+   "brazil.php#buzios",
+   1
+  ],
+  [
+   "eastern_atlantic.php#cape_verde",
+   1
+  ],
+  [
+   "caribbean.php#cayman_islands",
+   1
+  ],
+  [
+   "atlantic_ocean.php#central_bahamas",
+   1
+  ],
+  [
+   "western_indian_ocean.php#central_mozambique",
+   1
+  ],
+  [
+   "coral_triangle.php#central_philippines",
+   1
+  ],
+  [
+   "australia.php#central_western_aus",
+   1
+  ],
+  [
+   "south_asia.php#chagos_archipelago",
+   1
+  ],
+  [
+   "melanesia.php#chesterfield_islands",
+   1
+  ],
+  [
+   "australia.php#christmas_island",
+   1
+  ],
+  [
+   "eastern_pacific.php#clipperton_island",
+   1
+  ],
+  [
+   "caribbean.php#colombia_atlantic",
+   1
+  ],
+  [
+   "western_indian_ocean.php#comoros",
+   1
+  ],
+  [
+   "brazil.php#costa_dos_corais",
+   1
+  ],
+  [
+   "caribbean.php#costa_rica_atlantic",
+   1
+  ],
+  [
+   "eastern_pacific.php#costa_rica_pacific",
+   1
+  ],
+  [
+   "middle_east.php#dhofar",
+   1
+  ],
+  [
+   "east_asia.php#dongsha",
+   1
+  ],
+  [
+   "southeast_asia.php#east_gulf_of_thailand",
+   1
+  ],
+  [
+   "coral_triangle.php#east_java_bali",
+   1
+  ],
+  [
+   "coral_triangle.php#east_kalimantan",
+   1
+  ],
+  [
+   "coral_triangle.php#east_nusa_tenggara",
+   1
+  ],
+  [
+   "polynesia.php#easter_island",
+   1
+  ],
+  [
+   "micronesia.php#eastern_fsm",
+   1
+  ],
+  [
+   "melanesia.php#eastern_new_caledonia",
+   1
+  ],
+  [
+   "middle_east.php#eastern_persian_gulf",
+   1
+  ],
+  [
+   "coral_triangle.php#eastern_philippines",
+   1
+  ],
+  [
+   "south_asia.php#eastern_sri_lanka",
+   1
+  ],
+  [
+   "middle_east.php#eastern_yemen",
+   1
+  ],
+  [
+   "middle_east.php#egypt",
+   1
+  ],
+  [
+   "eastern_pacific.php#el_salvador",
+   1
+  ],
+  [
+   "middle_east.php#eritrea",
+   1
+  ],
+  [
+   "brazil.php#fernando_de_noronha",
+   1
+  ],
+  [
+   "melanesia.php#fiji",
+   1
+  ],
+  [
+   "florida.php#florida_keys",
+   1
+  ],
+  [
+   "gulf_of_america.php#flower_garden",
+   1
+  ],
+  [
+   "eastern_pacific.php#galapagos",
+   1
+  ],
+  [
+   "great_barrier_reef.php#gbr_central",
+   1
+  ],
+  [
+   "great_barrier_reef.php#gbr_far_northern",
+   1
+  ],
+  [
+   "great_barrier_reef.php#gbr_northern",
+   1
+  ],
+  [
+   "great_barrier_reef.php#gbr_southern",
+   1
+  ],
+  [
+   "micronesia.php#gilbert_islands",
+   1
+  ],
+  [
+   "western_indian_ocean.php#glorieuse_geyser",
+   1
+  ],
+  [
+   "southeast_asia.php#great_nicobar",
+   1
+  ],
+  [
+   "micronesia.php#guam",
+   1
+  ],
+  [
+   "middle_east.php#gulf_of_aqaba",
+   1
+  ],
+  [
+   "australia.php#gulf_of_carpentaria",
+   1
+  ]
+ ],
+ "A4_max_BAA_code_in_37_station_files": 7
+}

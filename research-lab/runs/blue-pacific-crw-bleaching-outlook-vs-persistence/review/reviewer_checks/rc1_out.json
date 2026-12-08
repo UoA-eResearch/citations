@@ -1,0 +1,456 @@
+{
+ "cutoff": "2026-12-03",
+ "issues_listed": 396,
+ "drop": {
+  "late": [
+   [
+    "20190811",
+    268
+   ]
+  ],
+  "after_cutoff": [
+   "20260823",
+   "20260830",
+   "20260906",
+   "20260913",
+   "20260920",
+   "20260927",
+   "20261004",
+   "20261011",
+   "20261018",
+   "20261025",
+   "20261101",
+   "20261108",
+   "20261115",
+   "20261122",
+   "20261129"
+  ]
+ },
+ "n_compared": 12009,
+ "po_mismatch": [
+  [
+   "20190428",
+   "papua_new_guinea",
+   "0.100000",
+   0.2
+  ],
+  [
+   "20190428",
+   "northern_cnmi",
+   "0.000000",
+   0.1
+  ],
+  [
+   "20190428",
+   "society_archipelago",
+   "0.100000",
+   0.2
+  ],
+  [
+   "20190428",
+   "southern_cook_islands",
+   "0.100000",
+   0.0
+  ],
+  [
+   "20190505",
+   "west_papua",
+   "0.200000",
+   0.3
+  ],
+  [
+   "20190505",
+   "marshall_islands",
+   "0.600000",
+   0.5
+  ],
+  [
+   "20190505",
+   "western_fsm",
+   "0.500000",
+   0.4
+  ],
+  [
+   "20190505",
+   "samoas",
+   "0.400000",
+   0.6
+  ],
+  [
+   "20190505",
+   "southern_line_islands",
+   "0.100000",
+   0.0
+  ],
+  [
+   "20190512",
+   "northern_cook_islands",
+   "0.700000",
+   0.9
+  ],
+  [
+   "20190512",
+   "samoas",
+   "0.000000",
+   0.1
+  ],
+  [
+   "20190519",
+   "northern_cnmi",
+   "0.400000",
+   0.5
+  ],
+  [
+   "20190526",
+   "papua_new_guinea",
+   "0.100000",
+   0.0
+  ],
+  [
+   "20190526",
+   "gilbert_islands",
+   "0.900000",
+   1.0
+  ],
+  [
+   "20190616",
+   "northern_cnmi",
+   "0.300000",
+   0.4
+  ],
+  [
+   "20190623",
+   "papua_new_guinea",
+   "0.700000",
+   0.8
+  ],
+  [
+   "20190707",
+   "papua_new_guinea",
+   "0.900000",
+   0.8
+  ],
+  [
+   "20190707",
+   "west_papua",
+   "0.200000",
+   0.3
+  ],
+  [
+   "20190707",
+   "northern_cnmi",
+   "0.800000",
+   0.9
+  ],
+  [
+   "20190707",
+   "palau",
+   "0.300000",
+   0.2
+  ],
+  [
+   "20190721",
+   "solomon_islands",
+   "0.100000",
+   0.2
+  ],
+  [
+   "20190728",
+   "solomon_islands",
+   "0.300000",
+   0.4
+  ],
+  [
+   "20190728",
+   "west_papua",
+   "0.500000",
+   0.7
+  ],
+  [
+   "20190728",
+   "northern_cnmi",
+   "0.800000",
+   0.9
+  ],
+  [
+   "20190804",
+   "west_papua",
+   "0.600000",
+   0.7
+  ],
+  [
+   "20190804",
+   "northern_cnmi",
+   "0.600000",
+   0.7
+  ],
+  [
+   "20190818",
+   "northern_cnmi",
+   "0.700000",
+   0.8
+  ],
+  [
+   "20190825",
+   "northern_cnmi",
+   "0.500000",
+   0.6
+  ],
+  [
+   "20190901",
+   "northern_cnmi",
+   "0.300000",
+   0.4
+  ],
+  [
+   "20190908",
+   "solomon_islands",
+   "0.300000",
+   0.4
+  ]
+ ],
+ "e_mismatch": [],
+ "rule_mismatch": [],
+ "orientation": {
+  "cells_checked": 68001912,
+  "violations": 0,
+  "cells_lvl10_gt_lvl100": 35666783
+ },
+ "composite_vs_weekly": {
+  "issues": 396,
+  "cells_equal": 68001912,
+  "cells_total": 68001912,
+  "comp_gt_weekmax": 0,
+  "comp_lt_weekmax": 0,
+  "weeks_in_window_counts": {
+   "2-17": 91,
+   "2-16": 91,
+   "2-15": 83,
+   "2-19": 37,
+   "2-18": 91,
+   "2-14": 3
+  }
+ },
+ "cells": {
+  "chesterfield_islands": {
+   "n": 12,
+   "max_ring_lon_span": 1.9000000000000057
+  },
+  "eastern_new_caledonia": {
+   "n": 23,
+   "max_ring_lon_span": 5.25
+  },
+  "fiji": {
+   "n": 53,
+   "max_ring_lon_span": 5.400000000000006
+  },
+  "papua_new_guinea": {
+   "n": 125,
+   "max_ring_lon_span": 8.75
+  },
+  "solomon_islands": {
+   "n": 69,
+   "max_ring_lon_span": 7.449999999999989
+  },
+  "vanuatu": {
+   "n": 35,
+   "max_ring_lon_span": 2.549999999999983
+  },
+  "west_papua": {
+   "n": 52,
+   "max_ring_lon_span": 3.6499999999999773
+  },
+  "western_new_caledonia": {
+   "n": 11,
+   "max_ring_lon_span": 4.450000000000017
+  },
+  "eastern_fsm": {
+   "n": 43,
+   "max_ring_lon_span": 3.450000000000017
+  },
+  "gilbert_islands": {
+   "n": 13,
+   "max_ring_lon_span": 1.4499999999999886
+  },
+  "guam": {
+   "n": 3,
+   "max_ring_lon_span": 1.1499999999999773
+  },
+  "marshall_islands": {
+   "n": 37,
+   "max_ring_lon_span": 1.6999999999999886
+  },
+  "nauru": {
+   "n": 0,
+   "max_ring_lon_span": 0.549999999999983
+  },
+  "northern_cnmi": {
+   "n": 8,
+   "max_ring_lon_span": 1.0999999999999943
+  },
+  "palau": {
+   "n": 3,
+   "max_ring_lon_span": 1.049999999999983
+  },
+  "phoenix_islands": {
+   "n": 4,
+   "max_ring_lon_span": 0.799999999999983
+  },
+  "western_fsm": {
+   "n": 4,
+   "max_ring_lon_span": 0.8499999999999943
+  },
+  "austral_islands": {
+   "n": 5,
+   "max_ring_lon_span": 0.8499999999999943
+  },
+  "easter_island": {
+   "n": 1,
+   "max_ring_lon_span": 0.45000000000001705
+  },
+  "marquesas_islands": {
+   "n": 1,
+   "max_ring_lon_span": 0.8000000000000114
+  },
+  "northern_cook_islands": {
+   "n": 4,
+   "max_ring_lon_span": 0.6500000000000057
+  },
+  "northern_line_islands": {
+   "n": 5,
+   "max_ring_lon_span": 0.9000000000000057
+  },
+  "northern_tonga": {
+   "n": 2,
+   "max_ring_lon_span": 0.6999999999999886
+  },
+  "pitcairn": {
+   "n": 4,
+   "max_ring_lon_span": 0.6499999999999773
+  },
+  "samoas": {
+   "n": 9,
+   "max_ring_lon_span": 1.9000000000000057
+  },
+  "society_archipelago": {
+   "n": 11,
+   "max_ring_lon_span": 1.8500000000000227
+  },
+  "southern_cook_islands": {
+   "n": 8,
+   "max_ring_lon_span": 1.450000000000017
+  },
+  "southern_line_islands": {
+   "n": 2,
+   "max_ring_lon_span": 0.700000000000017
+  },
+  "southern_tonga": {
+   "n": 16,
+   "max_ring_lon_span": 2.0
+  },
+  "tuamotu_archipelago": {
+   "n": 69,
+   "max_ring_lon_span": 7.449999999999989
+  },
+  "tuvalu": {
+   "n": 7,
+   "max_ring_lon_span": 0.6500000000000057
+  },
+  "wallis_futuna": {
+   "n": 3,
+   "max_ring_lon_span": 0.6500000000000057
+  },
+  "howland_baker": {
+   "n": 2,
+   "max_ring_lon_span": 0.5
+  },
+  "johnston_atoll": {
+   "n": 2,
+   "max_ring_lon_span": 0.6500000000000057
+  },
+  "wake_atoll": {
+   "n": 1,
+   "max_ring_lon_span": 0.799999999999983
+  }
+ },
+ "holes": {
+  "chesterfield_islands": 0,
+  "eastern_new_caledonia": 0,
+  "fiji": 0,
+  "papua_new_guinea": 0,
+  "solomon_islands": 0,
+  "vanuatu": 0,
+  "west_papua": 0,
+  "western_new_caledonia": 0,
+  "eastern_fsm": 0,
+  "gilbert_islands": 0,
+  "guam": 0,
+  "marshall_islands": 0,
+  "nauru": 0,
+  "northern_cnmi": 0,
+  "palau": 0,
+  "phoenix_islands": 0,
+  "western_fsm": 0,
+  "austral_islands": 0,
+  "easter_island": 0,
+  "marquesas_islands": 0,
+  "northern_cook_islands": 0,
+  "northern_line_islands": 0,
+  "northern_tonga": 0,
+  "pitcairn": 0,
+  "samoas": 0,
+  "society_archipelago": 0,
+  "southern_cook_islands": 0,
+  "southern_line_islands": 0,
+  "southern_tonga": 0,
+  "tuamotu_archipelago": 0,
+  "tuvalu": 0,
+  "wallis_futuna": 0,
+  "howland_baker": 0,
+  "johnston_atoll": 0,
+  "wake_atoll": 0
+ },
+ "n_mine_pairs": 12920,
+ "mine_missing_e": 683,
+ "pairs_csv_study_rows": 12389,
+ "pairs_csv_rows_not_in_mine": 0,
+ "lab_cells": {
+  "chesterfield_islands": 12,
+  "eastern_new_caledonia": 22,
+  "fiji": 53,
+  "papua_new_guinea": 113,
+  "solomon_islands": 66,
+  "vanuatu": 32,
+  "west_papua": 50,
+  "western_new_caledonia": 10,
+  "eastern_fsm": 47,
+  "gilbert_islands": 14,
+  "guam": 3,
+  "marshall_islands": 38,
+  "nauru": 1,
+  "northern_cnmi": 11,
+  "palau": 5,
+  "phoenix_islands": 8,
+  "western_fsm": 4,
+  "austral_islands": 4,
+  "easter_island": 1,
+  "marquesas_islands": 2,
+  "northern_cook_islands": 3,
+  "northern_line_islands": 4,
+  "northern_tonga": 2,
+  "pitcairn": 4,
+  "samoas": 9,
+  "society_archipelago": 9,
+  "southern_cook_islands": 9,
+  "southern_line_islands": 3,
+  "southern_tonga": 15,
+  "tuamotu_archipelago": 73,
+  "tuvalu": 6,
+  "wallis_futuna": 3,
+  "howland_baker": 1,
+  "johnston_atoll": 2,
+  "wake_atoll": 1
+ },
+ "po_mismatch_n": 668,
+ "e_mismatch_n": 0
+}
