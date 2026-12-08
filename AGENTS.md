@@ -229,8 +229,16 @@ Notes on the collectors:
 ## 7. State on 2026-12-08
 
 - **149 leads.** 91 have reports, with verdicts: 41 Inconclusive, 31 Refuted, 15 Supported, 2 Unsupported and 2
-  Pending (the City Rail Link test and the meta-study paper). 10 were skipped. Twelve drafts await review (not yet in
-  these counts), 1 study is collecting data, and 1 is running (`trust-availability-reviewer-only-links`). 34 have not been started, 29 of them within reach.
+  Pending (the City Rail Link test and the meta-study paper). 10 were skipped. Thirteen drafts await review (not yet
+  in these counts), 1 study is collecting data, and 1 is mid-analysis (`trust-availability-reviewer-only-links`). 33
+  have not been started, 28 of them within reach.
+- **Wind-down (owner, 2026-12-08 about 15:05): finish work in hand, start no new leads; the VM is about to be
+  deleted.** Everything needed to resume is in git. Three studies keep private per-unit files in `archive/*.age`,
+  encrypted to the owner's age key (public key `age1vmkfalh0648...`, see
+  `runs/trust-retraction-risk-frozen-forecast/archive/README.md`): the sealed forecast, the rebuttal study's claims
+  and labels, and the reviewer-only links census's check results. **The owner's private key file
+  (`~/retraction-forecast-age-key.txt` on the VM) must be copied off the VM before deletion, or all three archives
+  become unreadable.**
 - **leads.json schema.** Every lead has:
   - `id`, `title`, `domain`, `hypothesis`, `gap`;
   - `value_score`, `cost_score` and their rationales, `est_wall_time`, `est_data_gb`;
@@ -259,7 +267,7 @@ Notes on the collectors:
   | `future-health-nz-device-recall-reliance-lag` | 12-07 06:45 (done; D5) | 12-07 11:45 (done; D6; published 12-07) |
   | `energy-movement-methanex-gas-circuit-breaker` | 12-07 16:58, Opus 5.5 (done; D5) | 12-07 21:58 (done; D6; published 12-07) |
   | `energy-movement-edb-peak-forecast-calibration` | 12-08 02:58, Opus 5.5 (done; D5) | 12-08 07:58 (done; D6; published 12-08) |
-  | `future-health-waitlist-validation-sweeps` | 12-08 12:58 (inputs in LFS since 12-06) | 12-08 17:58 |
+  | `future-health-waitlist-validation-sweeps` | 12-08 15:01, Opus 5.5 (slot slipped ~2 h: the session paused 09:15-15:00) | 12-08 20:01 or later |
   | `frontier-xrd-domain-randomised-sim2real` | 12-08 22:58 | 12-09 03:58 (D4: per-seed probabilities saved for an LFS bundle, so it can be reviewed without the weights) |
   | `trust-review-mill-open-screen` | 12-09 08:58, ahead of CRW: its corpora take about 18 h to re-fetch and its flagged-DOI table can never be archived | 12-09 13:58 if the VM is still up |
   | `blue-pacific-crw-bleaching-outlook-vs-persistence` | after the review-mill study (inputs re-downloadable; can wait for a new machine) | |
@@ -271,6 +279,7 @@ Notes on the collectors:
   | `ancestral-plos-inclusivity-indigenous-reporting` | after connectivity (texts re-fetchable from Europe PMC; re-classifying needs a GPU, so a new-machine reviewer checks from the committed labels.tsv, validation.json and analysis.json) | |
   | `ancestral-repository-indigenous-holdings-policy-gap` | after PLOS inclusivity (per-dataset labels are never committed; a new-machine reviewer checks from repositories.tsv, policy_labels.tsv, validation.json and analysis.json, and can re-fetch policy pages from policy_pages.tsv) | |
   | `ancestral-nagpra-2024-digital-withdrawal` | after repository holdings (per-record classes are never committed; a new-machine reviewer checks from strata.tsv, analysis.json, validation.json, met_s3.json and explore_checks.json, and can re-walk MIA and the Met from their public git repositories) | |
+  | `trust-rebuttal-claim-fidelity` | after NAGPRA (claims and labels in `archive/private_claims_labels.tar.zst.age`; a new-machine reviewer judges from the committed tables and code unless the owner decrypts) | |
 
   - Publish each study after its confirmation.
   - All must be published before the VM ends on 2026-12-09, because their data (`runs/*/data`) live only on the
@@ -340,6 +349,18 @@ Notes on the collectors:
   31 of the 33 window-T events are one library removing both classes alike, which an A-versus-B contrast cannot see.
   E1 (strict B) −0.18. S3: the Met withdrew public-domain status from 13.2% of A objects against 0.05% of B (classes
   unvalidated). S6 +1.08, carried by one museum. Only class-by-stratum aggregates are ever committed.
+- **Drafted 2026-12-08 and queued: rebuttal claim fidelity** (`trust-rebuttal-claim-fidelity`, draft 3b73049b). H1
+  Inconclusive: an estimated 4.9% of 2,379 checkable "Amendments from Version N" claims in 1,847 F1000-platform
+  articles describe a change not visible in the next version (one-sided 95% bounds 3.7% to 6.6%, against a 5% bar);
+  S5 (UNCLEAR as not made) 8.1%. D2, before any label was scored: a link-filter bug found by the G3
+  re-implementation (15 link claims re-called) and a union bootstrap interval chosen on synthetic coverage.
+- **Reviewer-only links census, state at wind-down (2026-12-08 15:15).** All checks finished 05:44; the successor
+  search stopped at its 15:00 deadline with 8,097 of 10,590 article DOIs searched (random order), so D7's
+  partial-search estimator applies. The check results, pointers and successors are in
+  `archive/private_checks_pointers.tar.zst.age` (owner's key). Still to do: implement D7's estimator in
+  `code/analyse.py` (it currently counts unsearched failing pointers as having no successor), the synthetic check,
+  the main analysis, G7 validation, gates and the report. Without the decrypted archive a new machine cannot redo the
+  checks: they were time-stamped observations.
 - **Reviewer-only links census, D7 (2026-12-08 08:00, before any main statistic):** `analyse.py` would have read
   the D5 first-version check files after the re-checked ones (sorted glob), undoing D5; both scripts now skip
   `*_v1.jsonl`. The successor search (10,590 article DOIs) runs in 12 threads, random order, to 15:00 at most
