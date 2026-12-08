@@ -229,16 +229,22 @@ Notes on the collectors:
 ## 7. State on 2026-12-08
 
 - **149 leads.** 91 have reports, with verdicts: 41 Inconclusive, 31 Refuted, 15 Supported, 2 Unsupported and 2
-  Pending (the City Rail Link test and the meta-study paper). 10 were skipped. Thirteen drafts await review (not yet
-  in these counts), 1 study is collecting data, and 1 is mid-analysis (`trust-availability-reviewer-only-links`). 33
-  have not been started, 28 of them within reach.
+  Pending (the City Rail Link test and the meta-study paper). 10 were skipped. Fourteen drafts await review (not yet
+  in these counts) and 1 study is collecting data. 33 have not been started, 28 of them within reach.
 - **Wind-down (owner, 2026-12-08 about 15:05): finish work in hand, start no new leads; the VM is about to be
   deleted.** Everything needed to resume is in git. Three studies keep private per-unit files in `archive/*.age`,
   encrypted to the owner's age key (public key `age1vmkfalh0648...`, see
   `runs/trust-retraction-risk-frozen-forecast/archive/README.md`): the sealed forecast, the rebuttal study's claims
-  and labels, and the reviewer-only links census's check results. **The owner's private key file
-  (`~/retraction-forecast-age-key.txt` on the VM) must be copied off the VM before deletion, or all three archives
-  become unreadable.**
+  and labels, and the reviewer-only links census's check results (plus its G7 and E1 data). **The owner's private key
+  file (`~/retraction-forecast-age-key.txt` on the VM) must be copied off the VM before deletion, or all three
+  archives become unreadable.** A copy is on the owner's persistent volume (below).
+- **`/mnt/data` is the only persistent volume** (owner, 2026-12-08): anything worth keeping that cannot be committed
+  goes there. The wind-down copy is `/mnt/data/research-lab/preserve-2026-12-08/` (2026-12-08 17:50):
+  `citations-worktree/` (every untracked and ignored file of the repo, 169 GB: all runs' `data/`, `logs/`, `out/`,
+  `impact/`, the BPH data; no venvs or `.git`), `git/citations-all-local-branches.bundle` (every local branch,
+  including the unpushed `impact-explorer` and `bph-*`), `claude/` (the agent's memory and session transcripts) and
+  `keys/` (the age private key, mode 600). So the queued reviews can use the runs' original `data/` if this volume
+  is attached to the next machine.
 - **leads.json schema.** Every lead has:
   - `id`, `title`, `domain`, `hypothesis`, `gap`;
   - `value_score`, `cost_score` and their rationales, `est_wall_time`, `est_data_gb`;
@@ -280,11 +286,12 @@ Notes on the collectors:
   | `ancestral-repository-indigenous-holdings-policy-gap` | after PLOS inclusivity (per-dataset labels are never committed; a new-machine reviewer checks from repositories.tsv, policy_labels.tsv, validation.json and analysis.json, and can re-fetch policy pages from policy_pages.tsv) | |
   | `ancestral-nagpra-2024-digital-withdrawal` | after repository holdings (per-record classes are never committed; a new-machine reviewer checks from strata.tsv, analysis.json, validation.json, met_s3.json and explore_checks.json, and can re-walk MIA and the Met from their public git repositories) | |
   | `trust-rebuttal-claim-fidelity` | after NAGPRA (claims and labels in `archive/private_claims_labels.tar.zst.age`; a new-machine reviewer judges from the committed tables and code unless the owner decrypts) | |
+  | `trust-availability-reviewer-only-links` | after rebuttal (checks, pointers, G7 and E1 data in two `archive/*.age` files; plain copies under `/mnt/data`) | |
 
   - Publish each study after its confirmation.
-  - All must be published before the VM ends on 2026-12-09, because their data (`runs/*/data`) live only on the
-    VM. After the slip, only the XRD confirmation (12-09 03:58) is at risk. Its evaluation probabilities go to LFS,
-    so a reviewer on a new machine can finish it.
+  - The queue will not finish before the VM ends on 2026-12-09. Every run's `data/` is copied to `/mnt/data`
+    (section 7), so the remaining reviews can continue on a new machine with that volume attached; without it, each
+    row above says what a reviewer can check from git alone. The XRD evaluation probabilities are also in LFS.
   - The device study adds H4 (scored after 2028-05-01) to section 6 when published.
 - **Published 2026-12-07: device recall lag** (`future-health-nz-device-recall-reliance-lag`). H1 Refuted: New
   Zealand recall actions started a median of 7 days (6 to 11) after the first linked TGA or FDA action, against a
@@ -354,13 +361,15 @@ Notes on the collectors:
   articles describe a change not visible in the next version (one-sided 95% bounds 3.7% to 6.6%, against a 5% bar);
   S5 (UNCLEAR as not made) 8.1%. D2, before any label was scored: a link-filter bug found by the G3
   re-implementation (15 link claims re-called) and a union bootstrap interval chosen on synthetic coverage.
-- **Reviewer-only links census, state at wind-down (2026-12-08 15:15).** All checks finished 05:44; the successor
-  search stopped at its 15:00 deadline with 8,097 of 10,590 article DOIs searched (random order), so D7's
-  partial-search estimator applies. The check results, pointers and successors are in
-  `archive/private_checks_pointers.tar.zst.age` (owner's key). Still to do: implement D7's estimator in
-  `code/analyse.py` (it currently counts unsearched failing pointers as having no successor), the synthetic check,
-  the main analysis, G7 validation, gates and the report. Without the decrypted archive a new machine cannot redo the
-  checks: they were time-stamped observations.
+- **Drafted 2026-12-08 and queued: reviewer-only links census** (`trust-availability-reviewer-only-links`, draft
+  8042a797). H1 Refuted, fragile by the plan's G7 rule: reviewer-only data links fail 1.86 times as often as DOIs to
+  the same repositories (1.42 to 2.51; 14,268 links in 13,133 articles), against a 3-fold bar. H2 Supported: 9.4%
+  fail (8.85 to 10.0%). G7: failing calls on reviewer-only links confirmed for only 0.73 (< 0.85), so the committed
+  correction applies (R 1.32, 0.52 to 3.07, crosses 3; H2 11.1%). The error mode: figshare `/s/` pages called empty
+  although files were listed (intermittent file test, folders ignored). E1 (exploratory, D11): re-checking all 532
+  found files behind 365; R 1.51 (1.15 to 2.03), H2 7.6%. H3 re-checks the frozen OSF at-risk set (2,930) after
+  2027-03-01: add it to section 6 on publication. The checks were time-stamped observations: they live in
+  `archive/*.age` (owner's key) and in plain form under `/mnt/data`.
 - **Reviewer-only links census, D7 (2026-12-08 08:00, before any main statistic):** `analyse.py` would have read
   the D5 first-version check files after the re-checked ones (sorted glob), undoing D5; both scripts now skip
   `*_v1.jsonl`. The successor search (10,590 article DOIs) runs in 12 threads, random order, to 15:00 at most
@@ -420,7 +429,8 @@ Cost scores were calibrated to the VM in section 9. Re-score them if the hardwar
 ## 9. Machine and environment
 
 **The lab VM (until 2026-12-09):** 32-core Xeon, 94 GB RAM, one A100 80 GB, `/mnt` with about 1 TB.
-- The repo is at `/mnt/citations`; other checkouts and big tools are in `/mnt/work`. `/mnt/data` belongs to the owner.
+- The repo is at `/mnt/citations`; other checkouts and big tools are in `/mnt/work`. `/mnt/data` belongs to the owner
+  and is the only persistent volume: keep there anything that must survive but cannot be committed (section 7).
   After a reboot, run `findmnt -T /mnt/data` before writing there: it once came up as the wrong disk.
 - pixi is at `~/.pixi/bin/pixi`, with its cache moved to `/mnt/work/rattler-cache`.
 - Docker container `vllm` takes about 71 GB of the GPU and restarts itself after a reboot. Stop it (`docker stop vllm`)
@@ -432,9 +442,10 @@ Cost scores were calibrated to the VM in section 9. Re-score them if the hardwar
 - git, including the LFS archives;
 - GitHub release assets from the collectors;
 - the Actions workflows;
-- GitHub Pages and the artifact.
+- GitHub Pages and the artifact;
+- `/mnt/data` (the owner's persistent volume), including the 2026-12-08 wind-down copy (section 7).
 
-**What doesn't:**
+**What doesn't** (except as copied to `/mnt/data`):
 - every run's `data/` and `venv/`;
 - solved model files;
 - cron;
