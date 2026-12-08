@@ -21,6 +21,8 @@ place-name, solar, ICU outlooks (inputs in LFS or re-downloadable; new machine).
 (decided 2026-12-07): its corpora would take about 18 h to re-fetch, the allofplos snapshot of 2026-01-21 may no
 longer be served, and its exposure table (flagged DOIs) can never go to git or LFS.
 The slip is about 6 h against the plan in AGENTS.md section 7, so the XRD confirmation now lands on the VM's last day.
+**Owner exemption (2026-12-08 ~18:20, one-off): run every pending review and confirmation one after another, without the 5 h spacing; the VM may be deleted as early as midnight. Never two at once.**
+
 
 | start | study | run | outcome |
 |---|---|---|---|
@@ -125,6 +127,7 @@ The slip is about 6 h against the plan in AGENTS.md section 7, so the XRD confir
 | 2026-12-08 02:58 | `energy-movement-edb-peak-forecast-calibration` | review (**reviewer model: Claude Opus 5.5**, `claude-opus-5-5`, fresh agent; draft 32435675 + pre-review D4 55ff25c5; 5 h after the 21:58 Methanex confirmation) | fix first (verdicts hold): H3 margin 0.0019 unstated; 18 Powerco rows dropped by a text filter (re-run, re-seal); utilisation >3 rule turns real ratios into "entry errors"; 9.9% wrong fuzzy matches; exploratory title claim overstated; 6 minor -> D5 |
 | 2026-12-08 07:58 | `energy-movement-edb-peak-forecast-calibration` | confirmation (**reviewer model: Claude Opus 5.5**, `claude-opus-5-5`, same reviewer resumed; D5 2b1f02aa; 5 h after the 02:58 review) | publish: all 11 findings resolved, numbers and the re-sealed freeze check out; two wording points (review line, plausibility slips) applied as D6 -> PUBLISHED 2026-12-08 |
 | 2026-12-08 15:01 | `future-health-waitlist-validation-sweeps` | review (**reviewer model: Claude Opus 5.5**, `claude-opus-5-5`, fresh agent; draft 2644d3c3 + pre-review D5 071c3fd7; planned for 12:58 but the session was paused about 09:15-15:00, so it starts ~2 h late; 7 h after the 07:58 EDB confirmation) | **fix first** (12 findings): counts all reproduced exactly; H1a's netted share cannot exceed 0 (injected sweeps of 21-56% of the fall leave it at 0.00), so H1a is uninformative and the lead's tag Inconclusive; H1b Refuted only narrowly; V3 stock-standardised 0.91 (0.83 to 1.01); H2 is FSA-only (elective fall Jan-Mar 2026 unreported); national-pattern wording; S5 names. Fixes as D6 (15:21) |
+| 2026-12-08 18:24 | `future-health-waitlist-validation-sweeps` | confirmation (**reviewer model: Claude Opus 5.5**, `claude-opus-5-5`, the same agent resumed; brief review/confirmation_prompt.md; **owner exemption 2026-12-08 ~18:20: run the pending reviews sequentially, ignoring the 5 h limit, because the VM may be deleted as early as midnight**) | running |
 
 **Pre-review gate (from 2026-10-25, METHODS.md):** before launching a draft's Fable review, run G5 (`tools/overclaim_check.py RUN --verify`) and G6 (`tools/attribution.py check RUN`) on it, fix what they find as a D-entry, and add the standard gate-check block to its `review/prompt.md`. New leads apply all of G1–G7.
 
