@@ -143,3 +143,22 @@ keeps every first-version row.
   successor); F2 likewise, with `FAIL_*` or `OK_KEY_ONLY`. Because the search order is random, this is unbiased
   for the full-search value. The bootstrap resamples articles as planned. The report gives the searched share.
 - Why: the decision depends only on throughput and on the bug, not on any check, successor or failure statistic.
+
+## D8 — 2026-12-08 15:14. D7's partial-search rule implemented (before any H1, H2 or S statistic on the main data)
+
+- **State.** The successor search stopped at its 15:00 deadline with 8,097 of 10,590 article DOIs searched (random
+  order, D7); 9 searches ended UNVERIFIABLE. `analyse.py` had not implemented D7's rule: it counted every failing
+  pointer of an unreached article as having no successor, the inflation D7 describes.
+- **Implementation** (`impute_pending`, analyse.py sha256 c1608079e461df0e...). A failing pointer (F1: a `FAIL_*` state; F2: also
+  `OK_KEY_ONLY`) whose article was not reached gets, as its F1 (F2) value, the share with no successor among
+  searched pointers meeting the same condition in its (group, form, repository, year band) cell; an empty cell pools
+  over year bands, then repositories. Per cell the sum is exactly (failing pointers) x (no-successor share among the
+  searched), D7's estimator, and the random search order makes it unbiased for the full-search value. The bootstrap
+  resamples articles as planned with the imputed values held fixed, so the sampling error of the shares (estimated
+  from 76% of the articles) is not propagated; S9 reports the bounds.
+- **S9 (new secondary, bounds):** every unreached search counted as finding no successor (the unadjusted count) and
+  as finding one, with H1 and H2 verdicts under each.
+- **Also before running:** the 12-07 synthetic check at the main structure gave worst coverage 0.93, above the
+  plan's 0.90 widening threshold, so no widening applies (results/tables/synthetic_summary.json).
+- Owner's wind-down instruction (2026-12-08 about 15:05): finish work in hand, start nothing new. This study is
+  finished as far as the VM allows; the check results are archived encrypted (archive/README.md).

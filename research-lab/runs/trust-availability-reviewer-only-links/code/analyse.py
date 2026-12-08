@@ -78,7 +78,57 @@ def load(mode):
         r["F2"] = int((r["state"] in FAILS or r["state"] == "OK_KEY_ONLY") and r["successor"] != "FOUND")
         r["need_successor"] = int(need)
         ptrs.append(r)
+    impute_pending(ptrs, PENDING_MODE)
     return arts, ptrs, succ
+
+
+PENDING_MODE = "impute"   # D8: "impute" (D7's rule), "none_found" or "all_found" (bounds, S9)
+
+
+def impute_pending(ptrs, mode="impute"):
+    """D7/D8: a failing pointer whose article the successor search did not reach by its deadline gets, for F1 (and F2),
+    the share with no successor among searched pointers meeting the same failure condition in its (group, form,
+    repository, year band) cell; empty cells pool over year bands, then repositories. Per cell, the sum equals
+    (failing pointers) x (no-successor share among the searched), D7's estimator. Modes: 'none_found' counts every
+    unreached pointer as having no successor (the unadjusted count), 'all_found' as having one (bounds)."""
+    conds = {"F1": lambda p: p["state"] in FAILS, "F2": lambda p: p["state"] in FAILS or p["state"] == "OK_KEY_ONLY"}
+    for key, cond in conds.items():
+        cells = [("group", "form", "repo", "band"), ("group", "form", "repo"), ("group", "form")]
+        tabs = []
+        for c in cells:
+            t = defaultdict(lambda: [0, 0])
+            for p in ptrs:
+                if cond(p) and p["successor"] in ("FOUND", "NONE"):
+                    k = tuple(p[x] for x in c)
+                    t[k][1] += 1
+                    t[k][0] += p["successor"] == "NONE"
+            tabs.append(t)
+        for p in ptrs:
+            if not (cond(p) and p["successor"] == "PENDING"):
+                continue
+            if mode == "none_found":
+                p[key] = 1
+                continue
+            if mode == "all_found":
+                p[key] = 0
+                continue
+            q = None
+            for c, t in zip(cells, tabs):
+                k = tuple(p[x] for x in c)
+                if t.get(k, [0, 0])[1] > 0:
+                    q = t[k][0] / t[k][1]
+                    break
+            p[key] = q if q is not None else 1
+    return ptrs
+
+
+def load_mode(mode, pending_mode):
+    global PENDING_MODE
+    old, PENDING_MODE = PENDING_MODE, pending_mode
+    try:
+        return load(mode)
+    finally:
+        PENDING_MODE = old
 
 
 def groups(ptrs, scope=("1",), form_cmp="DOI"):
@@ -307,6 +357,21 @@ def main(mode="main"):
     out["S6_all_outside_reflist"] = dict(R=R6, lo=l6, hi=h6, h1=h1_verdict(l6, h6, True, e6), ro_pointers=len(ro6),
                                          doi_pointers=len(dc6), h2_share=k6 / len(ro6) if ro6 else None, h2_lo=l26,
                                          h2_hi=h26)
+    # S9 (D8): bounds on D7's assumption for the unreached successor searches
+    s9 = {}
+    for m in ("none_found", "all_found"):
+        _, pm, _ = load_mode(mode, m)
+        rb, db = (usable(x) for x in groups(pm))
+        Rb, _, eb, _ = ratio(rb, db)
+        lb, hb, _ = boot_ratio(rb, db, b=500)
+        kb = sum(p["F1"] for p in rb)
+        l2b, h2b = boot_share(rb, b=500)
+        s9[m] = dict(R=Rb, lo=lb, hi=hb, h1=h1_verdict(lb, hb, cov_ok, eb), h2_share=kb / len(rb), h2_lo=l2b,
+                     h2_hi=h2b, h2=h2_verdict(l2b, h2b))
+    srch = [a_ for a_ in {p["pmcid"]: p for p in ptrs if p["need_successor"]}.values()]
+    s9["articles_needing_search"] = len(srch)
+    s9["articles_not_reached"] = sum(p["successor"] == "PENDING" for p in srch)
+    out["S9_successor_bounds"] = s9
     # S8 successor contribution
     out["S8"] = {g: dict(F1_before=sum(p["F1_raw"] for p in ps), F1_after=sum(p["F1"] for p in ps), n=len(ps),
                          successor_pending=sum(p["need_successor"] and p["successor"] in ("PENDING", "UNSEARCHED") for p in ps))
