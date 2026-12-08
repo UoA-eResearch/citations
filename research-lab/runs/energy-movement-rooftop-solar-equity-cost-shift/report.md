@@ -1,7 +1,7 @@
 # Who has rooftop solar in New Zealand, and who pays for it?
 
 Lead `energy-movement-rooftop-solar-equity-cost-shift` · Energy Movement · preregistered 2026-12-06 (`plan.md`) ·
-draft of 2026-12-06, revised after independent review and a confirmation pass (D8, D9).
+draft of 2026-12-06, revised after independent review and a confirmation pass (D8, D9); published 2026-12-08.
 
 ## Verdict
 
@@ -266,8 +266,8 @@ two years' rates, with s = 0.40, in nominal dollars:
 
 Networks moved revenue from per-kWh to fixed charges, so solar now avoids less of it, despite the general rise in line
 charges. Part of the fall is the parser: DY2022 is read with the D2 rule and DY2025 with D5a. On the 25 EDBs the
-reviewer could parse both ways, one rule gives a fall of about 6% (reviewer's check,
-`review/reviewer_checks/s7_parser_and_s_band.txt`, made before the D8 fix).
+reviewer could parse both ways, one rule gives a fall of about 7% (reviewer's re-check after
+the D8 fix, `review/reviewer_checks/s7_parser_postfix.txt`).
 
 **S8, incidence by area** (s = 0.40, avoided revenue re-spread evenly over residential connections). Net transfer per
 household a year (paid minus saved):
@@ -374,7 +374,8 @@ From `deviations.md`. Times are NZDT.
 - **D8 (12-08, after the results, from the independent review).** Network Waitaki's classifier fix (H2 20 / 13 / 8,
   still Refuted); the balanced S8 beside the preregistered one; the s = 0.25 margin; the all-hours-average and
   recovery limits; synthetic-check numbers from the harmonised units; S4 and abstract wording.
-- **D9 (12-08, after the confirmation pass).** See `deviations.md`.
+- **D9 (12-08, after the confirmation pass).** Consistency only: the D9 entry the count cites, the Review line, the
+  S7 parser figure after the fix (about 7%), and first-version values labelled in `results/plausibility.md`.
 - **Presentation only.** Figure 1's caption said "2023 SA2s"; it now says harmonised SA2 units, matching D4.
 
 ## Review
@@ -384,7 +385,10 @@ From `deviations.md`. Times are NZDT.
   its own code (RR 2.406), re-parsed all 29 r_e, and rebuilt the D4 units independently. It found Network Waitaki's
   parser error, the unbalanced S8, the thin s = 0.25 leg of H2 and two missing limits; no verdict changed. Fixes in D8.
   The reviewer is the same model as the lab agent, so the review is independent in context only.
-- **Confirmation pass** by the same reviewer: pending.
+- **Confirmation pass** by the same reviewer, 2026-12-08 23:52 NZDT (`review/confirmation.md`): publish. It checked
+  the classifier change on all 73,933 Schedule 8(ii) component rows of DY2021-2026: only Network Waitaki's daily
+  fixed charge changes among the rows that feed an energy share. It reproduced every D8 number with its own code.
+  Its one required fix (this D9 entry, which the deviation count cites) and two optional ones are in D9.
 
 ## How to reproduce
 

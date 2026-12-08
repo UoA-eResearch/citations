@@ -9238,12 +9238,17 @@
     "Compute incidence by NZDep quintile and compare with Concept 2017; write the report with an 'In plain terms' section, verdicts and a care note."
    ],
    "risks": "Count suppression and the absence of an install-date field allow only a cross-section; the monthly snapshot job starts a panel for later. SA2-to-network overlay errors at boundaries. Schedule 8 lags (DY2025 = April 2024 - March 2025) and LFC tariffs step every April. Self-consumption is assumed. Care note: NZDep correlates with the share of Māori and Pacific residents in an area; the study uses no ethnicity data, describes areas rather than people, and frames findings as system design (tariffs, access to capital and home ownership), not community deficit.",
-   "plain_summary": "Rooftop solar saves its owners money, partly by avoiding network charges that other households then pick up. This study maps who has solar in every New Zealand neighbourhood against how deprived the area is, and estimates how much the households without solar now pay for it. That matters because network pricing rules are changing in 2026-27.",
+   "plain_summary": "Rooftop solar saves its owners money partly by avoiding network charges, which the network then recovers from everyone else. Homes in New Zealand's least deprived fifth of neighbourhoods are about 2.4 times as likely to have solar as homes in the most deprived fifth, much of it tied to home ownership and detached houses. The shift onto households without solar is about $10 a year each nationally, more than expected in most networks and $20 to $60 in a few, and spread evenly it runs from more deprived areas to less deprived ones.",
    "scout_value_score": 5,
    "critic_note": "Domain is correct (access, affordability and distribution pricing). Searched for NZ solar adoption by deprivation and a post-LFC cost-shift figure. Found MBIE's LFC mid-point review, the 2A rebate consultation, an RNZ report on the 2026 solar-subsidy review and Rewiring Aotearoa submissions, but no SA2 deprivation gradient or updated cost-shift figure, so the gap holds. H1 is near-certain to be Supported, as the scout admits. H2 is arithmetic on an assumed self-consumption share, so it gives a revenue-transfer magnitude with a wide band, not a test. Overlaps energy-nz-embedded-solar-edb-demand, whose measured GWh-per-MW should replace the PVGIS yield assumption. The suppression of counts of 3 or fewer per street biases the deprived and rural tail. Value lowered from 5 to 4. Cost 2 confirmed; the monthly snapshot job is worth starting regardless.",
    "scout_round": 3,
-   "status": "drafted 2026-12-06 · awaiting review (H1 Supported, H2 Refuted)",
-   "date_scouted": "2026-12-02"
+   "status": "deep dive · report (revised after review and a confirmation pass)",
+   "date_scouted": "2026-12-02",
+   "report_url": "runs/energy-movement-rooftop-solar-equity-cost-shift/report.html",
+   "verdict_tag": "Supported",
+   "verdict_note": "H1 Supported, not fragile: residential solar per household is 2.41 times as common in NZDep2023 quintile 1 as quintile 5 (TA cluster bootstrap 2.08 to 3.02; per person 2.63), under all four treatments of suppressed street counts. H2 Refuted: the network revenue avoided by self-consumed solar is under $10 a year per non-solar residential connection in 13 of 29 networks at s = 0.40 and 20 at 0.25, against 25 needed; the s = 0.25 leg is thin (25 with yield x 0.85 plus the Westpower correction). Balanced by area, quintile-5 areas pay a net $4.16 a year and quintile-1 areas gain $6.56.",
+   "headline": "Rooftop solar is 2.4 times as common in New Zealand's least deprived fifth of neighbourhoods as in the most deprived; the network revenue it shifts to non-solar households is about $10 a year nationally, and over $10 in 16 of 29 networks",
+   "date_published": "2026-12-08"
   },
   {
    "id": "blue-pacific-icu-outlook-proper-score-verification",

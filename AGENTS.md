@@ -229,8 +229,8 @@ Notes on the collectors:
 
 ## 7. State on 2026-12-08
 
-- **149 leads.** 96 have reports, with verdicts: 44 Inconclusive, 31 Refuted, 17 Supported, 2 Unsupported and 2
-  Pending (the City Rail Link test and the meta-study paper). 10 were skipped. Nine drafts await review (not yet
+- **149 leads.** 97 have reports, with verdicts: 44 Inconclusive, 31 Refuted, 18 Supported, 2 Unsupported and 2
+  Pending (the City Rail Link test and the meta-study paper). 10 were skipped. Eight drafts await review (not yet
   in these counts) and 1 study is collecting data. 33 have not been started, 28 of them within reach.
 - **Wind-down (owner, 2026-12-08 about 15:05): finish work in hand, start no new leads; the VM is about to be
   deleted.** Everything needed to resume is in git. Three studies keep private per-unit files in `archive/*.age`,
@@ -279,8 +279,8 @@ Notes on the collectors:
   | `trust-review-mill-open-screen` | 12-08 18:55, Opus 5.5 (done; D12) | 12-08 19:18 (done; D13; published 12-08) |
   | `blue-pacific-crw-bleaching-outlook-vs-persistence` | 12-08 19:23, Opus 5.5 (paused by the usage limit 19:30-22:51; done; D7) | 12-08 23:01 (done; D8; published 12-08) |
   | `ancestral-maori-placename-orthography-propagation` | 12-08 23:05, Opus 5.5 (done; D10) | 12-08 23:22 (done; publish with edits, D11; published 12-08) |
-  | `energy-movement-rooftop-solar-equity-cost-shift` | next, on this VM if it is still up (inputs in LFS; data also under `/mnt/data`) | |
-  | `blue-pacific-icu-outlook-proper-score-verification` | after solar (frozen table committed; bulletins and rainfall data re-downloadable) | |
+  | `energy-movement-rooftop-solar-equity-cost-shift` | 12-08 23:28, Opus 5.5 (done; D8) | 12-08 23:52 (done; publish, D9; published 12-08) |
+  | `blue-pacific-icu-outlook-proper-score-verification` | next, on this VM if it is still up (frozen table committed; bulletins and rainfall data re-downloadable; data also under `/mnt/data`) | |
   | `blue-pacific-tsunami-network-as-operated-detection` | after ICU (inputs in LFS, `archive/inputs_20261207.tar.zst`; travel times committed) | |
   | `blue-pacific-connectivity-disruption-ledger` | after tsunami (IODA data re-fetchable with `code/fetch_ioda.py`; coding files only on the VM) | |
   | `ancestral-plos-inclusivity-indigenous-reporting` | after connectivity (texts re-fetchable from Europe PMC; re-classifying needs a GPU, so a new-machine reviewer checks from the committed labels.tsv, validation.json and analysis.json) | |
@@ -399,6 +399,11 @@ Notes on the collectors:
   publication).
 - **Drafted 2026-12-06 and queued: CRW coral heat-stress outlook against persistence** (H1 Inconclusive: Brier
   skill −0.18, −0.64 to +0.17; the outlook overforecasts). H2 is prospective (section 6).
+- **Published 2026-12-08: rooftop solar equity and cost shift** (`energy-movement-rooftop-solar-equity-cost-shift`). H1
+  Supported, not fragile: solar per household 2.41 times as common in NZDep quintile 1 as quintile 5 (2.08 to 3.02). H2
+  Refuted: 13 of 29 EDBs under $10 at s = 0.40, 20 at 0.25 (25 needed); the s = 0.25 leg is thin. Review D8 fixed Network
+  Waitaki's rate (a "discount" label hid its daily charge) and balanced S8 (quintile 5 +$4.16, quintile 1 −$6.56). Verdict
+  tag Supported (follows H1). Confirmation: publish, D9.
 - **Published 2026-12-08: Māori place-name propagation** (`ancestral-maori-placename-orthography-propagation`). H1
   Refuted by the preregistered rule, but fragile: of names already on OSM at day 180, 60.3% exact (54.9 to 65.5%);
   counting 46 late-mapped names 52.8% and on the lead's Kaplan-Meier wording 50.6%, both Inconclusive (D10). Verdict tag

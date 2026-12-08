@@ -223,3 +223,17 @@ fixes. First-version outputs are kept in `data/v1_pre_d8/` (tables, summary.json
    and housing type but no NZDep"; deviation count; the plain-terms suppression sentence; S7 parser caveat
    (reviewer's check); S9 system-size note; coverage gains the harmonised-unit stage; meta description 16 of 29.
    G3 gains two invariants (`results/plausibility.md`). D7's "82 rows" was 83.
+
+## D9 (2026-12-08 23:57 NZDT; AFTER the results; the confirmation pass, Claude Opus 5.5: publish)
+
+The confirmation (`review/confirmation.md`) found every required and recommended item resolved except the
+deviation count. It applied the old and new classifiers to all 73,933 Schedule 8(ii) component rows of DY2021, 2022,
+2024, 2025 and 2026: among rows that feed a residential energy share only Network Waitaki's daily fixed charge
+changes (`review/reviewer_checks/d8_classifier_diff.txt`), and it reproduced every D8 number with its own code.
+Report version before D9 kept as `data/report_v2_pre_d9.md`. Edits, consistency only:
+1. This entry exists, so the report's "nine deviations" and its D9 references are correct (required).
+2. The Review section's confirmation line is filled in.
+3. S7's parser caveat now uses the reviewer's re-check after the fix: one rule gives a fall of about 7% (DY2022 /
+   DY2025 = 1.073, `s7_parser_postfix.txt`), not 6%.
+4. `results/plausibility.md` section 2 labels the first-version national AR ($19.8 million), S9 ($222) and Westpower counts (20 and 13) and gives
+   the D8 values.

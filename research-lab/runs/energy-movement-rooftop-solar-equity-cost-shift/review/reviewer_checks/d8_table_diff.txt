@@ -1,0 +1,23 @@
+share_rule_2025: {'D5': 29}
+edb.csv changed column r rows ['Network Waitaki']
+edb.csv changed column r_dist rows ['Network Waitaki']
+edb.csv changed column r_2026_scaled rows ['Network Waitaki']
+build_summary.json same
+coverage.json same
+edb.csv DIFFERENT
+h1_raw_by_quintile.csv same
+h1_rr.csv same
+pilot_checks.json same
+pilot_s8_dy2021_dy2024.csv same
+s11_edb_table.csv DIFFERENT
+s3_decile_rr.csv same
+s8_incidence.csv DIFFERENT
+sa2_covariates.csv same
+sa2_covariates_units.csv same
+sa2_unit_concordance.csv same
+solar_sa2.csv same
+synthetic_bootstrap.csv same
+synthetic_summary.json same
+synthetic_summary_sa2023.json same
+synthetic_wald.csv same
+synthetic_wald_sa2023.csv same

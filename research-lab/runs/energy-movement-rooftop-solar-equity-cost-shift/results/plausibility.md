@@ -40,9 +40,9 @@ A result outside its range is not wrong by itself; it gets a hand trace before t
 | r_e after D8 (added after review) | 0.02-0.20 $/kWh | 0.026 (Network Tasman) to 0.119 (Buller); Network Waitaki 0.045, was 0.141 because its daily fixed charge was unclassified (energy share 1.00) | Yes; the range check could not catch a wrong value inside the range |
 | Y_e | 1,100-1,500 kWh/kWp | 1,161 (Buller) to 1,480 (Marlborough) | Yes |
 | Σ K_e | about 545 MW | 547 MW | Yes |
-| National AR at s = 0.40 | $12-40 million a year | $19.8 million | Yes |
+| National AR at s = 0.40 | $12-40 million a year | $19.8 million (first version; $19.7 million after D8) | Yes |
 | C_e at s = 0.40 | $2-40 a year | $1.81 (Electricity Invercargill) to $60.03 (Westpower) | No for those two: traced below |
-| S9: AR / S at s = 0.40 | $120-400 | $222 | Yes |
+| S9: AR / S at s = 0.40 | $120-400 | $222 (first version; $220 after D8) | Yes |
 | S7: AR under DY2025 rates / DY2022 rates | 0.6-1.6 | 0.90 | Yes |
 
 **Analysis-set count.** The expected range was written for 2023 SA2s, before D4 introduced harmonised units: 2018 and
@@ -61,7 +61,7 @@ probably labelled residential in the EA data. The plan takes K_e from that file 
 number stands.
 - **Post-result check, not preregistered.** At the national 6.1 kW per installation, Westpower's C_e would be $5.66,
   $9.05 and $13.57 at s = 0.25, 0.40 and 0.60.
-- The H2 counts would then be 20 (s = 0.25) and 13 (s = 0.40) instead of 19 and 12. Both are still below 25, so the
+- The H2 counts would then be 20 (s = 0.25) and 13 (s = 0.40) instead of 19 and 12 (first version; after D8, 21 and 14 instead of 20 and 13). Both are still below 25, so the
   verdict does not change.
 - No other EDB exceeds 10 kW per residential installation.
 

@@ -1,0 +1,156 @@
+rows checked: 73933 ; template counts: {(2021.0, False): 18017, (2022.0, False): 7829, (2024.0, False): 8607, (2024.0, True): 17472, (2025.0, True): 22008}
+rows whose class changes: 1357 ; with nonzero value: 399
+disc_yr  edb                sub_category                                           k_old         k_new 
+2025.0   Electra            All - AF                                               fixed         energy      526.567
+                            All - F                                                fixed         energy     1835.930
+                            All - TEVF                                             fixed         energy       14.894
+                            All - TF                                               fixed         energy     1979.073
+                            All - XTEVF                                            fixed         energy       13.015
+                            All - XTF                                              fixed         energy      940.044
+                            Consumer totals                                        fixed         energy    11848.187
+                            Industrial - S                                         fixed         energy      614.570
+         Marlborough Lines  Commercial and Industrial - Commercial and Industrial  energy        fixed     -5299.918
+                            Consumer totals                                        energy        fixed    -36336.960
+                            General - General                                      energy        fixed     -4125.206
+                            Irrigation - Irrigation                                energy        fixed      -724.345
+                            Residential - Residential                              energy        fixed     -7907.645
+                            Streetlighting, Unmetered - Streetlighting, Unmetered  energy        fixed      -111.365
+         Network Waitaki    Commercial and Industrial - 100                        unclassified  fixed      4472.667
+                            Commercial and Industrial - 200                        unclassified  fixed      3364.558
+                            Commercial and Industrial - 300                        unclassified  fixed      2219.809
+                            Commercial and Industrial - 500                        unclassified  fixed      1701.727
+                            Commercial and Industrial - 750                        unclassified  fixed      1201.212
+                            Commercial and Industrial - IND                        unclassified  fixed         2.742
+                            Commercial and Industrial - LC                         unclassified  fixed         1.916
+                            Consumer totals                                        unclassified  fixed     69369.411
+                            Residential and Commercial - 15C                       unclassified  fixed      8054.467
+                            Residential and Commercial - 15U                       unclassified  fixed      4591.348
+                            Residential and Commercial - 30C                       unclassified  fixed       631.734
+                            Residential and Commercial - 30U                       unclassified  fixed      1800.715
+                            Residential and Commercial - 50C                       unclassified  fixed       763.727
+                            Residential and Commercial - 50U                       unclassified  fixed      3492.660
+                            Residential and Commercial - RLC                       unclassified  fixed      1965.132
+                            Residential and Commercial - RLU                       unclassified  fixed       420.290
+         Scanpower          Commercial - C1                                        unclassified  fixed       547.898
+                            Commercial - C3                                        unclassified  fixed        30.336
+                            Consumer totals                                        unclassified  fixed      7263.596
+                            Industrial - C6                                        unclassified  fixed        30.152
+                            Residential - D1                                       unclassified  fixed      3023.412
+         The Lines Company  Consumer totals                                        unclassified  fixed    -20698.862
+                            Dairy - DN150L                                         unclassified  fixed        -0.750
+                            Dairy - DN30HU                                         unclassified  fixed        -2.433
+                            Dairy - DN70H                                          unclassified  fixed        -0.682
+                            Dairy - DT150H                                         unclassified  fixed       -84.378
+                            Dairy - DT150L                                         unclassified  fixed      -275.582
+                            Dairy - DT15HC                                         unclassified  fixed        -6.994
+                            Dairy - DT15HU                                         unclassified  fixed        -9.105
+                            Dairy - DT15LC                                         unclassified  fixed        -6.525
+                            Dairy - DT15LU                                         unclassified  fixed        -7.767
+                            Dairy - DT30HC                                         unclassified  fixed       -50.374
+                            Dairy - DT30HU                                         unclassified  fixed       -43.088
+                            Dairy - DT30LC                                         unclassified  fixed       -17.235
+                            Dairy - DT30LU                                         unclassified  fixed       -37.226
+                            Dairy - DT70H                                          unclassified  fixed      -402.325
+                            Dairy - DT70L                                          unclassified  fixed      -559.786
+                            General - GN15HC                                       unclassified  fixed        -2.006
+                            General - GN15HU                                       unclassified  fixed       -14.980
+                            General - GN15LC                                       unclassified  fixed        -1.214
+                            General - GN15LU                                       unclassified  fixed       -22.914
+                            General - GN30HC                                       unclassified  fixed        -1.880
+                            General - GN30HU                                       unclassified  fixed        -6.414
+                            General - GN30LU                                       unclassified  fixed         0.000
+                            General - GN70H                                        unclassified  fixed       -10.142
+                            General - GT150H                                       unclassified  fixed      -181.306
+                            General - GT150L                                       unclassified  fixed        -8.983
+                            General - GT15HC                                       unclassified  fixed      -113.076
+                            General - GT15HU                                       unclassified  fixed      -602.096
+                            General - GT15LC                                       unclassified  fixed       -92.012
+                            General - GT15LU                                       unclassified  fixed      -800.815
+                            General - GT30HC                                       unclassified  fixed       -48.111
+                            General - GT30HU                                       unclassified  fixed      -201.183
+                            General - GT30LC                                       unclassified  fixed       -15.844
+                            General - GT30LU                                       unclassified  fixed       -67.667
+                            General - GT70H                                        unclassified  fixed      -206.449
+                            General - GT70L                                        unclassified  fixed       -54.658
+                            General - RNSTDLC                                      unclassified  fixed        -1.489
+                            General - RNSTDLU                                      unclassified  fixed         0.059
+                            Industrial - Capacity and Dedicated Asset              unclassified  fixed     -2518.104
+                            Residential - RNLFCHC                                  unclassified  fixed        -8.576
+                            Residential - RNLFCHU                                  unclassified  fixed        -0.367
+                            Residential - RNLFCLC                                  unclassified  fixed        -2.293
+                            Residential - RNLFCLU                                  unclassified  fixed        -0.492
+                            Residential - RNSTDHC                                  unclassified  fixed        -9.849
+                            Residential - RNSTDLC                                  unclassified  fixed        -2.627
+                            Residential - RNSTDLU                                  unclassified  fixed        -0.314
+                            Residential - RTLFCHC                                  unclassified  fixed      -733.275
+                            Residential - RTLFCHU                                  unclassified  fixed      -141.518
+                            Residential - RTLFCLC                                  unclassified  fixed      -317.648
+                            Residential - RTLFCLU                                  unclassified  fixed       -95.137
+                            Residential - RTSTDHC                                  unclassified  fixed     -1000.467
+                            Residential - RTSTDHU                                  unclassified  fixed      -168.180
+                            Residential - RTSTDLC                                  unclassified  fixed      -682.538
+                            Residential - RTSTDLU                                  unclassified  fixed      -174.914
+                            Temporary Accommodation - TN15HC                       unclassified  fixed         0.041
+                            Temporary Accommodation - TN15HU                       unclassified  fixed        -3.738
+                            Temporary Accommodation - TN15LC                       unclassified  fixed        -0.047
+                            Temporary Accommodation - TN15LU                       unclassified  fixed        -1.407
+                            Temporary Accommodation - TT150H                       unclassified  fixed        -4.336
+                            Temporary Accommodation - TT150L                       unclassified  fixed        -7.099
+                            Temporary Accommodation - TT15HC                       unclassified  fixed      -104.757
+                            Temporary Accommodation - TT15HU                       unclassified  fixed       -52.213
+                            Temporary Accommodation - TT15LC                       unclassified  fixed       -81.459
+                            Temporary Accommodation - TT15LU                       unclassified  fixed      -144.172
+                            Temporary Accommodation - TT30HC                       unclassified  fixed        -6.087
+                            Temporary Accommodation - TT30HU                       unclassified  fixed       -14.689
+                            Temporary Accommodation - TT30LU                       unclassified  fixed        -3.173
+                            Temporary Accommodation - TT70H                        unclassified  fixed       -10.585
+                            Temporary Accommodation - TT70L                        unclassified  fixed        -5.309
+                            Unmetered Load - UML10D                                unclassified  fixed        -0.845
+                            Unmetered Load - UML11D                                unclassified  fixed       -12.711
+                            Unmetered Load - UML12D                                unclassified  fixed       -20.998
+                            Unmetered Load - UML14D                                unclassified  fixed       -57.630
+                            Unmetered Load - UML1D                                 unclassified  fixed        -0.025
+                            Unmetered Load - UML2D                                 unclassified  fixed        -2.130
+                            Unmetered Load - UML3D                                 unclassified  fixed        -0.488
+                            Unmetered Load - UML4D                                 unclassified  fixed        -0.572
+                            Unmetered Load - UML5D                                 unclassified  fixed        -0.646
+                            Unmetered Load - UML8D                                 unclassified  fixed        -0.632
+         The Power Company  Commercial - General                                   energy        fixed      7303.174
+                            Commercial - Individual Non Half Hour                  energy        fixed        99.527
+                            Consumer totals                                        energy        fixed     36142.387
+                            Industrial - Generation                                energy        fixed       289.752
+                            Industrial - Individual Half Hour                      energy        fixed      1154.911
+                            Industrial - Non-Standard Individual Half Hour         energy        fixed       757.471
+                            Residential - Low user                                 energy        fixed      2263.926
+                            Residential - Residential                              energy        fixed      6202.433
+
+all changed rows (incl. zero), by year/edb:
+disc_yr  edb                k_old         k_new 
+2025.0   EA Networks        excluded      energy      57
+         Electra            fixed         energy      44
+         Marlborough Lines  energy        fixed       46
+         Network Waitaki    unclassified  fixed       54
+         Scanpower          unclassified  fixed       22
+         The Lines Company  unclassified  fixed     1111
+         The Power Company  energy        fixed       23
+
+changed rows that feed the residential D5a share (any year): 22 nonzero: 16
+disc_yr  edb              k_old         k_new
+2025.0   Network Waitaki  unclassified  fixed    10860.037
+
+changed nonzero rows by prefix, DY2025 residential groups:
+edb                prefix                                                                 k_old         k_new 
+Electra            Total line charge revenue (distribution and transmission) [Discounts]  fixed         energy     4771.030
+                   Transmission line charge revenue [Discounts]                           fixed         energy      538.493
+Marlborough Lines  Distribution line charge revenue $/Day [Discounts]                     energy        fixed     -1900.631
+                   Distribution line charge revenue $/kWh [Discounts]                     energy        fixed     -2053.192
+                   Total line charge revenue (distribution and transmission) [Discounts]  energy        fixed     -3953.823
+Network Waitaki    Distribution line charge revenue                                       unclassified  fixed      8636.454
+                   Total line charge revenue (distribution and transmission)              unclassified  fixed     10860.037
+                   Transmission line charge revenue                                       unclassified  fixed      2223.582
+Scanpower          Distribution line discounts                                            unclassified  fixed      1511.706
+                   Total line discounts (distribution and transmission)                   unclassified  fixed      1511.706
+The Lines Company  Distribution line charge revenue [Discounts]                           unclassified  fixed     -1669.097
+                   Total line charge revenue (distribution and transmission) [Discounts]  unclassified  fixed     -1669.097
+The Power Company  Distribution line charge revenue [Discounts]                           energy        fixed      4233.179
+                   Total line charge revenue (distribution and transmission) [Discounts]  energy        fixed      4233.179
