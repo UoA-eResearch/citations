@@ -1,4 +1,4 @@
-# Do reused peer-review reports mark papers that are later retracted? In PLOS, flagged papers were retracted 3.8 times as often (95% CI 1.82 to 7.90), on 7 events, most citing manipulation of the publication process: a fragile result
+# Do reused peer-review reports mark papers that are later retracted? In PLOS, flagged papers were retracted 3.8 times as often (95% CI 1.82 to 7.90) for reasons not recorded as peer review, on 7 events, most citing manipulation of the publication process: a fragile result
 
 *An open screen of 157,439 review reports from PLOS, the F1000 platforms and eLife for text that reappears in reports
 on other papers, and whether PLOS papers with such a report were retracted more often for reasons that Retraction Watch does
@@ -34,7 +34,7 @@ unrelated reasons, the difference is too uncertain to call.
 
 The screen is imperfect. Two independent checkers (AI agents working blind) went through a sample of flags; allowing
 for how the sample was drawn, about a quarter were not reused reviewer writing: mostly publisher template text,
-sometimes the same review filed twice. The flags behind the 7 retractions were all genuine reuse. The screen also
+sometimes the same review filed twice. In a check added after the result, the flags behind the 7 retractions were all genuine reuse. The screen also
 caught most PLOS papers in a review mill that other researchers had already exposed.
 
 A flag is a reason for an editor to look more closely. It is not proof that a reviewer, an author or a paper did
@@ -90,8 +90,8 @@ words are kept; each becomes a set of hashed word 5-grams. A report is **flagged
 (containment 0.50) appear in a report on a different article whose authors share no surname-and-initial with its own.
 The partner can be in any corpus. A PLOS article is **exposed** if it has at least one flagged report. A recall check
 with 2,000 planted duplicates found all planted pairs at containment 0.50 or more (recall 1.0 at the frequency cap
-of 500). That check is nearly trivial: it tests exact copies only, not paraphrase or reuse families larger than the
-cap.
+of 500). That check is nearly trivial: each planted copy has up to 40% of its 20-word chunks deleted, reordered or replaced,
+but keeps most of its source's rare 5-grams, so it does not test paraphrase or reuse families larger than the cap.
 
 **Outcome** (section 3). The first retraction whose Retraction Watch reasons do not mention peer review (or, without
 a Retraction Watch record, whose notice does not mention peer review or reviewers). Retractions for peer-review
@@ -100,7 +100,8 @@ e-publication to 2026-12-05.
 
 **Order of work.** The plan was committed before any report was compared across papers. The exposure table was frozen
 (SHA-256 `ac9418f6...`, D7) before the validation sample was labelled and before any outcome was linked; the linkage
-script refuses to run on any other table.
+script checks the table against the hash given on its command line and refuses to run on a mismatch (D7's hash was
+passed; `linkage.json` records it).
 
 ## Results
 
@@ -224,7 +225,7 @@ retraction does not change whether others reuse it.
 ## Deviations
 
 All are in `deviations.md`, with times. D1 to D8 came before any outcome was linked; D9 records the validation before
-linkage; D10 and D11 came after the H1 result.
+linkage; D10, D11 and D12 came after the H1 result.
 
 - **D1-D2** (before detection): implementation details of extraction and cleaning; the template list frozen from the
   pilot.
@@ -255,7 +256,7 @@ linkage; D10 and D11 came after the H1 result.
   containment and an independent outcome recomputation; all matched.
 - **G4** (error audit): D9 and `results/tables/error_audit.json`.
 - **G5** (overclaim check): `review/overclaim_check.md`.
-- **G6** (attribution): `results/attribution_ledger.csv`, 14 claims, passes `tools/attribution.py check`.
+- **G6** (attribution): `results/attribution_ledger.csv`, 15 claims, passes `tools/attribution.py check`.
 - **G7** (blind labels): two blind labellers and a blind adjudicator, agreement and kappa above.
 
 ## Review
@@ -267,7 +268,10 @@ linkage; D10 and D11 came after the H1 result.
   composition, both reclassification sensitivities, leave-one-out and leave-two-out, the weighted precision and the
   Wellcome count with its own code (`code/d12_reclassify.py`). The reviewer is the same model as the lab agent, so
   the review is independent in context only.
-- **Confirmation pass** by the same reviewer: pending.
+- **Confirmation pass** by the same reviewer (Claude Opus 5.5), 2026-12-08 19:18 NZDT: publish with edits
+  (`review/confirmation.md`). Every D12 figure matched the reviewer's own outputs; four wording fixes (the hash
+  guard in "Order of work", the recall-check description, a restored "added after the result" in plain terms,
+  the G6 claim count) were applied as D13.
 
 ## How to reproduce
 

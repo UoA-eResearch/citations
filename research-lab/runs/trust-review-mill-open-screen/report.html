@@ -77,10 +77,10 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-
 <div class="page">
 <header class="masthead">
   <div class="eyebrow">Research Lab · Deep dive · Metascience</div>
-  <h1>Do reused peer-review reports mark papers that are later retracted? In PLOS, flagged papers were retracted 3.8 times as often (95% CI 1.82 to 7.90), on 7 events, most citing manipulation of the publication process: a fragile result</h1>
+  <h1>Do reused peer-review reports mark papers that are later retracted? In PLOS, flagged papers were retracted 3.8 times as often (95% CI 1.82 to 7.90) for reasons not recorded as peer review, on 7 events, most citing manipulation of the publication process: a fragile result</h1>
   <p class="subtitle">An open screen of 157,439 review reports from PLOS, the F1000 platforms and eLife for text that reappears in reports on other papers, and whether PLOS papers with such a report were retracted more often for reasons that Retraction Watch does not record as peer review. Preregistered; H1 Supported by its rule but fragile: it rests on 7 events, 5 of whose notices cite publication-process manipulation or peer-review integrity, and on a flag that is right about three times in four.</p>
   <div class="meta">
-    <span>Report · 2026-12-07 · under independent review</span>
+    <span>Report · 2026-12-08 · under independent review</span>
     <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/trust-review-mill-open-screen/plan.md">Preregistration</a>
     <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/trust-review-mill-open-screen/deviations.md">Deviations log</a>
     <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/trust-review-mill-open-screen/code">Code</a>
@@ -113,7 +113,7 @@ or the integrity of peer review, which can include interfering with review. Coun
 unrelated reasons, the difference is too uncertain to call.</p>
 <p>The screen is imperfect. Two independent checkers (AI agents working blind) went through a sample of flags; allowing
 for how the sample was drawn, about a quarter were not reused reviewer writing: mostly publisher template text,
-sometimes the same review filed twice. The flags behind the 7 retractions were all genuine reuse. The screen also
+sometimes the same review filed twice. In a check added after the result, the flags behind the 7 retractions were all genuine reuse. The screen also
 caught most PLOS papers in a review mill that other researchers had already exposed.</p>
 <p>A flag is a reason for an editor to look more closely. It is not proof that a reviewer, an author or a paper did
 anything wrong, and this study names no one.</p>
@@ -164,15 +164,16 @@ words are kept; each becomes a set of hashed word 5-grams. A report is <strong>f
 (containment 0.50) appear in a report on a different article whose authors share no surname-and-initial with its own.
 The partner can be in any corpus. A PLOS article is <strong>exposed</strong> if it has at least one flagged report. A recall check
 with 2,000 planted duplicates found all planted pairs at containment 0.50 or more (recall 1.0 at the frequency cap
-of 500). That check is nearly trivial: it tests exact copies only, not paraphrase or reuse families larger than the
-cap.</p>
+of 500). That check is nearly trivial: each planted copy has up to 40% of its 20-word chunks deleted, reordered or replaced,
+but keeps most of its source's rare 5-grams, so it does not test paraphrase or reuse families larger than the cap.</p>
 <p><strong>Outcome</strong> (section 3). The first retraction whose Retraction Watch reasons do not mention peer review (or, without
 a Retraction Watch record, whose notice does not mention peer review or reviewers). Retractions for peer-review
 reasons are competing events, because a review-mill retraction would make the test circular. Follow-up runs from
 e-publication to 2026-12-05.</p>
 <p><strong>Order of work.</strong> The plan was committed before any report was compared across papers. The exposure table was frozen
 (SHA-256 <code>ac9418f6...</code>, D7) before the validation sample was labelled and before any outcome was linked; the linkage
-script refuses to run on any other table.</p>
+script checks the table against the hash given on its command line and refuses to run on a mismatch (D7's hash was
+passed; <code>linkage.json</code> records it).</p>
 <h2>Results</h2>
 <h3>H1 and the sensitivity analyses</h3>
 <figure><a href="results/figures/fig1_hazard_ratios.png"><img src="results/figures/fig1_hazard_ratios.png" alt="Hazard ratios"></a><figcaption>Figure 1. Hazard of retraction for exposed PLOS articles (at least one review report whose text largely reappears in a report on another article, by reviewers with no author in common) against unexposed ones. Black: the preregistered H1 estimate (Cox model stratified by journal and year, adjusted for country and subject, cluster-robust interval). Blue: preregistered sensitivity analyses and the exact low-event check. Grey: outcomes the plan called partly circular. Dashed line: the H1 bar of 3. Every estimate rests on few exposed events (right). Source: results/tables/h1.json.</figcaption></figure>
@@ -350,7 +351,7 @@ retraction does not change whether others reuse it.</p>
 </ul>
 <h2>Deviations</h2>
 <p>All are in <code>deviations.md</code>, with times. D1 to D8 came before any outcome was linked; D9 records the validation before
-linkage; D10 and D11 came after the H1 result.</p>
+linkage; D10, D11 and D12 came after the H1 result.</p>
 <ul>
 <li><strong>D1-D2</strong> (before detection): implementation details of extraction and cleaning; the template list frozen from the
   pilot.</li>
@@ -381,7 +382,7 @@ linkage; D10 and D11 came after the H1 result.</p>
   containment and an independent outcome recomputation; all matched.</li>
 <li><strong>G4</strong> (error audit): D9 and <code>results/tables/error_audit.json</code>.</li>
 <li><strong>G5</strong> (overclaim check): <code>review/overclaim_check.md</code>.</li>
-<li><strong>G6</strong> (attribution): <code>results/attribution_ledger.csv</code>, 14 claims, passes <code>tools/attribution.py check</code>.</li>
+<li><strong>G6</strong> (attribution): <code>results/attribution_ledger.csv</code>, 15 claims, passes <code>tools/attribution.py check</code>.</li>
 <li><strong>G7</strong> (blind labels): two blind labellers and a blind adjudicator, agreement and kappa above.</li>
 </ul>
 <h2>Review</h2>
@@ -393,7 +394,10 @@ linkage; D10 and D11 came after the H1 result.</p>
   composition, both reclassification sensitivities, leave-one-out and leave-two-out, the weighted precision and the
   Wellcome count with its own code (<code>code/d12_reclassify.py</code>). The reviewer is the same model as the lab agent, so
   the review is independent in context only.</li>
-<li><strong>Confirmation pass</strong> by the same reviewer: pending.</li>
+<li><strong>Confirmation pass</strong> by the same reviewer (Claude Opus 5.5), 2026-12-08 19:18 NZDT: publish with edits
+  (<code>review/confirmation.md</code>). Every D12 figure matched the reviewer's own outputs; four wording fixes (the hash
+  guard in "Order of work", the recall-check description, a restored "added after the result" in plain terms,
+  the G6 claim count) were applied as D13.</li>
 </ul>
 <h2>How to reproduce</h2>
 <pre><code>cd research-lab/runs/trust-review-mill-open-screen

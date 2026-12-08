@@ -239,3 +239,14 @@ by the preregistered rule, now labelled fragile. First version kept as `data/rep
    count). "Clusters link more than one article". "Stricter measure" removed (report and plausibility.md). A1 is read
    from the abstract. The hash guard checks the command-line value (plausibility.md corrected). A sentence on the
    0.90-1.00 band's template-dominated notes.
+
+## D13. Confirmation-pass edits (2026-12-08 19:21 NZDT; AFTER the H1 result; confirmation by Claude Opus 5.5: publish with edits)
+
+The confirmation (`review/confirmation.md`) found every D12 figure equal to the reviewer's own outputs and asked for
+four wording fixes, all applied; no number or verdict changes:
+1. "Order of work": the linkage script checks the table against the hash given on its command line (D7's was passed).
+2. The recall-check sentence: planted copies have up to 40% of their 20-word chunks deleted, reordered or replaced
+   (`code/recall_check.py`); D12's "exact copies only" was wrong.
+3. Plain terms: "In a check added after the result" restored before the D10 sentence.
+4. Gates: G6 has 15 claims. Optional edits also taken: D12 named in the Deviations opening sentence, and "for reasons
+   not recorded as peer review" added to the title.

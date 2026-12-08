@@ -10713,12 +10713,17 @@
     "Release the detector code, aggregate statistics and a pair-level dataset of DOIs and overlap scores with reviewer names withheld, plus the report."
    ],
    "risks": "The MDPI crawl may be throttled or blocked; the fallback is the journal subset, and the crawler must obey robots.txt and back off. There is an ethical sensitivity in effectively flagging reviewers: release only article DOIs and overlap scores, withhold reviewer names, publish aggregates, and contact no one. Circular outcomes must be excluded by reason codes. Retraction events are concentrated in a few journals, so stratification matters. Boilerplate removal errors could create spurious duplicates, so the manual validation is essential.",
-   "plain_summary": "Some peer reviews are not genuine. 'Review mills' paste the same generic report into many papers, often asking authors to cite the mill's own work. Using the reviews that PLOS, MDPI and other journals publish openly, we build a free detector for copied reviews across publishers. We then test whether papers that received a copied review are more likely to be retracted later for other integrity problems.",
+   "plain_summary": "Some peer reviews are not genuine: 'review mills' paste the same generic report into many papers. We built a free, open screen for copied review text across the reviews that PLOS, the F1000 platforms and eLife publish (MDPI and HRB Open Research refused access), and checked whether PLOS papers with a copied review were later retracted more often. They were, about 3.8 times as often, but on only 7 retractions, most of them for manipulating the publication process, so the screen mostly marks compromised review rather than unrelated problems. A flag is a reason to look closer, not proof of wrongdoing.",
    "scout_value_score": 7,
    "critic_note": "Searched for an open cross-publisher duplicate-review screen. Found IOPP's internal Duplicate Review Checker (May 2026: about 500k reports, about 2,500 with high overlap; IOPP says it will share the method), Day 2022 (SAGE), Piniewski 2024 and the Nature news piece; no open screen across public corpora validated against outcomes, so the gap holds. Main risk is the polite MDPI crawl of 0.5-1M pages over 1-2 weeks; obey robots.txt, with the journal-subset fallback. Excluding retractions for peer-review manipulation weakens the test, but correctly. The ethical framing (withhold reviewer names, publish aggregates) is right. Value lowered from 7 to 6; cost 5 holds. Share the allofplos parsing with trust-plos-reviewer-verdicts.",
    "scout_round": 3,
-   "status": "deep dive · drafted 2026-12-07, awaiting review",
-   "date_scouted": "2026-12-02"
+   "status": "deep dive · report (revised after review and a confirmation pass)",
+   "date_scouted": "2026-12-02",
+   "report_url": "runs/trust-review-mill-open-screen/report.html",
+   "verdict_tag": "Supported",
+   "verdict_note": "Supported by the preregistered rule on 7 events, but fragile: 5 of the 7 retractions cite publication-process manipulation or peer-review integrity; without those, Inconclusive (HR 2.26, 0.56 to 9.08). H1 HR 3.79 (1.82 to 7.90); leaving out any two events makes it Inconclusive. Flag precision about 0.77 weighted (0.653 sample share).",
+   "headline": "PLOS papers with a reused review report were retracted 3.8 times as often (1.8 to 7.9) for reasons not recorded as peer review, but on 7 events, 5 of them citing manipulation of the publication process or peer-review integrity: a fragile result",
+   "date_published": "2026-12-08"
   },
   {
    "id": "space-weather-surya-flare-sealed-2027",

@@ -228,8 +228,8 @@ Notes on the collectors:
 
 ## 7. State on 2026-12-08
 
-- **149 leads.** 93 have reports, with verdicts: 42 Inconclusive, 31 Refuted, 16 Supported, 2 Unsupported and 2
-  Pending (the City Rail Link test and the meta-study paper). 10 were skipped. Twelve drafts await review (not yet
+- **149 leads.** 94 have reports, with verdicts: 42 Inconclusive, 31 Refuted, 17 Supported, 2 Unsupported and 2
+  Pending (the City Rail Link test and the meta-study paper). 10 were skipped. Eleven drafts await review (not yet
   in these counts) and 1 study is collecting data. 33 have not been started, 28 of them within reach.
 - **Wind-down (owner, 2026-12-08 about 15:05): finish work in hand, start no new leads; the VM is about to be
   deleted.** Everything needed to resume is in git. Three studies keep private per-unit files in `archive/*.age`,
@@ -275,8 +275,8 @@ Notes on the collectors:
   | `energy-movement-edb-peak-forecast-calibration` | 12-08 02:58, Opus 5.5 (done; D5) | 12-08 07:58 (done; D6; published 12-08) |
   | `future-health-waitlist-validation-sweeps` | 12-08 15:01, Opus 5.5 (done; D6) | 12-08 18:24 (done; D7; published 12-08) |
   | `frontier-xrd-domain-randomised-sim2real` | 12-08 18:30, Opus 5.5 (done; D6) | 12-08 18:51 (done; D7; published 12-08) |
-  | `trust-review-mill-open-screen` | 12-09 08:58, ahead of CRW: its corpora take about 18 h to re-fetch and its flagged-DOI table can never be archived | 12-09 13:58 if the VM is still up |
-  | `blue-pacific-crw-bleaching-outlook-vs-persistence` | after the review-mill study (inputs re-downloadable; can wait for a new machine) | |
+  | `trust-review-mill-open-screen` | 12-08 18:55, Opus 5.5 (done; D12) | 12-08 19:18 (done; D13; published 12-08) |
+  | `blue-pacific-crw-bleaching-outlook-vs-persistence` | next, on this VM if it is still up (inputs re-downloadable; can wait for a new machine) | |
   | `ancestral-maori-placename-orthography-propagation` | after CRW (inputs in LFS; new machine) | |
   | `energy-movement-rooftop-solar-equity-cost-shift` | after place-name (inputs in LFS; new machine) | |
   | `blue-pacific-icu-outlook-proper-score-verification` | after solar (frozen table committed; bulletins and rainfall data re-downloadable) | |
@@ -398,6 +398,13 @@ Notes on the collectors:
   publication).
 - **Drafted 2026-12-06 and queued: CRW coral heat-stress outlook against persistence** (H1 Inconclusive: Brier
   skill −0.18, −0.64 to +0.17; the outlook overforecasts). H2 is prospective (section 6).
+- **Published 2026-12-08: review-mill open screen** (`trust-review-mill-open-screen`). H1 Supported by its rule, but
+  fragile: PLOS articles with a near-duplicate review report were retracted for reasons Retraction Watch does not record
+  as peer review at HR 3.79 (1.82 to 7.90), on 7 events. Review (D12): 5 of the 7 notices cite publication-process
+  manipulation or peer-review integrity; making them competing events gives 2.26 (0.56 to 9.08), Inconclusive; leaving
+  out any two events makes it Inconclusive in all 21 cases. Weighted flag precision about 0.77 (0.653 as a sample
+  share). Confirmation: publish with edits (D13). The corpora and the flagged-DOI table are never committed; a copy of
+  the run's `data/` is under `/mnt/data`.
 - **Published 2026-12-08: XRD sim-to-real** (`frontier-xrd-domain-randomised-sim2real`). H1 Supported: Top-5 85.2%
   against the input-blind prior's 43.7% on RRUFF-325 (41.5, 35.4 to 47.4). H2 Supported (+40.9 over clean
   simulation). H3: background and noise matter. Review D6: beryl is in the validation split; the compound overlap was
