@@ -164,3 +164,14 @@ no error that changes a number or the verdict. H1 stays Inconclusive. Wording fi
 6. D6's confirmation list says "the baseline underforecasts in every bin"; the accurate statement is "in every bin up
    to 0.9, about right above it" (decile bins: top bin mean 0.951, observed 0.962; the reviewer's finer top bin
    0.974 against 0.966). D6 is left as written; this item corrects it.
+
+## D8. Confirmation-pass edits (2026-12-08 23:03 NZDT; AFTER the results; confirmation by Claude Opus 5.5: publish with edits)
+
+The confirmation (`review/confirmation.md`) found every new number matched its source, and asked for one change:
+1. Plain terms: the lead-time and Hawai'i results are unclear because their widened intervals cross 0, not because
+   the samples are small (the lead-month comparisons use all 380 issues). Now "but not clearly so once the known
+   uncertainty in these estimates is allowed for". Two sentences were shortened to keep plain terms under 300 words.
+Optional edits also taken:
+2. The D7 Nauru note moved out of the expected-range table (section 1 of `results/plausibility.md`, restored as
+   committed before the run) into section 2 as a row added after review.
+3. "The one met or exceeded by at least that share of ensemble members" in the CRW-probability limit.

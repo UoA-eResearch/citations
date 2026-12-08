@@ -213,7 +213,7 @@ The VM's cron collectors stop on 2026-12-08. From then on, everything runs on Gi
 | `auckland-nz-equity-adjustor-waitlist-did` | Inputs archived in LFS | Hold-out (Jul–Dec 2026 data), due Dec 2026 – Mar 2027 |
 | `auckland-nz-crl-structural-uplift-prereg` | Plan frozen 2026-10-03 | Train/bus ratio for 16 Feb – 25 Mar 2027 decides it (Supported at ≥ 0.2661, Contradicted below 0.2534); test about April 2027 |
 | `future-health-bowel-screening-colonoscopy-crowd-out`, H4 | Rules in `plan.md` (H4); needs a fresh snapshot of Health NZ's diagnostic wait-time dashboard | Age-56 extension (8 districts from late Sep 2026): D56 over Oct 2026 – Mar 2027 against Apr – Sep 2026, other 12 districts as controls. Score once the dashboard publishes March 2027 (expected mid to late 2027). Supported if D56 ≤ −3.0 and p < 0.05; Refuted if D56 ≥ 0 |
-| `blue-pacific-crw-bleaching-outlook-vs-persistence`, H2 | Rules in `plan.md` (H2); outlooks fetched with `code/fetch.py prospective` (SHA-256 recorded at fetch), station truth from CRW's Regional Virtual Stations | Outlooks with IC 2026-12-06 to 2027-02-28, frozen as issued. Score with `code/score.py prospective` once the station data cover the last window (about July 2027). Same Supported/Refuted rule as H1 |
+| `blue-pacific-crw-bleaching-outlook-vs-persistence`, H2 | Rules in `plan.md` (H2); outlooks fetched with `code/fetch.py prospective` (SHA-256 recorded at fetch), station truth from CRW's Regional Virtual Stations | Outlooks with IC 2026-12-06 to 2027-02-28, fetched in 2027 (none fetched yet) and kept only if `date_issued` is within 14 days of the IC Sunday. Score with `code/score.py prospective` once the station data cover the last window (about July 2027). Same Supported/Refuted rule as H1 |
 | `energy-movement-rooftop-solar-equity-cost-shift` (collection only) | EA solar-installations files (street and region), monthly; the **`EA solar installations snapshot`** workflow uploads release assets `ea-solar-snapshots-YYYY` from 2026-12-08 (first VM snapshot 20261205T1841Z is in the run's data/ and its hashes in plan.md) | No date: a panel for a later uptake-trend study. The NSLR workflow keeps the schedule enabled |
 | `future-health-nz-device-recall-reliance-lag`, H4 | Rules in `plan.md` (H4); firm-name sensitivity in D5 item 5 and D6 (`code/h4_firm_name.py`); Medsafe, TGA and openFDA recall records plus the Pharmac hospital device schedule of 1 February 2027 | Recalls Feb 2027 - Jan 2028; score after **2028-05-01** with the frozen matcher |
 | `energy-movement-edb-peak-forecast-calibration`, S8 | `results/tables/prospective_frozen.csv` (3,102 rows; sha256 in `prospective_seal.json`): network forecasts in plans of 2022-2026, substation forecasts of 2022-2024 | Score each August from 2027 to 2031, when the distributors disclose the year's realised peaks (descriptive, no verdict) |
@@ -228,8 +228,8 @@ Notes on the collectors:
 
 ## 7. State on 2026-12-08
 
-- **149 leads.** 94 have reports, with verdicts: 42 Inconclusive, 31 Refuted, 17 Supported, 2 Unsupported and 2
-  Pending (the City Rail Link test and the meta-study paper). 10 were skipped. Eleven drafts await review (not yet
+- **149 leads.** 95 have reports, with verdicts: 43 Inconclusive, 31 Refuted, 17 Supported, 2 Unsupported and 2
+  Pending (the City Rail Link test and the meta-study paper). 10 were skipped. Ten drafts await review (not yet
   in these counts) and 1 study is collecting data. 33 have not been started, 28 of them within reach.
 - **Wind-down (owner, 2026-12-08 about 15:05): finish work in hand, start no new leads; the VM is about to be
   deleted.** Everything needed to resume is in git. Three studies keep private per-unit files in `archive/*.age`,
@@ -276,8 +276,8 @@ Notes on the collectors:
   | `future-health-waitlist-validation-sweeps` | 12-08 15:01, Opus 5.5 (done; D6) | 12-08 18:24 (done; D7; published 12-08) |
   | `frontier-xrd-domain-randomised-sim2real` | 12-08 18:30, Opus 5.5 (done; D6) | 12-08 18:51 (done; D7; published 12-08) |
   | `trust-review-mill-open-screen` | 12-08 18:55, Opus 5.5 (done; D12) | 12-08 19:18 (done; D13; published 12-08) |
-  | `blue-pacific-crw-bleaching-outlook-vs-persistence` | next, on this VM if it is still up (inputs re-downloadable; can wait for a new machine) | |
-  | `ancestral-maori-placename-orthography-propagation` | after CRW (inputs in LFS; new machine) | |
+  | `blue-pacific-crw-bleaching-outlook-vs-persistence` | 12-08 19:23, Opus 5.5 (paused by the usage limit 19:30-22:51; done; D7) | 12-08 23:01 (done; D8; published 12-08) |
+  | `ancestral-maori-placename-orthography-propagation` | next, on this VM if it is still up (inputs in LFS; data also under `/mnt/data`) | |
   | `energy-movement-rooftop-solar-equity-cost-shift` | after place-name (inputs in LFS; new machine) | |
   | `blue-pacific-icu-outlook-proper-score-verification` | after solar (frozen table committed; bulletins and rainfall data re-downloadable) | |
   | `blue-pacific-tsunami-network-as-operated-detection` | after ICU (inputs in LFS, `archive/inputs_20261207.tar.zst`; travel times committed) | |
@@ -398,6 +398,11 @@ Notes on the collectors:
   publication).
 - **Drafted 2026-12-06 and queued: CRW coral heat-stress outlook against persistence** (H1 Inconclusive: Brier
   skill −0.18, −0.64 to +0.17; the outlook overforecasts). H2 is prospective (section 6).
+- **Published 2026-12-08: CRW coral heat-stress outlook** (`blue-pacific-crw-bleaching-outlook-vs-persistence`). H1
+  Inconclusive: Brier skill −0.18 (−0.64 to +0.17; widened −0.98 to +0.43) against a persistence-plus-ENSO baseline,
+  380 issues, 35 stations, 2019-2026. Against these regional station records the outlook overforecasts (90% verified
+  67%; 75% with the centroid cell); the baseline underforecasts. Review D7 (wording; the review reproduced every number
+  from the raw files); confirmation: publish with edits (D8). H2 Pending (section 6).
 - **Published 2026-12-08: review-mill open screen** (`trust-review-mill-open-screen`). H1 Supported by its rule, but
   fragile: PLOS articles with a near-duplicate review report were retracted for reasons Retraction Watch does not record
   as peer review at HR 3.79 (1.82 to 7.90), on 7 events. Review (D12): 5 of the 7 notices cite publication-process

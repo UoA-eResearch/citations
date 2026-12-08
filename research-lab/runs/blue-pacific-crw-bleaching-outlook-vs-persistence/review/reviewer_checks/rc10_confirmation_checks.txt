@@ -1,0 +1,30 @@
+climatology p_c mean (35 stations) 0.1167 event rate 0.2522
+nauru kept pairs 380 fallback=1 380 n_cells set {'1'}
+nauru rows in pairs.csv 380
+baseline decile bin [0.0,0.1) n 7840 mean_p 0.021 obs 0.056
+baseline decile bin [0.1,0.2) n 1193 mean_p 0.144 obs 0.297
+baseline decile bin [0.2,0.3) n 780 mean_p 0.249 obs 0.454
+baseline decile bin [0.3,0.4) n 526 mean_p 0.349 obs 0.561
+baseline decile bin [0.4,0.5) n 404 mean_p 0.447 obs 0.656
+baseline decile bin [0.5,0.6) n 306 mean_p 0.549 obs 0.748
+baseline decile bin [0.6,0.7) n 297 mean_p 0.648 obs 0.778
+baseline decile bin [0.7,0.8) n 292 mean_p 0.750 obs 0.884
+baseline decile bin [0.8,0.9) n 298 mean_p 0.852 obs 0.876
+baseline decile bin [0.9,1.0) n 453 mean_p 0.951 obs 0.962
+baseline 11-bin 0.9 n 370 mean_p 0.904 obs 0.922
+baseline 11-bin 1.0 n 238 mean_p 0.974 obs 0.966
+0.9 bin verifies p90 0.67
+0.9 bin verifies centroid 0.746
+0.9 bin verifies max 0.597
+S5 lead3 hi -0.023 hi_w 0.314 lead4 hi -0.018 hi_w 0.32 S8 hi_w 0.482
+S9 hi 0.041 hi_w 0.244
+E2 recal vs recal -0.073
+plain terms words 298
+meta description starts: NOAA Coral Reef Watch issues a weekly Four-Month Coral Bleaching Heat Stress Outlook. This study scored 380 of those out
+html contains 'exactly as issued': True
+html contains 'regional station records': True
+html contains 'Cells on polygon edges': True
+html contains 'Confirmation pass': True
+'frozen now' in report.md: False
+G5 passed (101 rows)
+G6 passed (15 claims)

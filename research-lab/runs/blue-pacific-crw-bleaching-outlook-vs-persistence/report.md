@@ -52,12 +52,12 @@ Coral reefs bleach when the sea stays unusually warm for weeks. Every week, the 
 forecast of where reefs are likely to face bleaching-level heat over the next four months. Reef managers use it to
 plan monitoring and protection.
 
-We asked whether that forecast beat a much simpler one. The simple forecast looks only at how hot a reef region
-already is, the state of El Niño, the time of year and the region's own past record. We scored both against what the regions' satellite
+We asked whether that forecast beat a much simpler one, which looks only at how hot a reef region already is, the
+state of El Niño, the time of year and the region's own past record. We scored both against what the regions' satellite
 temperature records later showed, at 35 Pacific island reef regions, for 380 weekly forecasts from 2019 to 2026.
 
-On average the simple forecast scored better, but the margin is uncertain. We could not rule out that NOAA's
-forecast is slightly better, so the test is inconclusive.
+On average the simple forecast scored better, but the margin is uncertain. NOAA's forecast may still be
+slightly better, so the test is inconclusive.
 
 The clearest finding is about how to read the forecast. NOAA's forecast rarely misses a heat event: fewer than 3 in
 100 came when it had given no chance at all. But against these regional station records it gives high chances too often. When it said 90%,
@@ -66,7 +66,7 @@ learned from earlier decades, when heat events were rarer, so it gave chances th
 
 NOAA's forecast had the better average score when El Niño was already under way and during the record 2023-25
 bleaching years, but neither difference is clear from chance. It averaged worse further ahead and around Hawai'i,
-but not clearly so, given how small those samples are.
+but not clearly so once the known uncertainty in these estimates is allowed for.
 
 This checks heat forecasts, not bleaching itself. We will also score this summer's forecasts, exactly as issued, once
 the results are in (about July 2027).
@@ -272,9 +272,9 @@ handful of independent seasons each.
 - **Ten-point probability steps** limit the reliability analysis to 11 levels.
 - **What CRW's probability means.** The four-month composite at each probability level is the highest of the weekly
   layers in the window (checked by the reviewer in every valid cell of all 396 issues), and each layer's level is
-  the one met by that share of ensemble members, floored to 10% steps. So P_O is the highest weekly probability, a
-  lower bound on the ensemble's probability of Alert Level 1 at some time in the window, which is the event scored
-  here. The extraction therefore does not create the overforecasting; if anything it understates the outlook.
+  the one met or exceeded by at least that share of ensemble members, floored to 10% steps. So P_O is the highest
+  weekly probability, a lower bound on the ensemble's probability of Alert Level 1 at some time in the window, which
+  is the event scored here. The extraction therefore does not create the overforecasting; if anything it understates the outlook.
 - **Cells on polygon edges.** Station polygons are 0.025-degree staircases, so some 0.5-degree cell centres fall
   exactly on an edge; the code assigns them by its ray-casting rule. The reviewer's library assigns them differently
   at 24 of 35 stations, changing about 5% of P_O values and moving the BSS from −0.181 to −0.182.
@@ -320,7 +320,9 @@ All are in `deviations.md`.
   the score (BSS −0.1812) from the raw files with its own code, and confirmed the commit order and code freeze. The
   fixes are in D7; the lab re-checked the reliability figures, widened bounds and S9 bounds against its own tables.
   The reviewer is the same model as the lab agent, so the review is independent in context only.
-- **Confirmation pass** by the same reviewer: pending.
+- **Confirmation pass** by the same reviewer (Claude Opus 5.5), 2026-12-08 23:01 NZDT: publish with edits
+  (`review/confirmation.md`). Every new number matched its source; one plain-terms sentence gave the wrong reason
+  for the unclear lead-time and Hawai'i results and was corrected, with two optional wording edits, as D8.
 
 ## How to reproduce
 

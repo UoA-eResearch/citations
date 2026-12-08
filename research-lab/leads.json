@@ -9386,12 +9386,17 @@
     "Write the report with a plain-language section and an engagement note: CRW, SPC/SPREP reef programmes and national fisheries/environment agencies that use the outlook."
    ],
    "risks": "(1) Station-level truth comes from the same CoralTemp family that initialises the outlook, so verification is internal to the satellite record rather than against field bleaching; field bleaching databases are a possible secondary. (2) Alert Level 1 events are rare outside ENSO years, so base rates are low and BSS CIs may be wide, giving an inconclusive verdict. (3) Probabilities reconstructed from percentile files are coarse (10% steps), which limits reliability analysis. (4) The persistence baseline may already be very strong at short leads; the interesting contrast is the 2-4 month leads, which the plan stratifies. (5) CFSv2 is due to be replaced by NOAA's next seasonal system, and a mid-period product change would split the sample; it would be detected from the file metadata. (6) Care note: reef status is relevant to Pacific communities' fisheries and livelihoods. The study uses only satellite products, but SPC/SPREP and national agencies should be recorded as the parties to engage before any country-level framing.",
-   "plain_summary": "NOAA issues a weekly forecast of where coral reefs are likely to face bleaching-level heat in the next four months, and Pacific reef managers use it. This study checks whether those forecasts were better than a simple rule ('reefs already hot stay hot, plus the El Nino state'), especially during the record 2023-25 bleaching. It then freezes this summer's forecasts to score them fairly next year.",
+   "plain_summary": "NOAA issues a weekly forecast of where coral reefs are likely to face bleaching-level heat over the next four months, and Pacific reef managers use it. We checked 380 of those forecasts from 2019 to 2026 against a simple rule based on current heat, El Niño, season and each region's record. The simple rule scored a little better on average, but not clearly, so the test is inconclusive. NOAA's forecast rarely missed heat events but gave high chances too often against the regional records; this summer's forecasts will be scored, as issued, in about July 2027.",
    "scout_value_score": 6,
    "critic_note": "Searched for 2023-26 skill verification of the CRW Four-Month Outlook. Found only Liu et al. 2018 (qualitative 2011-15) and an ESSIC note on internal Heidke skill maps, which means CRW has unpublished internal skill scores. No Brier or persistence-baseline verification, so novelty holds, though the operators could say part of it is done. Main design weakness: the truth (CoralTemp virtual-station DHW) is the same satellite family that initialises the outlook, so this verifies internal consistency, not bleaching. Base rates of Alert Level 1 or higher outside ENSO years are low, so CIs will be wide. The prospective arm is cheap. Value lowered from 6 to 5; cost 3 is fine (about 6 GB, CPU).",
    "scout_round": 3,
-   "status": "deep dive · drafted 2026-12-06, awaiting review",
-   "date_scouted": "2026-12-02"
+   "status": "deep dive · report (revised after review and a confirmation pass)",
+   "date_scouted": "2026-12-02",
+   "report_url": "runs/blue-pacific-crw-bleaching-outlook-vs-persistence/report.html",
+   "verdict_tag": "Inconclusive",
+   "verdict_note": "H1 Inconclusive: the outlook's Brier skill against a persistence-plus-ENSO baseline was -0.18 (95% CI -0.64 to +0.17; widened -0.98 to +0.43), 380 issues at 35 Pacific stations, 2019-2026. Against these station records it overforecasts (90% forecasts verified 67%); the baseline underforecasts. H2 (prospective) Pending, scored about July 2027.",
+   "headline": "NOAA's four-month coral heat-stress outlook did not clearly beat a simple persistence-plus-El Niño forecast at Pacific reefs (Brier skill -0.18, -0.64 to +0.17); both ranked risk well, but the outlook's probabilities ran high",
+   "date_published": "2026-12-08"
   },
   {
    "id": "blue-pacific-connectivity-disruption-ledger",

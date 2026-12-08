@@ -10,7 +10,7 @@
 | Baseline BSS against climatology (S1) | 0.10-0.40 (2000-2018 synthetic population value 0.226) | synthetic check A1 |
 | Outlook BSS against baseline (H1) | No firm expectation. Anything from about −1 to +0.5 is plausible. The reprocessed 2011 pilot gave −2.1 from heavy overforecasting, so a strongly negative value would not by itself suggest a bug | pilot |
 | P_O | multiples of 0.1 in [0, 1]; in the pilot 66% of pairs were 0 | definition, pilot |
-| Cells per station | 1-113 (Nauru falls back to the nearest cell in all 380 issues; `coverage.json` wrongly counts station fallbacks as 0, D7) | pilot |
+| Cells per station | 1-113 (Nauru falls back to the nearest cell) | pilot |
 | Monotonicity violations | 0 (none in the pilot) | pilot |
 
 ## 2. Observed against expected (after the primary run, 2026-12-06 05:30 NZDT)
@@ -26,6 +26,7 @@
 | Monotonicity violations | 0 | 0 in 396 issues | yes |
 | Product | version 5, CFSv2 | `product_version` 5.0 and a CFSv2 `source` in all 396 issues | yes |
 | Composite window | the D4 rule | all 396 issues match; start = IC + 8 days in all | yes |
+| Station fallbacks (added after review, D7/D8) | Nauru only | Nauru uses the nearest cell in all 380 issues (`pairs.csv` `fallback`); `coverage.json`, written by the frozen `score.py`, wrongly counts station fallbacks as 0 | yes |
 
 ## 3. Invariants (all rows of `results/tables/primary/pairs.csv`, 13,149 rows including Hawai'i)
 
