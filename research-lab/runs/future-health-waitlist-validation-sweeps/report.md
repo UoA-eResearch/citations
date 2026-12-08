@@ -39,7 +39,8 @@ H1b alone. After the independent review, H1a is relabelled uninformative (D6, af
   - **Other detectors.** The plan's original detector catches 48-85% of the same removals (reviewer's check) and
     gives a ratio of 1.33 (1.04 to 1.69; S9), well under 4. The simpler "more than 15% below the local trend" rule
     (exploratory, after the results) gives 0.84 (0.74 to 0.95) against 2022-2023, or 0.91 (0.83 to 1.01) once stock
-    size is allowed for: sudden drops were no more common.
+    size is allowed for: under that rule sudden drops were no more common. The plan's detector shows a modest rise;
+    both are far below 4.
 
 **H2 Refuted** (positive control, FSA list).
 
@@ -53,8 +54,8 @@ H1b alone. After the independent review, H1a is relabelled uninformative (D6, af
   than in November: Canterbury's rose from 9,721 to 10,599. Figure 4 shows all five districts.
 - **What it does not test (D6).** With no FSA fall to detect, H2 says nothing about the detector's sensitivity. The
   project covered "an appointment or treatment". Exploratory and untested: elective long-waiters in the named
-  districts fell from January to March 2026 (Canterbury 3,703 to 3,160; West Coast 98 to 58), while Southern rose
-  (2,582 to 2,667). One season, and not a preregistered test, so this is suggestive only.
+  districts fell from January to March 2026 (Canterbury 3,715 to 3,184; West Coast 100 to 58; "<5" counted as 2, D7),
+  while Southern rose (2,608 to 2,715). One season, and not a preregistered test, so this is suggestive only.
 
 **H3 Inconclusive** (conversion test).
 
@@ -96,9 +97,9 @@ We looked at monthly counts of people waiting four months or more, for each dist
 They did not become four times as common, the bar we set, but that result is narrower than it sounds. Clean-ups
 large enough to explain a quarter of the fall would touch only a few dozen of about 5,000 district-specialty months,
 too few to change how often sudden drops occur. So this study cannot say how much of the improvement validation
-explains. It can say that sudden drops did not become much more common.
+explains. It can say that sudden drops did not become several times as common.
 
-In the four South Island districts named in the November 2025 project, specialist-assessment counts did not drop in
+In the four South Island districts named in the November 2025 project, specialist-assessment counts barely moved in
 December or January: all four were higher in January than in November. Their surgery-list counts fell in February and March, a hint that was not tested.
 
 The national count fell into June in each of 2022-2026; in 2025 and 2026 the fall started earlier and was larger. That could
@@ -234,7 +235,9 @@ The changes are e × 100 (log points). Positive means the count rose relative to
   - **Rates.** Window flag rate 11.1% against 8.3%: a ratio of 1.33 (1.04 to 1.69).
   - **Shares.** Un-netted share 4.39; netted share 1.09 (0.22 to 7.96).
   - **Why this is not evidence of sweeps.** In synthetic worlds this detector flags noise whenever counts fall (D1),
-    and the national count did fall through much of the window. A share above 1 means the flagged gross falls
+    and the national count did fall through much of the window. Its thresholds are also absolute falls set over
+    the 2015-2023 baseline, when stocks were much smaller (national long-waiters 12,083 in June 2019 against 74,846
+    in June 2024), so larger window stocks alone can raise its flag rate (a likely explanation, not tested; D7). A share above 1 means the flagged gross falls
     exceed the net fall, so it cannot be read as a share of the improvement.
 
 ### Exploratory checks after the results (D3)
@@ -292,8 +295,9 @@ shaded. Caption: `results/figures/fig4_south_island.txt`.
 
 **It shows:**
 - **No large rise in sudden drops (narrow).** Sudden one-month falls in long-waiter counts did not become four times
-  as common in 2024-26 under any detector tried. The plan's own detector gives 1.33 (1.04 to 1.69; S9), and the 15%
-  rule, standardised for stock size, 0.91 (0.83 to 1.01), so sudden drops were no more common. This rules out only
+  as common in 2024-26 under any detector tried. The plan's own detector gives 1.33 (1.04 to 1.69; S9), a modest
+  rise, and the 15% rule, standardised for stock size, 0.91 (0.83 to 1.01), under which sudden drops were no more
+  common. Both are far below 4. This rules out only
   a near-universal rise: clean-ups big enough to matter would not move these rates.
 - **No visible dent in the FSA list from the South Island project.** It left no visible fall in the named
   districts' FSA long-waiter totals in December 2025 or January 2026. Their elective totals fell in February and
@@ -338,6 +342,7 @@ shaded. Caption: `results/figures/fig4_south_island.txt`.
 | D4 | 15:38 | S8 restricted to 2016-2019 as planned; first version kept | After; implementation fix |
 | D5 | 2026-12-07 07:15 | G5 extended to two more sections; two sentences reworded | After; wording only |
 | D6 | 2026-12-08 15:21 | Review fixes: H1a uninformative and the lead's tag Inconclusive; verdicts under each statistic; V3 standardised by stock size; elective note; national-pattern wording; S5 names normalised; D3 time; G3 labels | After; verdict relabelled |
+| D7 | 2026-12-08 18:28 | Confirmation-pass edits: "no more common" tied to the 15% rule, the plan's detector a modest rise; S9 stock-size explanation (untested); plain-terms wording; elective totals with "<5" as 2 | After; no verdict changes |
 
 ## Gates
 
@@ -370,7 +375,9 @@ shaded. Caption: `results/figures/fig4_south_island.txt`.
   (`review/review.md`). It rebuilt every confirmatory count exactly and found the inference overstated. Fixes are in
   D6; the lab checked each quoted number against the reviewer's output files and recomputed V3's standardised ratio,
   S5 and the elective totals in `code/d6_checks.py`.
-- **Confirmation pass** by the same reviewer: pending.
+- **Confirmation pass** by the same reviewer (Claude Opus 5.5), 2026-12-08 18:24 NZDT: publish with edits
+  (`review/confirmation.md`). All 12 findings resolved apart from part of finding 4; two wording fixes and three
+  optional ones, all applied as D7. No verdict changed.
 
 ## How to reproduce
 

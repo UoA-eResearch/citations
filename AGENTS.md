@@ -228,8 +228,8 @@ Notes on the collectors:
 
 ## 7. State on 2026-12-08
 
-- **149 leads.** 91 have reports, with verdicts: 41 Inconclusive, 31 Refuted, 15 Supported, 2 Unsupported and 2
-  Pending (the City Rail Link test and the meta-study paper). 10 were skipped. Fourteen drafts await review (not yet
+- **149 leads.** 92 have reports, with verdicts: 42 Inconclusive, 31 Refuted, 15 Supported, 2 Unsupported and 2
+  Pending (the City Rail Link test and the meta-study paper). 10 were skipped. Thirteen drafts await review (not yet
   in these counts) and 1 study is collecting data. 33 have not been started, 28 of them within reach.
 - **Wind-down (owner, 2026-12-08 about 15:05): finish work in hand, start no new leads; the VM is about to be
   deleted.** Everything needed to resume is in git. Three studies keep private per-unit files in `archive/*.age`,
@@ -273,7 +273,7 @@ Notes on the collectors:
   | `future-health-nz-device-recall-reliance-lag` | 12-07 06:45 (done; D5) | 12-07 11:45 (done; D6; published 12-07) |
   | `energy-movement-methanex-gas-circuit-breaker` | 12-07 16:58, Opus 5.5 (done; D5) | 12-07 21:58 (done; D6; published 12-07) |
   | `energy-movement-edb-peak-forecast-calibration` | 12-08 02:58, Opus 5.5 (done; D5) | 12-08 07:58 (done; D6; published 12-08) |
-  | `future-health-waitlist-validation-sweeps` | 12-08 15:01, Opus 5.5 (slot slipped ~2 h: the session paused 09:15-15:00) | 12-08 20:01 or later |
+  | `future-health-waitlist-validation-sweeps` | 12-08 15:01, Opus 5.5 (done; D6) | 12-08 18:24 (done; D7; published 12-08) |
   | `frontier-xrd-domain-randomised-sim2real` | 12-08 22:58 | 12-09 03:58 (D4: per-seed probabilities saved for an LFS bundle, so it can be reviewed without the weights) |
   | `trust-review-mill-open-screen` | 12-09 08:58, ahead of CRW: its corpora take about 18 h to re-fetch and its flagged-DOI table can never be archived | 12-09 13:58 if the VM is still up |
   | `blue-pacific-crw-bleaching-outlook-vs-persistence` | after the review-mill study (inputs re-downloadable; can wait for a new machine) | |
@@ -398,12 +398,13 @@ Notes on the collectors:
   publication).
 - **Drafted 2026-12-06 and queued: CRW coral heat-stress outlook against persistence** (H1 Inconclusive: Brier
   skill −0.18, −0.64 to +0.17; the outlook overforecasts). H2 is prospective (section 6).
-- **Drafted 2026-12-05 and queued:**
-  - **Waitlist validation sweeps** (`2644d3c3`).
-    - H1 Refuted: abrupt drops in long-waiter counts were rarer in 2024-26 (rate ratio 0.31).
-    - H2 Refuted: the South Island project left no dent in district counts.
-    - H3 Inconclusive.
-    - Caution: the confirmatory detector is nearly blind in these data; the post-result 15% rule agrees.
+- **Published 2026-12-08: waitlist validation sweeps** (`future-health-waitlist-validation-sweeps`). Inconclusive
+  for the lead. H1 Refuted by the rule through H1b only (abrupt drops rarer in 2024-26: rate ratio 0.31, 0.19 to
+  0.49), a narrow result; H1a uninformative (D6). H2 Refuted, H3 Inconclusive. The confirmatory detector is nearly
+  blind in these data; the plan's detector gives 1.33 (1.04 to 1.69), the 15% rule 0.91 (0.83 to 1.01). Confirmation:
+  publish with edits (D7).
+- **Owner exemption (2026-12-08 ~18:20):** run the pending reviews one after another without the 5 h spacing,
+  because the VM may be deleted as early as midnight. Never two at once.
 - **Other work on this machine** (iLand GPU fork, EDF-DNN) is in separate repositories; it doesn't belong here.
 
 ## 8. Choosing the next lead

@@ -172,3 +172,24 @@ by the lab in `code/d6_checks.py` (`results/tables/d6_checks.json`). Every chang
     threshold of 0 contribute one flaggable window cell-month in total.
 12. **Housekeeping.** D5 and D6 added to the report's deviations table; plain terms cut to 300 words or fewer; the A
     interval is noted as conditional on F > 0 (153 of 2,000 resamples dropped).
+
+## D7 (2026-12-08 18:28 NZDT; AFTER the results; prompted by the confirmation pass, Claude Opus 5.5, publish with edits)
+
+The confirmation pass (`review/confirmation.md`) found all 12 review findings resolved except part of finding 4, and
+asked for two wording fixes plus three optional ones. None changes a verdict.
+
+1. **"No more common" tied to the 15% rule.** The plan's detector gives 1.33 (1.04 to 1.69), an interval that
+   excludes 1, so "sudden drops were no more common" holds only under the 15% rule (0.91, 0.83 to 1.01). The verdict
+   block's "Other detectors" bullet and the "It shows" bullet now say the plan's detector shows a modest rise and
+   that both are far below 4.
+2. **S9 explanation.** Added: the plan's detector compares falls with the 99th percentile of each cell's absolute
+   baseline falls (2015-2023), when stocks were much smaller (national long-waiters 12,083 in June 2019 against
+   74,846 in June 2024, `results/tables/monthly_national.csv`), so larger window stocks alone can raise its flag
+   rate. Stated as a likely explanation, not tested.
+3. **Plain terms.** "did not drop" -> "barely moved" (Nelson Marlborough fell by 7 in December, 3,579 to 3,572,
+   `results/tables/explore_checks.json`); "did not become much more common" -> "did not become several times as
+   common" (the plan's detector allows up to a 69% rise). Plain terms: 299 words.
+4. **Elective totals.** `code/d7_checks.py` recomputes the South Island elective long-waiter totals with "<5"
+   counted as 2, the study's convention for totals (`results/tables/d7_checks.json`): Canterbury 3,715 to 3,184 and
+   West Coast 100 to 58 from January to March 2026, Southern 2,608 to 2,715. Every direction matches D6's sums,
+   which left "<5" rows out; the report now quotes the convention's values.

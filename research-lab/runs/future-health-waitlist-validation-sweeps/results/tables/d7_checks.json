@@ -1,0 +1,39 @@
+{
+ "elective_south_island_lt5_as_2": {
+  "note": "Elective long-waiters (waiting 120 days or more); '<5' in U or T counted as 2, L clipped at 0.",
+  "totals": {
+   "Canterbury": {
+    "2025-11": 3309.0,
+    "2026-01": 3715.0,
+    "2026-03": 3184.0
+   },
+   "Nelson Marlborough": {
+    "2025-11": 1237.0,
+    "2026-01": 1302.0,
+    "2026-03": 1193.0
+   },
+   "South Canterbury": {
+    "2025-11": 318.0,
+    "2026-01": 380.0,
+    "2026-03": 366.0
+   },
+   "West Coast": {
+    "2025-11": 93.0,
+    "2026-01": 100.0,
+    "2026-03": 58.0
+   },
+   "Southern": {
+    "2025-11": 2430.0,
+    "2026-01": 2608.0,
+    "2026-03": 2715.0
+   }
+  }
+ },
+ "direction_jan_to_mar_same_as_d6": {
+  "Canterbury": true,
+  "Nelson Marlborough": true,
+  "South Canterbury": true,
+  "West Coast": true,
+  "Southern": true
+ }
+}
