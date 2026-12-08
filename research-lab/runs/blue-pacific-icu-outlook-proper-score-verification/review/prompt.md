@@ -110,5 +110,13 @@ Check at least:
 >
 > Report any gate that is missing or hollow as a finding.
 
+**Reviewer model.** State your model on the first line of `review/review.md` (expected: Claude Opus 5.5,
+`claude-opus-5-5`; from 2026-12-07 the lab's reviewer is Opus 5.5, the same model as the lab agent, so this review is
+independent in context only).
+
+**Timing (2026-12-08).** The VM may be deleted as early as midnight NZDT. Prioritise the checks most likely to change
+a verdict, and write a first version of `review/review.md` early, then refine it. Do not read `~/.config` or
+`~/gurobi.lic`; do not write to /tmp (use review/reviewer_checks/).
+
 Write review/review.md: a verdict (publish / publish with edits / fix first / do not publish), then numbered findings
 (severity, evidence, the fix). Put supporting scripts in review/reviewer_checks/.
