@@ -1,0 +1,155 @@
+{
+ "RRUFF-325 | overlap (formula+EG in train)": {
+  "A_top5": 0.9159,
+  "B_top5": 0.4533,
+  "prior_top5": 0.4112,
+  "A_minus_prior": [
+   0.5047,
+   [
+    0.4009,
+    0.6071
+   ],
+   214,
+   106
+  ],
+  "A_minus_B": [
+   0.4626,
+   [
+    0.3716,
+    0.5535
+   ],
+   214,
+   106
+  ],
+  "minerals": null
+ },
+ "RRUFF-325 | no exact match among mapped": {
+  "A_top5": 0.807,
+  "B_top5": 0.4211,
+  "prior_top5": 0.5439,
+  "A_minus_prior": [
+   0.2632,
+   [
+    0.0741,
+    0.4576
+   ],
+   57,
+   32
+  ],
+  "A_minus_B": [
+   0.386,
+   [
+    0.2188,
+    0.5556
+   ],
+   57,
+   32
+  ],
+  "minerals": null
+ },
+ "RRUFF-325 | no exact match incl. unmapped": {
+  "A_top5": 0.7297,
+  "B_top5": 0.4234,
+  "prior_top5": 0.4865,
+  "A_minus_prior": [
+   0.2432,
+   [
+    0.099,
+    0.3874
+   ],
+   111,
+   62
+  ],
+  "A_minus_B": [
+   0.3063,
+   [
+    0.1835,
+    0.4352
+   ],
+   111,
+   62
+  ],
+  "minerals": null
+ },
+ "RRUFF-325 | formula only in validation split": {
+  "A_top5": 0.9412,
+  "B_top5": 0.2941,
+  "prior_top5": 0.6471,
+  "A_minus_prior": [
+   0.2941,
+   [
+    0.0,
+    0.6522
+   ],
+   17,
+   8
+  ],
+  "A_minus_B": [
+   0.6471,
+   [
+    0.3889,
+    0.9333
+   ],
+   17,
+   8
+  ],
+  "minerals": [
+   "Beryl",
+   "Cerussite",
+   "ChurchiteY",
+   "Dolerophanite",
+   "Leucophanite",
+   "Mascagnite",
+   "Volborthite",
+   "Witherite"
+  ]
+ },
+ "opXRD-98 | overlap": {
+  "A_top5": 0.9545,
+  "B_top5": 0.0455,
+  "prior_top5": 0.1818,
+  "oracle_loo_top5": 0.7273,
+  "A_minus_prior": [
+   0.7727,
+   [
+    0.3333,
+    0.9423
+   ],
+   22,
+   12
+  ],
+  "A_minus_B": [
+   0.9091,
+   [
+    0.6667,
+    1.0
+   ],
+   22,
+   12
+  ]
+ },
+ "opXRD-98 | no exact match": {
+  "A_top5": 0.4342,
+  "B_top5": 0.1053,
+  "prior_top5": 0.3289,
+  "oracle_loo_top5": 0.6447,
+  "A_minus_prior": [
+   0.1053,
+   [
+    -0.0274,
+    0.2857
+   ],
+   76,
+   54
+  ],
+  "A_minus_B": [
+   0.3289,
+   [
+    0.1634,
+    0.5714
+   ],
+   76,
+   54
+  ]
+ }
+}

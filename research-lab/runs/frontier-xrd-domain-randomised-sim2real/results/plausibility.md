@@ -36,19 +36,23 @@ The result is large, so it was checked hardest: sections 2 to 4 below. None of t
 Each trace gives the pattern's true extinction group (EG), each arm's ensemble top 5, and whether the mineral's
 composition is in the Materials Project training set with the same EG.
 
-| Pattern | True EG | Arm A top 5 (p of true) | Arm B top 5 (p of true) | Prior top 5 | In MP training with true EG |
+| Pattern | True EG | Arm A top 5 (p of true) | Arm B top 5 (p of true) | Prior top 5 | Among MP structures with true EG (split, D6) |
 |---|---|---|---|---|---|
-| Quartz (index 222) | 72 | 72, 78, 73, 63, 89 (0.13) | 72, 33, 27, 69, 78 (0.83) | 4, 17, 5, 99, 6 | yes: 3 of 321 SiO₂ structures (mp-6930, mp-7000, mp-640917) |
-| Microcline (176) | 99 (triclinic) | 99, 6, 4, 22, 5 (0.43) | 99, 22, 4, 14, 21 (0.67) | 4, 17, 5, 99, 6 | yes: 2 of 4 KAlSi₃O₈ structures |
-| Beryl (31) | 80 | 80, 63, 71, 5, 29 (0.41) | 99, 5, 2, 75, 6 (≈ 0) | 4, 17, 5, 99, 6 | yes: mp-6030 |
+| Quartz (index 222) | 72 | 72, 78, 73, 63, 89 (0.13) | 72, 33, 27, 69, 78 (0.83) | 4, 17, 5, 99, 6 | yes, training split: 3 of 321 SiO₂ structures (mp-6930, mp-7000, mp-640917) |
+| Microcline (176) | 99 (triclinic) | 99, 6, 4, 22, 5 (0.43) | 99, 22, 4, 14, 21 (0.67) | 4, 17, 5, 99, 6 | yes, training split: 2 of 4 KAlSi₃O₈ structures |
+| Beryl (31) | 80 | 80, 63, 71, 5, 29 (0.41) | 99, 5, 2, 75, 6 (≈ 0) | 4, 17, 5, 99, 6 | **validation split only** (mp-6030, the only Be₃Al₂Si₆O₁₈ structure; never trained on) |
 
 What the traces show:
 - The scoring is right for each pattern: the true group is read from `y_test`, and the arms' top 5 are read
   directly from the ensemble probabilities.
-- **The traced test compounds are in the training set.** This is the expected leakage named in plan G1 point 3. It flatters
-  every arm equally. Arm B saw the same structures and still put essentially zero probability on beryl's group.
-- So the H2 contrast (A against B) isolates what randomisation adds. The H1 contrast (A against the prior) also
-  includes the benefit of the compounds being familiar.
+- **Two of the three traced test compounds are in the training split** (quartz, microcline). This is the expected
+  leakage named in plan G1 point 3. Beryl's only structure is in the formula-grouped validation split, which is
+  never trained on: the first version of this table said "yes" because `g3_checks.py` searched all usable
+  structures rather than the training split (corrected after review, D6). Arm A still ranks beryl's group first
+  (0.41); arm B puts essentially zero probability on it.
+- The overlap is the same set for every arm, but its benefit is not (D6): on RRUFF-325 the A − B gap is 46.5 points
+  on patterns with a training match and 30.4 on the rest (`results/tables/d6_overlap.json`). So the H2 contrast is
+  less exposed to the overlap than H1, but not free of it.
 - Arm A is less confident than B where B is right (quartz 0.13 against 0.83). That fits A's broader training
   distribution and the ECE of 0.15 (S10).
 
@@ -71,10 +75,11 @@ What the traces show:
 
 ## 5. What G3 cannot settle
 
-- **Overlap of compounds.** How many of the 168 minerals have their exact compound in the training set cannot be
-  counted: the payload carries mineral names, not formulas. All three traced minerals are present. The report states
-  that the benchmark tests reading real patterns of compounds that can be in the training set, not identifying new
-  ones.
+- **Overlap of compounds.** The payload carries mineral names, not formulas, so G3 could not count the overlap.
+  After review (D6) it was counted from ideal end-member formulas mapped by the reviewer (138 of 168 minerals; 12
+  spot-checked by the lab): 213 of 325 RRUFF-325 patterns (106 minerals) match a training structure in formula and
+  extinction group. opXRD-98's manifest carries exact formulas: 22 of 98 patterns match. See
+  `results/tables/d6_overlap.json`.
 - **Labels.** The labels are RRUFF's reported space groups, mapped to EGs by InformedXRD. Arms are trained on
   spglib groups of DFT-relaxed structures (symprec 0.1). A mismatch between the two labelings would lower every
   arm's score, not raise it.

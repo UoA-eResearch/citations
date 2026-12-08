@@ -137,3 +137,42 @@ No model was retrained and no recipe or rule changed. These checks were added af
   randomisation.
 - **Top-1 by factor.** The figures and the report also give each leave-one-factor-out arm's Top-1. These are
   descriptive, with no intervals: H3 is defined on Top-5.
+
+## D6. Fixes after the independent review (2026-12-08 18:50 NZDT; AFTER scoring; prompted by the review, Claude Opus 5.5, publish with edits)
+
+The review (`review/review.md`) reproduced H1-H3 exactly with independent code and found no leakage. It asked for
+the framing fixes below; no verdict tag changes. First versions are kept: `data/report_v1_pre_d6.md`,
+`data/coverage_v1_pre_d6.json`.
+
+1. **Beryl is not in training (correction of D5 and G3).** Its only usable structure, mp-6030 (`Al2Be3O18Si6`),
+   hashes into the formula-grouped validation split (train.py: md5(formula) % 20 == 0), checked by the lab.
+   `g3_checks.py` had searched all usable structures. Quartz (`O2Si`) and microcline (`AlKO8Si3`) are in the
+   training split. The trace table, standfirst, plain terms and "does not show" are corrected; arm A ranks beryl's
+   group first without having trained on it.
+2. **Compound overlap counted (exploratory).** `code/d6_overlap.py` (lab code) recomputes the match status against
+   the training split: opXRD-98 from its manifest's `reduced_formula`; RRUFF-325 from the reviewer's ideal
+   end-member formulas (`review/reviewer_checks/overlap.json`, 138 of 168 minerals; 12 spot-checked, all correct).
+   Results (`results/tables/d6_overlap.json`, mineral- or formula-clustered bootstrap, 10,000 resamples):
+   RRUFF-325 213 matched patterns (106 minerals) A − prior 50.7 (40.0 to 60.8), A − B 46.5 (37.1 to 55.7); 112
+   unmatched (63) A − prior 24.1 (9.2 to 38.7), A − B 30.4 (18.1 to 42.9); A − B difference 16.1 (0.3 to 31.2).
+   opXRD-98: 22 matched (12 formulas) A − prior 77.3; 76 unmatched (54) A − prior 10.5 (−2.7 to 27.9), A − B 32.9
+   (16.7 to 56.5); all 98 formula-clustered A − prior 25.5 (5.9 to 48.3). The reviewer's figures differ by one
+   wollastonite pattern (two EGs) and bootstrap seeds. "Cannot be counted" and "flatters every arm equally" are
+   replaced.
+3. **Seed variance in H3.** The preregistered intervals resample patterns for three fixed seeds. Reported beside the
+   preregistered lists, which stand: the reviewer's two-level bootstrap (`review/reviewer_checks/seed_checks.json`)
+   keeps background (C4) robust, noise (C8) at 95% but borderline at 99.5% (1.2 paired, −0.3 unpaired), and does not
+   keep preferred orientation (C5: 0.0 to 9.8). Per-seed paired differences checked by the lab against
+   `results/tables/eval_per_seed.csv` (C5 Top-5 0.9, 8.0, 2.8).
+4. **Single models (exploratory).** Every seed pair favours dropping crystallite size (C6: Top-5 −6.2, −1.9, −4.9;
+   Top-1 −16.3, −11.7, −10.8) or range truncation (C10: −4.9, −1.5, −4.0); the C7 Top-1 reversal is not
+   seed-consistent (−12.9, +5.8, −5.5). The ensemble helps A by 3.5 points and C6 by 0.1.
+5. **Background link withdrawn.** RRUFF-325 is essentially background-subtracted (median 0.32% of maximum; 25.8%
+   zeros; lab-computed in d6_overlap.json); on opXRD-98 (median 3.2%) switching off background costs 4.1 (−2.0 to
+   10.2, eval.json). The report no longer says the H3 ranking confirms opXRD's diagnosis.
+6. **Smaller items.** opXRD-98's two dominant compounds (20 and 11 patterns) and their effect on the 66.3% oracle;
+   "published models" made singular (Baggett et al.); "in-sample" added to the prior's description; the orientation
+   factor called March-Dollase-like (one listed member per reflection family); the ±3° peak window's step edges at
+   small crystallite sizes noted as a possible cause of C6's advantage (untested); `code/gates.py` re-run so
+   coverage.json lists the scored benchmarks (`tools/coverage.py`'s printer does not read this study's own
+   coverage schema; that predates D6).

@@ -1,0 +1,191 @@
+{
+ "note": "D6 (post-result, prompted by the independent review): the lab's own implementation of the compound-overlap",
+ "prior_top5_egs": [
+  4,
+  17,
+  5,
+  99,
+  6
+ ],
+ "RRUFF-325": {
+  "all": {
+   "n_patterns": 325,
+   "n_clusters": 168,
+   "A_top5": 0.8523,
+   "B_top5": 0.4431,
+   "prior_top5": 0.4369,
+   "A_minus_prior": {
+    "point": 0.4154,
+    "ci95": [
+     0.3272,
+     0.5029
+    ]
+   },
+   "A_minus_B": {
+    "point": 0.4092,
+    "ci95": [
+     0.3333,
+     0.4845
+    ]
+   }
+  },
+  "match": {
+   "n_patterns": 213,
+   "n_clusters": 106,
+   "A_top5": 0.9202,
+   "B_top5": 0.4554,
+   "prior_top5": 0.4131,
+   "A_minus_prior": {
+    "point": 0.507,
+    "ci95": [
+     0.4,
+     0.6081
+    ]
+   },
+   "A_minus_B": {
+    "point": 0.4648,
+    "ci95": [
+     0.3709,
+     0.5571
+    ]
+   }
+  },
+  "no_match": {
+   "n_patterns": 112,
+   "n_clusters": 63,
+   "A_top5": 0.7232,
+   "B_top5": 0.4196,
+   "prior_top5": 0.4821,
+   "A_minus_prior": {
+    "point": 0.2411,
+    "ci95": [
+     0.0924,
+     0.3866
+    ]
+   },
+   "A_minus_B": {
+    "point": 0.3036,
+    "ci95": [
+     0.181,
+     0.4286
+    ]
+   }
+  },
+  "gap_A_minus_prior_match_minus_no_match": {
+   "point": 0.2659,
+   "ci95": [
+    0.0837,
+    0.4444
+   ]
+  },
+  "gap_A_minus_B_match_minus_no_match": {
+   "point": 0.1612,
+   "ci95": [
+    0.0026,
+    0.3123
+   ]
+  },
+  "minerals_mapped": 138,
+  "minerals_total": 168,
+  "patterns_true_eg_only_in_val_split": 17,
+  "minerals_true_eg_only_in_val_split": [
+   "Beryl",
+   "Cerussite",
+   "ChurchiteY",
+   "Dolerophanite",
+   "Leucophanite",
+   "Mascagnite",
+   "Volborthite",
+   "Witherite"
+  ]
+ },
+ "opXRD-98": {
+  "all": {
+   "n_patterns": 98,
+   "n_clusters": 66,
+   "A_top5": 0.551,
+   "B_top5": 0.0918,
+   "prior_top5": 0.2959,
+   "A_minus_prior": {
+    "point": 0.2551,
+    "ci95": [
+     0.0588,
+     0.4831
+    ]
+   },
+   "A_minus_B": {
+    "point": 0.4592,
+    "ci95": [
+     0.2558,
+     0.6932
+    ]
+   }
+  },
+  "match": {
+   "n_patterns": 22,
+   "n_clusters": 12,
+   "A_top5": 0.9545,
+   "B_top5": 0.0455,
+   "prior_top5": 0.1818,
+   "A_minus_prior": {
+    "point": 0.7727,
+    "ci95": [
+     0.3333,
+     0.9423
+    ]
+   },
+   "A_minus_B": {
+    "point": 0.9091,
+    "ci95": [
+     0.6667,
+     1.0
+    ]
+   }
+  },
+  "no_match": {
+   "n_patterns": 76,
+   "n_clusters": 54,
+   "A_top5": 0.4342,
+   "B_top5": 0.1053,
+   "prior_top5": 0.3289,
+   "A_minus_prior": {
+    "point": 0.1053,
+    "ci95": [
+     -0.0274,
+     0.2787
+    ]
+   },
+   "A_minus_B": {
+    "point": 0.3289,
+    "ci95": [
+     0.1667,
+     0.5645
+    ]
+   }
+  },
+  "gap_A_minus_prior_match_minus_no_match": {
+   "point": 0.6674,
+   "ci95": [
+    0.1903,
+    0.8907
+   ]
+  },
+  "gap_A_minus_B_match_minus_no_match": {
+   "point": 0.5802,
+   "ci95": [
+    0.2237,
+    0.7773
+   ]
+  },
+  "largest_formula_clusters": {
+   "C9NCl": 20,
+   "H8C2NCl": 11,
+   "BaSrMoO4": 3
+  }
+ },
+ "background": {
+  "RRUFF-325_median_of_pattern_median_over_max": 0.0032,
+  "RRUFF-325_share_of_values_exactly_zero": 0.258,
+  "opXRD-98_median_of_pattern_median_over_max": 0.0319
+ }
+}

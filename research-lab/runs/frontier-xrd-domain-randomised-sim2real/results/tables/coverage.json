@@ -45,7 +45,11 @@
  "runs_with_results": 36,
  "runs_capped": [],
  "runs_missing": [],
- "benchmarks_scored": {},
+ "benchmarks_scored": {
+  "RRUFF-325": 325,
+  "RRUFF-473": 473,
+  "opXRD-98": 98
+ },
  "benchmarks_expected": {
   "RRUFF-325": 325,
   "RRUFF-473": 473,

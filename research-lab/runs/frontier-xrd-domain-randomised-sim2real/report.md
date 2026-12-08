@@ -3,25 +3,43 @@
 *A network trained only on X-ray powder patterns simulated from 154,385 open Materials Project structures, with ten
 kinds of instrument and sample imperfection randomised, was scored once on three frozen benchmarks of real patterns.
 It identified the extinction group (the symmetry family that decides which reflections are absent) far better than
-an input-blind prior, and far better than the same network trained on clean simulations. RRUFF test minerals can
-themselves be among the training structures (all three checked are), so the study tests reading real patterns of
-known compounds, not identifying new ones. The plan was committed before any model was trained or any real pattern was read.*
+an input-blind prior, and far better than the same network trained on clean simulations. Most RRUFF test patterns
+(213 of 325, by a formula mapping made after the results) are of compounds among the training structures, so the
+study mostly tests reading real patterns of known compounds; on the other 112 the gain over the prior is about half
+as large. The plan was committed before any model was trained or any real pattern was read.*
 
-**Verdict: H1 Supported, H2 Supported; H3 names two factors.**
+**Verdict: H1 Supported, H2 Supported; H3 names two factors (background and noise), by the preregistered rule.**
 - **H1 Supported.** Arm A (all ten factors randomised) reaches 85.2% Top-5 extinction-group accuracy on RRUFF-325.
   The bundled input-blind prior reaches 43.7%. The difference is 41.5 points (paired bootstrap 95% CI 35.4 to
   47.4), against a bar of at least 10 points with a lower bound above 0.
   - Resampling the 168 minerals instead of the 325 patterns (post-result, D5) gives 32.8 to 50.0.
   - The prior is a demanding comparator. On RRUFF-325 its top five groups are the benchmark's own five most common,
-    so it scores what the benchmark's label histogram scores, the best any fixed ranking can do (D1).
+    so it scores what the benchmark's label histogram scores, the best any fixed ranking can do in-sample (D1); the
+    leave-one-out version scores 38.2% (S7).
+  - **Compound overlap (exploratory, after the results, D6).** 213 of the 325 patterns (106 of 168 minerals) are of
+    compounds whose formula and extinction group occur among the training structures. On those, A beats the prior
+    by 50.7 points (mineral-clustered 95% CI 40.0 to 60.8); on the other 112 patterns (63 minerals), by 24.1 (9.2 to
+    38.7). H1's rule would be met on either subset.
 - **H2 Supported.** Arm A beats arm B (the same network trained on ideal simulations) by 40.9 Top-5 points (35.1 to
   46.8; clustered by mineral, 33.4 to 48.4), against a bar of 5. Arm B scores 44.3%, about the same as the prior.
+  H2 is less exposed to the overlap than H1, but not free of it: the gap is 30.4 points (18.1 to 42.9) on patterns
+  without a training match and 46.5 (37.1 to 55.7) on matched ones (difference 16.1, 0.3 to 31.2; D6).
 - **H3: two factors matter under both versions.** Switching off background lowers Top-5 by 8.9 points (95% CI 5.2
   to 12.9), and switching off Poisson noise by 7.1 (3.1 to 11.4). Preferred orientation matters at the 95% level
   only (4.9, 1.2 to 8.6). The other seven factors show no loss that clears the 3-point bar.
-- **The same pattern holds on the two secondary benchmarks.** On RRUFF-473 arm A scores 82.9% against the prior's
-  51.4%. On opXRD-98, a small laboratory set, it scores 55.1% against 29.6%; a ranking by
-  opXRD-98's own label frequencies would score 66.3%, above arm A.
+  - **Seed variance (D6).** These intervals resample patterns for three fixed trained seeds. The reviewer's
+    two-level bootstrap, which also resamples seeds, keeps background robust (99.5%: 3.1 to 16.3). Noise holds at
+    95% (3.1 to 15.7) but is borderline at 99.5% (1.2 to 20.0 with seeds paired, −0.3 to 21.5 unpaired). Preferred
+    orientation does not hold (0.0 to 9.8): two of its three paired seed differences are under the 3-point bar.
+  - **Single models (exploratory).** Every seed pair favours dropping crystallite-size broadening (C6) or range
+    truncation (C10): mean single-seed Top-5 86.1% and 85.2% against A's 81.7%. Averaging seeds helps A by 3.5 points
+    but C6 by only 0.1.
+- **On the secondary benchmarks A also clears the prior, but on opXRD-98 only through familiar compounds.** On
+  RRUFF-473 arm A scores 82.9% against the prior's 51.4%. On opXRD-98, a small laboratory set, it scores 55.1%
+  against 29.6% (formula-clustered 95% CI of the difference 5.9 to 48.3; two compounds supply 31 of its 98
+  patterns). On the 76 opXRD-98 patterns without a training match, A beats the prior by only 10.5 points (−2.7 to
+  27.9; D6). A ranking by opXRD-98's own label frequencies would score 66.3%, above arm A; 20 of its patterns are
+  one compound.
 
 ## In plain terms
 
@@ -39,10 +57,11 @@ On the main real test set, the model's five best guesses contained the right ans
 using the five most common answers managed 44%. The same model trained on clean, perfect simulations also managed
 only 44%. So the imperfections are what made the difference. The background and the counting noise mattered most.
 
-There is an important catch. Minerals in the test set can be among the known structures the model was trained on:
-all three we checked were. The model saw only simulated versions of them, never the real patterns, but this tests
-reading real measurements of familiar materials. It does not test identifying a new material. Published models trained to reduce that overlap
-score far lower, so the numbers cannot be compared directly.
+There is an important catch. Most test minerals are among the known structures the model was trained on: a check
+made after the results found this for about two in three test patterns. The model saw only simulated versions of
+them, never the real patterns, but this mostly tests reading real measurements of familiar materials. On the
+unfamiliar ones its lead over the blind guess was about half as large. One published model trained to reduce that
+overlap scores far lower, so the numbers cannot be compared directly.
 
 ## What was asked
 
@@ -89,7 +108,7 @@ interval comes from a paired bootstrap over test patterns (10,000 resamples).
   2. Cu Kα2;
   3. zero shift;
   4. background (polynomial plus an amorphous hump);
-  5. March-Dollase preferred orientation;
+  5. March-Dollase-like preferred orientation (applied with one listed member of each reflection family, D6);
   6. crystallite-size broadening;
   7. an impurity phase;
   8. Poisson counting noise;
@@ -158,7 +177,7 @@ is the 3-point bar.*
 |---|---|
 | S1 Top-1, RRUFF-325 | A 59.1% against the prior's 12.6% (46.5 points, 40.3 to 52.6) and B's 15.4% (43.7, 37.8 to 49.8) |
 | S2 RRUFF-473 (473 patterns) | Top-5: A 82.9%, B 45.7%, prior 51.4%. A minus prior 31.5 (26.6 to 36.4). Top-1: A 56.4%, prior 12.9% |
-| S3 opXRD-98 (98 patterns, 10-80°) | Top-5: A 55.1%, B 9.2%, prior 29.6%. A minus prior 25.5 (14.3 to 36.7). Top-1: A 35.7%, prior 18.4%. This benchmark's own label histogram would score 66.3% (S7) |
+| S3 opXRD-98 (98 patterns, 10-80°) | Top-5: A 55.1%, B 9.2%, prior 29.6%. A minus prior 25.5 (14.3 to 36.7; clustered by formula, 5.9 to 48.3, D6). Top-1: A 35.7%, prior 18.4%. This benchmark's own label histogram would score 66.3% (S7), lifted by 20 patterns of one compound |
 | S4 strata, RRUFF-325 | True group among the prior's top 5 (142 patterns): A 93.7%, prior 100% by construction. Outside it (183): A 78.7%, prior 0% |
 | S5 published checkpoint | 10.46% Top-1, 43.69% Top-5 on RRUFF-325 (reproduced exactly) |
 | S6 seeds, arm A Top-5 | 80.3-83.4% (RRUFF-325), 79.1-81.6% (RRUFF-473), 53.1-55.1% (opXRD-98); arm B 38.8-45.8% on RRUFF-325 |
@@ -171,16 +190,23 @@ is the 3-point bar.*
 Further observations (descriptive):
 - **Clean simulation fails on real data.** On the synthetic validation set, arm B scores best (94.0% Top-5). On real
   data it falls to about the prior's level (44.3%), and on opXRD-98 to 9.2%.
-- **The factors that matter are the ones opXRD names.** Background and noise are the two factors whose removal costs
-  most on RRUFF-325, and on RRUFF-473 too (9.9 and 9.3 points, no intervals computed). opXRD reports that
-  simulation-trained models fail most on noisy, high-background patterns (A9).
+- **Background and noise matter on RRUFF, but probably not by matching real backgrounds.** They are the two factors
+  whose removal costs most on RRUFF-325, and on RRUFF-473 too (9.9 and 9.3 points, no intervals computed). Yet
+  RRUFF-325 patterns are essentially background-subtracted (median intensity 0.3% of each pattern's maximum; 26% of
+  values exactly zero), while on opXRD-98, which has real backgrounds (median 3.2%), switching off background costs
+  only 4.1 points (−2.0 to 10.2) and switching off noise 5.1 (0.0 to 10.2). The benefit is more likely robustness or
+  regularisation. opXRD reports that simulation-trained models fail most on noisy, high-background patterns (A9);
+  this study does not confirm that diagnosis (D6).
 - **Position factors cost nothing measurable here.** Switching off zero shift or lattice scaling did not lower Top-5.
   The Xtalyst preprint found that correcting peak-position drift helped its retrieval pipeline (A10). The two
   measures differ, so this is not a contradiction, but it does not support drift as the main gap for this
   classifier.
-- **Top-1 tells a partly different story.** Several C arms beat A at Top-1 on RRUFF-325: no crystallite-size
-  broadening 65.8%, no zero shift 62.8%, no impurity 61.8%, against 59.1%. These Top-1 contrasts have no intervals
-  and were not preregistered (D5).
+- **Top-1 and single models point to two factors that hurt.** Several C arms beat A at Top-1 on RRUFF-325: no
+  crystallite-size broadening 65.8%, no zero shift 62.8%, no impurity 61.8%, against 59.1% (no intervals; not
+  preregistered, D5). The crystallite-size reversal holds in every seed pair (10.8, 11.7 and 16.3 points); the
+  impurity one does not (−12.9, +5.8, −5.5). On single models, dropping crystallite size or range truncation raises
+  Top-5 in every seed pair (D6). One possible cause, untested: the renderer cuts each peak at ±3°, which turns the
+  broad tails of very small crystallites into step edges (7-11% of peak height at 5 nm, 2-3% at 10 nm; reviewer's check).
 
 ## What this does and does not show
 
@@ -193,19 +219,26 @@ Further observations (descriptive):
 - Background and counting noise are the factors whose removal costs most.
 
 **It does not show:**
-- That the model can identify new materials. RRUFF minerals can be in the training structures, and all three traced
-  are (quartz, microcline, beryl; `results/plausibility.md`). The benchmark carries no formulas, so the overlap cannot be
-  removed or counted.
+- That the model can identify new materials. Most RRUFF-325 patterns (213 of 325) are of compounds among the
+  training structures, by a formula mapping made after the results (D6). On the rest, A's gain over the prior is
+  about half as large (24.1 points against 50.7), and on opXRD-98's unmatched compounds it is 10.5 (−2.7 to 27.9).
+  Of the three hand-traced minerals, quartz and microcline are in training; beryl's only structure is in the held-out
+  validation split, and A still ranks its group first (`results/plausibility.md`).
 - That this recipe beats the published models like for like. InformedXRD's and Baggett et al.'s models used
-  different training corpora, and Baggett et al. deliberately reduced train-test overlap. The H2 contrast, with
-  identical overlap, is the clean comparison.
+  different training corpora, and Baggett et al. deliberately reduced train-test overlap. The H2 contrast is the
+  fairer comparison, though it too is larger on familiar compounds (D6).
 - That the probabilities can be taken at face value. Calibration error is 0.13 to 0.15.
-- That the ranking of the less important factors is stable. Seven of ten factors sit within about ±3 points.
+- That the ranking of the less important factors is stable. Seven of ten factors sit within about ±3 points, and
+  preferred orientation's place depends on the training seeds (D6).
 
 ## Limits
 
-- **Compound overlap** (plan G1 point 3). It flatters every arm equally, so it affects H1 and the absolute
-  accuracies but not the H2 and H3 contrasts.
+- **Compound overlap** (plan G1 point 3; counted in D6). The overlap set is the same for every arm, but its benefit
+  is not: matching a real pattern to simulations of the same compound is what randomisation enables. It inflates
+  H1 and the absolute accuracies most, and the H2 contrast less. The RRUFF mapping is from ideal end-member formulas
+  (138 of 168 minerals); "no match" does not mean a new structure type.
+- **Three seeds.** The preregistered intervals resample patterns only; seed-to-seed spread is large (arm A Top-5
+  80.3-83.4%, C8 67.1-75.4%). D6 reports a two-level sensitivity check.
 - **Patterns of the same mineral.** RRUFF-325 has up to 5 patterns per mineral. The preregistered intervals treat
   patterns as independent. Mineral-clustered intervals (D5) are wider, but they leave every verdict unchanged.
 - **Small, mineral-heavy benchmarks.** RRUFF-325 covers 45 extinction groups. opXRD-98, the one laboratory set,
@@ -214,8 +247,8 @@ Further observations (descriptive):
   reported space groups, as mapped by InformedXRD. Mismatches between the two would lower every arm's score, not
   raise it.
 - **One network and one budget.** Factor effects could differ for other architectures or longer training.
-- **Dropped from the lead's design** (plan section 5): the formula-held-out analysis (no formulas in the payload) and
-  the opXRD extension (Zenodo blocked).
+- **Dropped from the lead's design** (plan section 5): the formula-held-out analysis (the RRUFF payload has no
+  formulas; D6's exploratory overlap split stands in for it) and the opXRD extension (Zenodo blocked).
 
 ## Deviations
 
@@ -230,6 +263,19 @@ From `deviations.md`:
 - **D4 (before scoring).** Evaluation also saves every seed's probabilities for review without the model weights.
 - **D5 (after scoring).** Mineral-clustered bootstrap, hand traces showing the compound overlap, and descriptive
   Top-1 by factor. Verdicts are unchanged.
+- **D6 (after scoring; prompted by the independent review).** Beryl corrected (validation split, not training); the
+  compound overlap counted (`code/d6_overlap.py`); seed-level sensitivity for H3 and the single-model pattern; the
+  background-matching claim withdrawn; formula-clustered opXRD interval; renderer notes; G2 regenerated. No verdict
+  tag changes.
+
+## Review
+
+- **Independent review:** Claude Opus 5.5 (`claude-opus-5-5`), a fresh agent, 2026-12-08 18:30 NZDT: publish with
+  edits, the edits required (`review/review.md`). H1-H3 reproduced exactly from the raw files with independent code;
+  no leakage found. The fixes are in D6; the lab recomputed the overlap split with its own code
+  (`code/d6_overlap.py`) and checked every quoted per-seed number against `results/tables/eval_per_seed.csv`.
+  The reviewer is the same model as the lab agent, so the review is independent in context only.
+- **Confirmation pass** by the same reviewer: pending.
 
 ## How to reproduce
 
@@ -243,6 +289,7 @@ venv/bin/python -I code/gates.py               # G2 coverage
 venv/bin/python -I code/evaluate.py --tag main # single real-data scoring
 venv/bin/python -I code/g3_checks.py           # G3: recomputation, traces, clustered bootstrap
 venv/bin/python -I code/figures.py
+venv/bin/python -I code/d6_overlap.py          # D6: compound overlap (uses the reviewer's RRUFF formula mapping)
 ```
 
 Without a GPU, every statistic can be recomputed from `archive/eval_probs_main.tar.zst` (Git LFS) with
