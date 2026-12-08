@@ -8,10 +8,10 @@ Filled in after H1 and the secondaries, before `report.md`. Numbers are read fro
 
 | quantity | value | expected range and source | plausible? | if not: what was found |
 |---|---|---|---|---|
-| Flagged reports at 0.50, PLOS | 550 of 108,145 (0.51%) | Labbé, Hubert, Swart & Cabanac (2025) found 0.5-1.3% of reports "highly similar" to another (cosine > 0.75) across MDPI, BMJ, PeerJ and NLPeer datasets; Day (2022) found duplicated comments between different referees very rare | yes | At the low end of Labbé's range, as expected for a stricter measure (one-sided containment of 5-word shingles, author rule, template list) |
+| Flagged reports at 0.50, PLOS | 550 of 108,145 (0.51%) | Labbé, Hubert, Swart & Cabanac (2025) found 0.5-1.3% of reports "highly similar" to another (cosine > 0.75) across MDPI, BMJ, PeerJ and NLPeer datasets; Day (2022) found duplicated comments between different referees very rare | yes | At the low end of Labbé's range; the measures are not ordered (one-sided containment of 5-word shingles against any earlier report, all rounds, with an author rule and template list, against cosine on round-one reports; D12) |
 | Exposed PLOS articles at 0.50 | 501 of 44,823 with a report of 100+ words (1.12%) | Labbé et al.: 0.8-3% of articles have at least one highly similar report | yes | |
 | eLife flagged share | 5 of 18,705 (0.03%) | No prior figure for eLife's public reviews | not judged | Reported descriptively; the report gives no reason for the low rate |
-| Wellcome Open Research flagged share | 92 of 7,144 (1.29%), the highest venue | No prior figure. F1000-platform pairs were all A in validation (15 of 15), so this is not template residue | not judged | Reported descriptively (S6) with no claim about the venue |
+| Wellcome Open Research flagged share | 92 of 7,144 (1.29%), the highest venue | No prior figure. F1000-platform pairs were all A in validation (15 of 15), so this is not template residue; 136 of the venue's 148 flagged pairs are the same signed reviewer reusing their own text (D12) | not judged | Reported descriptively (S6) with no claim about the venue |
 | Retracted share of C1 | 198 of 46,895 (0.42%) | The companion PLOS study (`trust-plos-reviewer-verdicts-predict-amendments`) used the same notices and Retraction Watch snapshot; PLOS ONE's retraction rate is of this order | yes | Same 198 retractions as that study, by construction |
 | Qualifying events among exposed | 7 of 501 exposed; expected 1.31 from stratum rates among the unexposed | The synthetic check (`synthetic_h1.json`) gave a mean of 1.48 exposed events under a true HR of 1 and 4.73 under HR 3 | yes, high | 7 is above the HR-3 mean. With 7 events the interval is wide (1.82 to 7.90), and the verdict rests on few events |
 | H1 hazard ratio | 3.79 (1.82 to 7.90) | Lead hypothesis HR at least 3, from the review-mill literature linking boilerplate reviews to paper-mill articles. Exact conditional RR 5.36 (2.34 to 10.59); unadjusted stratified 5.33 | yes | The adjusted estimate is below the unadjusted one, as expected if country and subject explain part of it |
@@ -38,7 +38,7 @@ are in `data/hand_traces/` (not committed).
 
 | invariant | where asserted (file:line) | holds? |
 |---|---|---|
-| Outcomes are linked only to the frozen exposure table | `code/link_outcomes.py:43` (refuses unless the SHA-256 matches D7) | yes (`linkage.json` records it) |
+| Outcomes are linked only to the frozen exposure table | `code/link_outcomes.py:43` (refuses unless the table matches the SHA-256 given on the command line; D7's value was passed, D12) | yes (`linkage.json` records it) |
 | Cohort, articles and outcomes join one to one | `code/h1.py:38` | yes |
 | Stage counts reconcile (in = kept + dropped, by reason) | `code/coverage_build.py` via `tools/coverage.py` | yes (`coverage.json`) |
 | Every validation item labelled by both labellers and every disagreement adjudicated | `code/validation.py score` (`unadjudicated` empty); `code/adjudication_packet.py:59` | yes |

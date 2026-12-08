@@ -1,0 +1,72 @@
+{
+ "retracted": 198,
+ "qualifying_primary": 105,
+ "exposed_qualifying_events": 7,
+ "exposed_event_composition": {
+  "notice_names_peer_review_or_reviewer": 1,
+  "notice_cites_publication_process_manipulation_only": 4,
+  "neither": 2
+ },
+ "all_retractions_citing_process_manipulation": 72,
+ "sensitivity_A": {
+  "events": 99,
+  "events_exposed": 6,
+  "cox_HR": 3.4513569097101766,
+  "cox_lo": 1.5611146055648795,
+  "cox_hi": 7.63035876785865,
+  "cox_verdict": "Supported",
+  "exact_RR": 4.868714449765988,
+  "exact_lo": 1.9733084524530502,
+  "exact_hi": 10.126319342268191
+ },
+ "sensitivity_B": {
+  "events": 66,
+  "events_exposed": 2,
+  "cox_HR": 2.2588005924141994,
+  "cox_lo": 0.5620995848956081,
+  "cox_hi": 9.077003885776406,
+  "cox_verdict": "Inconclusive",
+  "exact_RR": 2.6795265331440943,
+  "exact_lo": 0.4492615507856574,
+  "exact_hi": 8.853101736625035
+ },
+ "leave_two_out": {
+  "n": 21,
+  "verdicts": {
+   "Inconclusive": 21
+  },
+  "HR_min": 2.679909378704166,
+  "HR_max": 2.7538805619392956,
+  "lo_min": 1.0926528881436794,
+  "lo_max": 1.1549961690668726
+ },
+ "leave_one_out": {
+  "n": 7,
+  "verdicts": {
+   "Supported": 7
+  },
+  "HR_min": 3.223152830508833,
+  "HR_max": 3.281288285665261,
+  "lo_min": 1.425819908585569,
+  "lo_max": 1.4812351202584022
+ },
+ "weighted_precision": {
+  "N_by_band": {
+   "0.50-0.70": 924,
+   "0.70-0.90": 264,
+   "0.90-1.00": 187
+  },
+  "N_flagged": 1375,
+  "band_precision": {
+   "0.50-0.70": 0.86,
+   "0.70-0.90": 0.68,
+   "0.90-1.00": 0.42
+  },
+  "weighted": 0.7656000000000001,
+  "ci95_normal": [
+   0.6939068834800775,
+   0.8372931165199227
+  ],
+  "sample_share": 0.6533333333333333
+ }
+}

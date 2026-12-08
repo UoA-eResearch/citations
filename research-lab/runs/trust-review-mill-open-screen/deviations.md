@@ -211,3 +211,31 @@ exploratory: it cannot change the H1 verdict, and the report will label it so.
   set. The 36 PLOS target-set articles carry 4 retractions, all with peer-review reasons (so they are competing
   events under H1, not qualifying ones), and 2 expressions of concern. The H1 signal is therefore not the known mill
   found again.
+
+## D12. Fixes after the independent review (2026-12-08 19:17 NZDT; AFTER the H1 result; prompted by the review, Claude Opus 5.5, publish with edits, required)
+
+The review (`review/review.md`) reproduced H1 (HR 3.787, 1.82 to 7.90), the exact ratio and the outcome counts with
+independent code, and found that the report misdescribed the events. No rule changes; the verdict tag stays Supported
+by the preregistered rule, now labelled fragile. First version kept as `data/report_v1_pre_d12.md`.
+
+1. **What the events are.** `code/d12_reclassify.py` (lab code; uses h1.py's cox() and exact_rr(); aggregates only)
+   applies text rules to the first-retraction notice of all 198 retracted cohort articles:
+   - exposed qualifying events: 1 notice names peer review or reviewers, 4 cite only manipulation of the publication
+     process, 2 neither; 72 of the 198 notices cite publication-process manipulation;
+   - A (notices naming peer review, reviewer or referee made competing): HR 3.45 (1.56 to 7.63), 99 events, 6
+     exposed, Supported; exact RR 4.87 (1.97 to 10.13);
+   - B (A plus publication-process-manipulation notices): HR 2.26 (0.56 to 9.08), 66 events, 2 exposed,
+     Inconclusive; exact RR 2.68 (0.45 to 8.85).
+   The PLOS policy under that heading (ledger A15, fetched 2026-12-08) covers inappropriately influencing peer review
+   outcomes and interfering with the review process. The plan (section 7) named this residual risk; it was not
+   checked before the draft. All seven events have a flagging partner published before the retraction (lab check).
+2. **Fragility.** Leave-one-out (each exposed event censored at its date): HR 3.22 to 3.28, Supported in 7 of 7;
+   leave-two-out: 2.68 to 2.75, Inconclusive in 21 of 21. The S2 thresholds share the same events.
+3. **Design-weighted precision.** The G7 sample took 50 pairs per band; weighting the band precisions (0.86, 0.68,
+   0.42) by the 1,375 flagged pairs (924, 264, 187) gives 0.766 (normal 95% CI 0.694 to 0.837). 0.653 stays as the
+   sample share. The plain-terms fractions now say about three in four and about a quarter.
+4. **Wording.** The 19 no-overlap pairs and 2 heading-only pairs were checked by the reviewer on full texts: all
+   journal-side template. Wellcome Open Research: 136 of 148 flagged pairs are same-signed-reviewer reuse (lab
+   count). "Clusters link more than one article". "Stricter measure" removed (report and plausibility.md). A1 is read
+   from the abstract. The hash guard checks the command-line value (plausibility.md corrected). A sentence on the
+   0.90-1.00 band's template-dominated notes.

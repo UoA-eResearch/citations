@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Review-Mill Open Screen</title>
-<meta name="description" content="An open screen of 157,439 review reports from PLOS, the F1000 platforms and eLife for text that reappears in reports on other papers, and whether PLOS papers with such a report were retracted more often for reasons other than peer review. Preregistered; H1 Supported by its rule, on 7 events, with a">
+<meta name="description" content="An open screen of 157,439 review reports from PLOS, the F1000 platforms and eLife for text that reappears in reports on other papers, and whether PLOS papers with such a report were retracted more often for reasons that Retraction Watch does not record as peer review. Preregistered; H1 Supported by">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>%E2%97%8E</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -77,10 +77,10 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-
 <div class="page">
 <header class="masthead">
   <div class="eyebrow">Research Lab · Deep dive · Metascience</div>
-  <h1>Do reused peer-review reports mark papers that are later retracted? In PLOS, flagged papers were retracted 3.8 times as often (95% CI 1.82 to 7.90), on 7 events</h1>
-  <p class="subtitle">An open screen of 157,439 review reports from PLOS, the F1000 platforms and eLife for text that reappears in reports on other papers, and whether PLOS papers with such a report were retracted more often for reasons other than peer review. Preregistered; H1 Supported by its rule, on 7 events, with a flag that is right about two times in three.</p>
+  <h1>Do reused peer-review reports mark papers that are later retracted? In PLOS, flagged papers were retracted 3.8 times as often (95% CI 1.82 to 7.90), on 7 events, most citing manipulation of the publication process: a fragile result</h1>
+  <p class="subtitle">An open screen of 157,439 review reports from PLOS, the F1000 platforms and eLife for text that reappears in reports on other papers, and whether PLOS papers with such a report were retracted more often for reasons that Retraction Watch does not record as peer review. Preregistered; H1 Supported by its rule but fragile: it rests on 7 events, 5 of whose notices cite publication-process manipulation or peer-review integrity, and on a flag that is right about three times in four.</p>
   <div class="meta">
-    <span>Report · 2026-12-07 · pre-review draft</span>
+    <span>Report · 2026-12-07 · under independent review</span>
     <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/trust-review-mill-open-screen/plan.md">Preregistration</a>
     <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/trust-review-mill-open-screen/deviations.md">Deviations log</a>
     <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/trust-review-mill-open-screen/code">Code</a>
@@ -89,9 +89,17 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-
 </header>
 <section class="tiles" aria-label="Key results"><div class="tile"><div class="tile-label">H1 hazard ratio</div><div class="tile-value">3.79</div><div class="tile-note">95% CI 1.82 to 7.90; Supported</div></div><div class="tile"><div class="tile-label">Exposed events</div><div class="tile-value">7 of 105</div><div class="tile-note">among 501 exposed PLOS articles</div></div><div class="tile"><div class="tile-label">Flag precision</div><div class="tile-value">0.653</div><div class="tile-note">98 of 150 blind-labelled; below 0.70</div></div><div class="tile"><div class="tile-label">Known mill, PLOS</div><div class="tile-value">23 of 36</div><div class="tile-note">flagged; base rate 1.12%</div></div></section>
 <main>
-<p><strong>Verdict: H1 Supported</strong> (the hazard ratio is above 3 and its lower bound above 1), with two cautions stated in the
-plan's own terms: the flag is noisy (precision 0.653, below the 0.70 line), and the estimate rests on 7 retractions
-among 501 exposed articles.</p>
+<p><strong>Verdict: H1 Supported by the preregistered rule, but fragile</strong> (the hazard ratio is above 3 and its lower bound
+above 1). Three cautions:
+- <strong>What the events are (D12, after the result).</strong> The outcome is a retraction whose Retraction Watch reasons do not
+  name peer review. Of the 7 exposed events, 4 notices cite only "manipulation of the publication process", a PLOS
+  heading that covers interfering with peer review (ledger A15), and 1 cites concerns about the integrity of peer
+  review. Only 2 give clearly unrelated reasons. Making those notices competing events, by a text rule applied to
+  all 198 retractions, gives HR 2.26 (0.56 to 9.08): Inconclusive.
+- <strong>Two events from Inconclusive.</strong> Leaving out any one exposed event keeps it Supported (HR 3.22 to 3.28); leaving
+  out any two makes it Inconclusive in all 21 cases.
+- <strong>A noisy flag.</strong> 98 of 150 sampled flags were reused reviewer text (0.653, below the plan's 0.70 line); weighted
+  to the real mix of flagged pairs, about 0.77 (0.69 to 0.84).</p>
 <h2>In plain terms</h2>
 <p>Peer reviewers are meant to write a fresh report for each paper they assess. "Review mills" break that rule: the same
 reviewer text, sometimes with requests to cite particular papers, turns up on many unrelated submissions. We built an
@@ -99,26 +107,40 @@ open screen that looks for this in three places that publish their reviews: PLOS
 eLife. It compares every report with every other report and flags one when at least half of its five-word phrases
 appear in a report on a different paper by different authors.</p>
 <p>About one PLOS paper in ninety had at least one flagged report. Papers with a flagged report were later retracted for
-reasons that had nothing to do with peer review (for example, unreliable results) about 3.8 times as often as similar
-papers without one. That met the bar we set in advance. But it rests on only 7 retractions, so the true ratio could be
-anywhere from about 1.8 to 7.9.</p>
-<p>The screen is imperfect. When two independent checkers (AI agents working blind, seeing only the two texts) went through a sample of flags,
-about a third were not reused reviewer writing: mostly publisher template text, sometimes the same review filed
-twice. In a check added after the result, the flags behind the 7 retractions were all genuine reuse. The screen also caught most PLOS papers in a review
-mill that other researchers had already exposed.</p>
+reasons not recorded as peer review about 3.8 times as often as similar papers without one. That met the bar we set
+in advance. But it rests on only 7 retractions, and 5 of those notices cite manipulation of the publication process
+or the integrity of peer review, which can include interfering with review. Counting only the 2 with clearly
+unrelated reasons, the difference is too uncertain to call.</p>
+<p>The screen is imperfect. Two independent checkers (AI agents working blind) went through a sample of flags; allowing
+for how the sample was drawn, about a quarter were not reused reviewer writing: mostly publisher template text,
+sometimes the same review filed twice. The flags behind the 7 retractions were all genuine reuse. The screen also
+caught most PLOS papers in a review mill that other researchers had already exposed.</p>
 <p>A flag is a reason for an editor to look more closely. It is not proof that a reviewer, an author or a paper did
 anything wrong, and this study names no one.</p>
 <h2>Verdict and key numbers</h2>
 <ul>
-<li><strong>H1 Supported.</strong> Exposed PLOS articles had a hazard of retraction for reasons other than peer review 3.79 times
-  that of unexposed articles (95% CI 1.82 to 7.90; Cox model stratified by journal and e-publication year, adjusted for
+<li><strong>H1 Supported, fragile.</strong> Exposed PLOS articles had a hazard of retraction for reasons that Retraction Watch does
+  not record as peer review 3.79 times that of unexposed articles (95% CI 1.82 to 7.90; Cox model stratified by journal and e-publication year, adjusted for
   country and subject, robust variance by duplicate cluster). Rule: Supported if the HR is at least 3 and the lower
   bound above 1.</li>
 <li><strong>Few events.</strong> 7 of the 105 qualifying retractions fell among the 501 exposed articles, against 1.31 expected from
   stratum rates among the unexposed (exact conditional rate ratio 5.36, 2.34 to 10.59).</li>
+<li><strong>What the 7 events are (D12; post-result).</strong> All 7 were decided by Retraction Watch reasons, as the rule says.
+  Their notices: 4 cite only "manipulation of the publication process" (PLOS's policy under that heading covers
+  inappropriately influencing peer review and interfering with the review process; A15), 1 cites concerns about the
+  integrity of the peer review process, and 2 give unrelated reasons. Across all 198 first retractions, 72 notices
+  cite publication-process manipulation. Sensitivities applied by text rule to all 198 (<code>code/d12_reclassify.py</code>):
+  A, notices naming peer review, reviewers or referees become competing: HR 3.45 (1.56 to 7.63), 6 exposed events,
+  Supported; B, A plus publication-process-manipulation notices: HR 2.26 (0.56 to 9.08), 2 exposed events,
+  Inconclusive.</li>
+<li><strong>Fragility.</strong> Leaving out any one exposed event: HR 3.22 to 3.28, Supported in all 7 cases; any two: 2.68 to 2.75,
+  Inconclusive in all 21. The S2 thresholds share the same events (0.40 adds one; 0.60 keeps 4 of the 7), so they
+  are not independent confirmation.</li>
 <li><strong>Noisy flag (plan section 5).</strong> Two blind labellers agreed on 93.5% of 200 sampled pairs (kappa 0.868); after blind
-  adjudication, 98 of 150 flagged pairs were reused reviewer text: precision 0.653 (0.574 to 0.725), below the 0.70
-  line. As the plan requires, S2 at 0.60 is shown beside the primary result: 3.06 (1.22 to 7.67), on 4 events.</li>
+  adjudication, 98 of 150 flagged pairs were reused reviewer text: sample share 0.653 (0.574 to 0.725), below the
+  0.70 line. The sample took 50 pairs per containment band; weighted to the 1,375 flagged pairs (924, 264 and 187 in
+  the three bands), precision is about 0.77 (0.69 to 0.84; D12). As the plan requires, S2 at 0.60 is shown beside
+  the primary result: 3.06 (1.22 to 7.67), on 4 events.</li>
 <li><strong>The events are not template artefacts</strong> (exploratory, post hoc, D10): all 12 flagged pairs behind the 7 exposed
   events were labelled reused reviewer text by both blind labellers.</li>
 <li><strong>Positive control (S7):</strong> 23 of the 36 PLOS articles in the review mill documented by Oviedo-García, Aquarius and
@@ -142,7 +164,8 @@ words are kept; each becomes a set of hashed word 5-grams. A report is <strong>f
 (containment 0.50) appear in a report on a different article whose authors share no surname-and-initial with its own.
 The partner can be in any corpus. A PLOS article is <strong>exposed</strong> if it has at least one flagged report. A recall check
 with 2,000 planted duplicates found all planted pairs at containment 0.50 or more (recall 1.0 at the frequency cap
-of 500).</p>
+of 500). That check is nearly trivial: it tests exact copies only, not paraphrase or reuse families larger than the
+cap.</p>
 <p><strong>Outcome</strong> (section 3). The first retraction whose Retraction Watch reasons do not mention peer review (or, without
 a Retraction Watch record, whose notice does not mention peer review or reviewers). Retractions for peer-review
 reasons are competing events, because a review-mill retraction would make the test circular. Follow-up runs from
@@ -202,6 +225,16 @@ script refuses to run on any other table.</p>
 <td>8.01 (3.79 to 16.90)</td>
 <td>13 / 501</td>
 </tr>
+<tr>
+<td>D12-A (post-result): notices naming peer review, reviewers or referees made competing</td>
+<td>3.45 (1.56 to 7.63)</td>
+<td>6 / 501</td>
+</tr>
+<tr>
+<td>D12-B (post-result): A plus publication-process-manipulation notices made competing</td>
+<td>2.26 (0.56 to 9.08)</td>
+<td>2 / 501</td>
+</tr>
 </tbody>
 </table></div>
 <p>Four country indicators with no qualifying event (Brazil, Canada, France, United Kingdom) were dropped from the model
@@ -215,15 +248,19 @@ a qualifying retraction (S8, Kaplan-Meier): 0.25% at five years for unexposed ar
   order).</li>
 <li><strong>Agreement:</strong> 93.5%, kappa 0.868. All 11 disagreements on flagged pairs were between "template" and "other";
   none involved "reused reviewer text", so the precision is the same under either labeller.</li>
-<li><strong>Precision:</strong> 98 of 150, 0.653 (0.574 to 0.725). By band: 0.86 at 0.50 to 0.70, 0.68 at 0.70 to 0.90, 0.42 at
+<li><strong>Precision:</strong> 98 of 150, 0.653 (0.574 to 0.725) as a sample share; weighted by band to the real mix of flagged
+  pairs, about 0.77 (0.69 to 0.84; D12). By band: 0.86 at 0.50 to 0.70, 0.68 at 0.70 to 0.90, 0.42 at
   0.90 to 1.00. By corpus pair: PLOS with PLOS 79 of 130 (0.608); F1000 with F1000 15 of 15; F1000 with PLOS 4 of 4.
-  Near-threshold pairs: 37 of 50 were reused text, so the threshold also misses some reuse.</li>
+  Near-threshold pairs: 37 of 50 were reused text, so the threshold also misses some reuse. Very high containment
+  (0.90 to 1.00) mostly marks short template-dominated notes or duplicated records; a later screen could add an
+  upper band or a template-frequency filter.</li>
 <li><strong>Error audit</strong> (D9): of the 52 flagged pairs that were not reused reviewer text, 26 shared only journal-side text that
   the template list missed: mostly PLOS notes on the figure tool, data policy, protocols and retraction checks, and
   reviewer form questions; one shared an editor's decision letter and one a screening preamble. Of the other 26, 5 were the same review of the same paper under two records and 2 shared only
   headings. In 19 the labellers saw no shared passage in the 600-word excerpts; in most, one report is a short note
-  carrying PLOS question text. The shared text probably lies past the excerpt, and is probably template text; that was
-  not checked.</li>
+  carrying PLOS question text. The reviewer checked these 19 and the 2 heading-only pairs on full texts: in all 21
+  the shared text lies past the excerpt and is journal-side template (PLOS data-policy, questionnaire or figure-tool
+  wording; one editor's letter template).</li>
 <li><strong>The pairs behind the events</strong> (exploratory, D10): 12 flagged pairs touch the 7 exposed events. Two were in the
   sample (both reused text); the other 10 went to two fresh blind labellers, who labelled all 10 reused reviewer text.</li>
 </ul>
@@ -263,28 +300,33 @@ events (D11).</p>
 </table></div>
 <ul>
 <li>Flagged pairs were almost all within one corpus (1,320) rather than across corpora (55).</li>
-<li>237 clusters link more than one report; the largest links 50 articles.</li>
+<li>237 clusters link more than one article; the largest links 50 articles.</li>
 <li>6.5% of flagged reports (4.9 to 8.6%) carried a citation-request co-signal, against 2.1% of unflagged reports.</li>
-<li>Among venues, Wellcome Open Research had the highest flagged share (92 of 7,144 reports, 1.29%). This is
-  descriptive: no claim is made about the venue, and the F1000-platform pairs that were labelled were all reused text.</li>
+<li>Among venues, Wellcome Open Research had the highest flagged share (92 of 7,144 reports, 1.29%). Most of it is
+  open self-reuse: 136 of its 148 flagged pairs are the same signed reviewer reusing their own text (the S5 notion),
+  on formulaic reports. No claim is made about the venue.</li>
 <li>The flagged share rises over time in PLOS and F1000. Part of that is mechanical: a later report has more earlier
   reports it can match.</li>
 </ul>
 <h2>What this does and does not show</h2>
 <p><strong>It shows</strong> that, in PLOS, an article with a review report whose text largely reappears on another paper was
-retracted for reasons other than peer review more often than comparable articles, by a margin that met the
-preregistered bar. The association holds at the other two thresholds, without self-reuse by signed reviewers, and
-without adjustment. In an exploratory check added after the result, the reports behind the retracted exposed
+retracted, for reasons Retraction Watch does not record as peer review, more often than comparable articles, by a
+margin that met the preregistered bar. The association holds at the other two thresholds (which share the same
+events), without self-reuse by signed reviewers, and without adjustment. In an exploratory check added after the result, the reports behind the retracted exposed
 articles were all genuine reused reviewer text; and the screen finds most of a known review mill's PLOS articles.</p>
 <p><strong>It does not show:</strong>
+- <strong>That flagged papers are retracted for reasons unrelated to review.</strong> 5 of the 7 events cite publication-process
+  manipulation or peer-review integrity; on the 2 with clearly unrelated reasons, the estimate is Inconclusive (D12).
 - <strong>That reuse causes retraction, or that the flagged papers are fraudulent.</strong> Reuse may mark papers that went through
-  a compromised review process, or an investigation of reused reviews may itself have led editors to the papers. The
-  study cannot tell these apart.
+  a compromised review process, or an investigation of reused reviews may itself have led editors to the papers (for
+  all 7 events, a flagging partner was published before the retraction, so the reuse was visible first). The study
+  cannot tell these apart.
 - <strong>Who reused the text, or why.</strong> A reviewer who recycles their own generic comments and a coordinated mill both
   produce a flag. S5 removes only reviewers who signed.
 - <strong>A precise effect size.</strong> With 7 events, the interval runs from 1.82 to 7.90, and at containment 0.60 the
   estimate rests on 4 events.
-- <strong>That the flag is clean.</strong> About a third of flagged pairs are template text or duplicates. D9, written before
+- <strong>That the flag is clean.</strong> About a quarter of flagged pairs (a third of the band-stratified sample) are template
+  text or duplicates. D9, written before
   outcomes were linked, expected such errors to blur the comparison towards no difference (non-differential
   misclassification), but that is an assumption, not a measured fact.
 - <strong>Anything about MDPI or HRB Open Research,</strong> which refused access, or about journals that do not publish reviews.
@@ -295,12 +337,13 @@ retraction does not change whether others reuse it.</p>
 <h2>Prior work</h2>
 <ul>
 <li>Oviedo-García, Aquarius and Bishop (2026) traced a review-mill network of 195 boilerplate reports on 170 articles,
-  most with requests to cite network members' work (ledger A1); their open data are the S7 control (A14).</li>
+  most with requests to cite network members' work (ledger A1, read from the abstract); their open data are the S7
+  control (A14).</li>
 <li>Day (2022) found duplicated comments between different referees very rare in ordinary review (A2); Piniewski et al.
   (2024) reported review plagiarism across 19 journals (A3).</li>
 <li>Labbé, Hubert, Swart and Cabanac (2025) found 0.5 to 1.3% of round-one reports highly similar to another in MDPI,
-  BMJ, PeerJ and NLPeer data (A13). This study's PLOS rate, 0.51%, sits at the low end of that range with a stricter
-  measure.</li>
+  BMJ, PeerJ and NLPeer data (A13). This study's PLOS rate, 0.51%, sits at the low end of that range; the measures differ
+  (containment of 0.50 against any earlier report, all rounds, against their cosine similarity on round-one reports).</li>
 <li>IOP Publishing announced a duplicate-review checker for its own submissions in May 2026 (A4).</li>
 <li>What this study adds: an open, reproducible screen of three open-review corpora, a blind validation of the flag, and
   a preregistered test of whether the flag marks later retraction.</li>
@@ -320,11 +363,17 @@ linkage; D10 and D11 came after the H1 result.</p>
 <li><strong>D9</strong> (before linkage): validation result and error audit; no rule changed.</li>
 <li><strong>D10</strong> (after H1; exploratory): blind labels for the pairs behind the exposed events.</li>
 <li><strong>D11</strong> (after H1; S7 is secondary): F1000 version DOIs mapped to article DOIs in the positive control.</li>
+<li><strong>D12</strong> (after H1; prompted by the independent review): the event composition and two outcome-reclassification
+  sensitivities (A, B), leave-one-out and leave-two-out, the design-weighted precision (<code>code/d12_reclassify.py</code>);
+  wording on the 21 template pairs, Wellcome self-reuse, nested thresholds, the hash guard and two comparatives. No
+  rule changed; the verdict tag stays Supported, labelled fragile.</li>
 </ul>
 <h2>Gates</h2>
 <ul>
 <li><strong>G1</strong> (leakage): the plan lists what was known; outcomes were linked only after the exposure table was frozen,
-  through a script that checks its hash.</li>
+  through a script that checks it against the hash given on its command line (<code>linkage.json</code> records D7's hash). The
+  plan named the residual risk that a notice could describe peer-review problems that Retraction Watch's reasons
+  omit; D12 checks it.</li>
 <li><strong>G2</strong> (coverage): <code>results/tables/coverage.json</code>. 46,895 PLOS articles; 23,920 of 25,244 F1000-platform versions
   (1,022 HRB refused, 302 with no XML link); all 4,067 eLife preprints; 157,439 of 241,081 reports kept at 100 words
   or more; 265 candidate pairs removed by the author rule; 105 of 198 first retractions qualifying.</li>
@@ -334,6 +383,17 @@ linkage; D10 and D11 came after the H1 result.</p>
 <li><strong>G5</strong> (overclaim check): <code>review/overclaim_check.md</code>.</li>
 <li><strong>G6</strong> (attribution): <code>results/attribution_ledger.csv</code>, 14 claims, passes <code>tools/attribution.py check</code>.</li>
 <li><strong>G7</strong> (blind labels): two blind labellers and a blind adjudicator, agreement and kappa above.</li>
+</ul>
+<h2>Review</h2>
+<ul>
+<li><strong>Independent review:</strong> Claude Opus 5.5 (<code>claude-opus-5-5</code>), a fresh agent, 2026-12-08 18:55 NZDT: publish with
+  edits, the edits required (<code>review/review.md</code>). It reproduced the primary Cox model, the exact ratio, the outcome
+  linkage and containment with independent code, and found that the draft misdescribed the events: 5 of the 7 cite
+  publication-process manipulation or peer-review integrity. The fixes are in D12; the lab re-derived the event
+  composition, both reclassification sensitivities, leave-one-out and leave-two-out, the weighted precision and the
+  Wellcome count with its own code (<code>code/d12_reclassify.py</code>). The reviewer is the same model as the lab agent, so
+  the review is independent in context only.</li>
+<li><strong>Confirmation pass</strong> by the same reviewer: pending.</li>
 </ul>
 <h2>How to reproduce</h2>
 <pre><code>cd research-lab/runs/trust-review-mill-open-screen
@@ -346,6 +406,7 @@ venv/bin/python -I code/validation.py sample &amp;&amp; venv/bin/python -I code/
 venv/bin/python -I code/link_outcomes.py &lt;sha256 of data/exposure.tsv&gt;
 venv/bin/python -I code/h1.py &amp;&amp; venv/bin/python -I code/prevalence.py &amp;&amp; venv/bin/python -I code/positive_control.py
 venv/bin/python -I code/coverage_build.py &amp;&amp; venv/bin/python -I code/hand_trace.py &amp;&amp; venv/bin/python -I code/figures.py
+venv/bin/python -I code/d12_reclassify.py             # D12: event composition, sensitivities A/B, weighted precision
 </code></pre>
 <p>Report text, flagged DOIs and labellers' reasons stay in <code>data/</code> and are never committed. allofplos is updated over
 time, so a later snapshot will give slightly different counts.</p>
