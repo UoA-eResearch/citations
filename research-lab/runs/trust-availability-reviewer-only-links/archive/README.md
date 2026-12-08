@@ -14,5 +14,11 @@ and practice as the sealed retraction forecast (`../../trust-retraction-risk-fro
   (decryption checked 2026-12-08).
 - Only the owner holds the private key. To restore into `data/`:
   `age -d -i <key file> private_checks_pointers.tar.zst.age | zstd -dc | tar -C ../data -xf -`
+- `private_validation_e1.tar.zst.age` (2026-12-08 16:31): tar (zstd -19) of `data/validation/` (the G7 sample with
+  keys and URLs, the browser evidence captured 2026-12-08 and its first-version timeouts `evidence_v1/`, packets,
+  option keys and both labeller roles' answers; labeller scratch folders left out) and `data/checks_e1/` (the D11 E1
+  re-check of 532 figshare private links); same recipient. SHA-256 of the decrypted tar.zst:
+  `a02611d7e673cf78488dbf8dedb81b781ed2e8f841290054aab5643737f47fac` (decryption checked 2026-12-08). Restore the
+  same way: `age -d -i <key file> private_validation_e1.tar.zst.age | zstd -dc | tar -C ../data -xf -`
 - Not included: the article XML and harvest files (re-fetchable from PMC's open-access S3 bucket with
   `code/harvest.py` and `code/extract.py`, D4).

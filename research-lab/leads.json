@@ -10542,12 +10542,12 @@
     "Release the verifier as a reusable tool, plus the pointer-level dataset and report."
    ],
    "risks": "The figshare WAF may block headless checks, in which case figshare private links are reported as 'unverifiable', not 'failed'. OSF API rate limits are unknown and could stretch the timeline. Europe PMC full-text hits include pointers in reference lists, so section-level filtering is needed. Successor search may miss deposits under different titles, which biases failure upward, so the manual validation must estimate this. The OSF failure test depends on COS's timing, so it may resolve only after 2028. Publish aggregates and article-level data without contacting authors, as the lab never contacts researchers.",
-   "plain_summary": "Many papers say 'the data are available at this link', but some links were only ever meant for peer reviewers, some DOIs were reserved but never published, and some deposits are empty. We check hundreds of thousands of these links automatically to find how often the promised data is actually there. We also count how many papers depend on private OSF projects, which the Center for Open Science has said it expects to remove in future.",
+   "plain_summary": "When a paper is under review, authors often give reviewers a private link to their data, meant to be replaced by a public one on publication. We checked 14,268 such private links still printed in 13,133 published open-access articles: about 8-9% no longer lead to the data and no public copy could be found, roughly one and a half to two times the failure rate of ordinary DOIs, and another 40% work only through the private link. We also counted 2,930 links that open private OSF projects, which the Center for Open Science expects to remove one day.",
    "scout_value_score": 7,
    "scout_cost_score": 4,
    "critic_note": "Searched for audits of reviewer-only links in published data-availability statements. Found only publisher and repository guidance saying such links are temporary (SAGE, Dryad, Cambridge, Charles University); no audit, so the gap holds, and the Europe PMC counts the scout reports (11.7k OSF view_only, 6.7k figshare /s/) show the population is real. The OSF read-only date (2027-02-19) makes the at-risk census timely and constructive. Dryad share links may redirect after release, which could sink the 3x ratio, and figshare's WAF may make private links unverifiable. Cost raised from 4 to 5 for 1.5-2.5 weeks of rate-limited API work across five repositories plus headless browsing. Value 7 lowered to 6. Not a duplicate of trust-corrected-record-machine-readable (a different defect).",
    "scout_round": 3,
-   "status": "deep dive · in progress (preregistered 2026-12-06)",
+   "status": "deep dive · drafted 2026-12-08, awaiting review",
    "date_scouted": "2026-12-02"
   },
   {

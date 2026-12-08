@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Links for Reviewers Only</title>
+<meta name="description" content="A preregistered census of 14,268 reviewer-only data links in the availability statements of 13,133 open-access articles: 9.4% no longer lead to the data, 1.86 times the rate for DOIs to the same repositories (1.42 to 2.51), short of the threefold bar. A blind validation found the checker">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>%E2%97%8E</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root {
+  --ground: #fbfbf9; --surface: #ffffff; --ink: #141413; --ink-2: #4f4e4a; --muted: #85847e;
+  --rule: #e4e3dd; --accent: #2a78d6; --accent-ink: #1c5cab; --observed: #d95926; --tile: #f3f2ee;
+  --code-bg: #f1f0eb; --shadow: 0 1px 2px rgba(20,20,19,.05);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ground: #121312; --surface: #1a1b1a; --ink: #ecebe6; --ink-2: #bcbbb3; --muted: #8a8983;
+    --rule: #2c2d2b; --accent: #5598e7; --accent-ink: #86b6ef; --observed: #eb6834; --tile: #1f201f;
+    --code-bg: #232422; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --ground: #121312; --surface: #1a1b1a; --ink: #ecebe6; --ink-2: #bcbbb3; --muted: #8a8983;
+  --rule: #2c2d2b; --accent: #5598e7; --accent-ink: #86b6ef; --observed: #eb6834; --tile: #1f201f;
+  --code-bg: #232422; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--ground); color: var(--ink);
+  font: 17px/1.62 "IBM Plex Serif", Georgia, "Times New Roman", serif; }
+.page { max-width: 1040px; margin: 0 auto; padding: 40px 24px 96px; }
+header.masthead { max-width: 760px; margin: 0 auto 28px; }
+.eyebrow { font: 600 12px/1.4 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: .09em; text-transform: uppercase;
+  color: var(--accent-ink); margin-bottom: 10px; }
+h1 { font: 700 38px/1.15 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: -.02em; margin: 0 0 10px; text-wrap: balance; }
+.subtitle { font-style: italic; color: var(--ink-2); margin: 0 0 16px; font-size: 18px; }
+.meta { font: 13px/1.6 "IBM Plex Sans", system-ui, sans-serif; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.meta a { color: var(--accent-ink); text-decoration: none; } .meta a:hover { text-decoration: underline; }
+.tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 26px auto 34px; max-width: 880px; }
+@media (max-width: 720px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 440px) { .tiles { grid-template-columns: 1fr; } }
+.tile { background: var(--tile); border-radius: 10px; padding: 14px 16px; }
+.tile-label { font: 600 12.5px/1.3 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: .01em; color: var(--muted); }
+.tile-value { font: 600 26px/1.25 "IBM Plex Sans", system-ui, sans-serif; margin: 6px 0 4px; letter-spacing: -.01em; }
+.tile-value.text { font-size: 20px; line-height: 1.3; padding-top: 3px; }
+.tile-note { font: 12.5px/1.4 "IBM Plex Sans", system-ui, sans-serif; color: var(--ink-2); }
+main > * { max-width: 760px; margin-left: auto; margin-right: auto; }
+main h2 { font: 650 24px/1.25 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: -.01em; margin: 44px auto 10px;
+  padding-top: 18px; border-top: 1px solid var(--rule); text-wrap: balance; }
+main h3 { font: 600 18.5px/1.3 "IBM Plex Sans", system-ui, sans-serif; margin: 30px auto 6px; text-wrap: balance; }
+main p, main li { color: var(--ink); }
+main p { margin-top: 0; margin-bottom: 14px; }
+main strong { font-weight: 600; }
+main a { color: var(--accent-ink); }
+main code { font: 14px "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace; background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }
+main pre { background: var(--code-bg); padding: 14px 16px; border-radius: 8px; overflow-x: auto; }
+main pre code { background: none; padding: 0; font-size: 13.5px; }
+.table-wrap { max-width: 860px; margin: 8px auto 20px; overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font: 14.5px/1.45 "IBM Plex Sans", system-ui, sans-serif; }
+th, td { text-align: left; padding: 7px 12px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font-weight: 600; font-size: 13.5px; color: var(--ink-2); border-bottom: 1.5px solid var(--rule); }
+td { font-variant-numeric: tabular-nums; }
+figure { max-width: 1000px !important; margin: 22px auto 30px; }
+figure img { display: block; max-width: 100%; width: auto; height: auto; margin: 0 auto; border-radius: 6px; background: #ffffff; box-shadow: var(--shadow); }
+figure a { display: block; }
+figcaption { max-width: 760px; margin: 10px auto 0; font: 13.5px/1.55 "IBM Plex Sans", system-ui, sans-serif; color: var(--ink-2); }
+footer { max-width: 760px; margin: 60px auto 0; padding-top: 16px; border-top: 1px solid var(--rule);
+  font: 13px/1.6 "IBM Plex Sans", system-ui, sans-serif; color: var(--muted); }
+footer a { color: var(--accent-ink); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+@media (max-width: 640px) { body { font-size: 16px; } h1 { font-size: 30px; } .tile-value { font-size: 22px; } }
+</style>
+</head>
+<body>
+<div class="page">
+<header class="masthead">
+  <div class="eyebrow">Research Lab · Deep dive · Metascience</div>
+  <h1>Do the private review links in published papers still lead to the data? A census of five data repositories, 2015-2026</h1>
+  <p class="subtitle">A preregistered census of 14,268 reviewer-only data links in the availability statements of 13,133 open-access articles: 9.4% no longer lead to the data, 1.86 times the rate for DOIs to the same repositories (1.42 to 2.51), short of the threefold bar. A blind validation found the checker overcounted figshare failures; an exploratory re-check gives 7.6% and 1.51 times. 2,930 OSF links depend on private projects.</p>
+  <div class="meta">
+    <span>Report · 2026-12-08 · pre-review draft</span>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/trust-availability-reviewer-only-links/plan.md">Preregistration</a>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/trust-availability-reviewer-only-links/deviations.md">Deviations log</a>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/trust-availability-reviewer-only-links/code">Code</a>
+    <a href="../../index.html">All research leads</a>
+  </div>
+</header>
+<section class="tiles" aria-label="Key results"></section>
+<main>
+<p><strong>Verdict: H1 Refuted, fragile by the plan's validation rule; H2 Supported; H3 Pending.</strong>
+- <strong>H1.</strong> Reviewer-only links (private links meant for peer review) printed in published articles fail, meaning the
+  data cannot be obtained today and no public successor linked to the article was found, <strong>1.86 times</strong> as often as
+  DOIs to the same repositories, standardised by repository and publication year (95% interval 1.42 to 2.51). The
+  preregistered bar was three times: the upper bound is below it, so H1 is Refuted. The lower bound shows an excess
+  over DOIs (S1b).
+- <strong>H2.</strong> <strong>9.4%</strong> of reviewer-only links fail (8.9% to 10.0%), above the 5% bar: Supported.
+- <strong>Validation (G7).</strong> In a blind sample, the checker's failing calls on reviewer-only links were confirmed for 53 of
+  73 (0.73, below the plan's 0.85 line). By the plan's rule and the correction committed before any label, H1 is
+  therefore called fragile: corrected R is 1.32, with a range of 0.52 to 3.07 that crosses the bar. H2 holds (11.1%,
+  7.5% to 18.0%).
+- <strong>Exploratory re-check (E1, decided after the results, D11).</strong> Most of the errors are one checker fault that
+  overcounts failures: figshare private links called empty although files were listed. Re-checking all 532 such links
+  found files behind 365. With those states R is <strong>1.51</strong> (1.15 to 2.03) and H2 <strong>7.6%</strong> (7.1% to 8.2%), so both
+  verdicts point the same way once that fault is corrected.
+- Neither confirmatory verdict changes if links rated unverifiable count as failures or passes (S7), or under either
+  bound for the successor searches the deadline left undone (S9). H3, whether 2,930 private OSF projects reached by
+  view-only links still serve files after OSF goes read-only, is tested after 2027-03-01.</p>
+<p>Review: pending (reviewer Claude Opus 5.5, <code>claude-opus-5-5</code>).</p>
+<h2>In plain terms</h2>
+<p>When researchers submit a paper, they often give peer reviewers a private link to their data, because the data are
+not public yet. The link is meant to be swapped for a permanent public one, such as a DOI, when the paper is
+published. This study counted how often the private link is still what readers get, and whether it still works.</p>
+<p>We searched open-access articles from 2015 to 2026 for private links to five data repositories (OSF, figshare,
+Dryad, Zenodo and Mendeley Data) and found 14,268 in the data sections of 13,133 published articles. A program
+visited each one on 6-8 December 2026, and for links that failed it looked for a public copy linked to the article.</p>
+<p>The program found that 9.4% of the private links lead nowhere useful: the record is gone, empty or behind a login,
+and no public copy was found. A blind check of a sample showed that it had wrongly called some figshare links empty;
+re-checking those gives about 7.6%. Either way that is more than the study's 5% bar. Allowing for repository and
+year, private links fail about 1.5 to 1.9 times as often as ordinary DOIs to the same repositories. The bar was three
+times, so that part of the hypothesis is refuted, though the sample check makes this call less certain. Dryad's private links failed most often (35%).</p>
+<p>Roughly another 40% still work, but only through the private link: no public copy was found. On OSF,
+2,930 links open private projects with no public copy. OSF becomes read-only in February 2027, and its operator expects to remove private
+projects later, with a year's notice. A follow-up check after March 2027 is planned.</p>
+<p>No article or author is named. The findings concern a gap in publishing checks, not individual researchers.</p>
+<h2>Abstract</h2>
+<p>Reviewer-only links give peer reviewers access to unpublished data; publication should replace them with a public
+record. We preregistered H1: in published articles, reviewer-only pointers fail at least three times as often as DOI
+pointers to the same repositories; H2: at least 5% fail; H3 (prospective): OSF private projects reached by view-only
+links still serve files after OSF becomes read-only. Europe PMC queries for five repositories' private-link patterns
+gave 21,988 open-access articles from 2015-2026; a seeded sample of 9,988 articles citing the same repositories by DOI
+formed the comparison. A regex extractor found 14,286 in-scope reviewer-only and 6,814 in-scope DOI pointers (data-
+or code-availability sections). One resolve-and-inspect checker per repository assigned each pointer a state on
+2026-12-06 to 12-08; a successor search (DataCite, Zenodo, figshare, Dryad) looked for public deposits linked to the
+article, and stopped at its deadline with 76% of articles searched (D7, D8). F1 (data not obtainable today, no
+successor) was 9.4% for reviewer-only pointers and 4.9% for DOIs; the standardised ratio is R = 1.86 (1.42 to 2.51;
+article-cluster bootstrap), so H1 is Refuted and H2 Supported. A blind validation of 300 pointers (two labeller roles,
+kappa 0.97) confirmed only 73% of failing calls on reviewer-only links, so by the plan's rule H1 is fragile (corrected
+R 1.32, range 0.52 to 3.07); most errors were figshare private links wrongly called empty, and an exploratory re-check
+of all 532 of them (365 had files) gives R = 1.51 (1.15 to 2.03) and 7.6%. Dryad share links failed most (35%), OSF
+view-only links least (2.5%). Most DOI failures (267 of 380 before the successor search) are DOIs reserved but never
+registered. Of 6,738 OSF reviewer-only pointers, 2,930 open private projects with no public successor: the frozen H3
+set.</p>
+<h2>What was asked</h2>
+<p>Data availability statements are meant to tell readers where the data are. Links that work only for reviewers break
+that promise if they reach the published record, because the deposit was never made public, or because the private
+link stops working. Earlier automated work on PLOS ONE statements from 2014-2016 retrieved 80% of resources
+automatically, with DOIs doing best (Federer 2022; ledger A4); a 2026 working paper on MRC-funded articles found
+nearly 10% of DOIs did not resolve (ledger A5). Neither separated reviewer-only links. The question became time
+sensitive when the Center for Open Science announced that OSF projects become read-only after 19 February 2027 and
+that it anticipates removing private projects later, with 12 months' notice (ledger A1, A2).</p>
+<h2>Data and method</h2>
+<ul>
+<li><strong>Articles.</strong> Europe PMC open-access articles with full text (<code>OPEN_ACCESS:y AND IN_EPMC:y</code>), first published
+  2015-2026, harvested 2026-12-06 (ledger A6).<ul>
+<li><strong>RO group:</strong> every article returned by five queries for reviewer-only link patterns (OSF <code>view_only</code>, figshare
+<code>/s/</code>, Dryad share or review links, Zenodo token or preview links, Mendeley Data drafts), minus 29 probe articles:
+21,988 articles.</li>
+<li><strong>DOI group:</strong> per repository, a seeded sample of 2,000 articles from that repository's DOI-prefix query,
+excluding RO-group and probe articles: 9,988 articles (12 were sampled for two repositories).</li>
+<li>Full-text XML came from PMC's open-access S3 bucket, with Europe PMC as a fallback (D4); 9 articles had none.</li>
+</ul>
+</li>
+<li><strong>Pointers.</strong> A pointer is a unique (article, normalised target) pair found by regex in the XML. The primary scope
+  is pointers inside a data- or code-availability section; S6 widens it to anywhere outside the reference list.</li>
+<li><strong>States.</strong> Each pointer was checked once by one code path per repository, the same for both groups (plan section
+  0): <code>OK_PUBLIC</code> (public record with a downloadable file), <code>OK_KEY_ONLY</code> (files only through the link's key),
+  <code>FAIL_GONE</code> (deleted, 404, or a DOI the handle system does not know: responseCode 100, ledger A3), <code>FAIL_EMPTY</code> (no
+  downloadable file), <code>FAIL_AUTH</code> (login only) or <code>UNVERIFIABLE</code> (excluded; S7). Keys were used but never stored in
+  plain form outside the run's private data; no deposit file was downloaded.</li>
+<li><strong>Successor search.</strong> For every pointer in a failing or key-only state: DataCite related identifiers, Zenodo,
+  figshare and Dryad searches on the article DOI. The search ran in random order and stopped at its deadline with
+  8,097 of 10,590 article DOIs searched. D7 fixed in advance how unreached articles count: each failing pointer
+  takes the no-successor share among searched pointers in its group, form, repository and year band (implemented
+  in D8, before any main statistic); S9 bounds this.</li>
+<li><strong>Measures.</strong> F1 (primary): a <code>FAIL_*</code> state and no successor. F2: F1, or <code>OK_KEY_ONLY</code> with no successor.</li>
+<li><strong>H1 statistic.</strong> R = observed F1 among RO pointers ÷ expected F1, the expectation applying the DOI group's F1 rate
+  in each repository × year-band stratum (2015-19, 2020-21, 2022-23, 2024, 2025-26; strata with fewer than 30 DOI
+  pointers use the repository's pooled rate). 95% interval: percentile bootstrap resampling articles within each
+  group, B = 2,000. Supported if the lower bound ≥ 3, Refuted if the upper bound &lt; 3. A synthetic check at the real
+  structure gave coverage 0.93 to 0.96, so no widening applied (plan section 3).</li>
+<li><strong>H2.</strong> Pooled F1 share of RO pointers with an article-cluster bootstrap; Supported if the lower bound ≥ 5%.</li>
+</ul>
+<h2>Results</h2>
+<h3>Confirmatory</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>Estimate</th>
+<th>95% interval</th>
+<th>Bar</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>H1, standardised ratio R (RO ÷ expected at DOI rates)</td>
+<td><strong>1.86</strong> (1,341.4 observed, 722.1 expected)</td>
+<td>1.42 to 2.51</td>
+<td>lower ≥ 3 / upper &lt; 3</td>
+<td><strong>Refuted</strong></td>
+</tr>
+<tr>
+<td>S1b, any excess over DOIs</td>
+<td>lower bound above 1</td>
+<td></td>
+<td></td>
+<td>yes</td>
+</tr>
+<tr>
+<td>H2, F1 share of RO pointers</td>
+<td><strong>9.4%</strong> (14,268 pointers, 13,133 articles)</td>
+<td>8.9% to 10.0%</td>
+<td>lower ≥ 5% / upper &lt; 5%</td>
+<td><strong>Supported</strong></td>
+</tr>
+<tr>
+<td>H3, OSF at-risk set still serving files after 2027-03-01</td>
+<td>frozen: 2,930 pointers</td>
+<td></td>
+<td>lower ≥ 95% / upper &lt; 95%</td>
+<td><strong>Pending</strong></td>
+</tr>
+<tr>
+<td>G7 audit-corrected R (plan section 5)</td>
+<td>1.32</td>
+<td>0.52 to 3.07 (Wilson bounds at their extremes)</td>
+<td></td>
+<td>H1 <strong>fragile</strong></td>
+</tr>
+<tr>
+<td>G7 audit-corrected H2</td>
+<td>11.1%</td>
+<td>7.5% to 18.0%</td>
+<td></td>
+<td>H2 holds</td>
+</tr>
+<tr>
+<td>E1 (exploratory, D11): R with figshare re-check</td>
+<td>1.51 (1,087.4 observed, 722.1 expected)</td>
+<td>1.15 to 2.03</td>
+<td></td>
+<td>Refuted</td>
+</tr>
+<tr>
+<td>E1: H2</td>
+<td>7.6%</td>
+<td>7.1% to 8.2%</td>
+<td></td>
+<td>Supported</td>
+</tr>
+</tbody>
+</table></div>
+<p>The DOI comparison has 6,417 pointers in 5,647 articles; its F1 is 4.9%.</p>
+<h3>By repository (S1; Figure 1, Figure 2)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Repository</th>
+<th>RO pointers</th>
+<th>RO F1</th>
+<th>DOI pointers</th>
+<th>DOI F1</th>
+<th>RO pointers still private (<code>OK_KEY_ONLY</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OSF</td>
+<td>6,738</td>
+<td>2.5%</td>
+<td>665</td>
+<td>3.2%</td>
+<td>46.3%</td>
+</tr>
+<tr>
+<td>figshare</td>
+<td>5,518</td>
+<td>9.6% (E1: 5.0%)</td>
+<td>1,680</td>
+<td>4.7%</td>
+<td>60.8% (E1: 66.3%)</td>
+</tr>
+<tr>
+<td>Dryad</td>
+<td>1,597</td>
+<td>35.2%</td>
+<td>1,601</td>
+<td>7.7%</td>
+<td>6.4%</td>
+</tr>
+<tr>
+<td>Zenodo</td>
+<td>283</td>
+<td>24.6%</td>
+<td>1,357</td>
+<td>3.4%</td>
+<td>10.2%</td>
+</tr>
+<tr>
+<td>Mendeley Data</td>
+<td>132</td>
+<td>8.2%</td>
+<td>1,114</td>
+<td>3.9%</td>
+<td>0%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Rates are crude, with failing pointers of unsearched articles at D7's imputed values; Wilson intervals are in
+<code>results/tables/s1_rates.csv</code>. The figshare row is overstated by the checker fault found in validation; E1's values
+are in brackets.
+- <strong>Dryad.</strong> Of 1,409 Dryad share links, 639 (45%) now return nothing and 661 (47%) lead to a published dataset.
+- <strong>OSF.</strong> Half of the view-only links (3,430 of 6,738) now open public projects; 3,121 open private projects with
+  files, through the key only.
+- <strong>F2.</strong> Counting links that still work only through the key, 48.7% of reviewer-only pointers are not in the
+  permanent public record (F1 9.4% plus 39.3% key-only with no successor; after E1, 7.6% plus 41.1%).</p>
+<h3>Secondary analyses</h3>
+<ul>
+<li><strong>S2, prevalence.</strong> Reviewer-only pointers rose from 162 in 2015 articles to 2,841 in 2025 articles; their F1 was
+  6.4% (2015-19), 9.7% (2020-21), 10.4% (2022-23), 12.8% (2024) and 8.6% (2025-26).</li>
+<li><strong>S3, DOIs reserved but never registered.</strong> 849 of 14,417 checked DOI-form pointers (5.9%) answer responseCode 100:
+  Dryad 13.4%, Mendeley 6.1%, figshare 5.1%, Zenodo 1.2%, OSF 0%. They are 9.9% of DOIs printed in RO-group articles
+  and 4.6% of the DOI group's own pointers, and 267 of the DOI group's 380 failures before the successor search. A
+  live re-query of 20 sampled DOIs agreed in every case (results/plausibility.md section 4).</li>
+<li><strong>S4, OSF at-risk census.</strong> 2,930 of 6,738 OSF reviewer-only pointers (43.5%) open a private project through the
+  key and have no successor. They sit in 2,900 articles; for 2,763 of them these are the article's only in-scope
+  data pointers. By publication year they rise to 696 (2025) and 727 (2026) (Figure 3). By publisher the largest
+  counts are Nature Publishing Group (455), PLOS (385), Frontiers (380) and MDPI (356); counts track publishing
+  volume and are not rates.</li>
+<li><strong>S5, landing URLs against DOIs.</strong> R = 0.88 (0.54 to 1.29; 1,243 landing URLs): no difference.</li>
+<li><strong>S6, scope.</strong> Counting pointers anywhere outside the reference list: R = 1.93 (1.58 to 2.44), H2 8.8% (8.4% to
+  9.3%); both verdicts unchanged.</li>
+<li><strong>S7, unverifiable checks</strong> (23 pointers in the H1 and H2 sets). As failures: R 1.88 (1.43 to 2.56), H2 9.5%; as passes: R 1.85 (1.42 to
+  2.52), H2 9.4%. Not fragile.</li>
+<li><strong>S8, successor contribution.</strong> The search moved RO F1 from 11.0% (1,575 raw failures) to 9.4%, and DOI F1 from
+  5.9% (380) to 4.9%.</li>
+<li><strong>S9, bounds on the unsearched successors</strong> (2,493 of 10,592 articles needing a search). If every unreached search
+  had found a successor: R 1.64 (1.22 to 2.27), H2 7.0% (6.6% to 7.4%). If none had: R 1.90 (1.45 to 2.52), H2 9.8%
+  (9.3% to 10.5%). Both verdicts hold at both bounds.</li>
+</ul>
+<h2>Validation (G4, G7)</h2>
+<p><strong>Design.</strong> A stratified random sample of 300 checked pointers, 75 in each of four strata (reviewer-only links the
+pipeline called failing or OK; DOIs called failing or OK; seed 20261206). On 2026-12-08, one to two days after the
+checks, an independent route visited each pointer as printed in a headless browser and recorded the status, final
+URL, title, visible text and download links, with keys masked (D10). Two blind labeller roles (Claude Sonnet 5.5,
+four agents per role, one packet each) chose one of six descriptions per item from that evidence alone, without the
+pipeline's state or the stratum; 10% of items were shown twice with the options reversed. A label counts when both
+roles agree on it and neither chose "cannot tell".</p>
+<p><strong>Agreement between labellers.</strong> 97.7% (kappa 0.97); order-swap repeats agreed 30 of 30 for each role (at least one
+agent mapped options to fixed codes before judging, so the repeats say little about position bias). 290 of 300 items
+have an agreed label; 10 do not (6 disagreements, 4 "cannot tell" by both or one).</p>
+<p><strong>Agreement of the pipeline with the labels</strong> (fail versus OK; <code>results/tables/g7_validation.json</code>):</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Stratum</th>
+<th>Items with a label</th>
+<th>Agree</th>
+<th>Share (Wilson 95%)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RO, pipeline FAIL</td>
+<td>73</td>
+<td>53</td>
+<td><strong>0.73</strong> (0.61 to 0.82)</td>
+</tr>
+<tr>
+<td>RO, pipeline OK</td>
+<td>71</td>
+<td>67</td>
+<td>0.94 (0.86 to 0.98)</td>
+</tr>
+<tr>
+<td>DOI, pipeline FAIL</td>
+<td>75</td>
+<td>74</td>
+<td>0.99 (0.93 to 1.00)</td>
+</tr>
+<tr>
+<td>DOI, pipeline OK</td>
+<td>71</td>
+<td>68</td>
+<td>0.96 (0.88 to 0.99)</td>
+</tr>
+</tbody>
+</table></div>
+<p>The exact state agreed for 250 of the 290 items.</p>
+<p><strong>The plan's rule.</strong> Precision of a failing call is below 0.85 for reviewer-only links, so the audit-corrected
+values are reported (plan section 5; <code>code/g7_corrected.py</code>, committed before any label; <code>results/tables/
+g7_corrected.json</code>). The correction rescales each group's raw failures by the precision of its failing calls and
+adds the OK calls the labels contradict, then applies the successor search's effect (S8). Corrected R is <strong>1.32</strong>
+(range 0.52 to 3.07, taking every Wilson bound at its least favourable value) and corrected H2 is <strong>11.1%</strong> (7.5% to
+18.0%). The corrected range for R crosses 3, so <strong>H1's verdict is fragile</strong>; H2's verdict holds.</p>
+<p><strong>Where the errors are</strong> (G4 error audit, D11).
+- <strong>Figshare private links called "no files".</strong> 18 of the 20 failing calls the labels contradict are figshare <code>/s/</code>
+  links where the labellers saw files listed for download through the link. All 532 figshare <code>FAIL_EMPTY</code> records come
+  from the D5 re-check run, and the first run had found files for 190 of them: the checker's file test missed listed
+  files intermittently (most likely because the file list had not yet rendered), and it never counted folder
+  downloads. This error inflates the
+  reviewer-only failure count, so it pushes R and H2 up.
+- <strong>OSF pages without a file list.</strong> 6 of the 7 OK calls the labels contradict are OSF projects whose files the API
+  found but whose captured overview page lists none (OSF lists files on another tab). These are more likely limits of
+  the capture than pipeline errors, but the committed correction counts them as errors, and because OK calls are
+  numerous they widen the corrected range most.
+- The rest: one Dryad DOI called empty that shows files, one Dryad and one Zenodo private link called gone that open
+  a private record, and one Mendeley DOI called public that the capture found missing.</p>
+<p><strong>Exploratory re-check (E1, D11, after all results).</strong> All 532 figshare private links in <code>FAIL_EMPTY</code> were visited
+again on 2026-12-08 with the longer page wait of D10, counting folder downloads as files
+(<code>code/e1_figshare_recheck.py</code>). 365 now list files through the link (<code>OK_KEY_ONLY</code>), 163 still list none and 4 are
+gone. Substituting these states and re-running the unchanged analysis (<code>code/e1_apply.py</code>, whose null run reproduces
+the confirmatory numbers exactly; <code>results/tables/e1_summary.json</code>) gives R = 1.51 (1.15 to 2.03) and H2 = 7.6% (7.1%
+to 8.2%). Figshare's reviewer-only F1 falls from 9.6% to 5.0%, against 4.7% for figshare DOIs. Both verdicts hold
+under E1's S7 variants and at both S9 bounds (R 1.32, 0.97 to 1.85, if every unreached search had found a successor;
+1.54, 1.16 to 2.07, if none had), though at the first bound the excess over DOIs is no longer certain. E1 corrects
+only the error mode found: it does not re-check the 163 links still called empty or other repositories' failures,
+and it was decided after the results.</p>
+<h2>Figures</h2>
+<figure><a href="results/figures/fig1_f1_by_repo.png"><img src="results/figures/fig1_f1_by_repo.png" alt="Figure 1"></a><figcaption>Figure 1. Share of data pointers that fail (F1: the link or DOI is gone, empty or login-only, and no successor deposit
+linked to the article was found), by repository. Orange: reviewer-only links printed in published articles (RO
+group). Blue: DOIs in articles sampled from the same repositories (DOI group). Bars are crude rates (S1) with Wilson
+95% intervals; H1&#x27;s ratio standardises the DOI rate by repository and year band. Failing pointers whose article the
+successor search did not reach carry D7&#x27;s imputed value (D8). Source: results/tables/s1_rates.csv.</figcaption></figure>
+<p><em>Figure 1.</em> F1 by repository, reviewer-only links against DOIs (confirmatory states; the figshare reviewer-only bar is
+overstated, 5.0% after E1). Caption: <code>results/figures/fig1_f1_by_repo.txt</code>.</p>
+<figure><a href="results/figures/fig2_states_ro.png"><img src="results/figures/fig2_states_ro.png" alt="Figure 2"></a><figcaption>Figure 2. What the checker found behind reviewer-only links in published articles, by repository (in-scope pointers,
+checked 2026-12-06 to 12-08, before the successor search). Unverifiable checks (0.3% or fewer per repository) are
+left out. Source: results/tables/s1_rates.csv.</figcaption></figure>
+<p><em>Figure 2.</em> What the checker found behind reviewer-only links, by repository (confirmatory states; figshare's "record
+with no files" share is overstated: after E1, 365 of its 532 such links list files through the key). Caption:
+<code>results/figures/fig2_states_ro.txt</code>.</p>
+<figure><a href="results/figures/fig3_osf_at_risk_years.png"><img src="results/figures/fig3_osf_at_risk_years.png" alt="Figure 3"></a><figcaption>Figure 3. The frozen H3 set: 2,930 reviewer-only OSF pointers in published articles that open
+a private project through a view-only key, with no successor deposit found, by the article&#x27;s publication year (2026
+is January to early December). COS plans to make OSF read-only after 2027-02-19 and anticipates removing private
+projects later, with 12 months&#x27; notice (ledger A1, A2). Source: results/summary.json (S4).</figcaption></figure>
+<p><em>Figure 3.</em> The frozen H3 set by publication year. Caption: <code>results/figures/fig3_osf_at_risk_years.txt</code>.</p>
+<h2>What it does and does not show</h2>
+<p><strong>It shows:</strong>
+- <strong>Reviewer-only links fail more often than DOIs, but not three times as often.</strong> R = 1.86 (1.42 to 2.51) as
+  preregistered, 1.51 (1.15 to 2.03) after the E1 re-check; the plan's validation rule calls the verdict fragile. The
+  excess is largest for Dryad and Zenodo private links; OSF view-only links fail no more often than OSF DOIs, and after
+  E1 neither do figshare private links.
+- <strong>Between about one in thirteen and one in eleven fails outright.</strong> 7.6% (E1) to 9.4% (as checked) of
+  reviewer-only links lead to no obtainable data and no linked public copy.
+- <strong>Nearly half are outside the public record.</strong> 48.7% either fail or still work only through a private key.
+- <strong>The DOI comparison mostly fails for one reason.</strong> Most failing DOIs were reserved and never registered, so the
+  comparison is with an imperfect baseline.</p>
+<p><strong>It does not show:</strong>
+- <strong>That data are lost.</strong> A deposit not linked to the article by DOI is invisible to the successor search, which
+  biases F1 upward in both groups (plan section 8); and authors may share data on request.
+- <strong>That files open or match the paper.</strong> "Downloadable" means a file is listed and offered (plan section 8).
+- <strong>Anything about authors or journals individually.</strong> No article or author is named; publisher counts track volume.
+- <strong>What OSF will do.</strong> H3 tests only the read-only step; COS has announced no date for removing private projects.
+- <strong>Beyond open-access, Europe PMC-indexed articles,</strong> which are mostly life sciences.</p>
+<p><strong>Limits found during the run.</strong>
+- <strong>The figshare private-link checker failed intermittently</strong> (G7, D11): its file test sometimes missed files that
+  were listed, most likely because the page's file list had not yet rendered, and it ignored folder downloads. The confirmatory R and H2 include this error; E1
+  corrects most of it, after the results.
+- <strong>The validation capture often shows no OSF file list</strong> (the project overview page lists files on another tab), so
+  some OK calls look wrong to the labellers; the committed correction counts them as errors, which widens its range.
+- The successor search stopped at its deadline with 76% of articles searched. D7's estimator relies on the random
+  search order (the searched articles are a random sample of those needing a search), and S9 bounds it.
+- The DOI group's failures are dominated by never-registered DOIs (S3), which the plan counts as <code>FAIL_GONE</code>. Leaving
+  them aside (exploratory), the DOI group's raw failure rate would be 1.8% (113 of 6,417).</p>
+<h2>Deviations (full list in <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/trust-availability-reviewer-only-links/deviations.md">deviations.md</a>)</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>When</th>
+<th>What</th>
+<th>Before or after results</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D1</td>
+<td>2026-12-06 10:58</td>
+<td>Pilot set and the scope heading rule</td>
+<td>Before any confirmatory check</td>
+</tr>
+<tr>
+<td>D2</td>
+<td>2026-12-06 11:05</td>
+<td>Extraction and OSF fixes from the pilot</td>
+<td>Before</td>
+</tr>
+<tr>
+<td>D3</td>
+<td>2026-12-06 11:09</td>
+<td>Throughput and harvest robustness</td>
+<td>Before</td>
+</tr>
+<tr>
+<td>D4</td>
+<td>2026-12-06 11:15</td>
+<td>Full text from PMC's open-access S3 bucket first</td>
+<td>Before</td>
+</tr>
+<tr>
+<td>D5</td>
+<td>2026-12-06 20:48</td>
+<td>Two checker bugs (figshare throttling read as login; typographic dashes); affected targets re-checked, first versions kept</td>
+<td>After checks began; before any statistic</td>
+</tr>
+<tr>
+<td>D6</td>
+<td>2026-12-07 17:21</td>
+<td>OSF checks continue past the 30 h cap to the plan's stopping time</td>
+<td>Before any statistic</td>
+</tr>
+<tr>
+<td>D7</td>
+<td>2026-12-08 08:00</td>
+<td>First-version check files never read; successor search parallel, random order, to 15:00, with a rule for unreached articles</td>
+<td>Before any statistic</td>
+</tr>
+<tr>
+<td>D8</td>
+<td>2026-12-08 15:14</td>
+<td>D7's estimator implemented; S9 bounds added</td>
+<td>Before any main statistic</td>
+</tr>
+<tr>
+<td>D9</td>
+<td>2026-12-08 15:27</td>
+<td>What is committed (aggregates and the H3 frozen set; no pointer-level states)</td>
+<td>After; no number changes</td>
+</tr>
+<tr>
+<td>D10</td>
+<td>2026-12-08 15:36</td>
+<td>Validation capture: page-load wait and three parallel shards; 13 timeout-only captures redone</td>
+<td>After the main results; before any label</td>
+</tr>
+<tr>
+<td>D11</td>
+<td>2026-12-08 15:59</td>
+<td>G7 result (H1 fragile by the committed correction); exploratory re-check of 532 figshare links called empty (E1)</td>
+<td>After all results; E1 exploratory</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Gates</h2>
+<ul>
+<li><strong>G1 (leakage).</strong> Plan section 4: the check code path is shared by both groups, check order is randomised, the
+  successor search runs after states are assigned, and labellers see evidence only.</li>
+<li><strong>G2 (coverage).</strong> <code>results/tables/coverage.json</code> (<code>code/coverage_build.py</code>): every stage from the ID harvest to the
+  analysis sets reconciles; 12 Zenodo-DOI IDs short of the API's hitCount; 9 articles without XML; 46 unverifiable
+  checks (23 in the H1 and H2 sets); 2,493 unreached successor searches imputed (D7).</li>
+<li><strong>G3 (plausibility).</strong> <code>results/plausibility.md</code>: five of seven expected ranges met, two missed and explained (OSF
+  key-only 46.3% against 50-90%; never-registered DOIs 5.9% against under 2%, confirmed live); an independent plain
+  Python re-implementation reproduces R, H2 and every imputed value exactly; three hand traces.</li>
+<li><strong>G4, G7 (validation).</strong> Section "Validation": two blind labeller roles (kappa 0.97); failing calls on
+  reviewer-only links confirmed for 0.73, below 0.85, so H1 is fragile by the plan's rule; error audit by repository;
+  E1.</li>
+<li><strong>G5 (overclaiming).</strong> <code>review/overclaim_check.md</code>.</li>
+<li><strong>G6 (attribution).</strong> <code>results/attribution_ledger.csv</code>, 6 claims; <code>attribution.py check</code> passes.</li>
+</ul>
+<h2>How to reproduce</h2>
+<pre><code>cd research-lab/runs/trust-availability-reviewer-only-links
+# The link checks were time-stamped observations (2026-12-06 to 12-08) and cannot be re-run with the same result.
+# Their outputs, the pointers (with keys) and the successor search are in archive/private_checks_pointers.tar.zst.age,
+# encrypted to the lab owner's age key (archive/README.md). With the key:
+age -d -i &lt;key file&gt; archive/private_checks_pointers.tar.zst.age | zstd -dc | tar -C data -xf -
+python3 -I code/analyse.py main            # H1, H2, S1-S9, H3 frozen set (numpy)
+python3 -I code/coverage_build.py          # G2
+python3 -I code/g3_checks.py               # G3 re-implementation, ranges, invariants, handle spot check (live)
+python3 -I code/report_numbers.py
+python3 -I code/figures.py                 # matplotlib
+age -d -i &lt;key file&gt; archive/private_validation_e1.tar.zst.age | zstd -dc | tar -C data -xf -   # G7 and E1 data
+python3 -I code/validation.py score        # G7 agreement (sample, capture and packets steps already run)
+python3 -I code/g7_corrected.py            # plan section 5 correction
+python3 -I code/e1_apply.py                # E1 (exploratory); --null reproduces the confirmatory H1 and H2
+python3 -I code/build_report_html.py
+# Without the key: harvest.py, extract.py and the check_* scripts rebuild a new census on the day they are run.
+</code></pre>
+<h2>References</h2>
+<ul>
+<li>Center for Open Science. OSF changes. https://www.cos.io/osf-changes (A1, A2)</li>
+<li>Corporation for National Research Initiatives. Handle proxy server system: HTTP JSON REST API.
+  https://www.handle.net/proxy_servlet.html (A3)</li>
+<li>Federer LM (2022). Long-term availability of data associated with articles in PLOS ONE. PLOS ONE 17(8): e0272845.
+  https://doi.org/10.1371/journal.pone.0272845 (A4)</li>
+<li>UK Reproducibility Network (2026). Monitoring data availability statements and FAIR data practices in Medical
+  Research Council (MRC)-funded research. Working paper 13. https://zenodo.org/records/22661030 (A5)</li>
+<li>Europe PMC REST API. https://www.ebi.ac.uk/europepmc/webservices/rest/search (A6)</li>
+</ul>
+</main>
+<footer>Produced by an AI-agent research workflow (scouting, preregistration, pipeline, calibration, independent review) on one
+A100 machine. Data: the open public sources named in the preregistration. Every departure from the preregistration is recorded in the
+<a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/trust-availability-reviewer-only-links/deviations.md">deviations log</a>.</footer>
+</div>
+</body>
+</html>
