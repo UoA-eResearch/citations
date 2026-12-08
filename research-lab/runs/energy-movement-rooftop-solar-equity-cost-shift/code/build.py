@@ -138,7 +138,13 @@ def unit_text(desc, new):
 
 def kind(desc, new):
     """energy / fixed / unclassified for a component-level revenue row (D2)."""
-    u = unit_text(desc, new).strip().lower()
+    u = unit_text(desc, new).strip()
+    # D8 (after the results, from the review): new-template unit text is "<component label> | <EDB-defined text>".
+    # Classify by the component label; read the EDB-defined text only when the label is "Other charge ...". (Network
+    # Waitaki's daily fixed charge carries "... revenue after discount" as its EDB text and was left unclassified.)
+    if new and " | " in u and not u.split(" | ", 1)[0].strip().lower().startswith("other charge"):
+        u = u.split(" | ", 1)[0]
+    u = u.strip().lower()
     name = desc.split("|", 1)[0]
     if EXCL.search(u) or EXCL.search(name):
         return "excluded"

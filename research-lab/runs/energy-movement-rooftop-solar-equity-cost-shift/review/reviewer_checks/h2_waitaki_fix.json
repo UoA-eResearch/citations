@@ -1,0 +1,94 @@
+{
+ "waitaki_energy_share_lab": 1.0,
+ "waitaki_energy_share_fixed": 0.31689309444801406,
+ "waitaki_r_lab": 0.1411495869235525,
+ "waitaki_r_fixed": 0.04472932938026349,
+ "waitaki_C_lab": {
+  "0.25": 10.55,
+  "0.4": 16.87,
+  "0.6": 25.31
+ },
+ "waitaki_C_fixed": {
+  "0.25": 3.34,
+  "0.4": 5.35,
+  "0.6": 8.02
+ },
+ "lab_counts": {
+  "0.25": 19,
+  "0.4": 12,
+  "0.6": 7
+ },
+ "lab_median_C_0.4": 11.84,
+ "lab_national_C_0.4": 10.098,
+ "lab_national_AR_0.4": 19799015.0,
+ "lab_S9_0.4": 221.7,
+ "lab_S6_distonly": {
+  "0.25": 21,
+  "0.4": 15,
+  "0.6": 7
+ },
+ "lab_S6_dy2026": {
+  "0.25": 18,
+  "0.4": 9,
+  "0.6": 6
+ },
+ "lab_S6_yield085": {
+  "0.25": 24,
+  "0.4": 14,
+  "0.6": 8
+ },
+ "lab_westpower_cap": {
+  "0.25": 20,
+  "0.4": 13,
+  "0.6": 7
+ },
+ "lab_yield085_westpower_cap": {
+  "0.25": 25,
+  "0.4": 15,
+  "0.6": 8
+ },
+ "lab_S7_ratio": 0.902,
+ "lab_rate_scale_for_25_at_0.25": 0.7,
+ "lab_rate_scale_for_25_at_0.25_westpower_capped": 0.88,
+ "lab_rate_scale_for_25_at_0.4": 0.43,
+ "lab_rate_scale_for_25_at_0.4_westpower_capped": 0.55,
+ "fixed_counts": {
+  "0.25": 20,
+  "0.4": 13,
+  "0.6": 8
+ },
+ "fixed_median_C_0.4": 11.59,
+ "fixed_national_C_0.4": 10.025,
+ "fixed_national_AR_0.4": 19656029.0,
+ "fixed_S9_0.4": 220.1,
+ "fixed_S6_distonly": {
+  "0.25": 21,
+  "0.4": 16,
+  "0.6": 8
+ },
+ "fixed_S6_dy2026": {
+  "0.25": 19,
+  "0.4": 10,
+  "0.6": 7
+ },
+ "fixed_S6_yield085": {
+  "0.25": 24,
+  "0.4": 15,
+  "0.6": 9
+ },
+ "fixed_westpower_cap": {
+  "0.25": 21,
+  "0.4": 14,
+  "0.6": 8
+ },
+ "fixed_yield085_westpower_cap": {
+  "0.25": 25,
+  "0.4": 16,
+  "0.6": 9
+ },
+ "fixed_S7_ratio": 0.895,
+ "fixed_rate_scale_for_25_at_0.25": 0.7,
+ "fixed_rate_scale_for_25_at_0.25_westpower_capped": 0.88,
+ "fixed_rate_scale_for_25_at_0.4": 0.43,
+ "fixed_rate_scale_for_25_at_0.4_westpower_capped": 0.55
+}

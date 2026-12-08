@@ -1,0 +1,9 @@
+Rows by quintile: share suppressed, mean/median count of unsuppressed rows, share of unsuppressed rows at 4-5
+     rows  sup_share  mean_unsup  median_unsup  share_4_5_of_unsup
+q                                                                 
+1.0  8470      0.748       6.682           5.0               0.519
+2.0  9158      0.804       6.258           5.0               0.576
+3.0  7219      0.833       6.017           5.0               0.602
+4.0  6468      0.853       5.865           5.0               0.643
+5.0  4616      0.885       5.868           5.0               0.636
+ZT-Poisson conditional mean of a 1-3 row at street mean 0.5/1/2/4: [1.26, 1.5, 1.88, 2.29]

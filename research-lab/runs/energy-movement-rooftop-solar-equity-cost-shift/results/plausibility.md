@@ -37,6 +37,7 @@ A result outside its range is not wrong by itself; it gets a hand trace before t
 | Calibrated m | 1.5-2.5 | 1.63 | Yes |
 | Σ N_e (DY2025 residential ICPs) | 1.8-2.1 million | 2.05 million | Yes |
 | r_e (DY2025) | 0.02-0.20 $/kWh | 0.026 (Network Tasman) to 0.141 (Network Waitaki) | Yes |
+| r_e after D8 (added after review) | 0.02-0.20 $/kWh | 0.026 (Network Tasman) to 0.119 (Buller); Network Waitaki 0.045, was 0.141 because its daily fixed charge was unclassified (energy share 1.00) | Yes; the range check could not catch a wrong value inside the range |
 | Y_e | 1,100-1,500 kWh/kWp | 1,161 (Buller) to 1,480 (Marlborough) | Yes |
 | Σ K_e | about 545 MW | 547 MW | Yes |
 | National AR at s = 0.40 | $12-40 million a year | $19.8 million | Yes |
@@ -97,3 +98,10 @@ number stands.
   Suppressed street rows sit mostly in low-uptake, more deprived SA2s, so counting each one higher lifts those SA2s
   most. The direction is as expected.
 - The Poisson QMLE check (S10) gives 2.39, beside NB2's 2.41.
+
+**Added after the independent review (D8).** Two invariants G3 lacked; both now hold (`results/tables/d8_review.json`):
+- In the balanced S8, Σ paid = Σ saved = AR within every EDB (sum of paid minus saved over the set: −4.7e−10 dollars).
+  The preregistered S8 formula does not satisfy it: it collects $16.6 million and credits $22.0 million on a $19.7
+  million transfer, because households differ from ICPs and midpoint installations from the EA's residential count.
+- Every EDB's DY2025 energy share lies strictly between 0 and 1: 0.32 (Alpine Energy) to 0.87 (Scanpower), median 0.54,
+  above half in 19 of 29. Before the D8 fix Network Waitaki's was 1.00, although it has a daily fixed charge.

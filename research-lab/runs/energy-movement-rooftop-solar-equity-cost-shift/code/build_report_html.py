@@ -34,7 +34,7 @@ PAGE_TITLES = {'energy-movement-rooftop-solar-equity-cost-shift': 'Rooftop Solar
 PAGE_TITLE = PAGE_TITLES[RUN.name]
 DESC = ("Rooftop solar per household is 2.41 times as common in New Zealand's least deprived fifth of "
         "neighbourhoods as in the most deprived. The network revenue it avoids, recovered from other households, "
-        "is about $10 a year per non-solar connection nationally, and over $10 in 17 of 29 networks.")
+        "is about $10 a year per non-solar connection nationally, and over $10 in 16 of 29 networks.")
 def _status():
     """The review status from the lab's record (leads.json), not from a file name: confirmations are now written into
     review/review.md, so the old confirmation.md test labelled reviewed studies as drafts."""

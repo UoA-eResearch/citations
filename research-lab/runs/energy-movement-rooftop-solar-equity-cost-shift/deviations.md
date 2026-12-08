@@ -188,3 +188,38 @@ Every number in those sections was recomputed from `results/tables/`, and all ma
 
 One sentence was wrong. "Westpower's C_e fell outside" omitted Electricity Invercargill ($1.81, below the $2
 floor). `results/plausibility.md` lists both. Reworded.
+
+## D8 (2026-12-08 23:51 NZDT; AFTER the results; from the independent review, Claude Opus 5.5: publish with edits)
+
+The review (`review/review.md`) reproduced H1 from the raw files (RR 2.406) and every r_e, and found four required
+fixes. First-version outputs are kept in `data/v1_pre_d8/` (tables, summary.json, figures, report.md).
+1. **Network Waitaki's rate (parser).** Its daily fixed charge reads "Daily fixed charge - $/day | Distribution line
+   charge revenue after discount". `kind()` treated any unit text containing "discount" as unclassified, so $10.86
+   million of fixed revenue fell out of the energy share (1.00). Fix in `code/build.py`: classify a new-template row
+   by its component label (before " | "), and read the EDB-defined text only for "Other charge" rows. `build.py full`
+   re-run (`logs/build_full_d8.log`): every output file is byte-identical except `edb.csv`, where only Network
+   Waitaki changes (r 0.1411 -> 0.0447, r_dist 0.1192 -> 0.0384, r_2026_scaled 0.1723 -> 0.0546). `code/d8_review.py`
+   re-runs analyse.py's H2 half unchanged on the corrected table (H1 does not use `edb.csv`, so its two-hour
+   bootstrap is not re-run): H2 20 / 13 / 8 EDBs under $10 (was 19 / 12 / 7), still Refuted; median $11.59 (was
+   $11.84); national AR $19.7 million, C $10.03; D5b 19 / 12 / 8 and 20 / 13 / 9, not fragile; S6 DY2026 19 / 10 / 7,
+   distribution-only 21 / 16 / 8, yield x 0.85 24 / 15 / 9, strict 16 / 11 / 6; S7 ratio 0.895; S9 $138 / $220 / $330;
+   energy shares 0.32 to 0.87, median 0.54, above half in 19 of 29. `summary.json`, `s11_edb_table.csv`,
+   `s8_incidence.csv` and figure f2 are rewritten.
+2. **S8 does not balance.** The preregistered formula collects $16.6 million and credits $22.0 million on a $19.7
+   million transfer. Added (post-result) a balanced version, paid and saved each rescaled to AR_e within every EDB:
+   Q1 -$6.56, Q2 -$1.66, Q3 +$0.87, Q4 +$2.78, Q5 +$4.16 (calibrated counts -$6.93 to +$4.35). The report gives
+   both and leads with the balanced one; the preregistered figures after the Waitaki fix are -$9.62 to +$1.60.
+3. **H2's s = 0.25 leg** (post-result, descriptive): 20 of 29; yield x 0.85 24; with D6's Westpower figure (6.13 kW,
+   the national mean) added, 25, which the rule would call Inconclusive; a uniform 11.5% cut in every rate with
+   Westpower at the mean (30% without) reaches 25; at s = 0.30 and 0.35, 18 and 14. "Not fragile" is now qualified as
+   "under the preregistered Tasman check". D6's Westpower figures recomputed at 6.13 kW: $5.68 / $9.09 / $13.64
+   (D6 used 6.1 kW: $5.66 / $9.05 / $13.57).
+4. **Limits added:** r_e is an all-hours average (time-of-use and controlled-load examples, reviewer's figures), and
+   C_e assumes the whole transfer falls on non-solar residential ICPs, so it is an upper figure.
+5. **Synthetic check:** the report and D3/D7 quoted the superseded 2023-SA2 run (-6.2%, 65.5%); the harmonised units
+   give -6.9% and 0.67 (`synthetic_summary.json`). Neither changes any decision.
+6. **Wording:** S4 "agrees with RNZ that ownership matters more than income" -> "consistent with ownership and housing
+   type being strongly associated with uptake; S4 has no income variable"; "tenure-only model" -> "model with tenure
+   and housing type but no NZDep"; deviation count; the plain-terms suppression sentence; S7 parser caveat
+   (reviewer's check); S9 system-size note; coverage gains the harmonised-unit stage; meta description 16 of 29.
+   G3 gains two invariants (`results/plausibility.md`). D7's "82 rows" was 83.

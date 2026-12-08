@@ -1,0 +1,74 @@
+{
+ "count_0.25": 19,
+ "count_0.4": 12,
+ "count_0.6": 7,
+ "national_C_0.4": 10.098164280412126,
+ "national_AR_0.4": 19799014.594039783,
+ "S9_0.4": 221.7184549938384,
+ "median_0.4": 11.841951812696124,
+ "kw_per_inst": {
+  "Westpower": 40.47,
+  "Waipa Networks": 7.06,
+  "Network Waitaki": 6.87,
+  "Centralines": 6.81,
+  "WEL Networks": 6.64,
+  "EA Networks": 6.5,
+  "Powerco": 6.42,
+  "The Power Company": 6.32
+ },
+ "westpower_capped_counts": {
+  "0.25": 20,
+  "0.4": 13,
+  "0.6": 7
+ },
+ "yield085_counts": {
+  "0.25": 24,
+  "0.4": 14,
+  "0.6": 8
+ },
+ "yield085_plus_westpower_cap": {
+  "0.25": 25,
+  "0.4": 15,
+  "0.6": 8
+ },
+ "distonly_plus_westpower_cap": {
+  "0.25": 22,
+  "0.4": 16,
+  "0.6": 7
+ },
+ "rate_scale_for_25_at_0.25": 0.7,
+ "rate_scale_for_25_at_0.25_westpower_capped": 0.88,
+ "rate_scale_for_25_at_0.4": 0.43,
+ "rate_scale_for_25_at_0.4_westpower_capped": 0.55,
+ "kw_per_inst_all": {
+  "Alpine Energy": 5.69,
+  "Aurora Energy": 6.17,
+  "Buller Electricity": 6.13,
+  "Centralines": 6.81,
+  "Counties Energy": 5.82,
+  "EA Networks": 6.5,
+  "Electra": 6.0,
+  "Electricity Invercargill": 5.04,
+  "Firstlight Network": 4.64,
+  "Horizon Networks": 5.69,
+  "MainPower NZ": 5.99,
+  "Marlborough Lines": 5.61,
+  "Nelson Electricity": 6.31,
+  "Network Tasman": 6.31,
+  "Network Waitaki": 6.87,
+  "Northpower": 5.8,
+  "Orion NZ": 6.0,
+  "OtagoNet": 6.02,
+  "Powerco": 6.42,
+  "Scanpower": 5.1,
+  "The Lines Company": 6.16,
+  "The Power Company": 6.32,
+  "Top Energy": 5.61,
+  "Unison Networks": 5.97,
+  "Vector Lines": 5.56,
+  "WEL Networks": 6.64,
+  "Waipa Networks": 7.06,
+  "Wellington Electricity": 5.6,
+  "Westpower": 40.47
+ }
+}

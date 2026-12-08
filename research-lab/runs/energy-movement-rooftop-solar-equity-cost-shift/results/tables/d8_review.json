@@ -1,0 +1,85 @@
+{
+ "S8_preregistered_totals": {
+  "paid": 16619342.096430233,
+  "saved": 21984064.515603825,
+  "AR_of_edbs_in_set": 19656028.91280642,
+  "households": 1778397.0,
+  "N_of_edbs": 2049952.832328767,
+  "mid": 100031.0,
+  "S_of_edbs": 89298.0
+ },
+ "S8_balanced": {
+  "midpoint": {
+   "1.0": -6.56,
+   "2.0": -1.66,
+   "3.0": 0.87,
+   "4.0": 2.78,
+   "5.0": 4.16
+  },
+  "calibrated": {
+   "1.0": -6.93,
+   "2.0": -1.72,
+   "3.0": 0.95,
+   "4.0": 2.91,
+   "5.0": 4.35
+  },
+  "check_sum_paid_minus_saved": -4.656612873077393e-10
+ },
+ "national_kw_per_installation": 6.129374678044301,
+ "westpower_C_at_mean_kw": {
+  "0.25": 5.682570390728005,
+  "0.4": 9.092112625164807,
+  "0.6": 13.638168937747208
+ },
+ "counts_by_share": {
+  "0.25": 20,
+  "0.30": 18,
+  "0.35": 14,
+  "0.40": 13,
+  "0.60": 8
+ },
+ "counts_westpower_mean_kw": {
+  "0.25": 21,
+  "0.4": 14,
+  "0.6": 8
+ },
+ "counts_yield085": {
+  "0.25": 24,
+  "0.4": 15,
+  "0.6": 9
+ },
+ "counts_yield085_westpower_mean_kw": {
+  "0.25": 25,
+  "0.4": 16,
+  "0.6": 9
+ },
+ "verdict_yield085_westpower_mean_kw": "Inconclusive",
+ "uniform_cut_to_25_at_s025": {
+  "as_published": 0.3,
+  "westpower_mean_kw": 0.115
+ },
+ "energy_share": {
+  "median": 0.5414710125404039,
+  "min": 0.31667820953955955,
+  "max": 0.8692751268590008,
+  "n_above_half": 19,
+  "n": 29,
+  "waitaki": 0.3168930901609141,
+  "min_edb": "Alpine Energy",
+  "max_edb": "Scanpower"
+ },
+ "waitaki": {
+  "r": 0.04472932877514111,
+  "r_dist": 0.038428593446831985,
+  "r_2026_scaled": 0.054616449019063165,
+  "C_0.25": 3.3421866358025665,
+  "C_0.4": 5.347498617284107,
+  "C_0.6": 8.02124792592616
+ },
+ "synthetic_rule_units": {
+  "wald_coverage_rr2_mid": 0.67,
+  "switch_to_bootstrap": true,
+  "rel_bias_rr2_mid": -0.06928907344010715,
+  "bias_flag": false
+ }
+}
