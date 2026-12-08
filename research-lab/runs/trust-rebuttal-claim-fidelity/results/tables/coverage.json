@@ -1,0 +1,60 @@
+{
+ "versions_v2plus": {
+  "attempted": 8416,
+  "ok": 6987,
+  "fallback": 0,
+  "dropped": 1429,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "no XML for this version (fetch gap)": 496,
+   "pilot article (sha256 mod 10 == 0)": 818,
+   "seen during scoping": 2,
+   "no amendments section": 39,
+   "previous version XML missing": 74
+  }
+ },
+ "versions_with_checkable_claim": {
+  "attempted": 6987,
+  "ok": 2234,
+  "fallback": 0,
+  "dropped": 4753,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "no rule-matched change claim": 4753
+  }
+ },
+ "claims_to_primary_analysis": {
+  "attempted": 2815,
+  "ok": 2379,
+  "fallback": 0,
+  "dropped": 436,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "SECTION_ADD (secondary S8 only)": 357,
+   "supplementary figure/table (outside the XML, D1)": 79
+  }
+ },
+ "primary_claims_verified": {
+  "attempted": 2379,
+  "ok": 2379,
+  "fallback": 0,
+  "dropped": 0,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {}
+ },
+ "validation_items": {
+  "attempted": 344,
+  "ok": 334,
+  "fallback": 0,
+  "dropped": 10,
+  "unresolved": 0,
+  "fallback_reasons": {},
+  "drop_reasons": {
+   "relabelled in the D2 batch (first labels not used)": 10
+  }
+ }
+}

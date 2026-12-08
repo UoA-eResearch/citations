@@ -10620,7 +10620,7 @@
    "critic_note": "Searched for empirical checks of author change claims against version diffs. Found F1000 guidance (point-by-point responses, original reviewers re-invited) and the 'Ten simple rules' advice; no audit, so the gap holds. Restricting to objectively checkable claims (figures, references, sections, links, numbers) keeps the verifier honest but may yield a small claim set and a low rate. Changes in supplementary files can create false 'unfulfilled' calls. eLife v1-to-v2 alignment is harder than F1000's. Value lowered from 6 to 5; cost 4 confirmed (about 9.5 GB crawl, 1-2 GPU-days). Lead check 2026-12-07: two 2026 preprints (Chen & Gurevych, arXiv 2603.00003; AutoSupervision, arXiv 2607.27845) cover the conference case and a Nature Communications benchmark; value lowered to 4.",
    "scout_round": 3,
    "date_scouted": "2026-12-02",
-   "status": "deep dive · in progress (preregistered 2026-12-08)"
+   "status": "deep dive · drafted, awaiting review"
   },
   {
    "id": "trust-review-mill-open-screen",

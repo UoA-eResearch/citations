@@ -1,0 +1,135 @@
+{
+ "n": 320,
+ "kappa_q1": 0.6842936069455406,
+ "kappa_q2": 0.7334567329939844,
+ "disagreements": 54,
+ "adjudicated": 54,
+ "d2_batch": {
+  "n": 24,
+  "kappa_q1": 0.6190476190476188,
+  "kappa_q2": 0.8541033434650456,
+  "disagreements": 2,
+  "adjudicated": 2,
+  "first_labels_replaced": 10
+ },
+ "n_final": 334,
+ "confusion_by_stratum": {
+  "F": {
+   "fulfilled": 151,
+   "unclear": 3,
+   "not": 1,
+   "not_claim": 4
+  },
+  "U": {
+   "not_claim": 85,
+   "not": 48,
+   "fulfilled": 9,
+   "unclear": 18
+  },
+  "UL": {
+   "not": 12,
+   "not_claim": 3
+  }
+ },
+ "by_type": {
+  "REF_ADD": {
+   "F": {
+    "fulfilled": 60,
+    "unclear": 1,
+    "not_claim": 1
+   },
+   "U": {
+    "not": 20,
+    "unclear": 5,
+    "not_claim": 3
+   }
+  },
+  "TABLE_REMOVE": {
+   "U": {
+    "not_claim": 6,
+    "fulfilled": 1,
+    "unclear": 2,
+    "not": 2
+   },
+   "F": {
+    "fulfilled": 4,
+    "not_claim": 1
+   }
+  },
+  "AUTHOR_REMOVE": {
+   "U": {
+    "not_claim": 1
+   }
+  },
+  "FIG_ADD": {
+   "U": {
+    "not_claim": 23,
+    "not": 6,
+    "unclear": 5,
+    "fulfilled": 1
+   },
+   "F": {
+    "fulfilled": 28,
+    "not_claim": 2
+   }
+  },
+  "TITLE": {
+   "F": {
+    "fulfilled": 25
+   },
+   "U": {
+    "not": 9,
+    "not_claim": 9,
+    "fulfilled": 1
+   }
+  },
+  "FIG_REMOVE": {
+   "U": {
+    "not_claim": 14,
+    "fulfilled": 4,
+    "unclear": 5,
+    "not": 1
+   },
+   "F": {
+    "fulfilled": 3
+   }
+  },
+  "AUTHOR_ADD": {
+   "F": {
+    "fulfilled": 3
+   },
+   "U": {
+    "not_claim": 3
+   }
+  },
+  "LINK_ADD": {
+   "F": {
+    "fulfilled": 8,
+    "not": 1
+   },
+   "UL": {
+    "not": 12,
+    "not_claim": 3
+   }
+  },
+  "TABLE_ADD": {
+   "F": {
+    "fulfilled": 20,
+    "unclear": 2
+   },
+   "U": {
+    "not": 8,
+    "not_claim": 22,
+    "unclear": 1,
+    "fulfilled": 1
+   }
+  },
+  "REF_REMOVE": {
+   "U": {
+    "not_claim": 4,
+    "not": 2,
+    "fulfilled": 1
+   }
+  }
+ }
+}

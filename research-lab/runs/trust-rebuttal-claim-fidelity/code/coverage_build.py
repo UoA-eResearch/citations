@@ -38,8 +38,9 @@ cov.add_counts(ok=calls["U"] + calls["F"])
 cov.save()
 vp = os.path.join(RUN, "data", "validation", "key.tsv")
 n = sum(1 for _ in open(vp)) - 1
-cov = Coverage("validation_items_labelled", out)
-fin = os.path.join(RUN, "data", "validation", "final.tsv")
-cov.add_counts(ok=(sum(1 for _ in open(fin)) - 1) if os.path.exists(fin) else 0,
-               drops={} if os.path.exists(fin) else {"not yet labelled": n})
+n2 = sum(1 for _ in open(os.path.join(RUN, "data", "validation", "key_d2.tsv"))) - 1
+fin = sum(1 for _ in open(os.path.join(RUN, "data", "validation", "final.tsv"))) - 1
+cov = Coverage("validation_items", out)
+# D2: 10 LINK_ADD items of the original sample were relabelled in the 24-item D2 batch (first labels not used)
+cov.add_counts(ok=fin, drops={"relabelled in the D2 batch (first labels not used)": n + n2 - fin})
 cov.save()

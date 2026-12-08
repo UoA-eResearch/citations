@@ -164,6 +164,11 @@ def score():
         else:
             assert i in adj, f"disagreement {i} not adjudicated"
             final[i] = adj[i]
+    with open(os.path.join(VD, "final_first_run.tsv"), "w", newline="") as fh:   # D3: labels before the D2 batch
+        w = csv.writer(fh, delimiter="\t")
+        w.writerow(["item", "claim_id", "stratum", "type", "base", "q1", "q2"])
+        for i in items:
+            w.writerow([i, key[i]["claim_id"], key[i]["stratum"], key[i]["type"], key[i]["base"], *final[i]])
     # D2 batch
     kd = os.path.join(VD, "key_d2.tsv")
     if os.path.exists(kd):

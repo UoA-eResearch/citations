@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amendment Notes and Revised Versions</title>
+<meta name="description" content="A preregistered audit of 2,379 checkable change claims in the amendment notes of 1,847 F1000-platform articles: an estimated 4.9% describe a change not visible in the next version (3.7% to 6.6%), so whether the share exceeds 5% is not settled.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>%E2%97%8E</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root {
+  --ground: #fbfbf9; --surface: #ffffff; --ink: #141413; --ink-2: #4f4e4a; --muted: #85847e;
+  --rule: #e4e3dd; --accent: #2a78d6; --accent-ink: #1c5cab; --observed: #d95926; --tile: #f3f2ee;
+  --code-bg: #f1f0eb; --shadow: 0 1px 2px rgba(20,20,19,.05);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ground: #121312; --surface: #1a1b1a; --ink: #ecebe6; --ink-2: #bcbbb3; --muted: #8a8983;
+    --rule: #2c2d2b; --accent: #5598e7; --accent-ink: #86b6ef; --observed: #eb6834; --tile: #1f201f;
+    --code-bg: #232422; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --ground: #121312; --surface: #1a1b1a; --ink: #ecebe6; --ink-2: #bcbbb3; --muted: #8a8983;
+  --rule: #2c2d2b; --accent: #5598e7; --accent-ink: #86b6ef; --observed: #eb6834; --tile: #1f201f;
+  --code-bg: #232422; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--ground); color: var(--ink);
+  font: 17px/1.62 "IBM Plex Serif", Georgia, "Times New Roman", serif; }
+.page { max-width: 1040px; margin: 0 auto; padding: 40px 24px 96px; }
+header.masthead { max-width: 760px; margin: 0 auto 28px; }
+.eyebrow { font: 600 12px/1.4 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: .09em; text-transform: uppercase;
+  color: var(--accent-ink); margin-bottom: 10px; }
+h1 { font: 700 38px/1.15 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: -.02em; margin: 0 0 10px; text-wrap: balance; }
+.subtitle { font-style: italic; color: var(--ink-2); margin: 0 0 16px; font-size: 18px; }
+.meta { font: 13px/1.6 "IBM Plex Sans", system-ui, sans-serif; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.meta a { color: var(--accent-ink); text-decoration: none; } .meta a:hover { text-decoration: underline; }
+.tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 26px auto 34px; max-width: 880px; }
+@media (max-width: 720px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 440px) { .tiles { grid-template-columns: 1fr; } }
+.tile { background: var(--tile); border-radius: 10px; padding: 14px 16px; }
+.tile-label { font: 600 12.5px/1.3 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: .01em; color: var(--muted); }
+.tile-value { font: 600 26px/1.25 "IBM Plex Sans", system-ui, sans-serif; margin: 6px 0 4px; letter-spacing: -.01em; }
+.tile-value.text { font-size: 20px; line-height: 1.3; padding-top: 3px; }
+.tile-note { font: 12.5px/1.4 "IBM Plex Sans", system-ui, sans-serif; color: var(--ink-2); }
+main > * { max-width: 760px; margin-left: auto; margin-right: auto; }
+main h2 { font: 650 24px/1.25 "IBM Plex Sans", system-ui, sans-serif; letter-spacing: -.01em; margin: 44px auto 10px;
+  padding-top: 18px; border-top: 1px solid var(--rule); text-wrap: balance; }
+main h3 { font: 600 18.5px/1.3 "IBM Plex Sans", system-ui, sans-serif; margin: 30px auto 6px; text-wrap: balance; }
+main p, main li { color: var(--ink); }
+main p { margin-top: 0; margin-bottom: 14px; }
+main strong { font-weight: 600; }
+main a { color: var(--accent-ink); }
+main code { font: 14px "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace; background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }
+main pre { background: var(--code-bg); padding: 14px 16px; border-radius: 8px; overflow-x: auto; }
+main pre code { background: none; padding: 0; font-size: 13.5px; }
+.table-wrap { max-width: 860px; margin: 8px auto 20px; overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font: 14.5px/1.45 "IBM Plex Sans", system-ui, sans-serif; }
+th, td { text-align: left; padding: 7px 12px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font-weight: 600; font-size: 13.5px; color: var(--ink-2); border-bottom: 1.5px solid var(--rule); }
+td { font-variant-numeric: tabular-nums; }
+figure { max-width: 1000px !important; margin: 22px auto 30px; }
+figure img { display: block; max-width: 100%; width: auto; height: auto; margin: 0 auto; border-radius: 6px; background: #ffffff; box-shadow: var(--shadow); }
+figure a { display: block; }
+figcaption { max-width: 760px; margin: 10px auto 0; font: 13.5px/1.55 "IBM Plex Sans", system-ui, sans-serif; color: var(--ink-2); }
+footer { max-width: 760px; margin: 60px auto 0; padding-top: 16px; border-top: 1px solid var(--rule);
+  font: 13px/1.6 "IBM Plex Sans", system-ui, sans-serif; color: var(--muted); }
+footer a { color: var(--accent-ink); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+@media (max-width: 640px) { body { font-size: 16px; } h1 { font-size: 30px; } .tile-value { font-size: 22px; } }
+</style>
+</head>
+<body>
+<div class="page">
+<header class="masthead">
+  <div class="eyebrow">Research Lab · Deep dive · Metascience</div>
+  <h1>Do authors make the changes their amendment notes claim? F1000-platform journals, 2013-2025</h1>
+  <p class="subtitle">A preregistered audit of 2,379 checkable change claims in the amendment notes of 1,847 F1000-platform articles: an estimated 4.9% describe a change not visible in the next version (3.7% to 6.6%), so whether the share exceeds 5% is not settled.</p>
+  <div class="meta">
+    <span>Report · 2026-12-08 · pre-review draft</span>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/trust-rebuttal-claim-fidelity/plan.md">Preregistration</a>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/trust-rebuttal-claim-fidelity/deviations.md">Deviations log</a>
+    <a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/trust-rebuttal-claim-fidelity/code">Code</a>
+    <a href="../../index.html">All research leads</a>
+  </div>
+</header>
+<section class="tiles" aria-label="Key results"></section>
+<main>
+<p><strong>Verdict: H1 Inconclusive.</strong> Among 2,379 objectively checkable change claims in the "Amendments from Version N"
+notes of 1,847 F1000-platform articles, an estimated 4.9% describe a change that is not visible in the next public
+version (one-sided 95% bounds 3.7% to 6.6%). The preregistered bar was 5%: Supported needed the lower bound above it,
+Refuted needed the upper bound below it. The interval straddles the bar under the primary interval and under both
+of its components. No guard holds (kappa on the fulfilment question 0.73). If claims whose fulfilment the
+validation could not settle count as not made (S5), the share is 8.1% (6.1% to 11.2%).</p>
+<p>Review: pending (reviewer Claude Opus 5.5, <code>claude-opus-5-5</code>; queued after the NAGPRA study).</p>
+<h2>In plain terms</h2>
+<p>When authors on F1000Research publish a revised version of an article, they must add a short note saying what
+changed: "we added a table", "two references were added", "the title was changed". Its sister platforms (Wellcome
+Open Research, Gates Open Research, Open Research Europe) publish the same kind of note. These notes are the public
+record of what changed.
+This study checked whether the notes are true for the kinds of change a computer can check: titles, authors,
+figures, tables, references and data or code links.</p>
+<p>A program found 2,379 such claims in the notes of 1,847 articles and compared each article version with the one
+before it. Where the program could not find the claimed change, that was often the program's fault: the note was
+about editing an existing figure, say, rather than adding a new one. So two independent AI labellers, with a third
+model settling disagreements, checked 334 of the claims against the two versions' lists, and the estimate corrects for
+the program's mistakes.</p>
+<p>About one claim in twenty describes a change that is not visible in the next version: 4.9%, with a plausible range of 3.7%
+to 6.6%. The study set out to decide whether the true share is above or below 5%, and the range covers both, so the
+answer is "not settled". If borderline cases (for example a figure "replaced" by one with an identical caption)
+count as not made, the share rises to about 8%.</p>
+<p>What it cannot show: it covers only changes that leave a visible trace in the article's structure, not new
+analyses or reworded conclusions; it cannot see supplementary files held outside the article; and a claim the
+lists cannot confirm is not proof that the authors misreported anything. No article or author is named.</p>
+<h2>Abstract</h2>
+<p>F1000-platform journals publish every new article version with a mandatory summary of revisions. We preregistered H1:
+more than 5% of objectively checkable change claims in these summaries have no corresponding change in the next
+version. A rule-based extractor, tuned on a 10% pilot set of articles, found 2,379 claims of ten types (title
+changed; author, figure, table or reference added or removed; external link added) in 1,993 versions of 1,847
+articles from 2013 to 2025. A deliberately lenient structural verifier compared each version with its predecessor;
+it could not find the claimed change for 284 claims (11.9%). A stratified blind validation (two Claude Sonnet 5.5
+labeller roles, Claude Opus 5.5 adjudicator; 159 found, 160 not found and a census of 15 re-called link claims)
+estimated, per stratum, the share of genuine claims and of genuine claims not fulfilled. The validation-corrected
+share of genuine claims not fulfilled is θ = 4.9% (one-sided 95% bounds 3.7% to 6.6%, union of a percentile
+bootstrap and a Jeffreys draw, chosen on synthetic coverage before any label was scored). H1 is Inconclusive.
+Counting unsettled cases as not made gives 8.1% (6.1% to 11.2%). Removals of figures, tables and references are
+the claims the verifier most often could not find (30% to 34%, raw).</p>
+<h2>What was asked</h2>
+<p>F1000Research requires the update text of a new version to give specific information on all revisions, including
+new or revised figures, author-list changes and added data or code, separately from the responses to reviewers
+(ledger A1). These notes are public and mandated, so whether they are accurate is a question about the reliability
+of the post-publication peer-review record. The nearest prior work audited promises of future changes in
+computer-science conference rebuttals with an LLM judge and found about a quarter not implemented (Chen and
+Gurevych 2026, a position paper; ledger A2). NLP work on open peer review has aligned article versions and linked
+reviews to revisions as tasks for editorial support (Kuznetsov et al. 2022; ledger A3). This study instead measures
+claims of changes already made, in journals across disciplines, with a structural check.</p>
+<p><strong>H1.</strong> More than 5% of the objectively checkable change claims in "Amendments from Version N" notes describe a
+change that the next public version does not contain. Supported if the one-sided 95% lower bound of θ is above 5%;
+Refuted if the upper bound is below 5%; Inconclusive otherwise or if a guard holds (fewer than 200 claims; kappa on
+the fulfilment question below 0.60; fewer than 40 validated genuine claims in either verifier stratum).</p>
+<h2>Data and method</h2>
+<ul>
+<li><strong>Corpus.</strong> The XML of every F1000-platform article version listed by Crossref (prefix 10.12688), fetched on
+  2026-12-06 and 12-07 for another study and reused through hard links. HRB Open Research refused access (403) and
+  is absent. Versions numbered 2 or later, outside the pilot set (articles whose base DOI hashes to 0 mod 10), with
+  an amendments section and the previous version's XML: 6,987 versions (Table 4).</li>
+<li><strong>Claims.</strong> Sentences in the amendments section matched by change verbs ("added", "removed", "replaced", ...)
+  near a noun of a checkable type, with rules for negation, passives and prepositions set on the pilot (D1). One
+  claim per (version, type). Supplementary figures and tables are excluded because they sit outside the XML (79
+  claims; D1); section-added claims go to secondary S8.</li>
+<li><strong>Verifier (lenient).</strong> A claim is fulfilled (F) if the new version differs from the previous one in the claimed
+  way: one new figure or table caption (similarity below 0.8 to every old one on the first 200 characters) or a
+  higher count; one new reference (DOI, else title similarity below 0.9) or a higher count; a different title; a new
+  author name; one new external link or DOI. Otherwise not found (U).</li>
+<li><strong>D2 fix, before any label was scored.</strong> An independent re-implementation of the comparison (G3) showed that the
+  platform's own new-version DOI and figure image files were being read as new links, so every data-link claim
+  passed. The plan already excluded the platform's DOIs; the filter missed their normalised form. After the fix, 15
+  link claims changed from F to U; they form a third stratum (UL), validated in full.</li>
+<li><strong>Validation (G7).</strong> 160 claims sampled from each of U and F (one per article), shown to two blind labeller roles
+  with only the note sentences and the relevant lists from both versions (title, authors, figure and table captions,
+  references, links). Each answered q1 (is this a genuine claim of that kind?) and q2 (does the new version contain
+  the change: FULFILLED, NOT, UNCLEAR), with q2's options in opposite orders. Disagreements (54 of 320; 2 of 24 in the
+  D2 batch) went to an adjudicator who saw both answers unattributed. Nobody saw the verifier's call.</li>
+<li><strong>θ.</strong> θ = Σ_k N_k · P̂(genuine and not fulfilled | k) / Σ_k N_k · P̂(genuine | k) over strata k ∈ {F, U, UL}.
+  UNCLEAR counts as fulfilled (S5 counts it as not).</li>
+<li><strong>Interval (D2).</strong> Article-cluster bootstrap of the claim population (2,000 draws, seed 20261208) combined with
+  either a resample of the validation items (the plan) or a Jeffreys draw (Dirichlet(counts + 0.5)). On 24
+  synthetic worlds at this study's structure, the plan's upper bound covered only 83% to 93% of the time; the union
+  of the two methods covered 95% to 99% (lower bound) and 92% to 99.5% (upper bound). The union is primary.</li>
+</ul>
+<h2>Results</h2>
+<p><strong>Table 1. H1.</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>θ</th>
+<th>One-sided 95% bounds</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Primary (union interval)</td>
+<td>4.9%</td>
+<td>3.7% to 6.6%</td>
+<td>Inconclusive</td>
+</tr>
+<tr>
+<td>Plan's percentile bootstrap</td>
+<td>4.9%</td>
+<td>3.7% to 6.3%</td>
+<td>Inconclusive</td>
+</tr>
+<tr>
+<td>Jeffreys draw</td>
+<td>4.9%</td>
+<td>3.9% to 6.6%</td>
+<td>Inconclusive</td>
+</tr>
+<tr>
+<td>S5: UNCLEAR counted as not made</td>
+<td>8.1%</td>
+<td>6.1% to 11.2%</td>
+<td>(secondary)</td>
+</tr>
+<tr>
+<td>First run, before the D2 link fix (D3)</td>
+<td>4.3%</td>
+<td>not computed</td>
+<td>(sensitivity)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Guards: 2,379 claims (bar 200); kappa on q2 0.73 (bar 0.60; q1 0.68); 155 and 75 validated genuine claims in the F
+and U strata (bar 40). The 24-item D2 batch had kappa 0.85 on q2 and 0.62 on q1.</p>
+<p><strong>Table 2. Validation by verifier stratum.</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Stratum</th>
+<th>Claims (N)</th>
+<th>Validated</th>
+<th>Not a claim of that kind</th>
+<th>Change made</th>
+<th>Unclear</th>
+<th>Change not made</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>F (verifier found the change)</td>
+<td>2,095</td>
+<td>159</td>
+<td>4</td>
+<td>151</td>
+<td>3</td>
+<td>1</td>
+</tr>
+<tr>
+<td>U (verifier did not)</td>
+<td>269</td>
+<td>160</td>
+<td>85</td>
+<td>9</td>
+<td>18</td>
+<td>48</td>
+</tr>
+<tr>
+<td>UL (link claims re-called U by D2)</td>
+<td>15</td>
+<td>15 (census)</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+<td>12</td>
+</tr>
+</tbody>
+</table></div>
+<p>Extraction precision (share of validated claims that are genuine) is 0.97 in F and 0.47 in U: more than half of the
+verifier's "not found" calls are rule matches that are not claims of that kind, mostly edits inside an existing
+figure, table or reference. Of the estimated 106 unfulfilled claims, about 76% come from the U stratum, 12% from the
+single unfulfilled F-stratum claim (weighted by 2,095/159) and 11% from UL. That one F-stratum item moves θ by about
+0.6 points, which is why the interval is wide. Figure 3 shows the composition.</p>
+<p><strong>Table 3. Raw verifier "not found" share by claim type (S2).</strong> Before validation; the validated rates are lower.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Claims</th>
+<th>Not found</th>
+<th>Share</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Table removed</td>
+<td>44</td>
+<td>15</td>
+<td>34.1%</td>
+</tr>
+<tr>
+<td>Figure removed</td>
+<td>108</td>
+<td>36</td>
+<td>33.3%</td>
+</tr>
+<tr>
+<td>Reference removed</td>
+<td>40</td>
+<td>12</td>
+<td>30.0%</td>
+</tr>
+<tr>
+<td>Data or code link added</td>
+<td>80</td>
+<td>15</td>
+<td>18.8%</td>
+</tr>
+<tr>
+<td>Figure added</td>
+<td>420</td>
+<td>67</td>
+<td>16.0%</td>
+</tr>
+<tr>
+<td>Table added</td>
+<td>328</td>
+<td>51</td>
+<td>15.5%</td>
+</tr>
+<tr>
+<td>Title changed</td>
+<td>340</td>
+<td>30</td>
+<td>8.8%</td>
+</tr>
+<tr>
+<td>Author added</td>
+<td>104</td>
+<td>7</td>
+<td>6.7%</td>
+</tr>
+<tr>
+<td>Reference added</td>
+<td>912</td>
+<td>50</td>
+<td>5.5%</td>
+</tr>
+<tr>
+<td>Author removed</td>
+<td>3</td>
+<td>1</td>
+<td>(too few)</td>
+</tr>
+</tbody>
+</table></div>
+<p>In the validation sample, the U-stratum claims labelled genuine and not made were mostly references said to be added
+(20), titles said to be changed (9), tables said to be added (8) and figures said to be added (6); "removed" claims
+were mostly not claims of that kind or unclear (for example a figure "replaced" with one whose caption is
+unchanged). Figure 2 shows the raw shares.</p>
+<p><strong>Other secondaries.</strong>
+- <strong>S1:</strong> raw verifier not-found share 11.9% (284 of 2,379).
+- <strong>S3, by venue</strong> (raw not-found share): F1000Research 12.4% of 1,668; Wellcome Open Research 12.8% of 383; Gates
+  Open Research 14.8% of 88; Open Research Europe 6.7% of 240. With the pooled validation correction these
+  correspond to 5.1%, 4.8%, 5.5% and 3.0%; venue-specific validation was not done, so only the raw shares differ by
+  venue in substance.
+- <strong>S4, stated counts:</strong> of 303 claims that state a number ("three new references"), 47 (15.5%) show fewer new (or
+  removed) items of that type than stated, by both the net count and the number of unmatched items (raw).
+- <strong>S6:</strong> no claim is modal in all its sentences (one modal sentence in the whole set), so S6 removes nothing (D3).
+- <strong>S7, by period</strong> (raw): to 2019 13.0% of 594; 2020-2022 11.5% of 712; 2023 on 11.6% of 1,073. No trend.
+- <strong>S8, sections added:</strong> the verifier could not find a new heading for 96 of 357 claims (26.9%, raw; not validated).
+- <strong>S9, strict figure and table rule:</strong> requiring the labelled item ("Figure 3") to appear with a new caption calls
+  149 of 355 labelled claims not found, against 45 under the lenient rule; renumbering makes the strict rule noisy.</p>
+<figure><a href="results/figures/fig1_theta.png"><img src="results/figures/fig1_theta.png" alt="Figure 1"></a><figcaption>Figure 1. The validation-corrected share of genuine, objectively checkable amendment-note claims whose change is not in the next public version (theta), with one-sided 95% bounds (the line runs from the lower to the upper bound). Supported needed the lower bound above 5%; Refuted needed the upper bound below 5%. The primary interval (D2) is the union of the plan&#x27;s percentile bootstrap and a Jeffreys draw; all three straddle the bar. S5 counts UNCLEAR validation labels as not made. The diamond is the point estimate the first run would have given before the D2 link-filter fix. 2,379 claims, 1,847 articles, 334 validated claims.</figcaption></figure>
+<p><em>Figure 1. θ with one-sided 95% bounds under each interval, the 5% bar, S5 and the first-run point estimate.</em></p>
+<figure><a href="results/figures/fig2_by_type.png"><img src="results/figures/fig2_by_type.png" alt="Figure 2"></a><figcaption>Figure 2. Share of claims of each type for which the structural verifier found no change of the claimed kind in the next version (raw U share, secondary S2), with counts. Types with fewer than 20 claims are omitted (author removed, 3 claims). These are raw verifier calls, not validated rates: in the blind validation, fewer than half of U calls were genuine claims (many describe edits inside an existing figure, table or reference, or a replacement whose caption did not change).</figcaption></figure>
+<p><em>Figure 2. Raw verifier not-found share by claim type, with counts.</em></p>
+<figure><a href="results/figures/fig3_validation.png"><img src="results/figures/fig3_validation.png" alt="Figure 3"></a><figcaption>Figure 3. What two blind labellers and an adjudicator found in random samples of the verifier&#x27;s calls: 159 claims the verifier found (F), 160 it did not (U), and all 15 data-link claims re-called from found to not found by the D2 fix (UL). Numbers inside the bars are claim counts. theta weights each row by the number of claims with that call (F 2,095, U 269, UL 15).</figcaption></figure>
+<p><em>Figure 3. Blind validation results in each verifier stratum.</em></p>
+<p><strong>Table 4. Coverage (G2).</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Count</th>
+<th>Dropped</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Versions numbered 2 or later</td>
+<td>8,416</td>
+<td></td>
+</tr>
+<tr>
+<td>... with XML, outside the pilot, with amendments and the previous XML</td>
+<td>6,987</td>
+<td>496 no XML; 818 pilot; 2 seen in scoping; 39 no amendments; 74 previous XML missing</td>
+</tr>
+<tr>
+<td>... with at least one rule-matched claim</td>
+<td>2,234</td>
+<td>4,753</td>
+</tr>
+<tr>
+<td>Claims extracted</td>
+<td>2,815</td>
+<td></td>
+</tr>
+<tr>
+<td>Primary claims</td>
+<td>2,379</td>
+<td>357 section-added (S8); 79 supplementary (D1)</td>
+</tr>
+<tr>
+<td>Validated claims used</td>
+<td>334</td>
+<td>10 first labels replaced in the D2 batch</td>
+</tr>
+</tbody>
+</table></div>
+<h2>What it does and does not show</h2>
+<ul>
+<li><strong>It does show</strong> that about one genuine checkable claim in twenty (3.7% to 6.6%) is not visible in the next
+  version's structure, and that the raw not-found share is similar across periods (11.5% to 13.0%) and across three
+  of the four venues.</li>
+<li><strong>It does not settle</strong> whether the share exceeds 5%. With 160 validated U-stratum claims and a rare error in the
+  large F stratum, the interval is about three points wide; larger validation samples, especially in the F stratum,
+  where one validated error stands for about 13 claims, would narrow it.</li>
+<li><strong>Unclear cases matter.</strong> The verdict turns on 18 U-stratum and 3 F-stratum claims whose fulfilment the lists
+  could not settle: 15 figure or table claims (by the labellers' notes, mostly a replaced item that kept its
+  caption) and 6 reference claims (by the adjudicator's notes, mostly an entry that moved or gained a DOI with no new
+  entry). Counting them as not made gives 8.1%.</li>
+<li><strong>"Not made" is not misconduct.</strong> A claim the lists cannot confirm may describe a change that lives in the text, in
+  a figure's image, or in a file outside the XML; an amendment note may also describe an earlier draft. The labels
+  judge the claim against the article's structure only.</li>
+<li><strong>Scope.</strong> Only claims a structural comparison can check. New analyses, reworded conclusions and supplementary
+  files are out of scope, and they may be the more consequential claims. HRB Open Research is absent. Results apply
+  to F1000-platform journals, not to journals with private revision.</li>
+<li><strong>Not comparable with Chen and Gurevych (2026).</strong> Their 25% concerns promises of future changes in conference
+  rebuttals judged by an LLM; this study concerns statements of changes already made, checked structurally.</li>
+<li><strong>The labellers are models.</strong> Two Sonnet 5.5 roles and an Opus 5.5 adjudicator, not human experts. Agreement was
+  substantial (kappa 0.73 on fulfilment), and they saw only lists, not the full article.</li>
+</ul>
+<h2>Deviations</h2>
+<ul>
+<li><strong>D1</strong> (before the main run): extraction rules set on the pilot; supplementary items excluded; analysis code
+  frozen before the main set was touched.</li>
+<li><strong>D2</strong> (after the labels were collected, before any was scored): the link-filter fix (15 claims re-called, UL
+  census stratum, 9 link items relabelled from corrected packets); the union interval, chosen on synthetic coverage;
+  labelling-process notes (a shared scratch file was overwritten mid-run; no label information crossed).</li>
+<li><strong>D3</strong> (after the results, secondary only): the first-run sensitivity was recomputed correctly (4.3%, not the
+  11.1% the first version printed, kept in <code>analysis_v1.json</code>); S6 is empty.</li>
+</ul>
+<h2>How to reproduce</h2>
+<pre><code>cd research-lab/runs/trust-rebuttal-claim-fidelity
+# corpus: data/f1000/ from trust-review-mill-open-screen (code/fetch_f1000.py there; ~18 h to re-fetch)
+python3 -I code/extract_claims.py pilot &amp;&amp; python3 -I code/verify.py pilot     # pilot (rules, D1)
+python3 -I code/extract_claims.py main &amp;&amp; python3 -I code/verify.py main       # main set
+python3 -I code/validation.py sample                                           # 160 + 160 items
+python3 -I code/validation.py sample_d2                                        # D2 batch (needs claims_verified_v1.jsonl)
+# labels: data/validation/labels_role{1,2}.tsv, adjudicated.tsv, labels_d2_role{1,2}.tsv, adjudicated_d2.tsv
+python3 -I code/validation.py score &amp;&amp; python3 -I code/analyse.py
+python3 -I code/hand_traces.py &amp;&amp; python3 -I code/coverage_build.py
+PY=../blue-pacific-connectivity-disruption-ledger/venv/bin/python   # any Python with numpy and matplotlib
+$PY -I code/synthetic_coverage.py &amp;&amp; $PY -I code/figures.py
+</code></pre>
+<p>Per-claim tables, amendment sentences, packets and labels stay in the git-ignored <code>data/</code> folder: a list of
+articles with "not made" calls would single out authors. Committed: aggregates (<code>results/tables/</code>), code, the
+SHA-256 of <code>claims.tsv</code> (in D2), and an age-encrypted copy of the per-claim files and labels that only the lab owner
+can open (<code>archive/README.md</code>), so the study can be re-scored after the lab VM is gone.</p>
+</main>
+<footer>Produced by an AI-agent research workflow (scouting, preregistration, pipeline, calibration, independent review) on one
+A100 machine. Data: the open public sources named in the preregistration. Every departure from the preregistration is recorded in the
+<a href="https://github.com/UoA-eResearch/citations/blob/main/research-lab/runs/trust-rebuttal-claim-fidelity/deviations.md">deviations log</a>.</footer>
+</div>
+</body>
+</html>

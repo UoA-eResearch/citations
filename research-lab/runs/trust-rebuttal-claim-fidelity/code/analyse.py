@@ -145,10 +145,15 @@ def main():
                                 "share_short": (sum(1 for c in cnt if not c["count_ok"]) / len(cnt)) if cnt else None}
     sec["S5_unclear_as_not"] = {"theta": theta(N, val, unclear_as_not=True),
                                 "ci": boot(claims, val_items, unclear_as_not=True)}
-    sec["D2_link_fix_as_first_run"] = {"note": "verifier v1 calls (self-DOIs counted as links), F-sample LINK_ADD "
-                                               "items with their D2 labels, UL merged into F",
-                                       "theta": theta({"U": N["U"], "F": N["F"] + N.get("UL", 0)},
-                                                      {"U": val["U"], "F": val["F"] + val.get("UL", [])})}
+    # D3 (post-result): the first-run counterfactual uses the v1 strata and the original 320 adjudicated labels
+    ff = list(csv.DictReader(open(os.path.join(RUN, "data", "validation", "final_first_run.tsv")), delimiter="\t"))
+    vf = {k: [lab(r) for r in ff if r["stratum"] == k] for k in ("U", "F")}
+    sec["D2_link_fix_as_first_run"] = {"note": "verifier v1 calls (platform DOIs and image files counted as links), "
+                                               "original 320-item validation labels",
+                                       "N": {"U": N["U"], "F": N["F"] + N.get("UL", 0)},
+                                       "theta": theta({"U": N["U"], "F": N["F"] + N.get("UL", 0)}, vf)}
+    sec["S6_note"] = ("sentence-level modal claims are almost absent (one in the main set, in a version that also has a "
+                      "non-modal claim of the same type), so S6 removes nothing")
     sec["S6_without_modal"] = raw_and_pooled([c for c in claims if not c["modal_all"]])
     sec["S7_by_period"] = {p: raw_and_pooled([c for c in claims if period(c["published"]) == p])
                            for p in ("to 2019", "2020-2022", "2023 on")}

@@ -67,3 +67,14 @@ their completion notes (each chunk mixes both strata in shuffled order; no count
 5. **Code at this point:** analyse.py sha256 7e860f7d0e9dce8a... (three strata, union interval, verdict under each
    interval, and a D2 sensitivity that reproduces the first-run calls), validation.py sha256 d7df28f754796609...
    (sample_d2, merged scoring), plus synthetic_coverage.py, hand_traces.py and coverage_build.py.
+
+## D3 (2026-12-08 09:11 NZDT; after the results, secondary only)
+
+1. The D2 sensitivity in the first analysis run pooled the 15-claim UL census into the F validation sample, so the
+   census carried the F stratum's weight (it printed theta 0.111; kept in `results/tables/analysis_v1.json`). It now
+   reproduces the first run as it would have been: the v1 strata (F 2,110 including the 15, U 269) with the original
+   320 adjudicated labels (`data/validation/final_first_run.tsv`, written by `validation.py score`): theta 0.043.
+   H1 is unchanged (identical output).
+2. S6 (excluding modal claims) removes nothing: only one sentence-level claim in the main set is modal, and its
+   version has a non-modal claim of the same type, so no claim is modal in all its sentences. Recorded as
+   `S6_note` in analysis.json.

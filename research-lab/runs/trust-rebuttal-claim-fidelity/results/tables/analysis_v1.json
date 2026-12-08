@@ -1,0 +1,254 @@
+{
+ "H1": {
+  "n_claims": 2379,
+  "n_articles": 1847,
+  "n_versions": 1993,
+  "N": {
+   "F": 2095,
+   "U": 269,
+   "UL": 15
+  },
+  "validation_n": {
+   "F": 159,
+   "U": 160,
+   "UL": 15
+  },
+  "genuine_in_validation": {
+   "F": 155,
+   "U": 75,
+   "UL": 12
+  },
+  "theta": 0.048558346127993236,
+  "ci": {
+   "percentile": {
+    "lower_one_sided_95": 0.03662012958078701,
+    "upper_one_sided_95": 0.06272169384560619,
+    "two_sided_95": [
+     0.034918337359556725,
+     0.06604598869905516
+    ],
+    "n_finite": 2000
+   },
+   "jeffreys": {
+    "lower_one_sided_95": 0.03889081806699335,
+    "upper_one_sided_95": 0.0661050417836775,
+    "two_sided_95": [
+     0.037311916059033993,
+     0.06990506302861296
+    ],
+    "n_finite": 2000
+   },
+   "union": {
+    "lower_one_sided_95": 0.03662012958078701,
+    "upper_one_sided_95": 0.0661050417836775,
+    "two_sided_95": [
+     0.034918337359556725,
+     0.06990506302861296
+    ]
+   },
+   "used": "union",
+   "lower_one_sided_95": 0.03662012958078701,
+   "upper_one_sided_95": 0.0661050417836775,
+   "two_sided_95": [
+    0.034918337359556725,
+    0.06990506302861296
+   ]
+  },
+  "guards": {
+   "a_fewer_than_200_claims": false,
+   "b_kappa_q2_below_0.60": false,
+   "c_fewer_than_40_genuine_in_a_stratum": false
+  },
+  "verdict": "Inconclusive",
+  "verdict_with_each_interval": {
+   "percentile": "Inconclusive",
+   "jeffreys": "Inconclusive",
+   "union": "Inconclusive"
+  },
+  "share_genuine_not_by_stratum": {
+   "F": 0.006289308176100629,
+   "U": 0.3,
+   "UL": 0.8
+  },
+  "extraction_precision": {
+   "F": 0.9748427672955975,
+   "U": 0.46875,
+   "UL": 0.8
+  }
+ },
+ "secondary": {
+  "S1_raw_share_U": 0.11937788986969315,
+  "S2_by_type": {
+   "TITLE": {
+    "n": 340,
+    "U": 30,
+    "raw_share_U": 0.08823529411764706,
+    "theta_pooled_correction": 0.03462200540658111
+   },
+   "AUTHOR_ADD": {
+    "n": 104,
+    "U": 7,
+    "raw_share_U": 0.0673076923076923,
+    "theta_pooled_correction": 0.027698643070216848
+   },
+   "AUTHOR_REMOVE": {
+    "n": 3,
+    "U": 1,
+    "raw_share_U": 0.3333333333333333,
+    "theta_pooled_correction": 0.1292482730597318
+   },
+   "FIG_ADD": {
+    "n": 420,
+    "U": 67,
+    "raw_share_U": 0.1595238095238095,
+    "theta_pooled_correction": 0.059437005246836844
+   },
+   "FIG_REMOVE": {
+    "n": 108,
+    "U": 36,
+    "raw_share_U": 0.3333333333333333,
+    "theta_pooled_correction": 0.1292482730597318
+   },
+   "TABLE_ADD": {
+    "n": 328,
+    "U": 51,
+    "raw_share_U": 0.15548780487804878,
+    "theta_pooled_correction": 0.05797874367709646
+   },
+   "TABLE_REMOVE": {
+    "n": 44,
+    "U": 15,
+    "raw_share_U": 0.3409090909090909,
+    "theta_pooled_correction": 0.13263925618684408
+   },
+   "REF_ADD": {
+    "n": 912,
+    "U": 50,
+    "raw_share_U": 0.05482456140350877,
+    "theta_pooled_correction": 0.023642647965650077
+   },
+   "REF_REMOVE": {
+    "n": 40,
+    "U": 12,
+    "raw_share_U": 0.3,
+    "theta_pooled_correction": 0.11470328358208955
+   },
+   "LINK_ADD": {
+    "n": 80,
+    "U": 15,
+    "raw_share_U": 0.1875,
+    "theta_pooled_correction": 0.16464992072102144
+   }
+  },
+  "S3_by_venue": {
+   "F1000Research": {
+    "n": 1668,
+    "U": 206,
+    "raw_share_U": 0.12350119904076738,
+    "theta_pooled_correction": 0.05109665893149095
+   },
+   "Gates Open Research": {
+    "n": 88,
+    "U": 13,
+    "raw_share_U": 0.14772727272727273,
+    "theta_pooled_correction": 0.0551933598838724
+   },
+   "Open Research Europe": {
+    "n": 240,
+    "U": 16,
+    "raw_share_U": 0.06666666666666667,
+    "theta_pooled_correction": 0.02965925191161518
+   },
+   "Wellcome Open Research": {
+    "n": 383,
+    "U": 49,
+    "raw_share_U": 0.1279373368146214,
+    "theta_pooled_correction": 0.04819924387018926
+   }
+  },
+  "S4_count_fidelity": {
+   "n": 303,
+   "count_short": 47,
+   "share_short": 0.1551155115511551
+  },
+  "S5_unclear_as_not": {
+   "theta": 0.08056675873894126,
+   "ci": {
+    "percentile": {
+     "lower_one_sided_95": 0.060962911971154915,
+     "upper_one_sided_95": 0.10454055032691668,
+     "two_sided_95": [
+      0.05796876780786439,
+      0.10952690563309789
+     ],
+     "n_finite": 2000
+    },
+    "jeffreys": {
+     "lower_one_sided_95": 0.06624292804124304,
+     "upper_one_sided_95": 0.11169518734978187,
+     "two_sided_95": [
+      0.06276052539868672,
+      0.1175010736018794
+     ],
+     "n_finite": 2000
+    },
+    "union": {
+     "lower_one_sided_95": 0.060962911971154915,
+     "upper_one_sided_95": 0.11169518734978187,
+     "two_sided_95": [
+      0.05796876780786439,
+      0.1175010736018794
+     ]
+    },
+    "used": "union",
+    "lower_one_sided_95": 0.060962911971154915,
+    "upper_one_sided_95": 0.11169518734978187,
+    "two_sided_95": [
+     0.05796876780786439,
+     0.1175010736018794
+    ]
+   }
+  },
+  "D2_link_fix_as_first_run": {
+   "note": "verifier v1 calls (self-DOIs counted as links), F-sample LINK_ADD items with their D2 labels, UL merged into F",
+   "theta": 0.110795237574439
+  },
+  "S6_without_modal": {
+   "n": 2379,
+   "U": 284,
+   "raw_share_U": 0.11937788986969315,
+   "theta_pooled_correction": 0.048558346127993236
+  },
+  "S7_by_period": {
+   "to 2019": {
+    "n": 594,
+    "U": 77,
+    "raw_share_U": 0.12962962962962962,
+    "theta_pooled_correction": 0.04968660743198481
+   },
+   "2020-2022": {
+    "n": 712,
+    "U": 82,
+    "raw_share_U": 0.1151685393258427,
+    "theta_pooled_correction": 0.04599614930561381
+   },
+   "2023 on": {
+    "n": 1073,
+    "U": 125,
+    "raw_share_U": 0.11649580615097857,
+    "theta_pooled_correction": 0.04963791341914124
+   }
+  },
+  "S8_section_add": {
+   "n": 357,
+   "U": 96,
+   "raw_share_U": 0.2689075630252101
+  },
+  "S9_strict_labelled": {
+   "n": 355,
+   "strict_U": 149,
+   "lenient_U_among_them": 45
+  },
+  "supplementary_claims_excluded": 79
+ }
+}
