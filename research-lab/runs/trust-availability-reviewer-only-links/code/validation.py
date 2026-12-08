@@ -84,8 +84,14 @@ def visit_url(r):
 
 
 def capture():
+    """D10: load to DOMContentLoaded, then wait up to 20 s for network idle (pages that keep a connection open never
+    reach it) and capture what loaded. CAPTURE_SHARD="i/n" visits every n-th item from i (parallel shards)."""
+    import os
     from playwright.sync_api import sync_playwright
     rows = list(csv.DictReader(open(V / "sample.tsv", encoding="utf-8"), delimiter="\t"))
+    if os.environ.get("CAPTURE_SHARD"):
+        i, n = map(int, os.environ["CAPTURE_SHARD"].split("/"))
+        rows = [r for j, r in enumerate(rows) if j % n == i]
     ev_dir = V / "evidence"
     ev_dir.mkdir(exist_ok=True)
     with sync_playwright() as p:
@@ -98,7 +104,11 @@ def capture():
             url, key = visit_url(r), r["key"]
             red = (lambda s: s.replace(key, "<key>") if key and s else s)
             try:
-                resp = pg.goto(url, wait_until="networkidle", timeout=60000)
+                resp = pg.goto(url, wait_until="domcontentloaded", timeout=60000)
+                try:
+                    pg.wait_for_load_state("networkidle", timeout=20000)
+                except Exception:  # noqa: BLE001  (D10: capture what loaded)
+                    pass
                 pg.wait_for_timeout(4000)
                 text = " ".join(pg.inner_text("body").split())[:2500]
                 links = pg.eval_on_selector_all("a", "els => els.map(e => [e.innerText.trim().slice(0,60), e.href])")

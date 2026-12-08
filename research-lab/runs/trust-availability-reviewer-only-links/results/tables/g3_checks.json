@@ -1,0 +1,51 @@
+{
+ "reimplementation": {
+  "R": 1.8575491903939332,
+  "observed": 1341.3965520645274,
+  "expected": 722.132452266341,
+  "ro_pointers": 14268,
+  "doi_pointers": 6417,
+  "H2_share": 0.0940143364216798,
+  "analyse_R": 1.857549190393939,
+  "analyse_H2": 0.0940143364216798,
+  "match_R": true,
+  "match_H2": true,
+  "match_F1_column": true
+ },
+ "expected_ranges": {
+  "RO pointers after scope filtering (8,000-20,000)": 14286,
+  "OSF share of RO pointers (40-60%)": 0.47172056558868825,
+  "DOI-group F1 (1-10%)": 0.04885023974619958,
+  "RO-group F1 (3-30%)": 0.0940143364216798,
+  "OSF RO pointers in OK_KEY_ONLY (50-90%)": 0.46319382606114573,
+  "UNVERIFIABLE, worst repository and group (< 5%)": 0.004420866489832007,
+  "Reserved-never-registered DOIs, share of DOI-form pointers checked (< 2%)": 0.058888811819379897,
+  "Reserved-never-registered, by repository": {
+   "osf": 0.0,
+   "figshare": 0.05128205128205128,
+   "dryad": 0.13402641191345885,
+   "zenodo": 0.011583011583011582,
+   "mendeley": 0.061284046692607
+  },
+  "Reserved-never-registered DOIs, DOI group's own in-scope DOI pointers": 0.045504129655602306,
+  "Reserved-never-registered DOIs printed in RO-group articles": 0.09902252443688908
+ },
+ "invariants": {
+  "states_sum_to_pointers": true,
+  "state_counts": {
+   "OK_PUBLIC": 28949,
+   "OK_KEY_ONLY": 9000,
+   "FAIL_EMPTY": 1300,
+   "FAIL_GONE": 2106,
+   "FAIL_AUTH": 373,
+   "UNVERIFIABLE": 46
+  },
+  "imputed_in_unit_interval": true,
+  "F1_never_above_raw_fail": true,
+  "pending_failing_pointers": 940
+ },
+ "handle_spot_check": {
+  "recorded 1 -> now 1": 5,
+  "recorded 100 -> now 100": 15
+ }
+}

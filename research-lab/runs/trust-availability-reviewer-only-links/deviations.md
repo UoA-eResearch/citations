@@ -174,3 +174,17 @@ keeps every first-version row.
   individual authors. It is in the encrypted archive (`archive/README.md`) and is rebuilt by `code/analyse.py` from
   the decrypted files. A .gitignore rule keeps it out.
 - **G7 sample** (`data/validation/`) stays in data/: it holds raw URLs and keys.
+
+## D10 — 2026-12-08 15:36. G7 evidence capture: page-load wait and parallel shards (before any label was collected)
+
+- **Problem.** The capture (`validation.py capture`, headless Chromium) waited for "network idle" with a 60 s limit.
+  Pages that keep a connection open never reach it, and the code then stored only the error: 13 of the first 55
+  captures (24%) had no evidence, which would have made them unlabellable ("cannot tell") and thinned the sample
+  unevenly by repository. The sequential run was also too slow to finish within its 2 h cap.
+- **Change.** Load to DOMContentLoaded (60 s limit), then wait up to 20 s for network idle and capture whatever has
+  loaded, then the planned 4 s pause. Three shards (`CAPTURE_SHARD=i/3`) run in parallel; repository rate limits are
+  respected (at most 3 pages at a time in all). The 13 error-only captures were moved to
+  `data/validation/evidence_v1/` and re-captured; the 42 good captures are kept. The sample (300 pointers, seed
+  20261206) is unchanged.
+- No label existed and no confirmatory number depends on the capture. Captures are made on 2026-12-08, one to two
+  days after the checks, so a pointer can genuinely change state in between; the report says so.
