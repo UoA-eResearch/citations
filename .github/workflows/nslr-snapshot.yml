@@ -1,16 +1,30 @@
 # Daily NZ National Speed Limit Register snapshot for research-lab/runs/auckland-nz-speed-limit-reversal-crashes
 # (Stage 2 needs snapshots to 2027-06-30), moved from the lab VM (allocation ended 2026-12-09). Attribute snapshot
 # daily, full layer on Sundays (NZ time); each day's snapshot is uploaded as a release asset (nslr-snapshots-YYYY-MM).
-# No secret needed. Also keeps both scheduled workflows enabled: GitHub disables schedules in a public repository
+# The publisher reloads the layer in the evening and around 03:30 NZ time, and a reload sometimes stops part-way for
+# hours, so the workflow runs four times a day, away from those times (about 05:30, 10:30, 15:30 and 23:30 NZDT), and
+# keeps the first snapshot of the NZ day that passes the completeness checks (actions_snapshot.sh, deviations.md D11).
+# No secret needed. Also keeps the scheduled workflows enabled: GitHub disables schedules in a public repository
 # after 60 days without activity, and the collections run to mid-2027.
 name: NZ speed-limit register snapshot
 on:
   schedule:
-    - cron: "30 14 * * *"
+    - cron: "30 16 * * *"
+    - cron: "30 21 * * *"
+    - cron: "30 2 * * *"
+    - cron: "30 10 * * *"
   workflow_dispatch:
+    inputs:
+      reference:
+        description: "Reference row count for the completeness check (blank: median of the last 5 accepted)"
+        required: false
+        default: ""
 permissions:
   contents: write
   actions: write
+concurrency:
+  group: nslr-snapshot
+  cancel-in-progress: false
 jobs:
   snapshot:
     runs-on: ubuntu-latest
@@ -23,6 +37,7 @@ jobs:
       - name: Snapshot, bundle and upload
         env:
           GH_TOKEN: ${{ github.token }}
+          NSLR_REFERENCE: ${{ inputs.reference }}
         run: bash research-lab/runs/auckland-nz-speed-limit-reversal-crashes/code/actions_snapshot.sh
       - name: Keep the scheduled workflows enabled
         if: always()

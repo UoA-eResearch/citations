@@ -93,3 +93,44 @@ The review verdict was "publish with edits". None of these checks changes the pr
 
 For 1,552 treated segments the v1 records end in May-June 2026 without a replacement. The share with an unknown month
 is similar for treated (14%) and control (17.5%) segments. This needs a fresh check at Stage 2.
+
+## D11. Partial register loads and the snapshot collector (2026-12-14 09:56 NZDT; after publication, before Stage 2)
+
+- **What happened.** The snapshot workflow failed on 2026-12-09, 12-12 and 12-14 (NZ dates). At 03:30 NZ time the
+  layer was being reloaded or was part-loaded, and the rows fetched did not match the server's count. The bundling
+  step then crashed on an empty folder.
+- **The underlying problem.** The publisher reloads the whole layer (new OBJECTIDs each time), roughly in order of
+  `whenEffective`. A reload sometimes stops part-way and the layer stays part-loaded for hours. The server's count
+  agrees with the part-loaded layer, so the old check (rows = server count) accepted these snapshots.
+  - Complete loads held 90,041 rows on 2026-10-10, rising to 93,369 on 12-13. Each repeats about 2,079 rows in
+    everything but OBJECTID and GlobalID, and some reloads repeat a further 1,000-row batch. That is why complete
+    loads swing by about 1,000 rows from day to day; the content does not change. Deduplicate before use.
+  - Replaying the new rule (below) on the 72 daily attribute snapshots of 2026-10-04 to 12-14
+    (`archive/nslr/daemon.log`, `cron.log` and the workflow logs), seeded in hindsight with the 10-10 load, flags 21
+    days. The 20 short ones are 12% to 82% below the reference: 10-04, 10-05, 10-06, 10-08, 10-09, 10-17, 11-07,
+    11-18, 11-25, 11-26, 11-28, 12-01, 12-04, 12-05, 12-06, 12-07, 12-09, 12-11, 12-12 and 12-14. One is over-full:
+    12-08, 106,930 rows, taken mid-reload. Four of the 21 (11-26, 12-09, 12-12, 12-14) were already rejected at the
+    time; the other 17 were accepted. The 10-07 snapshot (87,564) is 2.8% short and passes.
+  - On 2026-12-14 the live layer held 17,045 rows (5,429 zones), unchanged since 18:44 the evening before.
+- **The study's own snapshot is part-loaded.** `2026-10-03_full.json.gz` (70,029 rows, 17,591 zones; plan
+  section 2) holds 25 records effective in May 2026, 142 in June and none in July. The complete load of 2026-10-10
+  holds 1,586, 5,841 and 2,573 (90,041 rows, 19,976 zones). The part-loaded snapshots of 12-05 (70,057) and 12-07
+  (59,062) are cut at the same point.
+  - The "register gaps" of D10 and the report (records ending in May-June 2026 without a replacement) are therefore
+    probably an artefact of this snapshot, not of the register.
+  - Stage 1 reads the register for half-years up to 2026H1, so the limits of some segments in Apr-Jun 2026 were
+    unseen. This entry does not re-examine the Stage 1 verdict. A sensitivity run on a complete snapshot (2026-10-10
+    in `archive/nslr/nslr_2026-W41.tar.zst`, cut to the same as-of date) is needed before Stage 2.
+- **Collector change** (`code/nslr_snapshot.py`, `code/actions_snapshot.sh`, `.github/workflows/nslr-snapshot.yml`).
+  - A snapshot is accepted only if:
+    - the layer's last-edit time is unchanged across the fetch, and at least 10 minutes old at the start;
+    - its rows equal the server's count (when the count query answers) and have unique OBJECTIDs;
+    - its rows are within 3% of the median of the last 5 accepted attribute snapshots. The seed is 93,369, from the
+      complete snapshot of 2026-12-13.
+  - Snapshots that fail are still kept, as `*_unverified`, with the reasons in their meta.
+  - Every attempt is logged in `nslr_index.tsv` in the month's release.
+  - The workflow runs four times a day, away from the reload times. It keeps the first accepted snapshot of each NZ
+    day and makes three attempts, ten minutes apart, per run. It fails only if nothing could be fetched, or if no
+    snapshot has been accepted for more than 3 days.
+- **For Stage 2.** Before using any snapshot taken before this change, screen it by row count against its neighbours.
+  Use `nslr_index.tsv` for later ones.
